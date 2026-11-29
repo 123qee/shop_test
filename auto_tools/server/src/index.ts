@@ -8,6 +8,7 @@ import { publishJobService } from './services/publish-job-service.js';
 import { joomVideoService } from './services/joom-video-service.js';
 import { orderSyncService } from './orders/sync-service.js';
 import { orderExportService } from './orders/export-service.js';
+import { orderCloudSyncService } from './orders/cloud-sync-service.js';
 import { miaoshouService } from './services/miaoshou-service.js';
 
 function main() {
@@ -20,6 +21,7 @@ function main() {
   joomVideoService.start();
   orderSyncService.start();
   orderExportService.cleanupExpired();
+  void orderCloudSyncService.sync(true).catch(() => logger.warn('云端导出标记尚未同步，请在订单页面检查连接状态。'));
   const app = createApp();
   app.listen(config.port, () => {
     logger.info(`server 已启动`, {

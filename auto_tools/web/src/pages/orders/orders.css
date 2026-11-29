@@ -346,7 +346,7 @@ button.ghost.orders-danger:not(:disabled):hover { border-color: #fecaca; backgro
 .orders-image-dialog > button { display: block; margin: 0 0 8px auto; }
 .orders-image-dialog > img { display: block; max-width: 86vw; max-height: 78vh; object-fit: contain; }
 
-/* 订单逐行核对；材质仅筛选，跨店铺仍按下单时间排列。 */
+/* 订单逐行核对；默认跟随 Joom 批准时间，材质仅用于筛选。 */
 .orders-item-toolbar, .orders-item-toolbar-controls, .orders-selection-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 .orders-item-toolbar { justify-content: space-between; margin: 16px 0 10px; }
 .orders-item-toolbar-controls .orders-select { width: auto; }
@@ -376,3 +376,24 @@ button.ghost.orders-danger:not(:disabled):hover { border-color: #fecaca; backgro
 .orders-row-images > summary { color: #176b53; font-size: 12px; cursor: pointer; white-space: nowrap; }
 .orders-row-images[open] > summary { margin-bottom: 8px; }
 .orders-row-images .orders-image-choices { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+.orders-export-status-tools { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: space-between; padding-block: 10px; border-block: 1px solid #eee; }
+.orders-polyester-bulk { margin: 0 0 12px; padding: 10px 12px; border: 1px solid #d5e5df; border-radius: 8px; background: #f6faf8; }
+.orders-polyester-bulk legend { padding-inline: 5px; font-size: 13px; font-weight: 600; color: #245c49; }
+.orders-polyester-bulk .orders-selection-tools { margin: 0; }
+.orders-line-export-status { display: grid; justify-items: start; gap: 4px; margin-block-start: 6px; white-space: nowrap; }
+.orders-line-export-status small, .orders-line-export-status a { font-size: 11px; }
+.orders-line-export-status small { color: #737373; }
+.orders-line-export-status a { color: #176b53; text-decoration: underline; }
+.orders-export-badge { display: inline-block; padding: 3px 7px; border-radius: 5px; font-size: 11px; font-weight: 600; }
+.orders-export-badge.exported { background: #e6f4ed; color: #176b53; }
+.orders-export-badge.new { background: #edf2ff; color: #3157a0; }
+.orders-items-table tr.exported, .orders-garment.exported { background: #f7faf8; }
+.orders-time-kind { display: block; margin-block-start: 4px; font-size: 11px; }
+.orders-polyester-bulk button:focus-visible, .orders-export-status-tools button:focus-visible, .orders-line-export-status a:focus-visible { outline: 2px solid #176b53; outline-offset: 3px; }
+.orders-cloud-status { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.orders-cloud-status h3 { margin: 0 0 8px; }
+.orders-cloud-status p { margin: 4px 0; }
+.orders-cloud-status button { flex-shrink: 0; }
+.orders-cloud-status.has-error { border-color: #c25439; }
+@media (max-width: 640px) { .orders-cloud-status { align-items: flex-start; flex-direction: column; } }

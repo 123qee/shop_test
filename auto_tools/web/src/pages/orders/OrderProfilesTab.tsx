@@ -835,7 +835,7 @@ export function OrderProfilesTab({ profiles, onChange }: Props) {
                 </div>
                 <label className="orders-check">
                   <input type="checkbox" checked={draft.defaults.onlyNew} onChange={(event) => updateDefaults({ onlyNew: event.target.checked })} />
-                  只导出这个方案没导过的订单
+                  跳过已导出订单（跨方案）
                 </label>
                 <FieldError message={problems.statuses} />
               </div>

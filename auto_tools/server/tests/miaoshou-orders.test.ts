@@ -33,6 +33,7 @@ function cell(xml: string, header: string, row: number): string | number | undef
 
 test('妙手美客多订单：规格、拆包、分页与独立 Excel 完整流程', async (t) => {
   const dir = mkdtempSync(join(tmpdir(), 'miaoshou-orders-'));
+  process.env.ORDER_EXPORT_CLOUD_REPOSITORY = '';
   process.env.DB_PATH = join(dir, 'test.db');
   process.env.ORDER_EXPORT_DIR = join(dir, 'exports');
   const { MiaoshouOrderSource, mapMiaoshouPackage, mapMiaoshouOrderStatus, miaoshouOrderOptions, miaoshouOrderTime } = await import('../src/marketplaces/miaoshou/orders');
@@ -271,10 +272,8 @@ test('妙手美客多订单：规格、拆包、分页与独立 Excel 完整流�
           assert.equal(file.quantity, 9);
           assert.match(xml, /JOOM-ORDER/); assert.match(xml, /ML-ORDER/);
           assert.match(xml, /Joom测试店/); assert.match(xml, /美客多测试店/);
-          assert.equal(cell(xml, '拿货尺码', 2), '2XL');
-          assert.equal(cell(xml, '拿货尺码', 3), 'XL');
-          assert.equal(cell(xml, '数量', 2), 7);
-          assert.equal(cell(xml, '数量', 3), 2);
+          assert.deepEqual([2, 3].map(row => [cell(xml, '订单号', row), cell(xml, '拿货尺码', row), cell(xml, '数量', row)])
+            .sort((a, b) => String(a[0]).localeCompare(String(b[0]))), [['JOOM-ORDER', '2XL', 7], ['ML-ORDER', 'XL', 2]]);
         } else {
           assert.equal(file.orderCount, 1); assert.equal(file.quantity, 3);
           assert.equal(cell(xml, '拿货尺码', 2), '120'); assert.equal(cell(xml, '数量', 2), 3);

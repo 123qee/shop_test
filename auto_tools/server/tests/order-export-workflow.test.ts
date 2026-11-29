@@ -63,6 +63,7 @@ function rawGet(port: number, path: string, headers: Record<string, string>): Pr
 
 test('订单导出：多店铺同步、材质判定、按材质分文件、只导新订单、方案与本机限制', async (t) => {
   const dir = mkdtempSync(join(tmpdir(), 'auto-tools-orders-'));
+  process.env.ORDER_EXPORT_CLOUD_REPOSITORY = '';
   process.env.DB_PATH = join(dir, 'test.db');
   process.env.ORDER_EXPORT_DIR = join(dir, 'exports');
   const { createApp } = await import('../src/app');
@@ -147,7 +148,7 @@ test('订单导出：多店铺同步、材质判定、按材质分文件、只�
   const shops = [{ platform: 'fake', shopId: 'A' }, { platform: 'fake', shopId: 'B' }];
   const today = chinaDate().replace(/-/g, '');
   const lineUid = (shopId: string, orderId: string, lineId = 'main') => `fake:${shopId}:${orderId}#${lineId}`;
-  const daily = { profileId: 'daily', shops, statuses: ['to_ship'], onlyNew: true, polyesterTypes: {
+  const daily = { profileId: 'daily', shops, statuses: ['to_ship'], onlyNew: true, sortOrder: 'oldest', polyesterTypes: {
     [lineUid('A', 'A-3')]: 'flat', [lineUid('B', 'B-2', 'l1')]: 'pinhole', [lineUid('A', 'A-4')]: 'flat',
   } };
   const bucket = (preview: any, key: string) => preview.buckets.find((b: any) => b.key === key);
@@ -182,7 +183,7 @@ test('订单导出：多店铺同步、材质判定、按材质分文件、只�
       assert.deepEqual(data.buckets.map((b: any) => [b.label, b.orderCount, b.quantity]), [['棉', 2, 3], ['聚酯纤维', 2, 2], ['待确认', 2, 2]]);
       assert.deepEqual(data.totals, { orders: 5, lines: 6, quantity: 7 });
       const cotton = bucket(data, 'cotton');
-      // 默认按下单时间从早到晚，SKU 不再影响顺序。
+      // 手动选择下单时间从早到晚，SKU 不影响顺序。
       assert.deepEqual(cotton.lines.map((l: any) => [l.orderId, l.materialSource]), [['A-1', 'catalog-manual'], ['A-2', 'platform-attribute']]);
       assert.equal(cotton.lines[0].shopName, '店铺A', '店铺名用当前名称');
       assert.deepEqual(bucket(data, 'polyester').lines.map((l: any) => [l.orderId, l.isGift, l.materialSource]), [['A-3', false, 'title'], ['B-2', true, 'title']]);
@@ -263,6 +264,23 @@ test('订单导出：多店铺同步、材质判定、按材质分文件、只�
       const polyester = await request(`/material-rules/${rule.data.id}`, 'PUT', { material: 'polyester' });
       assert.equal(polyester.data.polyesterType, undefined, '切回聚酯时不恢复之前的类型');
       assert.equal((await request(`/material-rules/${rule.data.id}`, 'DELETE')).status, 204);
+    });
+
+    await t.test('批量聚酯类型：所有商品一起保存、覆盖与校验失败不部分写入', async () => {
+      const rules = ['BULK-1', 'BULK-2'].map((productId) => ({ platform: 'fake', productId, material: 'polyester', polyesterType: 'pinhole' }));
+      const saved = await request('/material-rules/batch', 'POST', rules);
+      assert.equal(saved.status, 201);
+      assert.equal(saved.data.length, 2);
+      assert.ok(saved.data.every((rule: any) => rule.polyesterType === 'pinhole'));
+      const updated = await request('/material-rules/batch', 'POST', rules.map((rule) => ({ ...rule, polyesterType: 'flat' })));
+      assert.deepEqual(updated.data.map((rule: any) => rule.id), saved.data.map((rule: any) => rule.id), '重复设置更新原商品规则');
+      assert.ok(updated.data.every((rule: any) => rule.polyesterType === 'flat'));
+      const invalid = await request('/material-rules/batch', 'POST', [rules[0], { ...rules[1], polyesterType: 'invalid' }]);
+      assert.equal(invalid.status, 400);
+      const remembered = (await request('/material-rules')).data.filter((rule: any) => rule.productId?.startsWith('BULK-'));
+      assert.ok(remembered.every((rule: any) => rule.polyesterType === 'flat'), '后一个商品不合法时前一个也不应更新');
+      for (const rule of saved.data) await request(`/material-rules/${rule.id}`, 'DELETE');
+      assert.equal((await request('/material-rules/batch', 'POST', [])).status, 400);
     });
 
     await t.test('图片缺失或下载失败时不生成记录、不标记订单，重试仍可导出', async () => {
@@ -437,10 +455,12 @@ test('订单导出：多店铺同步、材质判定、按材质分文件、只�
       const preview = (await request('/preview', 'POST', query)).data;
       assert.equal(bucket(preview, 'unknown').excluded, true);
       assert.ok(preview.warnings.some((w: string) => w.includes('本次不导出')));
-      // 新方案没有导出过：棉 A-1、A-2、A-OLD，涤纶 A-3、A-4、B-2 赠品，共 6 单
-      assert.deepEqual(preview.files.map((f: any) => [f.name, f.sheets]), [[`对账_${today}_6单.xlsx`, ['全棉', '涤纶']], [`对账_${today}_3单_供应商拿货_成人.xlsx`, ['全棉']]]);
+      assert.deepEqual(preview.files.map((f: any) => [f.name, f.sheets]), [[`对账_${today}_2单.xlsx`, ['全棉', '涤纶']], [`对账_${today}_1单_供应商拿货_成人.xlsx`, ['全棉']]], '新方案及供应商副本都跳过在其他方案已经导出的订单');
+      const withHistory = (await request('/preview', 'POST', { ...query, showExported: true })).data;
+      assert.equal(withHistory.buckets.flatMap((b: any) => b.lines).filter((line: any) => line.exportedAt).length, 4);
+      assert.ok(withHistory.buckets.flatMap((b: any) => b.lines).filter((line: any) => line.exportedAt).every((line: any) => !line.exportSelected));
 
-      const exported = (await request('/exports', 'POST', query)).data;
+      const exported = (await request('/exports', 'POST', { ...query, onlyNew: false })).data;
       assert.equal(exported.files.length, 2);
       assert.deepEqual(exported.summary.map((s: any) => [s.label, s.exported]), [['全棉', true], ['涤纶', true], ['待确认', false]]);
       const workbook = unzip(Buffer.from(await (await fetch(`${base}/exports/${exported.id}/files/1`)).arrayBuffer()));
@@ -457,7 +477,7 @@ test('订单导出：多店铺同步、材质判定、按材质分文件、只�
       const remaining = (await request('/preview', 'POST', query)).data;
       assert.deepEqual(remaining.buckets.flatMap((b: any) => b.lines.map((l: any) => l.orderId)), ['B-2'], '跳过的未识别订单下次仍会出现');
       const dailyLeft = (await request('/preview', 'POST', daily)).data;
-      assert.deepEqual(dailyLeft.buckets.flatMap((b: any) => b.lines.map((l: any) => l.orderId)).sort(), ['A-4', 'A-OLD', 'B-2'], '不同方案的「已导出」互不影响');
+      assert.deepEqual(dailyLeft.buckets.flatMap((b: any) => b.lines.map((l: any) => l.orderId)).sort(), ['B-2'], '切回原方案也跳过其他方案已导出的行');
 
       assert.equal((await request('/profiles/daily', 'DELETE')).status, 200);
       assert.equal((await request('/profiles/sheet', 'DELETE')).status, 400, '至少保留一个方案');

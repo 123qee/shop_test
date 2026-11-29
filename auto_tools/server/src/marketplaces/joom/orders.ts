@@ -224,6 +224,7 @@ export function mapJoomOrder(raw: any, shop: ShopRef, products: Map<string, Joom
     status: mapJoomOrderStatus(rawStatus),
     rawStatus,
     orderedAt,
+    approvedAt: isoTime(raw?.approvedTimestamp),
     updatedAt: isoTime(raw?.updateTimestamp) ?? orderedAt,
     currency: text(raw?.currency),
     address: mapAddress(raw?.shippingAddress, raw?.shippingAddressNative),

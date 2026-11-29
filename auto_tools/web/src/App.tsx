@@ -215,7 +215,7 @@ export function App() {
             {!compactPersonal && (inPersonal
               ? <span className="pl-header-note">个人空间</span>
               : inOrders
-                ? <span className="orders-header-note">订单数据只保存在本机</span>
+                ? <span className="orders-header-note">买家资料与导出文件保存在本机</span>
                 : !inMercadoLibre && <JoomChip status={joom} onChange={refresh} />)}
           </div>
         </header>

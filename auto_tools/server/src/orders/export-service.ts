@@ -34,6 +34,8 @@ import {
 import { config } from '../config/index.js';
 import { orderRepository, shopKey, type StoredOrderLine } from '../repositories/order-repository.js';
 import { orderExportRepository } from '../repositories/order-export-repository.js';
+import { orderCloudRepository } from '../repositories/order-cloud-repository.js';
+import { orderCloudSyncService } from './cloud-sync-service.js';
 import { createZip } from '../util/zip.js';
 import { logger } from '../util/logger.js';
 import { OrderInputError } from './errors.js';
@@ -83,6 +85,7 @@ interface NormalizedQuery {
   from?: string;
   to?: string;
   onlyNew: boolean;
+  showExported: boolean;
   overrides: Record<string, ProductMaterial>;
   polyesterTypes: Record<string, PolyesterType | null>;
   selectedImages: Record<string, string[]>;
@@ -168,6 +171,7 @@ function toPreviewLine({ line, exportSelected, decision, imageUrls, selectedImag
     shopName: shopNames.get(shopKey(line.platform, line.shopId)) ?? line.shopName,
     orderId: line.orderId,
     orderedAt: line.orderedAt,
+    approvedAt: line.approvedAt,
     status: line.status,
     rawStatus: line.rawStatus,
     productId: line.productId,
@@ -187,6 +191,8 @@ function toPreviewLine({ line, exportSelected, decision, imageUrls, selectedImag
     materialSource: decision.source,
     materialEvidence: decision.evidence,
     exportedAt: line.exportedAt,
+    exportId: line.exportId,
+    exportRecordLocal: line.exportRecordLocal,
   };
 }
 
@@ -281,11 +287,12 @@ export class OrderExportService {
     if (input.from !== undefined && !isDateString(input.from)) throw new OrderInputError('开始日期格式不正确');
     if (input.to !== undefined && !isDateString(input.to)) throw new OrderInputError('结束日期格式不正确');
     if (input.from && input.to && input.from > input.to) throw new OrderInputError('开始日期不能晚于结束日期');
-    if (input.sortOrder !== undefined && !['oldest', 'newest'].includes(input.sortOrder)) throw new OrderInputError('排序方式不正确');
+    if (input.sortOrder !== undefined && !['platform', 'oldest', 'newest'].includes(input.sortOrder)) throw new OrderInputError('排序方式不正确');
     return {
       shops, statuses, from: input.from, to: input.to, onlyNew: input.onlyNew,
+      showExported: input.showExported ?? false,
       overrides: input.overrides ?? {}, polyesterTypes: input.polyesterTypes ?? {}, selectedImages: input.selectedImages ?? {},
-      excludedLineUids: new Set(input.excludedLineUids ?? []), sortOrder: input.sortOrder ?? 'oldest',
+      excludedLineUids: new Set(input.excludedLineUids ?? []), sortOrder: input.sortOrder ?? 'platform',
     };
   }
 
@@ -314,7 +321,7 @@ export class OrderExportService {
       orderedFrom: query.from ? chinaDayStartIso(query.from) : undefined,
       orderedTo: query.to ? chinaDayStartIso(addDays(query.to, 1)) : undefined,
       profileId: profile.id,
-      onlyNew: query.onlyNew,
+      onlyNew: query.onlyNew && !query.showExported,
     });
 
     const classify = createMaterialClassifier();
@@ -342,7 +349,8 @@ export class OrderExportService {
         decision.polyesterType = query.polyesterTypes[line.uid] ?? undefined;
       }
       const bucket = byMaterial.get(decision.material) ?? unknownBucket;
-      const exportSelected = !bucket.excluded && !query.excludedLineUids.has(line.uid);
+      const exportSelected = !bucket.excluded && !query.excludedLineUids.has(line.uid)
+        && (!query.onlyNew || !line.exportedAt);
       const imageUrls = imagesFor(line);
       const requested = query.selectedImages[line.uid];
       if (exportSelected && requested && (!requested.length || requested.length > 21 || requested.some((url) => !imageUrls.includes(url)))) {
@@ -461,6 +469,7 @@ export class OrderExportService {
   }
 
   private async runExport(input: OrderQueryInput): Promise<OrderExportRecord> {
+    await orderCloudSyncService.sync(true);
     const now = new Date();
     const plan = this.buildPlan(input, now);
     if (!plan.files.length) throw new OrderInputError('没有需要导出的订单');
@@ -533,9 +542,18 @@ export class OrderExportService {
         zipName: `${sanitizeFileName(`${chinaDate(now).replace(/-/g, '')}_${profile.name}_${String(plan.seq).padStart(2, '0')}`)}.zip`,
         filesExpired: false,
       };
-      orderExportRepository.create(record, exported.map(({ line, decision }) => ({ lineUid: line.uid, material: decision.material })));
+      const marks = exported.map(({ line, decision }) => ({ lineUid: line.uid, material: decision.material }));
+      if (config.orders.cloudRepository) {
+        await orderCloudSyncService.completeExport({ record, marks, keys: [...new Set(exported.map(({ line }) => line.cloudKey))] });
+      } else {
+        orderExportRepository.create(record, marks);
+      }
     } catch (error) {
-      fs.rmSync(dir, { recursive: true, force: true });
+      // 云端请求超时时可能已提交成功，保留文件与恢复日志，下一次同步按同一批次确认。
+      if (orderCloudRepository.hasPending(exportId)) {
+        throw new OrderInputError('文件已生成并保留，但云端标记尚待确认。请点击「同步云端标记」，成功后到「导出记录」下载；无需重复导出。', 503);
+      }
+      if (!orderExportRepository.get(exportId)) fs.rmSync(dir, { recursive: true, force: true });
       throw error;
     }
 

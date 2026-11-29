@@ -87,7 +87,7 @@ export function OrdersPage() {
           onManageProfiles={() => openTab('settings')}
         />
       )}
-      {tab === 'history' && <OrderHistoryTab version={record?.id} />}
+      {tab === 'history' && <OrderHistoryTab version={record?.id} selectedId={params.get('exportId') ?? undefined} />}
       {profiles && tab === 'settings' && <OrderProfilesTab profiles={profiles} onChange={setProfiles} />}
     </div>
   );

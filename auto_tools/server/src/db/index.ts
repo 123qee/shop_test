@@ -4,6 +4,7 @@ import path from 'node:path';
 import { config } from '../config/index.js';
 import { logger } from '../util/logger.js';
 import { collectionKeys } from './collection-keys.js';
+import { orderCloudKey } from '../orders/cloud-key.js';
 
 let db: Database.Database | null = null;
 
@@ -15,6 +16,7 @@ export function getDb(): Database.Database {
   db = new Database(config.dbPath);
   db.pragma('journal_mode = WAL');
   db.pragma('foreign_keys = ON');
+  db.function('order_cloud_key', { deterministic: true }, (platform: string, orderId: string, lineId: string) => orderCloudKey(platform, orderId, lineId));
   migrate(db);
   logger.info('数据库已就绪', { path: config.dbPath });
   return db;
@@ -285,7 +287,7 @@ function migrate(d: Database.Database) {
     );
     CREATE INDEX IF NOT EXISTS idx_order_exports_created ON order_exports(created_at);
 
-    -- 按方案记录已导出的订单行；同一订单在不同方案里各算各的
+    -- 保留各方案的导出记录；防重时按 line_uid 跨方案检查
     CREATE TABLE IF NOT EXISTS order_export_marks (
       profile_id  TEXT NOT NULL,
       line_uid    TEXT NOT NULL,
@@ -295,11 +297,32 @@ function migrate(d: Database.Database) {
       PRIMARY KEY (profile_id, line_uid)
     );
     CREATE INDEX IF NOT EXISTS idx_order_export_marks_line ON order_export_marks(line_uid);
+
+    -- 私有云端标记的本地缓存，不包含其他设备的买家信息或导出文件。
+    CREATE TABLE IF NOT EXISTS order_export_cloud_marks (
+      repository TEXT NOT NULL,
+      key TEXT NOT NULL,
+      export_id TEXT NOT NULL,
+      exported_at TEXT NOT NULL,
+      PRIMARY KEY (repository, key)
+    );
+    -- 文件已生成、云端写入结果待确认的持久化日志；崩溃/网络超时后按批次幂等恢复。
+    CREATE TABLE IF NOT EXISTS order_export_pending (
+      export_id TEXT PRIMARY KEY,
+      repository TEXT NOT NULL,
+      record TEXT NOT NULL,
+      marks TEXT NOT NULL,
+      keys TEXT NOT NULL
+    );
   `);
 
   // 增量列(SQLite 无 ADD COLUMN IF NOT EXISTS,先探测)
   addColumnIfMissing(d, 'order_lines', 'image_urls', 'TEXT');
   addColumnIfMissing(d, 'orders', 'display_order_id', 'TEXT');
+  addColumnIfMissing(d, 'orders', 'approved_at', 'TEXT');
+  // 老订单已保存平台原始时间，升级后直接补齐，无须重新全量同步。
+  d.exec(`UPDATE orders SET approved_at = strftime('%Y-%m-%dT%H:%M:%fZ', json_extract(raw, '$.approvedTimestamp'))
+    WHERE platform = 'joom' AND approved_at IS NULL AND json_valid(raw)`);
   addColumnIfMissing(d, 'order_material_rules', 'polyester_type', 'TEXT');
   addColumnIfMissing(d, 'products', 'template_id', 'TEXT');
   addColumnIfMissing(d, 'products', 'grouping', 'TEXT');

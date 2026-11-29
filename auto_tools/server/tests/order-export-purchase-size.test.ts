@@ -9,6 +9,7 @@ import { unzip } from './helpers/zip-reader';
 
 test('童装短袖、卫衣、裤装：预览与 Excel 的拿货尺码一致，平台尺码保持原值', async (t) => {
   const dir = mkdtempSync(join(tmpdir(), 'auto-tools-purchase-size-'));
+  process.env.ORDER_EXPORT_CLOUD_REPOSITORY = '';
   process.env.DB_PATH = join(dir, 'test.db');
   process.env.ORDER_EXPORT_DIR = join(dir, 'exports');
   const { orderSourceRegistry } = await import('../src/orders/registry');

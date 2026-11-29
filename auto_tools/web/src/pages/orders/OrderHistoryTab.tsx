@@ -3,34 +3,36 @@ import { formatChinaDateTime, type OrderExportRecord } from '@shared/orders';
 import { api } from '../../api';
 import { errorMessage, fileSize, rangeText, statusText } from './order-ui';
 
-export function OrderHistoryTab({ version }: { version?: string }) {
+export function OrderHistoryTab({ version, selectedId }: { version?: string; selectedId?: string }) {
   const [records, setRecords] = useState<OrderExportRecord[] | null>(null);
   const [error, setError] = useState('');
 
   useEffect(() => {
     let alive = true;
-    api.orderExports()
-      .then((data) => {
+    async function load() {
+      try {
+        const data = selectedId ? [await api.orderExportRecord(selectedId)] : await api.orderExports();
         if (alive) {
           setRecords(data);
           setError('');
         }
-      })
-      .catch((err) => {
+      } catch (err) {
         if (alive) setError(errorMessage(err));
-      });
+      }
+    }
+    void load();
     return () => {
       alive = false;
     };
-  }, [version]);
+  }, [version, selectedId]);
 
   if (error) return <div className="error">{error}</div>;
   if (!records) return <div className="orders-loading">正在加载…</div>;
-  if (!records.length) return <section className="orders-card orders-empty">还没有导出过订单。</section>;
+  if (!records.length) return <section className="orders-card orders-empty">这台电脑还没有导出记录。其他设备的已导出标记会显示在订单列表中，文件需在原电脑下载。</section>;
 
   return (
     <section className="orders-card">
-      <p className="orders-hint orders-history-note">导出文件保留 30 天，过期后自动删除，记录保留。</p>
+      <p className="orders-hint orders-history-note">{selectedId ? '当前显示此订单对应的导出记录。' : ''}这里显示本机生成的文件，保留 30 天；已导出标记通过云端共享，文件过期、重新同步或切换方案不会清除标记。</p>
       <div className="orders-table-wrap">
         <table className="orders-table orders-history">
           <thead>

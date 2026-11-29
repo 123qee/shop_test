@@ -6,13 +6,15 @@ import { join } from 'node:path';
 
 test('Joom 订单来源：分页、limit 回退、storeId 过滤、商品缓存与已删除商品兜底', async () => {
   const dir = mkdtempSync(join(tmpdir(), 'auto-tools-joom-orders-'));
+  process.env.ORDER_EXPORT_CLOUD_REPOSITORY = '';
   process.env.DB_PATH = join(dir, 'test.db');
   const { getDb } = await import('../src/db');
   const { shopService } = await import('../src/services/shop-service');
   const { productRepository } = await import('../src/repositories/product-repository');
   const { orderRepository } = await import('../src/repositories/order-repository');
   const { MarketplaceError } = await import('../src/marketplaces/types');
-  const { JoomOrderSource } = await import('../src/marketplaces/joom/orders');
+  const { JoomOrderSource, mapJoomOrder } = await import('../src/marketplaces/joom/orders');
+  const { compareOrderLines } = await import('../../shared/orders');
   try {
     shopService.save({ profiles: [{ id: 'default', name: '店铺A', storeId: 'S1' }], activeId: 'default' });
 
@@ -35,6 +37,7 @@ test('Joom 订单来源：分页、limit 回退、storeId 过滤、商品缓存�
     const order = (id: string, productId: string, variantId: string, variantSku: string, storeId = 'S1') => ({
       id, status: 'approved', quantity: 1, currency: 'USD',
       orderTimestamp: '2026-11-15T08:00:00Z', updateTimestamp: '2026-11-15T09:00:00Z',
+      approvedTimestamp: '2026-11-15T10:00:00Z',
       priceInfo: { unitPrice: '3', shippingPrice: '0', commissionAmount: '0' },
       product: { id: productId, sku: productId, variant: { id: variantId, sku: variantSku } },
       shippingAddress: { country: 'RU', zipCode: '101000' }, shippingAddressNative: { country: 'RU', zipCode: '101000' },
@@ -88,6 +91,19 @@ test('Joom 订单来源：分页、limit 回退、storeId 过滤、商品缓存�
     const first = pages[0][0];
     assert.equal(first.shopId, 'default');
     assert.equal(first.shopName, '店铺A');
+    assert.equal(first.approvedAt, '2026-11-15T10:00:00.000Z');
+    const delayedApproval = mapJoomOrder({ ...order('AAAA0005', 'P1', 'V1', 'TEE-BLK-M'),
+      orderTimestamp: '2026-11-14T08:00:00Z', approvedTimestamp: '2026-11-15T11:00:00Z',
+    }, { shopId: 'default', shopName: '店铺A' }, new Map())!;
+    orderRepository.upsertOrders([first, delayedApproval]);
+    const stored = orderRepository.queryLines({ shops: [{ platform: 'joom', shopId: 'default' }], statuses: ['to_ship'], profileId: 'daily', onlyNew: true });
+    assert.deepEqual([...stored].sort(compareOrderLines).map((line) => line.orderId), ['AAAA0005', 'AAAA0001'], 'Joom 默认按批准时间排序，不能用下单时间替代');
+    assert.deepEqual([...stored].sort((a, b) => compareOrderLines(a, b, 'newest')).map((line) => line.orderId), ['AAAA0001', 'AAAA0005']);
+    orderRepository.upsertOrders([{ ...first, approvedAt: undefined }]);
+    assert.equal(orderRepository.queryLines({ shops: [{ platform: 'joom', shopId: 'default' }], statuses: ['to_ship'], profileId: 'daily', onlyNew: true }).find((line) => line.orderId === first.orderId)?.approvedAt, first.approvedAt, '后续同步缺失字段时保留批准时间');
+    const missingApproval = mapJoomOrder({ ...order('AAAA0006', 'P1', 'V1', 'TEE-BLK-M'), approvedTimestamp: 'invalid' }, { shopId: 'default', shopName: '店铺A' }, new Map())!;
+    assert.equal(missingApproval.approvedAt, undefined);
+    assert.ok(compareOrderLines({ ...first, uid: '1' }, { ...missingApproval, uid: '2' }) < 0, '无批准时间时回退到下单时间');
     assert.equal(first.lines[0].title, 'Basic Tee');
     assert.equal(first.lines[0].color, 'black');
     assert.equal(first.lines[0].size, 'M');

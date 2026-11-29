@@ -10,6 +10,7 @@ import { unzip } from './helpers/zip-reader';
 
 test('逐行选择导出：时间顺序、跳过图片、部分订单标记与重新同步后补导', async (t) => {
   const dir = mkdtempSync(join(tmpdir(), 'auto-tools-order-selection-'));
+  process.env.ORDER_EXPORT_CLOUD_REPOSITORY = '';
   process.env.DB_PATH = join(dir, 'test.db');
   process.env.ORDER_EXPORT_DIR = join(dir, 'exports');
   const { createApp } = await import('../src/app');
@@ -67,7 +68,9 @@ test('逐行选择导出：时间顺序、跳过图片、部分订单标记与�
   try {
     const preview = (await request('preview', query)).data;
     assert.deepEqual(preview.totals, { orders: 4, lines: 5, quantity: 9 });
-    assert.deepEqual(preview.buckets[0].lines.map((line: any) => line.orderId), ['oldest', 'middle'], '店铺和 SKU 不影响时间排序');
+    assert.deepEqual(preview.buckets[0].lines.map((line: any) => line.orderId), ['middle', 'oldest'], '默认平台顺序为新单在前，店铺和 SKU 不影响时间排序');
+    const oldestFirst = (await request('preview', { ...query, sortOrder: 'oldest' })).data;
+    assert.deepEqual(oldestFirst.buckets[0].lines.map((line: any) => line.orderId), ['oldest', 'middle']);
     const newestFirst = (await request('preview', { ...query, sortOrder: 'newest' })).data;
     assert.deepEqual(newestFirst.buckets[0].lines.map((line: any) => line.orderId), ['middle', 'oldest']);
     assert.equal((await request('preview', { ...query, sortOrder: 'invalid' })).status, 400);
@@ -97,6 +100,15 @@ test('逐行选择导出：时间顺序、跳过图片、部分订单标记与�
 
     const remaining = (await request('preview', query)).data;
     assert.deepEqual(allLines(remaining).map((line: any) => line.uid).sort(), [giftUid, middleUid, uid('A', 'pending')].sort(), '未导出的同行商品仍可继续处理');
+    const visibleHistory = (await request('preview', { ...query, showExported: true })).data;
+    assert.equal(allLines(visibleHistory).length, 5, '已导出商品仍可留在列表核对');
+    const marked = allLines(visibleHistory).filter((line: any) => line.exportedAt);
+    assert.equal(marked.length, 2);
+    assert.ok(marked.every((line: any) => !line.exportSelected && line.exportId === exported.data.id));
+    assert.deepEqual(visibleHistory.files.map((file: any) => file.quantity), [1, 1, 1], '展示已导出行不会将其计入待导出的文件');
+    const historicalRecord = await fetch(`http://127.0.0.1:${port}/api/orders/exports/${exported.data.id}`);
+    assert.equal(historicalRecord.status, 200);
+    assert.equal((await historicalRecord.json() as any).id, exported.data.id);
     orders[0].lines[1].imageUrl = 'https://selection.test/small';
     orderRepository.upsertOrders(orders);
     const afterSync = (await request('preview', selectedQuery)).data;
@@ -105,6 +117,7 @@ test('逐行选择导出：时间顺序、跳过图片、部分订单标记与�
     assert.equal(retry.status, 201, JSON.stringify(retry.data));
     assert.deepEqual(retry.data.files.map((file: any) => [file.quantity, file.lowResolutionImages]), [[1, 1], [1, 1], [1, 1]], '低清源图不伪造像素，供应商副本同样给出提示');
     assert.equal(allLines((await request('preview', query)).data).length, 1, '仅待确认商品保留');
+    assert.equal((await request('exports', { ...query, showExported: true })).status, 400, '展示历史订单也不能重复生成文件');
 
     const descending = await request('exports', { ...query, onlyNew: false, sortOrder: 'newest', excludedLineUids: [giftUid, uid('A', 'newest')] });
     assert.equal(descending.status, 201);

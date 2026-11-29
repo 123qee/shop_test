@@ -39,6 +39,7 @@ import type { PlannerData, PersonalProject, PersonalTask, ProjectInput, TaskInpu
 import type { AliExpressAutoFillConfig } from '@shared/aliexpress-auto-fill';
 import type {
   ExportMaterial,
+  OrderCloudSyncStatus,
   OrderExportProfile,
   OrderExportRecord,
   OrderMaterialRule,
@@ -263,6 +264,8 @@ export const api = {
 
   // ---- 订单导出 ----
   orderSources: () => req<OrderSourcesResponse>('/api/orders/sources'),
+  orderCloudStatus: () => req<OrderCloudSyncStatus>('/api/orders/cloud'),
+  syncOrderCloud: () => req<OrderCloudSyncStatus>('/api/orders/cloud/sync', { method: 'POST' }),
   syncOrders: (shops: OrderShopRef[], from?: string) =>
     req<OrderSyncJob>('/api/orders/sync', { method: 'POST', body: JSON.stringify({ shops, ...(from ? { from } : {}) }) }),
   orderSyncJob: (id: string) => req<OrderSyncJob>(`/api/orders/sync/${encodeURIComponent(id)}`),
@@ -271,6 +274,7 @@ export const api = {
   exportOrders: (input: OrderQueryInput) =>
     req<OrderExportRecord>('/api/orders/exports', { method: 'POST', body: JSON.stringify(input) }),
   orderExports: () => req<OrderExportRecord[]>('/api/orders/exports'),
+  orderExportRecord: (id: string) => req<OrderExportRecord>(`/api/orders/exports/${encodeURIComponent(id)}`),
   orderExportFileUrl: (exportId: string, fileId: string) =>
     `/api/orders/exports/${encodeURIComponent(exportId)}/files/${encodeURIComponent(fileId)}`,
   orderExportZipUrl: (exportId: string) => `/api/orders/exports/${encodeURIComponent(exportId)}/zip`,
@@ -282,6 +286,8 @@ export const api = {
   orderMaterialRules: () => req<OrderMaterialRule[]>('/api/orders/material-rules'),
   saveOrderMaterialRule: (input: { platform: string; productId?: string; productSku?: string; title?: string; material: ExportMaterial; polyesterType?: PolyesterType | null }) =>
     req<OrderMaterialRule>('/api/orders/material-rules', { method: 'POST', body: JSON.stringify(input) }),
+  saveOrderMaterialRules: (inputs: Array<{ platform: string; productId?: string; productSku?: string; title?: string; material: ExportMaterial; polyesterType?: PolyesterType | null }>) =>
+    req<OrderMaterialRule[]>('/api/orders/material-rules/batch', { method: 'POST', body: JSON.stringify(inputs) }),
   updateOrderMaterialRule: (id: string, material: ExportMaterial, polyesterType?: PolyesterType | null) =>
     req<OrderMaterialRule>(`/api/orders/material-rules/${encodeURIComponent(id)}`, { method: 'PUT', body: JSON.stringify({ material, polyesterType }) }),
   deleteOrderMaterialRule: (id: string) =>

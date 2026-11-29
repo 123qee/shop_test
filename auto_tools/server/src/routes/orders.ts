@@ -13,6 +13,7 @@ import { asyncHandler } from '../middleware/error.js';
 import { localOnly } from '../middleware/local-only.js';
 import { OrderInputError } from '../orders/errors.js';
 import { orderExportService } from '../orders/export-service.js';
+import { orderCloudSyncService } from '../orders/cloud-sync-service.js';
 import { orderProfileService } from '../orders/profile-service.js';
 import { orderSourceRegistry } from '../orders/registry.js';
 import { orderSyncService } from '../orders/sync-service.js';
@@ -31,11 +32,12 @@ const querySchema = z.object({
   from: date.optional(),
   to: date.optional(),
   onlyNew: z.boolean().default(true),
+  showExported: z.boolean().default(false),
   overrides: z.record(z.string().max(300), z.enum([...EXPORT_MATERIALS, 'unknown'])).default({}),
   polyesterTypes: z.record(z.string().max(300), z.enum(POLYESTER_TYPES).nullable()).default({}),
   selectedImages: z.record(z.string().max(300), z.array(z.string().url().max(4000)).min(1).max(21)).default({}),
   excludedLineUids: z.array(z.string().min(1).max(300)).max(50000).default([]),
-  sortOrder: z.enum(['oldest', 'newest']).default('oldest'),
+  sortOrder: z.enum(['platform', 'oldest', 'newest']).default('platform'),
 });
 
 const syncSchema = z.object({
@@ -137,9 +139,17 @@ ordersRouter.get('/orders/sync/:id', (req, res) => {
 });
 
 /** 按方案在本地数据上计算：各材质单数、未识别明细、将生成的文件名 */
-ordersRouter.post('/orders/preview', (req, res) => {
-  res.json(orderExportService.preview(querySchema.parse(req.body)));
-});
+ordersRouter.post('/orders/preview', asyncHandler(async (req, res) => {
+  const query = querySchema.parse(req.body);
+  // 离线仍可查看缓存，但 API 和页面均阻止在云端状态不明时导出。
+  await orderCloudSyncService.sync().catch(() => undefined);
+  res.json({ ...orderExportService.preview(query), cloudSync: orderCloudSyncService.status() });
+}));
+
+ordersRouter.get('/orders/cloud', (_req, res) => res.json(orderCloudSyncService.status()));
+ordersRouter.post('/orders/cloud/sync', asyncHandler(async (_req, res) => {
+  res.json(await orderCloudSyncService.sync(true));
+}));
 
 ordersRouter.post('/orders/exports', asyncHandler(async (req, res) => {
   res.status(201).json(await orderExportService.export(querySchema.parse(req.body)));
@@ -147,6 +157,12 @@ ordersRouter.post('/orders/exports', asyncHandler(async (req, res) => {
 
 ordersRouter.get('/orders/exports', (req, res) => {
   res.json(orderExportService.list(Number(req.query.limit) || 50));
+});
+
+ordersRouter.get('/orders/exports/:id', (req, res) => {
+  const record = orderExportRepository.get(req.params.id);
+  if (!record) throw new OrderInputError('导出记录不存在', 404);
+  res.json(record);
 });
 
 ordersRouter.get('/orders/exports/:id/files/:fileId', (req, res, next) => {
@@ -187,6 +203,11 @@ ordersRouter.get('/orders/material-rules', (_req, res) => {
 
 ordersRouter.post('/orders/material-rules', (req, res) => {
   res.status(201).json(orderExportRepository.upsertRule(ruleSchema.parse(req.body)));
+});
+
+ordersRouter.post('/orders/material-rules/batch', (req, res) => {
+  const rules = z.array(ruleSchema).min(1).max(5000).parse(req.body);
+  res.status(201).json(orderExportRepository.upsertRules(rules));
 });
 
 ordersRouter.put('/orders/material-rules/:id', (req, res) => {

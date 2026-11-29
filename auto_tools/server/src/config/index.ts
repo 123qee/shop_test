@@ -1,5 +1,9 @@
 import 'dotenv/config';
 import path from 'node:path';
+import fs from 'node:fs';
+
+// 这里只包含私有仓库地址；令牌始终来自本机环境或 Git 凭证管理器。
+const orderCloudSeed = JSON.parse(fs.readFileSync(new URL('../../seed/order-export-cloud.json', import.meta.url), 'utf8')) as { repository: string; branch: string };
 
 /** Joom 各环境的 API 基址。授权流程走 v2,业务接口走 v3。 */
 const JOOM_ENDPOINTS = {
@@ -56,6 +60,8 @@ export const config = {
     },
   },
   orders: {
+    cloudRepository: process.env.ORDER_EXPORT_CLOUD_REPOSITORY ?? orderCloudSeed.repository,
+    cloudBranch: process.env.ORDER_EXPORT_CLOUD_BRANCH || orderCloudSeed.branch,
     /** 导出文件目录（server/data 已在 .gitignore 中） */
     exportDir: path.resolve(process.env.ORDER_EXPORT_DIR || './data/exports'),
     /** 导出文件保留天数，过期删除文件、保留记录 */

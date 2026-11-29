@@ -74,6 +74,8 @@ export interface UnifiedOrder {
   rawStatus: string;
   /** ISO 时间（UTC）。 */
   orderedAt: string;
+  /** Joom 批准时间，用于与商户后台默认排序保持一致。 */
+  approvedAt?: string;
   updatedAt: string;
   currency?: string;
   address?: OrderAddress;
@@ -440,8 +442,10 @@ export interface OrderQueryInput {
   /** 下单日期（北京时间，含当天） */
   from?: string;
   to?: string;
-  /** 只导出这个方案还没导过的订单 */
+  /** 只导出从未导出过的订单行，跨方案去重。 */
   onlyNew: boolean;
+  /** 展示已导出行供核对；onlyNew 仍会阻止这些行参与导出。 */
+  showExported?: boolean;
   /** 本次临时改的材质（key 为订单行 uid），不记住 */
   overrides?: Record<string, ProductMaterial>;
   /** 本次选择的聚酯类型；null 表示清除已记住的类型，重新确认。 */
@@ -453,16 +457,18 @@ export interface OrderQueryInput {
   sortOrder?: OrderSortOrder;
 }
 
-export type OrderSortOrder = 'oldest' | 'newest';
+export type OrderSortOrder = 'platform' | 'oldest' | 'newest';
 
 /** 页面和文件采用相同的时间顺序；同一时间用稳定标识区分。 */
 export function compareOrderLines(
-  a: Pick<OrderPreviewLine, 'orderedAt' | 'platform' | 'shopId' | 'orderId' | 'uid'>,
-  b: Pick<OrderPreviewLine, 'orderedAt' | 'platform' | 'shopId' | 'orderId' | 'uid'>,
-  sortOrder: OrderSortOrder = 'oldest',
+  a: Pick<OrderPreviewLine, 'orderedAt' | 'approvedAt' | 'platform' | 'shopId' | 'orderId' | 'uid'>,
+  b: Pick<OrderPreviewLine, 'orderedAt' | 'approvedAt' | 'platform' | 'shopId' | 'orderId' | 'uid'>,
+  sortOrder: OrderSortOrder = 'platform',
 ): number {
-  const time = Date.parse(a.orderedAt) - Date.parse(b.orderedAt);
-  if (time) return sortOrder === 'newest' ? -time : time;
+  const timeFor = (line: typeof a) => Date.parse(sortOrder === 'platform' && line.platform === 'joom'
+    ? line.approvedAt || line.orderedAt : line.orderedAt);
+  const time = timeFor(a) - timeFor(b);
+  if (time) return sortOrder === 'oldest' ? time : -time;
   for (const key of ['platform', 'shopId', 'orderId', 'uid'] as const) {
     const diff = a[key].localeCompare(b[key], 'zh-CN', { numeric: true });
     if (diff) return diff;
@@ -487,6 +493,7 @@ export interface OrderPreviewLine {
   shopName: string;
   orderId: string;
   orderedAt: string;
+  approvedAt?: string;
   status: OrderStatus;
   rawStatus: string;
   productId?: string;
@@ -505,8 +512,11 @@ export interface OrderPreviewLine {
   material: ProductMaterial;
   materialSource: MaterialSource;
   materialEvidence: string;
-  /** 这个方案之前导出过的时间（只在不勾选「只导新订单」时出现） */
+  /** 最近一次成功生成导出文件的时间，跨方案保留。 */
   exportedAt?: string;
+  exportId?: string;
+  /** 最近批次的记录/文件是否在本机；其他设备仅同步标记。 */
+  exportRecordLocal?: boolean;
 }
 
 export interface OrderPreviewBucket {
@@ -534,6 +544,17 @@ export interface OrderPreview {
   files: OrderPreviewFile[];
   totals: { orders: number; lines: number; quantity: number };
   warnings: string[];
+  cloudSync?: OrderCloudSyncStatus;
+}
+
+export interface OrderCloudSyncStatus {
+  enabled: boolean;
+  repository?: string;
+  lastSyncedAt?: string;
+  error?: string;
+  markCount: number;
+  pendingExports: number;
+  notice?: string;
 }
 
 export interface OrderExportFileInfo {

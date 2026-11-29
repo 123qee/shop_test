@@ -8,6 +8,7 @@ import type {
   UnifiedOrder,
 } from '@shared/orders';
 import { getDb } from '../db/index.js';
+import { config } from '../config/index.js';
 
 export function orderUid(platform: string, shopId: string, orderId: string): string {
   return `${platform}:${shopId}:${orderId}`;
@@ -40,6 +41,7 @@ function parseJson<T>(text: string | null | undefined): T | undefined {
 /** 订单行 + 所属订单信息，预览和导出直接使用。 */
 export interface StoredOrderLine extends OrderLine {
   uid: string;
+  cloudKey: string;
   orderUid: string;
   platform: string;
   shopId: string;
@@ -48,13 +50,16 @@ export interface StoredOrderLine extends OrderLine {
   status: OrderStatus;
   rawStatus: string;
   orderedAt: string;
+  approvedAt?: string;
   updatedAt: string;
   currency?: string;
   address?: OrderAddress;
   tracking?: OrderTracking;
   isGift: boolean;
-  /** 查询所用方案的导出时间 */
+  /** 跨方案最近一次导出时间 */
   exportedAt?: string;
+  exportId?: string;
+  exportRecordLocal?: boolean;
 }
 
 export interface OrderLineQuery {
@@ -85,6 +90,7 @@ export interface OrderSyncJobParams {
 
 interface LineRow {
   uid: string;
+  cloud_key: string;
   order_uid: string;
   line_id: string;
   product_id: string | null;
@@ -108,11 +114,14 @@ interface LineRow {
   status: string;
   raw_status: string;
   ordered_at: string;
+  approved_at: string | null;
   updated_at: string;
   currency: string | null;
   address: string | null;
   tracking: string | null;
   exported_at: string | null;
+  export_id: string | null;
+  export_record_local: number;
 }
 
 interface SyncStateRow {
@@ -137,6 +146,7 @@ interface SyncJobRow {
 function rowToLine(row: LineRow): StoredOrderLine {
   return {
     uid: row.uid,
+    cloudKey: row.cloud_key,
     orderUid: row.order_uid,
     lineId: row.line_id,
     platform: row.platform,
@@ -146,6 +156,7 @@ function rowToLine(row: LineRow): StoredOrderLine {
     status: row.status as OrderStatus,
     rawStatus: row.raw_status,
     orderedAt: row.ordered_at,
+    approvedAt: row.approved_at ?? undefined,
     updatedAt: row.updated_at,
     currency: row.currency ?? undefined,
     address: parseJson<OrderAddress>(row.address),
@@ -165,6 +176,8 @@ function rowToLine(row: LineRow): StoredOrderLine {
     materialHint: row.material_hint ?? undefined,
     isGift: Boolean(row.is_gift),
     exportedAt: row.exported_at ?? undefined,
+    exportId: row.export_id ?? undefined,
+    exportRecordLocal: Boolean(row.export_record_local),
   };
 }
 
@@ -200,9 +213,9 @@ export class OrderRepository {
     const db = getDb();
     const existing = db.prepare('SELECT updated_at FROM orders WHERE uid = ?');
     const upsertOrder = db.prepare(`
-      INSERT INTO orders (uid, platform, shop_id, order_id, display_order_id, shop_name, status, raw_status, ordered_at, updated_at,
+      INSERT INTO orders (uid, platform, shop_id, order_id, display_order_id, shop_name, status, raw_status, ordered_at, approved_at, updated_at,
                           currency, address, tracking, raw, synced_at)
-      VALUES (@uid, @platform, @shopId, @orderId, @displayOrderId, @shopName, @status, @rawStatus, @orderedAt, @updatedAt,
+      VALUES (@uid, @platform, @shopId, @orderId, @displayOrderId, @shopName, @status, @rawStatus, @orderedAt, @approvedAt, @updatedAt,
               @currency, @address, @tracking, @raw, @syncedAt)
       ON CONFLICT(uid) DO UPDATE SET
         display_order_id = excluded.display_order_id,
@@ -210,6 +223,7 @@ export class OrderRepository {
         status = excluded.status,
         raw_status = excluded.raw_status,
         ordered_at = excluded.ordered_at,
+        approved_at = COALESCE(excluded.approved_at, orders.approved_at),
         updated_at = excluded.updated_at,
         currency = COALESCE(excluded.currency, orders.currency),
         address = COALESCE(excluded.address, orders.address),
@@ -261,6 +275,7 @@ export class OrderRepository {
           status: order.status,
           rawStatus: order.rawStatus,
           orderedAt,
+          approvedAt: toIso(order.approvedAt) ?? null,
           updatedAt,
           currency: order.currency ?? null,
           address: order.address ? JSON.stringify(order.address) : null,
@@ -302,12 +317,23 @@ export class OrderRepository {
 
   queryLines(query: OrderLineQuery): StoredOrderLine[] {
     if (!query.shops.length || !query.statuses.length) return [];
+    const cloudIsLatest = '(c.exported_at IS NOT NULL AND (m.exported_at IS NULL OR c.exported_at > m.exported_at OR (c.exported_at = m.exported_at AND c.export_id > m.export_id)))';
+    const exportId = `CASE WHEN ${cloudIsLatest} THEN c.export_id ELSE m.export_id END`;
     const rows = getDb().prepare(`
-      SELECT l.*, o.platform, o.shop_id, o.shop_name, COALESCE(o.display_order_id, o.order_id) AS order_id, o.status, o.raw_status, o.ordered_at, o.updated_at,
-             o.currency, o.address, o.tracking, m.exported_at AS exported_at
+      SELECT l.*, o.platform, o.shop_id, o.shop_name, COALESCE(o.display_order_id, o.order_id) AS order_id, o.status, o.raw_status, o.ordered_at, o.approved_at, o.updated_at,
+             o.currency, o.address, o.tracking,
+             order_cloud_key(o.platform, o.order_id, l.line_id) AS cloud_key,
+             CASE WHEN ${cloudIsLatest} THEN c.exported_at ELSE m.exported_at END AS exported_at,
+             ${exportId} AS export_id,
+             EXISTS(SELECT 1 FROM order_exports e WHERE e.id = ${exportId}) AS export_record_local
       FROM order_lines l
       JOIN orders o ON o.uid = l.order_uid
-      LEFT JOIN order_export_marks m ON m.line_uid = l.uid AND m.profile_id = @profileId
+      LEFT JOIN order_export_marks m ON m.rowid = (
+        SELECT latest.rowid FROM order_export_marks latest WHERE latest.line_uid = l.uid
+        ORDER BY latest.exported_at DESC, latest.export_id DESC, latest.profile_id LIMIT 1
+      )
+      LEFT JOIN order_export_cloud_marks c ON c.repository = @repository
+        AND c.key = order_cloud_key(o.platform, o.order_id, l.line_id)
       WHERE EXISTS (
           SELECT 1 FROM json_each(@shops) s
           WHERE json_extract(s.value, '$.platform') = o.platform
@@ -316,15 +342,15 @@ export class OrderRepository {
         AND o.status IN (SELECT value FROM json_each(@statuses))
         AND (@orderedFrom IS NULL OR o.ordered_at >= @orderedFrom)
         AND (@orderedTo IS NULL OR o.ordered_at < @orderedTo)
-        AND (@onlyNew = 0 OR m.line_uid IS NULL)
+        AND (@onlyNew = 0 OR (m.line_uid IS NULL AND c.key IS NULL))
       ORDER BY o.ordered_at, o.order_id, l.position
     `).all({
-      profileId: query.profileId,
       shops: JSON.stringify(query.shops.map(({ platform, shopId }) => ({ platform, shopId }))),
       statuses: JSON.stringify(query.statuses),
       orderedFrom: query.orderedFrom ?? null,
       orderedTo: query.orderedTo ?? null,
       onlyNew: query.onlyNew ? 1 : 0,
+      repository: config.orders.cloudRepository,
     }) as LineRow[];
     return rows.map(rowToLine);
   }

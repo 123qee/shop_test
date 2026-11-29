@@ -120,6 +120,10 @@ export class OrderExportRepository {
 
   // ---- 记住的商品材质 ----
 
+  upsertRules(rules: Array<Parameters<OrderExportRepository['upsertRule']>[0]>): OrderMaterialRule[] {
+    return getDb().transaction(() => rules.map((rule) => this.upsertRule(rule)))();
+  }
+
   listRules(): OrderMaterialRule[] {
     const rows = getDb()
       .prepare('SELECT * FROM order_material_rules ORDER BY updated_at DESC')
