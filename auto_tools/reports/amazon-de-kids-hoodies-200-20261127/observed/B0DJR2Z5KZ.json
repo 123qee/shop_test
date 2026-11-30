@@ -1,0 +1,151 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0DJR2Z5KZ",
+  "sourceProductId": "B0DJR2Z5KZ",
+  "title": "Fortnite Children's Hooded Pullover for Boys with Zip Hoodie Jacket Sweatshirt Cardigan with Hood",
+  "description": "Fortnite Boys' sweatshirt with zip: are you looking for cool Fortnite things or Fortnite clothes? This trendy hoodie Fortnite zip boys sweatshirt jacket is perfect for everyday wear, gambling or chilling with friends. With cuffs on the sleeves, a comfortable waistband and two practical pockets, it combines comfort and functionality - ideal for birthdays, Christmas or other occasions. Check out the pictures for more details!",
+  "images": [
+    "https://m.media-amazon.com/images/I/71y5h7bTavL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/815bjRDaNKL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81puaLcRx9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81UgpdY2t-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81ZHR4wUX2L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/414zYRyUimL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41C7Coh70GL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51L6o0lYlaL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51QShIEl+-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51u0V7IYK7L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51h8ICb6YsL._AC_SL1500_.jpg"
+  ],
+  "videos": [
+    {
+      "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-eu-west-1-prod/6e9e37ba-7043-46e8-8c71-7ba4a477bcde/default.jobtemplate.mp4.480.mp4",
+      "poster": "https://m.media-amazon.com/images/I/51h8ICb6YsL.SX522_.jpg"
+    }
+  ],
+  "price": {
+    "value": 19.54,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0DJR48WYX",
+      "options": {
+        "Size": "14-15 Jahre",
+        "Color": "Black/Camo"
+      },
+      "price": 19.54
+    },
+    {
+      "sourceSkuId": "B0DJR1V3VR",
+      "options": {
+        "Size": "15-16 Jahre",
+        "Color": "Camouflage"
+      },
+      "price": 19.54
+    },
+    {
+      "sourceSkuId": "B0DR8CCRJK",
+      "options": {
+        "Size": "11-12 Jahre",
+        "Color": "Camouflage"
+      },
+      "price": 19.54
+    },
+    {
+      "sourceSkuId": "B0DJR2Z5KZ",
+      "options": {
+        "Size": "13-14 Jahre",
+        "Color": "Black/Camo"
+      },
+      "price": 19.54,
+      "image": "https://m.media-amazon.com/images/I/71y5h7bTavL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0DR8GBZSL",
+      "options": {
+        "Size": "11-12 Jahre",
+        "Color": "Black/Camo"
+      },
+      "price": 19.54
+    },
+    {
+      "sourceSkuId": "B0DR8FZXNG",
+      "options": {
+        "Size": "9-10 Jahre",
+        "Color": "Camouflage"
+      },
+      "price": 19.54
+    },
+    {
+      "sourceSkuId": "B0DR8C4YN5",
+      "options": {
+        "Size": "7-8 Jahre",
+        "Color": "Black/Camo"
+      },
+      "price": 19.54
+    },
+    {
+      "sourceSkuId": "B0DR8BVBTV",
+      "options": {
+        "Size": "7-8 Jahre",
+        "Color": "Camouflage"
+      },
+      "price": 19.54
+    },
+    {
+      "sourceSkuId": "B0DR8D81DD",
+      "options": {
+        "Size": "9-10 Jahre",
+        "Color": "Black/Camo"
+      },
+      "price": 19.54
+    },
+    {
+      "sourceSkuId": "B0DJR31SY1",
+      "options": {
+        "Size": "14-15 Jahre",
+        "Color": "Camouflage"
+      },
+      "price": 19.54
+    },
+    {
+      "sourceSkuId": "B0DJR2R5FJ",
+      "options": {
+        "Size": "15-16 Jahre",
+        "Color": "Black/Camo"
+      },
+      "price": 19.54
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "25 Feb 2025",
+    "Manufacturer ": "Fashion UK",
+    "ASIN ": "B0DYF1R256",
+    "Department ": "Boy's",
+    "Best Sellers Rank": "65,928 in Fashion (See Top 100 in Fashion) 157 in Boys' Hoodies",
+    "Customer reviews": "4.4 4.4 out of 5 stars (454) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function "
+  },
+  "store": {
+    "name": "Brand: Fortnite",
+    "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Fortnite"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 11,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n60% Cotton, 40% Polyester\nCare instructions\nMachine Wash\nClosure type\nZipper\nWeave type\nPlain\nCountry of origin\nBangladesh\nAbout this item\nFortnite Boys' jumper - Equip your Fortnite fan with this stylish and comfortable hoodie for boys. Perfect for everyday wear, relaxing at home or outdoors\nAvailable sizes – This Fortnite sweatshirt jacket for boys and teenagers comes in various sizes. Check the size chart in the pictures to find the best fit\nCosy & Stylish - Made from soft, breathable material with cool Fortnite designs, cuffs on sleeves, a comfortable waistband and 2 practical pockets\nOfficial Fortnite Merchandise – Show your Fortnite love with this licensed Fortnite hoodie for boys, which offers the highest wearing comfort, a casual look, and a perfect fit for every fan\nFortnite Gifts for Boys – Ideal as a boy's gift for Christmas, birthday or special occasions. A must-have for any young Fortnite enthusiast\nSee more\nAbout this item",
+    "observedAt": "2026-11-27T06:44:09.905Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0DJR2Z5KZ?th=1&psc=1",
+    "observedExtraDescription": "Fortnite Boys' sweatshirt with zip: are you looking for cool Fortnite things or Fortnite clothes? This trendy hoodie Fortnite zip boys sweatshirt jacket is perfect for everyday wear, gambling or chilling with friends. With cuffs on the sleeves, a comfortable waistband and two practical pockets, it combines comfort and functionality - ideal for birthdays, Christmas or other occasions. Check out the pictures for more details!",
+    "observedSelectedColor": "Black/Camo",
+    "observedSelectedSize": "13-14 Jahre",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 11,
+    "normalPageObserved": true
+  }
+}

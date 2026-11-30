@@ -1,0 +1,109 @@
+{
+  "platform": "Joom",
+  "batch": 4,
+  "checkedAt": "2026-11-26T09:10:32.619Z",
+  "products": [
+    {
+      "order": 17,
+      "id": "6aba59d7f8dad801a1e28aff",
+      "submitted": true,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantInvariant": true,
+      "imagesExpected": true,
+      "attributesExpected": true,
+      "beforeState": "warning",
+      "afterState": "pending",
+      "hasActiveVersion": true,
+      "afterUpdated": "2026-11-26T09:10:33Z",
+      "reviewCodes": [
+        "J1172",
+        "J1055"
+      ],
+      "imageCountBefore": 6,
+      "imageCountAfter": 6
+    },
+    {
+      "order": 18,
+      "id": "6aaa9da23f35da0146b41b77",
+      "submitted": true,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantInvariant": true,
+      "imagesExpected": true,
+      "attributesExpected": true,
+      "beforeState": "warning",
+      "afterState": "pending",
+      "hasActiveVersion": true,
+      "afterUpdated": "2026-11-26T09:10:34Z",
+      "reviewCodes": [
+        "J1172",
+        "J1107",
+        "J1171"
+      ],
+      "imageCountBefore": 6,
+      "imageCountAfter": 6
+    },
+    {
+      "order": 19,
+      "id": "6acb8578c936e8010a0b726e",
+      "submitted": true,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantInvariant": true,
+      "imagesExpected": true,
+      "attributesExpected": true,
+      "beforeState": "warning",
+      "afterState": "pending",
+      "hasActiveVersion": true,
+      "afterUpdated": "2026-11-26T09:10:33Z",
+      "reviewCodes": [
+        "J1172",
+        "J1055"
+      ],
+      "imageCountBefore": 6,
+      "imageCountAfter": 6
+    },
+    {
+      "order": 20,
+      "id": "6af26eae91f35a019a24246a",
+      "submitted": true,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantInvariant": true,
+      "imagesExpected": true,
+      "attributesExpected": true,
+      "beforeState": "warning",
+      "afterState": "pending",
+      "hasActiveVersion": true,
+      "afterUpdated": "2026-11-26T09:10:33Z",
+      "reviewCodes": [
+        "J1172",
+        "J1055"
+      ],
+      "imageCountBefore": 6,
+      "imageCountAfter": 6
+    },
+    {
+      "order": 21,
+      "id": "6acb848bea271001b5e628ae",
+      "submitted": true,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantInvariant": true,
+      "imagesExpected": true,
+      "attributesExpected": true,
+      "beforeState": "warning",
+      "afterState": "pending",
+      "hasActiveVersion": true,
+      "afterUpdated": "2026-11-26T09:10:33Z",
+      "reviewCodes": [
+        "J1172",
+        "J1451",
+        "J1055"
+      ],
+      "imageCountBefore": 6,
+      "imageCountAfter": 6
+    }
+  ]
+}

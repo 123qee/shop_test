@@ -1,0 +1,64 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0882B1BSX",
+  "sourceProductId": "B0882B1BSX",
+  "title": "PUMA Boys' Alpha AOP Full-Zip Hoodie FL B Sweatshirt",
+  "description": "All eyes will be worn with the Alpha Full Zip Hooded Jacket. With classic fit and eye-catching graphics all over the garment, you will surely stand out.",
+  "images": [
+    "https://m.media-amazon.com/images/I/71G7hXwlZkL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/71G7hXwlZkL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71c1V6VRYTL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/816lpHQHs-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51viRG9llpL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51Nd8DepjUL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51XZcb6Fk5L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 44,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0882C2MZT",
+      "options": {
+        "Size": "7-8 Jahre",
+        "Color": "Yellow"
+      },
+      "price": 44
+    },
+    {
+      "sourceSkuId": "B0882B1BSX",
+      "options": {
+        "Size": "3-4 Jahre",
+        "Color": "Yellow"
+      },
+      "price": 44,
+      "image": "https://m.media-amazon.com/images/I/71G7hXwlZkL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {},
+  "store": {
+    "name": "PUMA",
+    "url": "https://www.amazon.de/-/en/stores/PUMASchuheKleidungAccessoires/page/93F31D11-0CCD-4246-B0C3-406A6874ED29?lp_asin=B0882B1BSX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 2,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedAt": "2026-11-27T07:57:45.762Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0882B1BSX",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/71G7hXwlZkL._AC_SL1200_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0882B1BSX?th=1&psc=1",
+    "observedExtraDescription": "Jersey lined hood\nFull graphic print\nNote: The product with pronounced graphics may not exactly match the pictures.\nPUMA Cat logo on the left chest\nBCI: PUMA is affiliated with Better Cotton Initiative to improve cotton cultivation at a global level.\n› See more product details\nAll eyes will be worn with the Alpha Full Zip Hooded Jacket. With classic fit and eye-catching graphics all over the garment, you will surely stand out.",
+    "observedSelectedColor": "Yellow",
+    "observedSelectedSize": "3-4 Jahre",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 2,
+    "normalPageObserved": true
+  }
+}

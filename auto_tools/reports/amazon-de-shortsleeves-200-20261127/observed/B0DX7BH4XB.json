@@ -1,0 +1,114 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0DX7BH4XB",
+  "sourceProductId": "B0DX7BH4XB",
+  "title": "QS Damen Oversize-Shirt in Gewaschener Optik mit Frontprint T-Shirt Frontprint (1er Pack)",
+  "description": "T-Shirt Frontprint.",
+  "images": [
+    "https://m.media-amazon.com/images/I/81xyVswpg9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61ZSZQ019HL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81TDpsKWN+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71jAGuL6EdL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/813JikKuArL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91ejMRm-hpL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81NxY0HJ0yL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/6102iVg5gBL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41nRGKrmdcL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31jvLkS-ryL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/414exrjbBPL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41yIiKDjylL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41MQkmcefCL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51bn8N67bxL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41iedg9S7+L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 16.82,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0DX7FDSZ9",
+      "options": {
+        "Size": "L",
+        "Color": "91d3_grey"
+      },
+      "price": 16.82
+    },
+    {
+      "sourceSkuId": "B0DX78XDS7",
+      "options": {
+        "Size": "XL",
+        "Color": "72d1_green"
+      },
+      "price": 16.82
+    },
+    {
+      "sourceSkuId": "B0DX7BH4XB",
+      "options": {
+        "Size": "L",
+        "Color": "99d0_black"
+      },
+      "price": 16.82,
+      "image": "https://m.media-amazon.com/images/I/81xyVswpg9L._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0DX7CGC1J",
+      "options": {
+        "Size": "XL",
+        "Color": "99d0_black"
+      },
+      "price": 16.82
+    },
+    {
+      "sourceSkuId": "B0DX7DJH5B",
+      "options": {
+        "Size": "XXL",
+        "Color": "99d0_black"
+      },
+      "price": 16.82
+    },
+    {
+      "sourceSkuId": "B0DX7BV23K",
+      "options": {
+        "Size": "M",
+        "Color": "91d3_grey"
+      },
+      "price": 16.82
+    },
+    {
+      "sourceSkuId": "B0DX7DZL37",
+      "options": {
+        "Size": "L",
+        "Color": "72d1_sage Green"
+      },
+      "price": 16.82
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "20 Nov 2025",
+    "Manufacturer ": "QS",
+    "ASIN ": "B0G31XS7WF",
+    "Department ": "Damen",
+    "Best Sellers Rank": "364,548 in Fashion (See Top 100 in Fashion) 3,804 in Women's T-Shirts",
+    "Customer reviews": "4.4 4.4 out of 5 stars (19) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "store": {
+    "name": "QS",
+    "url": "https://www.amazon.de/-/en/stores/QS/page/1513DD19-B0CD-4EAB-9D1D-34BCC2B42C3E?lp_asin=B0DX7BH4XB&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 7,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 50% Cotton, 50% Viscose Care instructions Machine Wash Closure type No fastening Neck style Collarless Country of origin Bangladesh About this item T-shirt with front print See more About this item",
+    "observedAt": "2026-11-27T05:57:54.577Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 7,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0DX7BH4XB?th=1&psc=1",
+    "candidateCategory": "adult-short"
+  }
+}

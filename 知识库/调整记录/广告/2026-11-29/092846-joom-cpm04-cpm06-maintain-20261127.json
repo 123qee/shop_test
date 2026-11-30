@@ -1,0 +1,23 @@
+{
+  "recommendation_id": "joom-cpm04-cpm06-maintain-20261127",
+  "recorded_at": "2026-11-29T09:28:46.244613+08:00",
+  "event_type": "scheduled_readonly_followup",
+  "status": "维持活动预算/逐商品观察",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/广告/2026-11-27/113432-joom-cpm04-cpm06-maintain-20261127.json",
+  "previous_status": "观察中/本轮建议未执行",
+  "observation": {
+    "id": "joom-cpm04-cpm06-maintain-20261127",
+    "scope": "CPM_50商品_04和06",
+    "status": "维持活动预算/逐商品观察",
+    "current": "各$10/天",
+    "suggested": "各$10/天；新增$0",
+    "reason": "04近7天$1.18/POGS$11.97/3购买，ACOS9.86%；06为$1.89/$4.50/1购买，ACOS42%，但28天有低ACOS成交商品",
+    "review": "11/30–12/2；06尾号dd504目前0.65保持，若再20点击无购买，结合2次已有加购和归因再考虑0.60（-7.69%）；主力f261维持0.65",
+    "stop": "不因为1单及滚动窗口直接整组暂停或放量",
+    "confidence": "中低"
+  },
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-29/092846.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/广告/2026-11-29/092846.json",
+  "review_condition": "11/30–12/2；06尾号dd504目前0.65保持，若再20点击无购买，结合2次已有加购和归因再考虑0.60（-7.69%）；主力f261维持0.65"
+}

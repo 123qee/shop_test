@@ -1,0 +1,21 @@
+{
+  "recommendation_id": "joom-cpm2-paulwalker-observe",
+  "recorded_at": "2026-11-29T11:05:58.602019+08:00",
+  "event_type": "scheduled_readonly_followup",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/广告/2026-11-29/092846-joom-cpm2-paulwalker-observe.json",
+  "previous_status": "观察中/维持0.60",
+  "status": "观察中/维持0.60，未满足再20点击条件",
+  "observation": {
+    "product_id": "6a87c6a7237ea601558dc594",
+    "bid_cpm_usd": 0.6,
+    "clicks28d": 33,
+    "carts28d": 6,
+    "purchases28d": 0,
+    "spend28d_usd": 1.68
+  },
+  "review_condition": "12/1复查新增点击和归因；条件达到后再讨论0.60→0.55（-0.05/-8.33%）",
+  "no_new_evidence_reason": "本轮未对该项取得新的逐项证据，保留此前状态；不推进执行或关闭",
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-29/110558.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/广告/2026-11-29/110558.json"
+}

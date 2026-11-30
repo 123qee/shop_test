@@ -1,0 +1,84 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0D2Y9MQQ3",
+  "sourceProductId": "B0D2Y9MQQ3",
+  "title": "s.Oliver Wärmender Hoodie mit Metallic-Print",
+  "description": "Hoodie mit Metallic Print.",
+  "images": [
+    "https://m.media-amazon.com/images/I/61q4ZaSOP+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71aIGqCZFcL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51cBpT9jqNL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/610rD6ayz1L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51sntxcExSL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21oTwQbAl8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31VbPKi-MNL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21lqFGlmwWL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21i4G0fce8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21AbHdVhjWL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 25.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0D2Y9MQQ3",
+      "options": {
+        "Size": "146-152 Große Größen",
+        "Color": "0210_ecru"
+      },
+      "price": 25.99,
+      "image": "https://m.media-amazon.com/images/I/61q4ZaSOP+L._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0D2YBNNV2",
+      "options": {
+        "Size": "134-140 Große Größen",
+        "Color": "0210"
+      },
+      "price": 25.99
+    },
+    {
+      "sourceSkuId": "B0D2Y915JF",
+      "options": {
+        "Size": "170-176 Große Größen",
+        "Color": "0210"
+      },
+      "price": 25.99
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "1 x 1 x 1 cm; 5 g",
+    "Date First Available ": "10 Oct 2025",
+    "Manufacturer ": "s.Oliver",
+    "ASIN ": "B0FVM33JWM",
+    "Item model number ": "2156667",
+    "Department ": "Mädchen",
+    "Best Sellers Rank": "1,064,295 in Fashion (See Top 100 in Fashion) 1,025 in Girls' Hoodies"
+  },
+  "store": {
+    "name": "s.Oliver",
+    "url": "https://www.amazon.de/-/en/stores/EntdeckedieWeltvonsOliver/page/3CC2D299-1AED-42E5-BE08-C32A70D74586?lp_asin=B0D2Y9MQQ3&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 3,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n90% Cotton, 10% Polyester\nCare instructions\nGentle cycle at 30 °C, do not iron hot, not suitable for tumble drying, do not bleach, do not dry clean\nClosure type\nPull On\nWeave type\n90% Cotton, 10% Polyester\nCountry of origin\nBangladesh\nAbout this item\nFixed hood\nSleeves with ribbed cuffs\nHem with ribbed trim",
+    "observedAt": "2026-11-27T08:12:54.431Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0D2Y9MQQ3",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/61q4ZaSOP+L._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0D2Y9MQQ3?th=1&psc=1",
+    "observedExtraDescription": "Hoodie mit Metallic Print.",
+    "observedSelectedColor": "0210_ecru",
+    "observedSelectedSize": "146-152 Große Größen",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 3,
+    "normalPageObserved": true
+  }
+}

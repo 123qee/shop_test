@@ -1,0 +1,24 @@
+{
+  "recommendation_id": "joom-cpa-cpm-migration-observe-20261127",
+  "recorded_at": "2026-11-27T11:34:32.683688+08:00",
+  "event_type": "scheduled_readonly_followup",
+  "status": "用户单次授权已执行，定时任务只读复查，观察中",
+  "previous_status": null,
+  "previous_event": null,
+  "observation": {
+    "id": "joom-cpa-cpm-migration-observe-20261127",
+    "scope": "六个替代活动及商品",
+    "current": "CPM0.65美元，每组5美元/天，6组开启",
+    "proposed": "保持0.65美元及每组5美元",
+    "budget_delta_usd_per_day": 0,
+    "reason": "刚于11月27日启用；历史CPA表现不能代替CPM效果；未见新活动预算限制证据",
+    "review": "11月28/29日核对新增花费、点击、加购及购买，满7天再评价稳定性，考虑14天归因回补",
+    "stop_condition": "仅提出复查：若花费加速且持续无加购/购买，先钻取对应商品并核订单贡献利润，再提出降价或暂停方案；不自动操作",
+    "evidence_strength": "当前配置高，迁移后效果不足"
+  },
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-27/113432.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/广告/2026-11-27/113432.json",
+  "execution_evidence": "/Users/didi/Desktop/s_test/shop_test/知识库/执行记录/广告/2026-11-27/CPA转CPM-110041/执行结果.json",
+  "review_condition": "11月28/29日核对新增花费、点击、加购及购买，满7天再评价稳定性，考虑14天归因回补"
+}

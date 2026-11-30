@@ -19,7 +19,8 @@ const BUILD_ID = makeBuildId();
 // ESM 入口(扩展页面/脚本)
 const entries = {
   content: 'src/content/index.ts',
-  erp: 'src/erp/aliexpress-form.ts',
+  erp: 'src/erp/entry.ts',
+  'workbench-bridge': 'src/library/workbench-bridge.ts',
   background: 'src/background/index.ts',
   popup: 'src/popup/popup.ts',
   batches: 'src/batches/batches.ts',

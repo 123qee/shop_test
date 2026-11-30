@@ -1,0 +1,60 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0BJBF3F3H",
+  "sourceProductId": "B0BJBF3F3H",
+  "title": "hummel Hmltrece Children's Zip Hoodie Size 164, Green",
+  "description": "Sweat fabric. Zip closure. Printed logo Ribbed hem Regular fit. Designed in Denmark Give me on Regular fit. The hmlTrece zip hoodie combines functionality and comfort in a practical design made from a sweat fabric made from soft organic cotton and recycled polyester. This hummel hoodie is certified according to Standard 100 by Oeko-Tex and therefore free from harmful substances. It has a front zip and two pouch pockets. The colour-contrasting Bumblebee logo on the front rounds off the look.",
+  "images": [
+    "https://m.media-amazon.com/images/I/81KPSd4io1L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/813E6ssS8BL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/A1Pl7uT+2TL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61qRUAodkRL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81qDB+IW9tL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41vA4jGwi5L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31-gOuY0KJL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/516UbKv1h6L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41UccRc+uwL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31lpeCCjNQL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 39.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0BJBF3F3H",
+      "options": {},
+      "price": 39.99,
+      "image": "https://m.media-amazon.com/images/I/81KPSd4io1L._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "5 Jun 2022",
+    "ASIN ": "B0BJBF3F3H",
+    "Manufacturer reference ": "215908-6086",
+    "Department ": "Unisex",
+    "Best Sellers Rank": "2,002,663 in Fashion (See Top 100 in Fashion) 3,552 in Boys' Hoodies"
+  },
+  "store": {
+    "name": "hummel",
+    "url": "https://www.amazon.de/-/en/stores/Hummel/page/3002DB9B-2074-4CA3-BA64-935CE2E5A270?lp_asin=B0BJBF3F3H&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n60% Organic, 38% Polyester, 2% Elastane\nCare instructions\nWash 40 degrees; No bleach; Do not tumbledry; Ironing up to 110 degrees °C; Do not dry clean\nClosure type\nZipper\nWeave type\nPlain\nAbout this item\nSweat fabric\nZip closure\nPrinted logo\nRibbed hem\nRegular fit",
+    "observedAt": "2026-11-27T08:10:24.921Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0BJBF3F3H",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/81KPSd4io1L._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0BJBF3F3H?th=1&psc=1",
+    "observedExtraDescription": "Sweat fabric.\n\nZip closure.\n\nPrinted logo\n\nRibbed hem\n\nRegular fit.\n\nDesigned in Denmark\n\nGive me on\n\nRegular fit.\n\nThe hmlTrece zip hoodie combines functionality and comfort in a practical design made from a sweat fabric made from soft organic cotton and recycled polyester. This hummel hoodie is certified according to Standard 100 by Oeko-Tex and therefore free from harmful substances. It has a front zip and two pouch pockets. The colour-contrasting Bumblebee logo on the front rounds off the look.",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 1,
+    "normalPageObserved": true
+  }
+}

@@ -1,0 +1,500 @@
+- generic [ref=e4]:
+  - generic [ref=e5]:
+    - generic [ref=e7]:
+      - generic [ref=e12]:
+        - link "首页" [ref=e18] [cursor=pointer]:
+          - /url: "#/dashboard"
+        - link "产品" [ref=e26] [cursor=pointer]:
+          - /url: "#/product/acquisition/data"
+        - link "订单" [ref=e34] [cursor=pointer]:
+          - /url: "#/order/pendingw?tab=Pending"
+        - link "物流" [ref=e42] [cursor=pointer]:
+          - /url: "#/logistics/configlist"
+        - link "仓库" [ref=e50] [cursor=pointer]:
+          - /url: "#/warehouse/selfEmployed/inventorylist"
+        - link "采购" [ref=e58] [cursor=pointer]:
+          - /url: "#/purchase/local"
+        - link "报表" [ref=e66] [cursor=pointer]:
+          - /url: "#/report/overview"
+        - link "客服" [ref=e74] [cursor=pointer]:
+          - /url: "#/service/ali/dispute"
+        - link "平台" [ref=e80] [cursor=pointer]:
+          - /url: "#/platform/alishop?platform=AliExpress"
+      - generic [ref=e83]:
+        - link [ref=e84] [cursor=pointer]:
+          - /url: http://www.szjson.com/deal.aspx?sys=2
+          - paragraph [ref=e85]: 帮助手册
+        - generic [ref=e87]:
+          - button "" [ref=e88] [cursor=pointer]
+          - text:  
+        - button " 15216050719 " [ref=e94] [cursor=pointer]:
+          - generic [ref=e95]: 
+          - generic [ref=e96]: "15216050719"
+          - generic [ref=e97]: 
+        - link "" [ref=e98] [cursor=pointer]:
+          - /url: javascript:;
+          - generic "系统设置" [ref=e99]: 
+        - link "" [ref=e101] [cursor=pointer]:
+          - /url: javascript:;
+        - generic [ref=e103]:
+          - generic: 
+          - generic: 
+          - generic: 
+    - generic [ref=e105]:
+      - main [ref=e106]:
+        - generic [ref=e108]:
+          - generic [ref=e109]:
+            - generic [ref=e110]:
+              - text: 当前位置：
+              - generic [ref=e111] [cursor=pointer]: 速卖通 >
+              - generic [ref=e112] [cursor=pointer]: 编辑
+            - navigation [ref=e113]:
+              - generic [ref=e114] [cursor=pointer]: 店铺&分类
+              - generic [ref=e116] [cursor=pointer]: 产品属性
+              - generic [ref=e117] [cursor=pointer]: 基本信息
+              - generic [ref=e118] [cursor=pointer]: 库存与价格
+              - generic [ref=e119] [cursor=pointer]: 详情描述
+              - generic [ref=e120] [cursor=pointer]: 包装与物流
+              - generic [ref=e121] [cursor=pointer]: 其他信息
+            - generic [ref=e122]:
+              - generic [ref=e123]: 店铺&分类
+              - generic [ref=e126]:
+                - generic [ref=e127]:
+                  - generic [ref=e128]: "*店铺名称"
+                  - generic [ref=e131]:
+                    - textbox "请选择店铺" [ref=e132] [cursor=pointer]
+                    - generic: 
+                - generic [ref=e135]:
+                  - generic [ref=e136]: "*产品标题"
+                  - generic [ref=e139]:
+                    - textbox "请输入内容" [ref=e140]
+                    - generic [ref=e141]:
+                      - generic [ref=e142]:
+                        - img [ref=e145] [cursor=pointer]
+                        - button "AI" [ref=e146] [cursor=pointer]
+                      - generic [ref=e147]: 0/128
+                - generic [ref=e149]:
+                  - generic [ref=e150]: "* 产品图片"
+                  - generic [ref=e151]:
+                    - text: 点击图片拖动，即可调整图片顺序 （主图最多可以上传6张）
+                    - button "添加水印" [ref=e153] [cursor=pointer]
+                    - button "图片编辑" [ref=e155] [cursor=pointer]
+                - generic [ref=e160]:
+                  - generic:
+                    - generic: 产品主图
+                    - generic: 产品背景图
+                    - generic: 产品实拍
+                    - generic: 产品侧面图
+                    - generic: 产品细节图
+                    - generic: 产品细节图
+                  - generic [ref=e161]:
+                    - generic [ref=e162]: 请添加图片
+                    - generic [ref=e166]: 请添加图片
+                    - generic [ref=e170]: 请添加图片
+                    - generic [ref=e174]: 请添加图片
+                    - generic [ref=e178]: 请添加图片
+                    - generic [ref=e182]: 请添加图片
+                - generic [ref=e186]:
+                  - generic [ref=e187]: "*产品分类"
+                  - generic [ref=e188]: 
+                - generic [ref=e193]: 最近使用：
+            - generic [ref=e197]:
+              - generic [ref=e199]:
+                - generic [ref=e200]: 产品属性
+                - button "刷新" [ref=e201] [cursor=pointer]
+              - generic [ref=e205]:
+                - generic [ref=e206]: 自定义属性
+                - generic [ref=e210] [cursor=pointer]:
+                  - generic [ref=e211]: +
+                  - text: 添加自定义属性
+            - generic [ref=e212]:
+              - generic [ref=e213]: 基本信息
+              - generic [ref=e216]:
+                - generic [ref=e217]:
+                  - generic [ref=e218]: 产品分组
+                  - generic [ref=e220]:
+                    - generic [ref=e221]: 未选择分组
+                    - generic [ref=e222] [cursor=pointer]: 选择分组
+                - generic [ref=e223]:
+                  - generic [ref=e224]: 营销图片
+                  - generic [ref=e225]: 比例1:1白底图（像素≥800*800）或3:4（像素≥750*1000） 图片规则详情
+                - generic [ref=e228]:
+                  - generic [ref=e230]:
+                    - generic: 1:1白底图
+                    - generic [ref=e231]: 引用产品图片
+                  - generic [ref=e237]:
+                    - generic: 3:4场景图
+                    - generic [ref=e238]: 引用产品图片
+                - generic [ref=e243]:
+                  - generic [ref=e244]: 产品视频
+                  - generic [ref=e245]:
+                    - button "添加视频 " [ref=e247] [cursor=pointer]:
+                      - generic [ref=e248]:
+                        - text: 添加视频
+                        - generic [ref=e249]: 
+                    - text: 建议视频比例为1:1、3:4、9:16、时长180秒内，大小500M内，内容含商品主体 (视频所占内容大。为了节省空间，视频数据在本地只保留7天)
+                - text: 
+                - generic [ref=e250]:
+                  - generic [ref=e251]: 资质信息
+                  - generic [ref=e252]:
+                    - text: 按类目返回显示需要填充的资质信息
+                    - generic [ref=e253]:
+                      - text: 注：建议尽量上传完整的资质信息，否则将可能会导致平台审核产品不通过，判定产品存在违规行为，影响店铺经营！
+                      - button "刷新" [ref=e254] [cursor=pointer]
+                - generic [ref=e257]:
+                  - text: 提交欧盟资质申请欧盟销售
+                  - switch [ref=e258]:
+                    - checkbox
+                    - generic [ref=e259] [cursor=pointer]
+                - generic [ref=e260]:
+                  - generic [ref=e261]: 欧盟责任人
+                  - generic [ref=e262]:
+                    - generic [ref=e264]:
+                      - textbox "请选择欧盟责任人" [ref=e265] [cursor=pointer]: "-2"
+                      - generic: 
+                    - button "刷新" [ref=e268] [cursor=pointer]
+                - generic [ref=e269]:
+                  - generic [ref=e271]:
+                    - text: 关联制造商
+                    - generic [ref=e272]: 
+                  - generic [ref=e273]:
+                    - generic [ref=e275]:
+                      - textbox "请选择关联制造商" [ref=e276] [cursor=pointer]: 暂不关联
+                      - generic: 
+                    - button "刷新" [ref=e279] [cursor=pointer]
+                - text: 
+            - generic [ref=e280]:
+              - generic [ref=e281]: 价格与库存
+              - generic [ref=e284]:
+                - generic [ref=e285]:
+                  - generic [ref=e287]:
+                    - generic [ref=e288]: "*计件单位"
+                    - generic [ref=e291]:
+                      - textbox "请选择单位" [ref=e292] [cursor=pointer]: 件/个 piece/pieces
+                      - generic:
+                        - generic [ref=e293]: 
+                        - text: 
+                  - generic [ref=e296]:
+                    - generic [ref=e297]: 销售方式
+                    - generic [ref=e299] [cursor=pointer]:
+                      - generic [ref=e300]:
+                        - checkbox "(打包出售)"
+                      - generic [ref=e302]: (打包出售)
+                - generic [ref=e303]:
+                  - generic [ref=e304]: 批发价
+                  - generic [ref=e306] [cursor=pointer]:
+                    - generic [ref=e307]:
+                      - checkbox "支持"
+                    - generic [ref=e309]: 支持
+                - table [ref=e315]:
+                  - rowgroup [ref=e316]:
+                    - row [ref=e317]:
+                      - columnheader "* 零售价 批量" [ref=e318]:
+                        - generic [ref=e320]:
+                          - text: "* 零售价"
+                          - button "批量" [ref=e321] [cursor=pointer]
+                      - columnheader "* 货值 批量" [ref=e322]:
+                        - generic [ref=e324]:
+                          - text: "* 货值"
+                          - button "批量" [ref=e325] [cursor=pointer]
+                      - columnheader "实际收入 设置" [ref=e326]:
+                        - generic [ref=e329]:
+                          - img [ref=e332] [cursor=pointer]
+                          - text: 实际收入
+                          - generic [ref=e333]: 设置
+                      - columnheader "* 库存" [ref=e335]
+                      - columnheader "* 是否原箱" [ref=e338]:
+                        - generic [ref=e341]:
+                          - img [ref=e345] [cursor=pointer]
+                          - generic [ref=e346]: "*"
+                          - generic [ref=e347]: 是否原箱
+                      - columnheader "* 重量（kg）" [ref=e348]:
+                        - generic [ref=e351]:
+                          - generic [ref=e352]: "*"
+                          - generic [ref=e353]: 重量（kg）
+                      - columnheader "* 尺寸（cm）" [ref=e354]:
+                        - generic [ref=e357]:
+                          - generic [ref=e358]: "*"
+                          - generic [ref=e359]: 尺寸（cm）
+                      - columnheader "物流属性 批量" [ref=e360]:
+                        - generic [ref=e363]:
+                          - img [ref=e367] [cursor=pointer]
+                          - generic [ref=e368]: 物流属性
+                          - generic [ref=e369] [cursor=pointer]: 批量
+                      - columnheader "* 商品编码" [ref=e370]
+                      - columnheader "仓库SKU" [ref=e372]
+                  - rowgroup [ref=e375]:
+                    - row [ref=e376]:
+                      - cell "" [ref=e377]:
+                        - generic [ref=e378]:
+                          - textbox [ref=e379]
+                          - generic [ref=e380] [cursor=pointer]: 
+                      - cell [ref=e381]:
+                        - textbox [ref=e383]
+                      - cell "0.00" [ref=e384]
+                      - cell [ref=e385]:
+                        - textbox [ref=e387]
+                      - cell "" [ref=e388]:
+                        - generic [ref=e391]:
+                          - textbox "请选择" [ref=e392] [cursor=pointer]
+                          - generic: 
+                      - cell [ref=e395]:
+                        - spinbutton [ref=e398]
+                      - cell "X X" [ref=e399]:
+                        - generic [ref=e401]:
+                          - spinbutton "长(cm)" [ref=e403]
+                          - generic [ref=e404]: X
+                          - spinbutton "宽(cm)" [ref=e406]
+                          - generic [ref=e407]: X
+                          - spinbutton "高(cm)" [ref=e409]
+                      - cell " " [ref=e410]:
+                        - generic [ref=e412] [cursor=pointer]:
+                          - generic [ref=e413]: 
+                          - generic [ref=e415]: 
+                      - cell [ref=e416]:
+                        - textbox [ref=e418]
+                      - cell "未配对 配对" [ref=e419]:
+                        - generic [ref=e420]:
+                          - generic [ref=e421]: 未配对
+                          - button "配对" [ref=e422] [cursor=pointer]
+                - generic: 请将价格和库存必填信息填写完整
+                - generic [ref=e424]:
+                  - generic [ref=e425]: 区域调价
+                  - generic [ref=e426]:
+                    - button [ref=e428] [cursor=pointer]:
+                      - button "请选择引用模板 " [ref=e429]:
+                        - generic [ref=e430]:
+                          - text: 请选择引用模板
+                          - generic [ref=e431]: 
+                    - generic [ref=e434] [cursor=pointer]:
+                      - generic [ref=e435]: 请选择调价国家
+                      - generic "选择调价国家" [ref=e436]: 
+            - text:  
+            - generic [ref=e437]:
+              - generic [ref=e438]: 详情描述
+              - generic [ref=e441]:
+                - generic [ref=e443]:
+                  - generic [ref=e444]: 尺码表
+                  - generic [ref=e447]:
+                    - generic [ref=e449]:
+                      - textbox "请选择尺码表" [ref=e450] [cursor=pointer]
+                      - generic: 
+                    - button "同步" [disabled] [ref=e453]
+                    - text: 编辑线上模板
+                - generic [ref=e455]:
+                  - generic [ref=e456]: "*pc端描述"
+                  - generic [ref=e457]:
+                    - generic [ref=e458] [cursor=pointer]: 导入无线描述
+                    - text: 产品详细描述是买家了解产品的必要环节，详细描述一般包含产品功能属性，产品细节图片等内容
+                - application "所见即所得编辑器, myCkeEditor2429" [ref=e463]:
+                  - group "工具栏" [ref=e464]:
+                    - toolbar [ref=e465]:
+                      - button "源码" [ref=e466]
+                      - separator [ref=e469]
+                      - button "加粗" [ref=e470]
+                      - button "倾斜" [ref=e472]
+                      - button "下划线" [ref=e474]
+                      - button "删除线" [ref=e476]
+                    - toolbar [ref=e478]:
+                      - button "文本颜色" [ref=e479]
+                      - button "背景颜色" [ref=e482]
+                    - toolbar [ref=e485]:
+                      - button "左对齐" [ref=e486]
+                      - button "居中" [ref=e488]
+                      - button "右对齐" [ref=e490]
+                      - button "两端对齐" [ref=e492]
+                    - toolbar [ref=e494]:
+                      - button "项目列表" [ref=e495]
+                      - button "编号列表" [ref=e497]
+                    - toolbar [ref=e499]:
+                      - button "减少缩进量" [disabled] [ref=e500]
+                      - button "增加缩进量" [ref=e502]
+                    - toolbar [ref=e504]:
+                      - button "下标" [ref=e505]
+                      - button "上标" [ref=e507]
+                    - toolbar [ref=e509]:
+                      - button "插入水平线" [ref=e510]
+                      - button "清除格式" [ref=e512]
+                      - separator [ref=e514]
+                      - button "新建" [ref=e515]
+                      - button "预览" [ref=e517]
+                    - toolbar [ref=e519]:
+                      - button "撤消" [disabled] [ref=e520]
+                      - button "重做" [disabled] [ref=e522]
+                      - button "全屏" [ref=e524]
+                      - separator [ref=e526]
+                      - button "详描" [ref=e527]
+                      - button "图片" [ref=e530]
+                    - toolbar [ref=e533]:
+                      - button "样式" [ref=e534]
+                      - button "字体" [ref=e538]
+                      - button "大小" [ref=e542]
+                      - button "格式" [ref=e546]
+                    - toolbar [ref=e550]:
+                      - button "粘贴" [ref=e551]
+                      - button "粘贴为无格式文本" [ref=e553]
+                      - button "从 MS Word 粘贴" [ref=e555]
+                      - button "表格" [ref=e557]
+                    - toolbar [ref=e559]:
+                      - button "插入/编辑超链接" [ref=e560]
+                      - button "取消超链接" [disabled] [ref=e562]
+                    - toolbar [ref=e564]:
+                      - button "选择图片" [ref=e565]:
+                        - generic [ref=e566]: 
+                      - separator [ref=e568]
+                      - button "选择视频" [ref=e569]:
+                        - generic [ref=e570]: 
+                      - separator [ref=e572]
+                      - button "图片翻译" [ref=e573]:
+                        - generic [ref=e574]: 
+                      - separator [ref=e576]
+                      - button "尺码模板" [ref=e577]:
+                        - generic [ref=e578]: 
+                      - separator [ref=e580]
+                      - button "营销模块" [ref=e581]
+                  - iframe [ref=e584]
+                  - generic "拖拽以改变大小" [ref=e585]: ◢
+                  - generic "統計" [ref=e586]: 字符数 0
+                - generic [ref=e588]:
+                  - generic [ref=e589]: 无线详情描述
+                  - generic [ref=e590]:
+                    - generic [ref=e591] [cursor=pointer]: 导入pc端描述
+                    - text: 该编辑器详描内容用于APP端浏览商品时的详描展示。您也可以先用上方PC详描编辑完成后, 再点击导入PC详描。
+                - generic [ref=e595]:
+                  - generic [ref=e596]:
+                    - generic [ref=e597] [cursor=pointer]
+                    - paragraph [ref=e598]: 自主编辑模板
+                  - generic [ref=e599]:
+                    - generic [ref=e600] [cursor=pointer]
+                    - paragraph [ref=e601]: 通用详细模板
+            - generic [ref=e602]:
+              - generic [ref=e603]: 包装与物流
+              - generic [ref=e606]:
+                - generic [ref=e607]:
+                  - generic [ref=e608]:
+                    - generic [ref=e609]: "*包装后重量"
+                    - generic [ref=e610]:
+                      - spinbutton "请输入包装后的重量" [ref=e612]
+                      - generic [ref=e613] [cursor=pointer]: (KG/件/个)
+                  - generic [ref=e614]:
+                    - generic [ref=e615]: "* 包装后尺寸"
+                    - textbox "长（cm）" [ref=e619]
+                    - generic [ref=e620]: X
+                    - textbox "宽（cm）" [ref=e624]
+                    - generic [ref=e625]: X
+                    - textbox "高（cm）" [ref=e629]
+                    - generic [ref=e630] [cursor=pointer]: (每件/个 0cm³)
+                  - generic [ref=e631]:
+                    - generic [ref=e632]: "*运费模板"
+                    - generic [ref=e633]:
+                      - generic [ref=e635]:
+                        - textbox "请选择运费模板" [ref=e636] [cursor=pointer]
+                        - generic: 
+                      - button "同步" [ref=e639] [cursor=pointer]
+                  - generic [ref=e640]:
+                    - generic [ref=e641]: "*服务模板"
+                    - generic [ref=e642]:
+                      - generic [ref=e644]:
+                        - textbox "请选择服务模板" [ref=e645] [cursor=pointer]
+                        - generic: 
+                      - button "同步" [ref=e648] [cursor=pointer]
+                - generic [ref=e649]:
+                  - generic [ref=e652] [cursor=pointer]:
+                    - generic [ref=e653]:
+                      - checkbox "重量自定义计量"
+                    - generic [ref=e655]: 重量自定义计量
+                  - generic [ref=e657]:
+                    - text: 买家购买
+                    - spinbutton "请输入" [disabled] [ref=e659]
+                    - text: 件/个以内，不增加运费
+                  - generic [ref=e660]:
+                    - text: 每多购买
+                    - spinbutton "请输入" [disabled] [ref=e662]
+                    - text: 件/个，增加
+                    - spinbutton "请输入" [disabled] [ref=e664]
+                    - text: KG
+                  - generic [ref=e665]:
+                    - generic [ref=e666]: 扣减方式
+                    - radiogroup [ref=e668]:
+                      - radio "下单减库存" [ref=e669] [cursor=pointer]:
+                        - radio [aria-hidden] [ref=e672]
+                      - radio "付款减库存" [checked] [ref=e674] [cursor=pointer]:
+                        - radio [checked] [aria-hidden] [ref=e677]
+                - generic [ref=e680]:
+                  - generic [ref=e681]: "*报价是否含关税"
+                  - radiogroup [ref=e686]:
+                    - radio "不含关税报价" [ref=e687] [cursor=pointer]:
+                      - radio [aria-hidden] [ref=e690]
+                    - radio "含关税报价" [ref=e692] [cursor=pointer]:
+                      - radio [aria-hidden] [ref=e695]
+                - generic [ref=e698]:
+                  - generic [ref=e699]:
+                    - text: "*"
+                    - generic [ref=e700]:
+                      - text: 海关监管属性
+                      - generic [ref=e701]: 
+                  - button "设置" [ref=e703] [cursor=pointer]
+                - text:  
+            - generic [ref=e704]:
+              - generic [ref=e706]:
+                - generic [ref=e707]: 其他信息
+                - generic [ref=e708]:
+                  - generic [ref=e709] [cursor=pointer]: 查找货源
+                  - generic [ref=e710] [cursor=pointer]: 添加来源
+              - generic [ref=e713]:
+                - generic [ref=e714]: 来源URL：
+                - generic [ref=e716]:
+                  - textbox "请输入" [ref=e717]
+                  - generic [ref=e718]: 访问
+            - generic [ref=e720]:
+              - generic [ref=e721] [cursor=pointer]:
+                - generic [ref=e722]:
+                  - checkbox "加入半托管"
+                - generic [ref=e724]: 加入半托管
+              - button "发布" [ref=e726] [cursor=pointer]
+              - button "保存" [ref=e727] [cursor=pointer]
+              - button "引用模板" [ref=e729] [cursor=pointer]
+              - generic [ref=e730]:
+                - button "一键翻译" [ref=e731] [cursor=pointer]
+                - text:    
+          - paragraph [ref=e736]: 0 项问题需要优化
+          - text:  
+          - generic [ref=e737]:
+            - generic:
+              - generic [ref=e738] [cursor=pointer]
+              - generic [ref=e740] [cursor=pointer]
+              - generic [ref=e742] [cursor=pointer]
+              - generic [ref=e744] [cursor=pointer]
+              - generic [ref=e746] [cursor=pointer]
+              - generic [ref=e748] [cursor=pointer]
+              - generic [ref=e750] [cursor=pointer]
+              - generic [ref=e752] [cursor=pointer]
+              - generic [ref=e754] [cursor=pointer]
+              - generic [ref=e756] [cursor=pointer]
+              - generic [ref=e758] [cursor=pointer]
+              - generic [ref=e760] [cursor=pointer]
+              - generic [ref=e762] [cursor=pointer]
+              - generic [ref=e764] [cursor=pointer]
+            - generic: 
+        - generic [ref=e767]:
+          - text: 深圳市江胜科技有限公司 ©2010-2019 SZ JSON Inc. All Rights Reserved
+          - link "粤ICP备13053658号" [ref=e768] [cursor=pointer]:
+            - /url: https://beian.miit.gov.cn/#/Integrated/index
+      - text:  
+  - generic [ref=e769]:
+    - generic:
+      - generic [ref=e770] [cursor=pointer]
+      - generic [ref=e772] [cursor=pointer]
+      - generic [ref=e774] [cursor=pointer]
+      - generic [ref=e776] [cursor=pointer]
+      - generic [ref=e778] [cursor=pointer]
+      - generic [ref=e780] [cursor=pointer]
+      - generic [ref=e782] [cursor=pointer]
+      - generic [ref=e784] [cursor=pointer]
+      - generic [ref=e786] [cursor=pointer]
+      - generic [ref=e788] [cursor=pointer]
+      - generic [ref=e790] [cursor=pointer]
+      - generic [ref=e792] [cursor=pointer]
+      - generic [ref=e794] [cursor=pointer]
+      - generic [ref=e796] [cursor=pointer]
+    - generic: 

@@ -1,0 +1,37 @@
+{
+  "id": "3158142a-bbc4-49a6-bd2d-d49f13ee7b53",
+  "source": "amazon",
+  "createdAt": "2026-11-27T08:28:18.659Z",
+  "templateId": null,
+  "total": 4,
+  "collected": 4,
+  "duplicate": 0,
+  "failed": 0,
+  "pending": 0,
+  "items": [
+    {
+      "url": "https://www.amazon.de/dp/B0FN4Q1LWR?th=1&psc=1",
+      "status": "collected",
+      "reason": null,
+      "productId": "4b37ff39-20d2-4409-b76d-4ce1fb6afdb3"
+    },
+    {
+      "url": "https://www.amazon.de/dp/B0FN4LZQMQ?th=1&psc=1",
+      "status": "collected",
+      "reason": null,
+      "productId": "36fbb965-f4d1-48ab-8b50-dcc7c74e5c3e"
+    },
+    {
+      "url": "https://www.amazon.de/dp/B0FN4K5Q8X?th=1&psc=1",
+      "status": "collected",
+      "reason": null,
+      "productId": "db981a5c-e981-4627-a113-cc8af88d8bf3"
+    },
+    {
+      "url": "https://www.amazon.de/dp/B0DH4T8NTL?th=1&psc=1",
+      "status": "collected",
+      "reason": null,
+      "productId": "97e9c0d0-ea2e-4afc-844f-906f820af104"
+    }
+  ]
+}

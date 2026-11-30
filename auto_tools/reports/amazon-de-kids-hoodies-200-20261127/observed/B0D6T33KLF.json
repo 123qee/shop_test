@@ -1,0 +1,52 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0D6T33KLF",
+  "sourceProductId": "B0D6T33KLF",
+  "title": "ADIDAS Street Jam Full Zip Sweatshirt 9-10 Years, Green",
+  "description": "Presented is the Street Jam Junior Full Zip Hoody, a unisex symbol of urban culture. Tailored for those who dare to stand out, it comes with a loose fit and short length that provides comfort with a certain something. This stylish 77% cotton and 23% recycled polyester hoodie features side seam pockets, a heat transfer logo on the chest and woven 3 stripes along the body - harmonises comfort, style and street spirit in one piece. Features: Loose fit. -Zip with hood. - 77% cotton, 23% polyester (recycled). Side pockets. - Ribbed cuffs and hem. -Contains at least 70% recycled and renewable ingredients. - Made with recycled and removable materials.",
+  "images": [
+    "https://m.media-amazon.com/images/I/81btpRuH69L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81d8sF-3y7L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81qFI8YDlSL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31Au8WRmqfL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41JApBsyh7L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41zcpWD0DSL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 55,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0D6T33KLF",
+      "options": {},
+      "price": 55,
+      "image": "https://m.media-amazon.com/images/I/81btpRuH69L._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "50 x 30 x 10 cm; 500 g",
+    "Date First Available ": "13 Jun 2024",
+    "ASIN ": "B0D6T33KLF",
+    "Item model number ": "IV9453",
+    "Department ": "Boy's"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n77% Cotton, 23% Recycled Polyester\nAbout this item\nTent green / black",
+    "observedAt": "2026-11-27T08:09:55.859Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0D6T33KLF",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/81btpRuH69L._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0D6T33KLF?th=1&psc=1",
+    "observedExtraDescription": "Presented is the Street Jam Junior Full Zip Hoody, a unisex symbol of urban culture. Tailored for those who dare to stand out, it comes with a loose fit and short length that provides comfort with a certain something. This stylish 77% cotton and 23% recycled polyester hoodie features side seam pockets, a heat transfer logo on the chest and woven 3 stripes along the body - harmonises comfort, style and street spirit in one piece. Features: Loose fit. -Zip with hood. - 77% cotton, 23% polyester (recycled). Side pockets. - Ribbed cuffs and hem. -Contains at least 70% recycled and renewable ingredients. - Made with recycled and removable materials.",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 1,
+    "normalPageObserved": true
+  }
+}

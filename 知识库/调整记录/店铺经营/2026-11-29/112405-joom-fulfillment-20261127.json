@@ -1,0 +1,27 @@
+{
+  "recommendation_id": "joom-fulfillment-20261127",
+  "priority": "P1",
+  "status": "待确认",
+  "object": "三店67笔待上网及近期2笔卖家取消",
+  "before": {
+    "pending": 34,
+    "label_created": 33,
+    "minimum_hours": 77
+  },
+  "after": {
+    "action": "优先确认26LW5963、9DP855YD已实际交运及物流扫描；按时限处理其余订单；追查两笔已取消订单根因",
+    "business_value": null
+  },
+  "expected": "履约与取消",
+  "review_condition": "今日完成实物/揽收核对；下一日报复查67单集合与剩余小时，不把打印面单当完成上网",
+  "rules": [
+    "S28",
+    "S33",
+    "S34"
+  ],
+  "recorded_at": "2026-11-29T11:24:05.194501+08:00",
+  "business_changes_this_run": false,
+  "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-29/112405.json",
+  "rule_verified_on": "2026-11-26",
+  "rule_scope": "中国卖家服装类目；逐目的国及商品适用，项目建议不等于平台效果保证"
+}

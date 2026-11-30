@@ -1,0 +1,20 @@
+{
+  "recommendation_id": "joom-mainstore-ctr-20261127",
+  "recorded_at": "2026-11-27T11:51:50.831690+08:00",
+  "event_type": "readonly_followup",
+  "status": "建议未执行",
+  "previous_event": null,
+  "previous_status": null,
+  "observation": {
+    "id": "joom-mainstore-ctr-20261127",
+    "priority": "P1",
+    "status": "建议未执行",
+    "scope": "Nineteen Wear",
+    "reason": "28天曝光139183对110414，点击4693对5053，CTR3.37%对4.58%；7天购买已回升。",
+    "action": "先筛高曝光低点击且低销量商品，检查主图、标题、价格和目标国家；一次小批测试，保留高销量款。",
+    "review": "以实际上线日为起点观察3/7/14天；同步区分广告迁移影响。"
+  },
+  "business_changes": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/店铺经营/2026-11-27/115150.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+}

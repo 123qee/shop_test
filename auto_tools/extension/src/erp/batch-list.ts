@@ -38,28 +38,41 @@ export function mountBatchList(): () => void {
   let job: ErpBatchState | null = null;
   let busy = false;
   let disposed = false;
+  let contextInvalid = false;
+  const refreshHint = '扩展已更新，请刷新 ERP 采集箱页面后继续';
   const labels = { pending: '排队中', opening: '打开编辑页', running: '正在填写', saving: '正在保存草稿', saved: '已保存草稿', failed: '未完成' };
   const stateLabels = { running: '处理中', pausing: '当前商品结束后暂停', paused: '已暂停', completed: '队列结束' };
+  function runtimeAvailable(): boolean {
+    try { return !!chrome.runtime?.id; } catch { return false; }
+  }
+  function showError(error: unknown): void {
+    const text = error instanceof Error ? error.message : String(error);
+    if (!runtimeAvailable() || /extension context invalidated|receiving end does not exist|could not establish connection|message (?:port|channel).*closed/i.test(text)) contextInvalid = true;
+    $('.status').textContent = contextInvalid ? refreshHint : text;
+  }
   function render(): void {
     if (disposed) return;
+    if (!runtimeAvailable()) contextInvalid = true;
+    if (contextInvalid) $('.status').textContent = refreshHint;
     const selected = rows().filter(row => row.querySelector<HTMLInputElement>('input[type="checkbox"]')?.checked).length;
     const done = job?.items.filter(item => item.state === 'saved').length || 0;
-    $('.summary').textContent = `当前勾选 ${selected} 件` + (job ? ` · ${stateLabels[job.state]} · 已保存 ${done}/${job.items.length}` : '');
-    $<HTMLButtonElement>('.start').disabled = busy || !selected || isErpJobActive(job);
-    $<HTMLButtonElement>('.pause').disabled = busy || !job || job.state !== 'running';
-    $<HTMLButtonElement>('.resume').disabled = busy || !job || isErpJobActive(job) || !job.items.some(item => item.state === 'pending');
-    $<HTMLButtonElement>('.retry').disabled = busy || !job || isErpJobActive(job) || !job.items.some(item => item.state === 'failed');
+    $('.summary').textContent = `当前勾选 ${selected} 件` + (contextInvalid ? ' · 扩展连接已失效，处理状态待核对' : job ? ` · ${stateLabels[job.state]} · 已保存 ${done}/${job.items.length}` : '');
+    $<HTMLButtonElement>('.start').disabled = contextInvalid || busy || !selected || isErpJobActive(job);
+    $<HTMLButtonElement>('.pause').disabled = contextInvalid || busy || !job || job.state !== 'running';
+    $<HTMLButtonElement>('.resume').disabled = contextInvalid || busy || !job || isErpJobActive(job) || !job.items.some(item => item.state === 'pending');
+    $<HTMLButtonElement>('.retry').disabled = contextInvalid || busy || !job || isErpJobActive(job) || !job.items.some(item => item.state === 'failed');
     $('.items').replaceChildren();
     for (const item of job?.items || []) {
       const li = document.createElement('li');
       const title = document.createElement('div'); title.className = 'title'; title.textContent = item.title; title.title = item.title;
-      const state = document.createElement('div'); state.className = 'state'; state.textContent = labels[item.state];
+      const state = document.createElement('div'); state.className = 'state'; state.textContent = contextInvalid && ['opening', 'running', 'saving'].includes(item.state) ? '处理状态待核对，请刷新页面' : labels[item.state];
       li.append(title, state);
       if (item.error || item.report?.issues.length) {
         const issue = document.createElement('div'); issue.className = 'issue'; issue.textContent = [item.error, ...(item.report?.issues || [])].filter(Boolean).join('\n'); li.append(issue);
       }
       if (item.tabId != null) {
         const open = document.createElement('button'); open.textContent = '查看编辑页';
+        open.disabled = contextInvalid;
         open.onclick = () => { void send({ type: 'ERP_BATCH_FOCUS', tabId: item.tabId! }); };
         li.append(open);
       }
@@ -67,12 +80,15 @@ export function mountBatchList(): () => void {
     }
   }
   async function send(message: ErpBatchMessage): Promise<void> {
+    render();
+    if (contextInvalid || disposed) return;
     busy = true; $('.status').textContent = ''; render();
     try {
       const response = await chrome.runtime.sendMessage(message);
+      if (!response) contextInvalid = true;
       if (!response?.ok) throw new Error(response?.error || '扩展未返回结果，请重载扩展并刷新采集箱');
       job = response.job;
-    } catch (error) { $('.status').textContent = (error as Error).message; }
+    } catch (error) { showError(error); }
     finally { busy = false; render(); }
   }
   $('.launch').onclick = () => { $('.panel').classList.toggle('open'); render(); };
@@ -88,7 +104,16 @@ export function mountBatchList(): () => void {
     if (area === 'local' && changes[ERP_BATCH_STORAGE]) { job = changes[ERP_BATCH_STORAGE].newValue || null; render(); }
   };
   chrome.storage.onChanged.addListener(onStorage);
-  void chrome.storage.local.get(ERP_BATCH_STORAGE).then(result => { if (!disposed) { job = result[ERP_BATCH_STORAGE] || null; render(); } });
+  void (async () => {
+    try {
+      const result = await chrome.storage.local.get(ERP_BATCH_STORAGE);
+      if (!disposed) { job = result[ERP_BATCH_STORAGE] || null; render(); }
+    } catch (error) { if (!disposed) { showError(error); render(); } }
+  })();
   const timer = setInterval(render, 1500);
-  return () => { disposed = true; clearInterval(timer); chrome.storage.onChanged.removeListener(onStorage); host.remove(); };
+  return () => {
+    disposed = true; clearInterval(timer);
+    try { chrome.storage.onChanged.removeListener(onStorage); } catch { /* 扩展重载后旧上下文可能已失效。 */ }
+    host.remove();
+  };
 }

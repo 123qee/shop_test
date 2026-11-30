@@ -1,0 +1,47 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B08L95WTPG",
+  "sourceProductId": "B08L95WTPG",
+  "title": "Star Wars The Mandalorian The Child Vintage Style Print Zip Hoodie",
+  "images": [
+    "https://m.media-amazon.com/images/I/719Kx0B9R6L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31AmPNgrhIL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 112.07,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B08L95WTPG",
+      "options": {},
+      "price": 112.07,
+      "image": "https://m.media-amazon.com/images/I/719Kx0B9R6L._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "30.48 x 30.48 x 12.7 cm; 589.67 g",
+    "Date First Available ": "5 Jun 2026",
+    "ASIN ": "B08L95WTPG",
+    "Manufacturer reference ": "6YPPVKHF3WX",
+    "Country of origin ": "USA"
+  },
+  "store": {
+    "name": "Star Wars",
+    "url": "https://www.amazon.de/-/en/stores/StarWars/page/FE241724-D295-4A02-B0ED-38C3E80F8161?lp_asin=B08L95WTPG&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Neck style Mit Kapuze Sleeve type Langarm Country of origin USA About this item Langarm Vintage See more About this item",
+    "observedAt": "2026-11-27T06:27:56.842Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "capturedAllVariantCount": 1,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B08L95WTPG?th=1&psc=1",
+    "candidateCategory": "kids-hoodie"
+  }
+}

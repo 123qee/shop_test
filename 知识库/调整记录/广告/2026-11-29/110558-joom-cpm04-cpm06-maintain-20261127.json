@@ -1,0 +1,36 @@
+{
+  "recommendation_id": "joom-cpm04-cpm06-maintain-20261127",
+  "recorded_at": "2026-11-29T11:05:58.602019+08:00",
+  "event_type": "scheduled_readonly_followup",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/广告/2026-11-29/092846-joom-cpm04-cpm06-maintain-20261127.json",
+  "previous_status": "维持活动预算/逐商品观察",
+  "status": "维持预算，保留成交款，弱款观察",
+  "observation": {
+    "id": "joom-cpm04-cpm06-maintain-20261127",
+    "scope": "活动/商品",
+    "campaign_id": "6afb186418ef9e0007cf39da",
+    "current": {
+      "daily_budget_usd": 10,
+      "bid_cpm_usd": 0.65
+    },
+    "suggested": {
+      "daily_budget_usd": 10,
+      "bid_cpm_usd": 0.65
+    },
+    "conditional": {
+      "product_id": "6a8ea4c5f788ec01b9bdd504",
+      "bid_cpm_usd": 0.6,
+      "relative_change": -0.0769230769
+    },
+    "status": "维持预算，保留成交款，弱款观察",
+    "reason": "06近7天$1.89/POGS$4.50，1购买；28天f261为3购买/$1.51/$13.50，dd504为29点击2加购0购买/$0.56",
+    "review": "11/30–12/2；dd504再增20点击仍无购买且归因成熟后再考虑降至0.60",
+    "stop": "不整组暂停，不因1单加预算；04仍$10/天，近7天$1.18/$11.97/3购买",
+    "confidence": "中低"
+  },
+  "review_condition": "11/30–12/2；dd504再增20点击仍无购买且归因成熟后再考虑降至0.60",
+  "no_new_evidence_reason": null,
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-29/110558.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/广告/2026-11-29/110558.json"
+}

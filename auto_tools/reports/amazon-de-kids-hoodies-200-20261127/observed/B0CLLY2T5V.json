@@ -1,0 +1,170 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0CLLY2T5V",
+  "sourceProductId": "B0CLLY2T5V",
+  "title": "Adidas Unisex Children's Essentials 3-Stripes Fleece Full-Zip Hoodie Sweatshirt",
+  "description": "Sweatshirt U 3S FL FZ HOOD multi-coloured for leisure and sports. adidas sportswear has the right equipment for every sport and combines technology and comfort in every garment without neglecting style.",
+  "images": [
+    "https://m.media-amazon.com/images/I/61Rwml909WL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81Sc7zH8nbL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41E+BKLQf6L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41OVY1htT5L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 57,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0BQWRKZRQ",
+      "options": {
+        "Size": "7-8 Jahre",
+        "Color": "Legend Ink/White"
+      },
+      "price": 57
+    },
+    {
+      "sourceSkuId": "B0BQWT6R14",
+      "options": {
+        "Size": "15-16 Jahre",
+        "Color": "Black / White"
+      },
+      "price": 57
+    },
+    {
+      "sourceSkuId": "B0BQWNDM7G",
+      "options": {
+        "Size": "11-12 Jahre",
+        "Color": "Black / White"
+      },
+      "price": 57
+    },
+    {
+      "sourceSkuId": "B0BQWS59F6",
+      "options": {
+        "Size": "15-16 Jahre",
+        "Color": "Legend Ink/White"
+      },
+      "price": 57
+    },
+    {
+      "sourceSkuId": "B0CLLXBQCK",
+      "options": {
+        "Size": "11-12 Jahre",
+        "Color": "Semi Lucid Blue/White"
+      },
+      "price": 57
+    },
+    {
+      "sourceSkuId": "B0CLLX6YWV",
+      "options": {
+        "Size": "9-10 Jahre",
+        "Color": "Semi Lucid Blue/White"
+      },
+      "price": 57
+    },
+    {
+      "sourceSkuId": "B0BQWR199J",
+      "options": {
+        "Size": "7-8 Jahre",
+        "Color": "Black / White"
+      },
+      "price": 57
+    },
+    {
+      "sourceSkuId": "B0BQWQPBPQ",
+      "options": {
+        "Size": "13-14 Jahre",
+        "Color": "Legend Ink/White"
+      },
+      "price": 57
+    },
+    {
+      "sourceSkuId": "B0BQWSF1JG",
+      "options": {
+        "Size": "9-10 Jahre",
+        "Color": "Legend Ink/White"
+      },
+      "price": 57
+    },
+    {
+      "sourceSkuId": "B0BQWQ15FC",
+      "options": {
+        "Size": "13-14 Jahre",
+        "Color": "Black / White"
+      },
+      "price": 57
+    },
+    {
+      "sourceSkuId": "B0BQWR2HSQ",
+      "options": {
+        "Size": "9-10 Jahre",
+        "Color": "Black / White"
+      },
+      "price": 57
+    },
+    {
+      "sourceSkuId": "B0CLLYVJ4Y",
+      "options": {
+        "Size": "7-8 Jahre",
+        "Color": "Semi Lucid Blue/White"
+      },
+      "price": 57
+    },
+    {
+      "sourceSkuId": "B0BQWPTF6B",
+      "options": {
+        "Size": "11-12 Jahre",
+        "Color": "Legend Ink/White"
+      },
+      "price": 57
+    },
+    {
+      "sourceSkuId": "B0CLLY2T5V",
+      "options": {
+        "Size": "13-14 Jahre",
+        "Color": "Semi Lucid Blue/White"
+      },
+      "price": 57,
+      "image": "https://m.media-amazon.com/images/I/61Rwml909WL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0CLLX4TKX",
+      "options": {
+        "Size": "15-16 Jahre",
+        "Color": "Semi Lucid Blue/White"
+      },
+      "price": 57
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "19 Jan 2023",
+    "Manufacturer ": "adidas",
+    "ASIN ": "B0D78V83XB",
+    "Item model number ": "ECO43",
+    "Department ": "Unisex Kids",
+    "Best Sellers Rank": "709,479 in Fashion (See Top 100 in Fashion) 1,628 in Boys' Hoodies",
+    "Customer reviews": "4.4 4.4 out of 5 stars (94) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 15,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n78% Cotton, 22% Recycled\nCare instructions\nMachine Wash\nClosure type\nZipper\nWeave type\nPlain\nAbout this item\nRegular cut\nFull zip, hood\n78% cotton / 22% recycled polyester (fleece)\nKangaroo pockets",
+    "observedAt": "2026-11-27T08:09:49.805Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0CLLY2T5V",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/61Rwml909WL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0CLLY2T5V?th=1&psc=1",
+    "observedExtraDescription": "Sweatshirt U 3S FL FZ HOOD multi-coloured for leisure and sports. adidas sportswear has the right equipment for every sport and combines technology and comfort in every garment without neglecting style.",
+    "observedSelectedColor": "Semi Lucid Blue/White",
+    "observedSelectedSize": "13-14 Jahre",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 15,
+    "normalPageObserved": true
+  }
+}

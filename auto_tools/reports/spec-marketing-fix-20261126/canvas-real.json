@@ -1,0 +1,75 @@
+{
+  "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "canvas": "CanvasRenderingContext2D",
+  "origin": "http://127.0.0.1:53131",
+  "total": 6,
+  "passed": 6,
+  "results": [
+    {
+      "name": "square768-to-square800",
+      "status": "passed",
+      "width": 800,
+      "height": 800,
+      "sourceWidth": 768,
+      "sourceHeight": 768,
+      "scale": 1.0416666666666667,
+      "bytes": 15875,
+      "source": "http://127.0.0.1:53131/assets/design-a-768.png",
+      "designQuadrantsPreserved": true
+    },
+    {
+      "name": "square768-to-portrait750x1000",
+      "status": "passed",
+      "width": 750,
+      "height": 1000,
+      "sourceWidth": 768,
+      "sourceHeight": 768,
+      "scale": 0.9765625,
+      "bytes": 18686,
+      "source": "http://127.0.0.1:53131/assets/design-a-768.png",
+      "designQuadrantsPreserved": true
+    },
+    {
+      "name": "portrait600x800-to-square800",
+      "status": "passed",
+      "width": 800,
+      "height": 800,
+      "sourceWidth": 600,
+      "sourceHeight": 800,
+      "scale": 1,
+      "bytes": 15803,
+      "source": "http://127.0.0.1:53131/assets/design-a-600x800.png",
+      "designQuadrantsPreserved": true
+    },
+    {
+      "name": "portrait600x800-to-portrait750x1000",
+      "status": "passed",
+      "width": 750,
+      "height": 1000,
+      "sourceWidth": 600,
+      "sourceHeight": 800,
+      "scale": 1.25,
+      "bytes": 18806,
+      "source": "http://127.0.0.1:53131/assets/design-a-600x800.png",
+      "designQuadrantsPreserved": true
+    },
+    {
+      "name": "square500-reject-no-design-fallback",
+      "status": "passed",
+      "rejected": true,
+      "message": "同一首图像素不足；需要更高分辨率图片（最多放大 1.25 倍，短边至少 600px）"
+    },
+    {
+      "name": "same-first-image-not-other-design",
+      "status": "passed",
+      "width": 800,
+      "height": 800,
+      "sourceWidth": 768,
+      "sourceHeight": 768,
+      "scale": 1.0416666666666667,
+      "bytes": 15875,
+      "source": "http://127.0.0.1:53131/assets/design-a-768.png",
+      "designQuadrantsPreserved": true
+    }
+  ]
+}

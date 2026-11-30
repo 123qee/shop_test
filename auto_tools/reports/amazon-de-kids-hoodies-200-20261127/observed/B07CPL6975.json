@@ -1,0 +1,57 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B07CPL6975",
+  "sourceProductId": "B07CPL6975",
+  "title": "Just Hoods Kids Hooded Sweat Jacket - Y-fronts",
+  "description": "Hooded jacket for children with kangaroo pocket by just hoods. The hood is made of double fabric and doesn't have any drawstring according to EU regulations. Cuffs and hem are in rib knit look. The zip is always open and from same fabric covered. The zip tape is also piped in coordinating satin. For a beautiful and ensure additional durability Double seams. The jacket is lightly brushed inner and is so nice and cosy and comfortable to wear.Details:Durchgehnder zipBrushed insideTwin needle stitchingKnit cuffDouble fabric hood without drawstringIn the right pocket there is a hidden opening for earphone cord feed",
+  "images": [
+    "https://m.media-amazon.com/images/I/51MJQJto3qL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/51MJQJto3qL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51Fy3RvfpKL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51i0jPgiYeL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41gSzpFDZTL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41NyFRZuRBL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41jjlpvOTBL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 20.49,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B07CPL6975",
+      "options": {},
+      "price": 20.49,
+      "image": "https://m.media-amazon.com/images/I/51MJQJto3qL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "4 Mar 2022",
+    "ASIN ": "B07CPL6975",
+    "Item model number ": "JH50J",
+    "Country of origin ": "Pakistan",
+    "Department ": "Boy's"
+  },
+  "store": {
+    "name": "Brand: AWDis Just Hoods",
+    "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=AWDis+Just+Hoods"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n80% Cotton, 20% Polyester\nCare instructions\nMachine Wash\nNeck style\nMit Kapuze\nSleeve type\nLangarm\nCountry of origin\nPakistan\nAbout this item\nCollar Style: Hooded\nLangarm\n80% Cotton, 20% Polyester\nY-fronts\nCare Instructions: Machine Wash\nModel: JH50J",
+    "observedAt": "2026-11-27T08:10:42.867Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B07CPL6975",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/51MJQJto3qL._AC_SL1000_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B07CPL6975?th=1&psc=1",
+    "observedExtraDescription": "Hooded jacket for children with kangaroo pocket by just hoods. The hood is made of double fabric and doesn't have any drawstring according to EU regulations. Cuffs and hem are in rib knit look. The zip is always open and from same fabric covered. The zip tape is also piped in coordinating satin. For a beautiful and ensure additional durability Double seams. The jacket is lightly brushed inner and is so nice and cosy and comfortable to wear.\nDetails:\nDurchgehnder zip\nBrushed inside\nTwin needle stitching\nKnit cuff\nDouble fabric hood without drawstring\nIn the right pocket there is a hidden opening for earphone cord feed\n",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 1,
+    "normalPageObserved": true
+  }
+}

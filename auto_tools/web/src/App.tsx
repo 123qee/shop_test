@@ -38,6 +38,8 @@ function pageMeta(pathname: string) {
   if (pathname.startsWith('/orders')) return ['订单导出', '多店铺订单按材质拆分，导出 Excel'];
   if (pathname === '/mercadolibre/settings') return ['美客多设置', '应用、卖家账号与刊登模板'];
   if (pathname === '/aliexpress/auto-fill') return ['速卖通自动填充', '查看并维护扩展自动填写的字段和值'];
+  if (pathname === '/aliexpress/library') return ['商品素材库', '整理商品素材，创建到全球交易助手 Web 端'];
+  if (pathname === '/aliexpress/infringement') return ['侵权管理', '速卖通品牌 / IP 档案与处罚历史'];
   if (pathname.startsWith('/mercadolibre/products/')) return ['编辑美客多商品', '完善站点刊登内容'];
   if (pathname.startsWith('/mercadolibre')) return ['美客多刊登中心', '管理各站点商品草稿和发布状态'];
   return ['商品运营', '跨境商品工作台'];
@@ -54,6 +56,7 @@ export function App() {
   const inMercadoLibre = location.pathname.startsWith('/mercadolibre') || location.pathname.startsWith('/miaoshou');
   // 订单导出按页面里勾选的店铺工作，与「当前店铺」无关，不显示店铺切换器以免误会
   const inOrders = location.pathname.startsWith('/orders');
+  const inAliExpress = location.pathname.startsWith('/aliexpress/');
   const inPersonal = location.pathname.startsWith('/projects') || location.pathname === '/tasks';
   const inTasks = location.pathname === '/tasks';
   const inProjects = location.pathname === '/projects';
@@ -178,6 +181,12 @@ export function App() {
             <span className="sidebar-link-icon"><PlannerIcon name="download" size={17}/></span><span className="sidebar-link-label">订单导出</span>
           </NavLink>
           <span className="sidebar-group-label">速卖通工具</span>
+          <NavLink to="/aliexpress/library" title="商品素材库" className={({ isActive }) => `sidebar-link${isActive ? ' on' : ''}`}>
+            <span className="sidebar-link-icon"><PlannerIcon name="collection" size={17}/></span><span className="sidebar-link-label">商品素材库</span>
+          </NavLink>
+          <NavLink to="/aliexpress/infringement" title="侵权管理" className={({ isActive }) => `sidebar-link${isActive ? ' on' : ''}`}>
+            <span className="sidebar-link-icon"><PlannerIcon name="archive" size={17}/></span><span className="sidebar-link-label">侵权管理</span>
+          </NavLink>
           <NavLink to="/aliexpress/auto-fill" title="自动填充字段" className={({ isActive }) => `sidebar-link${isActive ? ' on' : ''}`}>
             <span className="sidebar-link-icon"><PlannerIcon name="settings" size={17}/></span><span className="sidebar-link-label">自动填充字段</span>
           </NavLink>
@@ -214,9 +223,7 @@ export function App() {
           <div className="app-header-actions">
             {!compactPersonal && (inPersonal
               ? <span className="pl-header-note">个人空间</span>
-              : inOrders
-                ? <span className="orders-header-note">买家资料与导出文件保存在本机</span>
-                : !inMercadoLibre && <JoomChip status={joom} onChange={refresh} />)}
+              : !inOrders && !inMercadoLibre && !inAliExpress && <JoomChip status={joom} onChange={refresh} />)}
           </div>
         </header>
         <main className="container">

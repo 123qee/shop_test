@@ -1,0 +1,85 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B01HBP20OA",
+  "sourceProductId": "B01HBP20OA",
+  "title": "Women's Fun T-Shirt, Being Normal is Boring, Audrey Top",
+  "description": "Item:Unusual women's T-shirt. The shirt is made from 100 % finest ring-spun cotton. We offer the women's shirt in the sizes S / M / L. The shirt is slightly tailored, but is a little wider - not a slim fit. The shirt has a long cut at the hips.T-shirt print quality:The print on the T-shirt is a high-quality screen print. The screen printing process is the highest-quality textile printing process available on the market and is a guarantee of brilliant colours and a long-lasting print. The ecological aspect:The shirt meets the high demands of the Oeko-Tex 100 standard. The Oeko-Tex Standard 100 is a certification system for textile raw materials. The tests for harmful substances concern substances prohibited or regulated by the law, chemicals that are considered harmful to health and specific parameters, which are observed as an additional protection measure for human health.",
+  "images": [
+    "https://m.media-amazon.com/images/I/5187lxQmSeL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61ndpwg0zZL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/615UfPvnUgL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/618oiB5-inL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41UgsnsLuXL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41nCAdzeVML._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41vkSS-4LdL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41l0iz6BEJL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 19.6,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B01HBP1XZM",
+      "options": {
+        "Size": "M",
+        "Color": "Black"
+      },
+      "price": 19.6
+    },
+    {
+      "sourceSkuId": "B01HBP1WE4",
+      "options": {
+        "Size": "S",
+        "Color": "Black"
+      },
+      "price": 19.6
+    },
+    {
+      "sourceSkuId": "B01HBP21FI",
+      "options": {
+        "Size": "XL",
+        "Color": "Black"
+      },
+      "price": 19.6
+    },
+    {
+      "sourceSkuId": "B01HBP20OA",
+      "options": {
+        "Size": "L",
+        "Color": "Black"
+      },
+      "price": 19.6,
+      "image": "https://m.media-amazon.com/images/I/5187lxQmSeL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Is Discontinued By Manufacturer ": "No",
+    "Package Dimensions ": "30 x 20 x 2 cm",
+    "Date First Available ": "20 Jun 2016",
+    "ASIN ": "B07B8LT42L",
+    "Manufacturer reference ": "DTS_256",
+    "Department ": "Women's",
+    "Best Sellers Rank": "72,898 in Fashion (See Top 100 in Fashion) 2,597 in Novelty & Special Use 2,701 in Women's T-Shirts",
+    "Customer reviews": "4.6 4.6 out of 5 stars (628) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function "
+  },
+  "store": {
+    "name": "MAKAYA",
+    "url": "https://www.amazon.de/-/en/stores/MAKAYA/page/3509616C-8AEE-4E2B-983C-9630F9641EAB?lp_asin=B01HBP20OA&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 4,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 100% Cotton Care instructions Machine Wash Closure type Pull On Neck style Crew Neck Country of origin Bangladesh About this item Women's T-shirt with print High-quality print with water-based screen printing inks Short-sleeved top – the crew neck collar is double layered and slightly ribbed Very comfortable fabric, the cut is slightly tailored but not tight-fitting For the size details, click on the blue link [Size Chart] under the sizes See more About this item",
+    "observedAt": "2026-11-27T05:58:05.554Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 4,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B01HBP20OA?th=1&psc=1",
+    "candidateCategory": "adult-short"
+  }
+}

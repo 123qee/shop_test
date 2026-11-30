@@ -1,0 +1,20 @@
+{
+  "recommendation_id": "ml-store-login-20261127",
+  "recorded_at": "2026-11-27T11:51:50.831690+08:00",
+  "event_type": "readonly_followup",
+  "status": "需恢复登录",
+  "previous_event": null,
+  "previous_status": null,
+  "observation": {
+    "id": "ml-store-login-20261127",
+    "priority": "P1",
+    "status": "需恢复登录",
+    "scope": "MX/BR/AR/CL/CO，不含UY",
+    "reason": "销售汇总跳转登录页，尚未确认当前账号。",
+    "action": "登录恢复后按国家分别读取店铺数据，保留数据缺失，不填零。",
+    "review": "登录恢复后；此前登录页面已保留。"
+  },
+  "business_changes": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/店铺经营/2026-11-27/115150.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+}

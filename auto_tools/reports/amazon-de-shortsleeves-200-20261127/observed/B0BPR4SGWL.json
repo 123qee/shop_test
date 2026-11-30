@@ -1,0 +1,751 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0BPR4SGWL",
+  "sourceProductId": "B0BPR4SGWL",
+  "title": "The Muppets Animal Head T-Shirt",
+  "images": [
+    "https://m.media-amazon.com/images/I/B1HI2iuhYWL._CLa%7C2140%2C2000%7C81ydyfHDHrL.png%7C0%2C0%2C2140%2C2000%2B0.0%2C0.0%2C2140.0%2C2000.0_AC_SL1500_.png",
+    "https://m.media-amazon.com/images/I/B1HI2iuhYWL._CLa%7C2140%2C2000%7C81ydyfHDHrL.png%7C0%2C0%2C2140%2C2000%2B0.0%2C0.0%2C2140.0%2C2000.0_AC_SX342_SY445_QL70_ML2_.png",
+    "https://m.media-amazon.com/images/I/71hYFkqWXKL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41eG8PWzzQL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 18.69,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "MC_Assembly_1#B07HPXSPG5",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Orange",
+        "Size": "98"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07HPXVBBB",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Olive",
+        "Size": "92"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07538RKM5",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Cranberry",
+        "Size": "128"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07HPX6CCG",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Olive",
+        "Size": "98"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B075382VQK",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Kelly Green",
+        "Size": "104"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0752XQT64",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Olive",
+        "Size": "116"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07HPXVBCH",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Navy",
+        "Size": "98"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0752XQSV4",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Black",
+        "Size": "140"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07536596N",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Lemon",
+        "Size": "104"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07HPY5736",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Heather Grey",
+        "Size": "92"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0752XQT3D",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Lemon",
+        "Size": "140"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0DR4Y2VD4",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Pink Heather",
+        "Size": "92"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B075384WP3",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Black",
+        "Size": "116"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0DR4ZQD4F",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Pink Heather",
+        "Size": "140"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0752XJSXC",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Baby Blue",
+        "Size": "104"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07HPZ61TB",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Kelly Green",
+        "Size": "92"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07HPXFRMS",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Black",
+        "Size": "98"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07HPZ61SZ",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Baby Blue",
+        "Size": "92"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07HPZ61SY",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Black",
+        "Size": "92"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B075382VV8",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Orange",
+        "Size": "140"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B075379XQ7",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Heather Grey",
+        "Size": "152"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0DR4YDZXH",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Pink Heather",
+        "Size": "128"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07HPXDFL3",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Asphalt",
+        "Size": "92"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07537PBQD",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Lemon",
+        "Size": "128"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B075365896",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Heather Grey",
+        "Size": "128"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07537YDYJ",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Navy",
+        "Size": "152"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B075384X1W",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Olive",
+        "Size": "128"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0752XM91C",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Asphalt",
+        "Size": "104"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0752XQTKR",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Heather Grey",
+        "Size": "140"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B075365892",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Heather Grey",
+        "Size": "116"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07HPX5HMT",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Lemon",
+        "Size": "92"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0DR4YKNJD",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Pink Heather",
+        "Size": "152"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07537SGT3",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Kelly Green",
+        "Size": "116"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07HPXJRC3",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Kelly Green",
+        "Size": "98"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07538P3YW",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Heather Grey",
+        "Size": "104"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B075382WYT",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Orange",
+        "Size": "128"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0752XQVLW",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Black",
+        "Size": "152"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07538P3H6",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Lemon",
+        "Size": "116"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B075366FDT",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Orange",
+        "Size": "152"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0752XM9TY",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Olive",
+        "Size": "152"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07537HP86",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Asphalt",
+        "Size": "128"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0DR4ZHDZY",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Pink Heather",
+        "Size": "104"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07HPY2BHR",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Cranberry",
+        "Size": "92"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07537PBT3",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Olive",
+        "Size": "104"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0752XQW4W",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Kelly Green",
+        "Size": "140"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07537PBG2",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Navy",
+        "Size": "140"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07537PBWK",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Cranberry",
+        "Size": "152"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07537SGY1",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Orange",
+        "Size": "116"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07HPX4RQB",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Cranberry",
+        "Size": "98"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07537HP8G",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Asphalt",
+        "Size": "152"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07537RLT2",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Navy",
+        "Size": "104"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0752XMB4L",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Orange",
+        "Size": "104"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07HPX2166",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Heather Grey",
+        "Size": "98"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0753883BW",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Baby Blue",
+        "Size": "116"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07HPV2FQJ",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Navy",
+        "Size": "92"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0DR4VKX91",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Pink Heather",
+        "Size": "98"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07HPY92WT",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Orange",
+        "Size": "92"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07537X4BN",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Baby Blue",
+        "Size": "152"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07HPYSTWK",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Asphalt",
+        "Size": "98"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07536XX7S",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Black",
+        "Size": "128"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07538RK7R",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Asphalt",
+        "Size": "116"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07538RK83",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Asphalt",
+        "Size": "140"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0752XM8WP",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Navy",
+        "Size": "116"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0752XM99J",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Olive",
+        "Size": "140"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0752XJSW9",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Navy",
+        "Size": "128"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07538P3R6",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Kelly Green",
+        "Size": "128"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07HPYDCTG",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Baby Blue",
+        "Size": "98"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B075365822",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Kelly Green",
+        "Size": "152"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B075382RFX",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Black",
+        "Size": "104"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07HPX59HC",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Lemon",
+        "Size": "98"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0752XM9X7",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Cranberry",
+        "Size": "104"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0DR4XSBRJ",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Pink Heather",
+        "Size": "116"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B07537YFFV",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Cranberry",
+        "Size": "140"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B075386ZZP",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Baby Blue",
+        "Size": "140"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0753657R7",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Lemon",
+        "Size": "152"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B0752XQRMP",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Baby Blue",
+        "Size": "128"
+      },
+      "price": 18.69
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B075362FXG",
+      "options": {
+        "Fit Type": "Kids",
+        "Color": "Cranberry",
+        "Size": "116"
+      },
+      "price": 18.69
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "25.4 x 20.32 x 2.54 cm; 136.08 g",
+    "Date First Available ": "11 Dec 2022",
+    "Manufacturer ": "Disney",
+    "ASIN ": "B0BPR4SGWL",
+    "Manufacturer reference ": "G3173DP7Y0H",
+    "Department ": "Men's",
+    "Best Sellers Rank": "54,241 in Fashion (See Top 100 in Fashion) 449 in Novelty T-Shirts",
+    "Customer reviews": "4.5 4.5 out of 5 stars (187) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function "
+  },
+  "store": {
+    "name": "Disney",
+    "url": "https://www.amazon.de/-/en/stores/Disney/page/82BB687F-C1A6-4C94-BC08-AE4A83B73BE4?lp_asin=B0BPR4SGWL&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 288,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "sourceImagesPreserved": true,
+    "observedCompositeImages": [
+      "https://m.media-amazon.com/images/I/B1HI2iuhYWL._CLa%7C2140%2C2000%7C81ydyfHDHrL.png%7C0%2C0%2C2140%2C2000%2B0.0%2C0.0%2C2140.0%2C2000.0_AC_SL1500_.png",
+      "https://m.media-amazon.com/images/I/B1HI2iuhYWL._CLa%7C2140%2C2000%7C81ydyfHDHrL.png%7C0%2C0%2C2140%2C2000%2B0.0%2C0.0%2C2140.0%2C2000.0_AC_SX342_SY445_QL70_ML2_.png"
+    ],
+    "observedProductFacts": "Material composition Plain colours: 100% cotton; mottled grey: 90% cotton, 10% polyester; all other mottled colours: 50% cotton, 50% polyester Care instructions Machine Wash Sleeve type Short Sleeve Fit type Classic Fit About this item Disney Licensed product BILMUP00020 Classic cut, double stitched hem. See more About this item",
+    "observedAt": "2026-11-27T06:01:28.642Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 288,
+    "capturedAllFitTypes": [
+      "Women",
+      "Men",
+      "Kids",
+      "Women's Plus",
+      "Men's Big and Tall"
+    ],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0BPR4SGWL?customId=B0752XJSW9&customizationToken=MC_Assembly_1%23B0752XJSW9",
+    "candidateCategory": "kids-short"
+  }
+}

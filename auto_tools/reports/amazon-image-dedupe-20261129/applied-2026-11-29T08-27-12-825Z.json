@@ -1,0 +1,6652 @@
+{
+  "mode": "apply",
+  "scanned": 833,
+  "checkedGalleries": 833,
+  "unavailableGalleries": 0,
+  "changedProducts": 830,
+  "removedCollectedImages": 3454,
+  "removedEditedImages": 13,
+  "backupPath": "/Users/didi/Desktop/s_test/shop_test/auto_tools/server/data/app.db.before-amazon-image-dedupe-2026-11-29T08-27-12-825Z",
+  "changes": [
+    {
+      "id": "74c4b109-455c-4acd-a00a-b07435c76ff2",
+      "asin": "B0FQV9PRFR",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a48a55de-ca2c-4038-8364-7dd2d21250b0",
+      "asin": "B0FDB1KSVS",
+      "collectedBefore": 11,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1bdcd7a4-863a-44bd-952e-33e098058afa",
+      "asin": "B09ZQ7CZG5",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "805773ee-9266-4b9d-b3ae-ff82cc10e77c",
+      "asin": "B0CN9L6B2G",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0ee72f69-55d8-4bfe-ad1e-687f288a0f17",
+      "asin": "B0C7PJ1NDR",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "2a96abc0-56b7-4321-a932-1a1546a2ca75",
+      "asin": "B09B9QT3Q7",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5fbb8753-2d45-49ed-af7c-500529e27416",
+      "asin": "B089Q5S9Y3",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f9a9b5a1-c279-4b05-bac0-e68f6a39d70d",
+      "asin": "B0FCS45265",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a51ec9fc-be36-4c1c-9e84-f77b916341fc",
+      "asin": "B0BHXGLD56",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e90fb203-4aa9-4471-9d32-5ead650612cc",
+      "asin": "B0DTKBRHL9",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "18730250-0afc-407b-919e-949e8239fba0",
+      "asin": "B0FD35YN64",
+      "collectedBefore": 12,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a8c0bfbc-e2fb-4f34-b8c7-703a5f44bc38",
+      "asin": "B0GGJBXLMT",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "690f5af2-1b5a-4e44-ac69-7387dcd9fc2f",
+      "asin": "B0BRBS567H",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4d867160-d054-4450-9166-7823c4ba7c2a",
+      "asin": "B0GZHCB1N8",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "472921c0-2413-4a5a-a4e2-d467d904d513",
+      "asin": "B07BJKLV8C",
+      "collectedBefore": 11,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5f0bad08-cf27-4629-bdb8-6f907772ad13",
+      "asin": "B0D4YLGCFW",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b101d43c-8c13-43f9-ae89-4bad6890e6d4",
+      "asin": "B0FHNX8851",
+      "collectedBefore": 11,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e1f671fe-db5b-4c70-944c-3e07ea3ffc56",
+      "asin": "B0HKMT5756",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "7314102c-edbb-46c6-86f0-63c60b6fd827",
+      "asin": "B07J6MKW99",
+      "collectedBefore": 7,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "3d2ff3de-6e2a-4206-9a91-304e8ad63242",
+      "asin": "B0FVZRCPY3",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "aea0319b-eddf-4f57-ae63-3198148c40af",
+      "asin": "B0DMY6H6NV",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e81c9dd2-c5a9-4878-aa07-41121ca60f52",
+      "asin": "B0DN9YBWDB",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0850e565-783e-45a0-9d46-0e618a2ee6cb",
+      "asin": "B0FTCHZT27",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e64119ca-92d4-44e7-b9ce-56df301c4309",
+      "asin": "B0DTKB77T3",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "bb17b680-89a8-44b9-92dd-10adf9bfb47d",
+      "asin": "B0FCY9L7RK",
+      "collectedBefore": 10,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "df9ad2ef-b7f6-4326-b046-305a064d1683",
+      "asin": "B0H2V8FTQW",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "2ba9ee9d-3adb-4525-806b-b1b53370daaf",
+      "asin": "B0GF323HHR",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "176f3121-5c7b-4723-b302-f623f4fa25e8",
+      "asin": "B0H3JTYVFW",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d7dd4e4e-513e-462e-8a94-a9ab4f55c2b5",
+      "asin": "B0C4PF34C2",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f4f55b00-3713-43ba-8a10-73affbd18550",
+      "asin": "B0HJ7YJL1H",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "58897d02-7529-45e2-9282-a6af61188b8f",
+      "asin": "B0GHPPKBLL",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "82ae76ae-5c21-49d8-8626-e8637bd3ba69",
+      "asin": "B07KCG4J1N",
+      "collectedBefore": 14,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "363a0dce-286a-4765-8636-9158bee52e89",
+      "asin": "B0HC3BVVX1",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d1fca82c-4397-4932-a45c-4997039ed9c7",
+      "asin": "B0825BCXQC",
+      "collectedBefore": 6,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8b51a1cc-bb45-41b7-84f0-ee72ace36f48",
+      "asin": "B0HC7FVTL1",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d738f96c-a919-44eb-ae84-6e0ca92a3e9d",
+      "asin": "B0H6FGKV55",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f3402b90-c886-4d45-a902-0c3c04082d52",
+      "asin": "B0F5JN227L",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "36d7d14f-b9af-4382-a433-aeb576d2bb09",
+      "asin": "B0H4659VKY",
+      "collectedBefore": 14,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c892615e-cffb-437f-bbe5-7cde1e3a6e60",
+      "asin": "B0G1B27MWZ",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "39d68e9f-fbce-4c91-a97f-4eccb69c6a8c",
+      "asin": "B07BLRLZD2",
+      "collectedBefore": 6,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c3a74e74-7940-4f6c-9960-301cf2a22665",
+      "asin": "B0H4QRJF7N",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "efb43120-66c9-4115-8e57-a3c7d6296fd7",
+      "asin": "B0CZ9H8FWV",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0ba56d4c-f40e-453b-a074-53ce9b6f1e6b",
+      "asin": "B0H46C95D3",
+      "collectedBefore": 14,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "568c68ee-92a1-4f73-988c-fe3c90d070a5",
+      "asin": "B0FZLX2X22",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5f41b225-44bb-47b5-a73c-bfb481b03600",
+      "asin": "B0F8VGRY3W",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9980f650-39b2-4e15-ab6f-06558bda3d80",
+      "asin": "B0HJQDGXLS",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "65486c7e-d0ba-4452-aae4-d039698b1360",
+      "asin": "B0FT11W4WW",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "089229cc-9104-46c0-a775-88fca07ee091",
+      "asin": "B0H2HV9CGM",
+      "collectedBefore": 16,
+      "collectedAfter": 10,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "44893fd3-c851-4b08-aff5-50cee5328f62",
+      "asin": "B0DTK9T274",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0272dcad-4d7e-4386-801f-2c07f7c6a87d",
+      "asin": "B0H4V2WXFX",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0b33310b-78af-4c7a-8143-f2e7889057a5",
+      "asin": "B0GYCGXJ72",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "393a339e-b067-4ed6-b9da-f9e883a53439",
+      "asin": "B0HKMXYWL6",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e75170e7-2c59-4e0c-9c6b-db8b6e36e166",
+      "asin": "B0FFHGFQ21",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1837a200-56fb-4112-a7e5-19d99ac3a8e1",
+      "asin": "B09YLV68HY",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f9f583da-98c1-4f94-90e0-f9008b51bf26",
+      "asin": "B07NY92P1J",
+      "collectedBefore": 11,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5b2bbff9-c675-4b3c-acf8-12e99f85380d",
+      "asin": "B0DCNMLLYP",
+      "collectedBefore": 14,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "27ff5db8-310d-4007-89d4-649c076aa116",
+      "asin": "B0DGTGFD7B",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8d21e52c-4167-42b6-82b9-100d3cc25ac6",
+      "asin": "B0FD9JGY96",
+      "collectedBefore": 11,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "97e4b403-608d-40ee-9c5b-6ea769a984d5",
+      "asin": "B0GH7WMYYY",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d0096467-43f9-4791-a1d5-db7de0dfb2e4",
+      "asin": "B0H4LP3TC5",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "050eb364-1188-4314-b3c6-4cb83513f30f",
+      "asin": "B084D47W9X",
+      "collectedBefore": 12,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f96502ef-25f0-41bc-bd54-c9b670ef8e45",
+      "asin": "B0FW4VN3J9",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "527d4e74-881f-480e-bdb1-c57d0f19ad3c",
+      "asin": "B09XXH9DC2",
+      "collectedBefore": 5,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "7513c477-948a-4d95-baff-de3b3925a46b",
+      "asin": "B0H5VRT8N5",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "02f3a8a7-f883-40f1-866f-4bc09ea243f8",
+      "asin": "B0GHLX3XY7",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0f5588c4-0cf1-45a1-90d4-84d1f2ef81a9",
+      "asin": "B0GHLBM9ZF",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a2deec84-0be1-4f36-ace2-c5202372e6a2",
+      "asin": "B0FCYCKQWZ",
+      "collectedBefore": 11,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8641d5e6-a6c3-498a-a6fa-4ba2d300dc4f",
+      "asin": "B0H71JRZ1H",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "09d952b2-ef05-4d5f-b021-1431c0254756",
+      "asin": "B0742G6T1S",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ced22c6a-da0a-4897-9ace-ca82670d576a",
+      "asin": "B0FJ2JC3SQ",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e10d8569-40ea-4e17-b345-3e219fe4741f",
+      "asin": "B0DNN4PMXX",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "dca87e91-ab14-48ff-8bc3-b09616ea1afb",
+      "asin": "B0H467ZPS1",
+      "collectedBefore": 14,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e95a85d6-ac18-4be5-b27e-fc61e386d63c",
+      "asin": "B0HC7BLT9C",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b7868d30-ee7d-407b-bf55-45114e80f4de",
+      "asin": "B075V9976B",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "2e9bf4db-e6a4-43e1-98fc-3196d3af9582",
+      "asin": "B07NY6QYNS",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9b4151d1-476f-4af5-ae04-18151ab791c1",
+      "asin": "B0H5VQGT5P",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f87bbb1e-561b-4b70-8d32-696933681e9e",
+      "asin": "B0D6BLRFFS",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "60cde448-e3d6-4fab-b487-b9f960dd3703",
+      "asin": "B0B31B6MTY",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1b43de4c-fd37-408e-be0d-ed067a2c2a01",
+      "asin": "B084BH15NN",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b84aa86b-ae6b-47ea-b389-6eddbb31247c",
+      "asin": "B0FJY82CYH",
+      "collectedBefore": 7,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4e006f70-17fd-4774-b5f3-ed900e9904a8",
+      "asin": "B0HC61KKJQ",
+      "collectedBefore": 12,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "dcd81b02-e62d-44ae-9ecc-c6194be12820",
+      "asin": "B0GGHFZDYP",
+      "collectedBefore": 2,
+      "collectedAfter": 1,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ef2a1873-6c5d-4390-816b-1b94c13295ca",
+      "asin": "B0GHPHHZWL",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5f5b9dd6-fa30-4b3c-9889-88cb1c8f135c",
+      "asin": "B0DMZ1XNGW",
+      "collectedBefore": 2,
+      "collectedAfter": 1,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ca38e72a-4224-4e40-b533-d6ff34c631bc",
+      "asin": "B0GZNWY8KY",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "873e4be4-0be0-4d30-9ef1-4b9413139766",
+      "asin": "B0HC2WDNHP",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ba183e70-e1e4-4fcd-b6d7-1d2f1e7cb446",
+      "asin": "B0F3NFBG9B",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4b44c48a-61fa-42f0-a2aa-33c8afc92268",
+      "asin": "B0DRJWV1D4",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c6cb4397-fda6-41ca-8bfb-3f07d0ae550b",
+      "asin": "B0H4KWQVDB",
+      "collectedBefore": 12,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8ba2e56b-6302-4d06-a1bf-bd67b2296a77",
+      "asin": "B07TYQ46MV",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "08d974bd-ccc4-4489-a8e5-fa68023009a6",
+      "asin": "B0F8HLTRKQ",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9585546e-4eed-440a-a689-585df5dcc6ac",
+      "asin": "B0HFSFT74W",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "2a6bfc93-6fa4-42dd-aaeb-e62e8f4589f9",
+      "asin": "B0FJXNLG5Q",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "24188644-4ea9-470a-b186-970c2c8f18d4",
+      "asin": "B0GH7PHCDN",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "50620480-9e0a-462d-bf5a-eb74902114fe",
+      "asin": "B0CPY8JL6M",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "bcbf2fe8-eba1-4753-a6da-e910a79baab7",
+      "asin": "B0GHLJNP2C",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "2e6421d9-4e05-4a54-8f96-ff5d97e36b71",
+      "asin": "B0FDG52NFJ",
+      "collectedBefore": 11,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "84aed041-f35c-44b2-8c09-7caae852778c",
+      "asin": "B0DMYGNK9L",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4fbe04ea-fd76-4ec5-9ab3-fde203966b85",
+      "asin": "B0GYLXKCNF",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f0778c22-292d-4a73-ab9b-9a102f3945cb",
+      "asin": "B001MWL626",
+      "collectedBefore": 5,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1f7d0e83-8afe-4bf1-a3a5-cc20f8d1d8b5",
+      "asin": "B0C2ZMTYBP",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "849fee3b-cdf2-4e96-8003-18d0de7c1c02",
+      "asin": "B0DWFVXH41",
+      "collectedBefore": 11,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4bd0c57b-e63c-4511-9a93-f4d1f1bba161",
+      "asin": "B0HM4JS24B",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4dd3cae1-8161-47c2-9a6d-15612ded9493",
+      "asin": "B0HHRSBYCN",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "eb975ae1-31dc-4a51-8ead-56312dfea1e5",
+      "asin": "B0H3VTDXGV",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "fa34bbfa-2497-4bd9-892e-2af99eb37b3e",
+      "asin": "B0DTGSZ3MM",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ddfc0d3d-8030-4131-97e0-560a04188cf7",
+      "asin": "B0FTK9983W",
+      "collectedBefore": 14,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f9e546a4-10a2-444c-8c97-d56dbf825e1f",
+      "asin": "B086ZMJXWD",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4cb7f82d-a70d-4307-ac31-6b525d54aedb",
+      "asin": "B0FVXWP4YP",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "07517374-b09e-414d-b529-9a0249f22655",
+      "asin": "B0GHPV6G6B",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ba02065f-8495-4c8c-bd0b-d16e31fdcf03",
+      "asin": "B0FT3CY93N",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6809d96f-4b96-421f-b354-132e69c84935",
+      "asin": "B0G1L3NWMY",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "27276b46-afeb-43c8-ba02-61f94633ad3d",
+      "asin": "B0DF2KJMJ6",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e0b7f43a-8fe5-45ca-864b-6d100d3a2caa",
+      "asin": "B0DCDV9QW3",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "7783ea89-cf1b-4ed8-9f97-efd3057a87ba",
+      "asin": "B0B1WZXT34",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1dd135af-b76c-489f-9d5b-0e69370cf370",
+      "asin": "B0FWRSPGSP",
+      "collectedBefore": 2,
+      "collectedAfter": 1,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e0103693-a3a9-4b5d-bdfa-c2a717c08ad2",
+      "asin": "B0FWRPMZCB",
+      "collectedBefore": 2,
+      "collectedAfter": 1,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "19dd70ec-c048-4aaa-a073-f1f1986d027d",
+      "asin": "B0FV2F4F7M",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "198b82d1-ebef-4787-8e7a-fa5c6b0ea8aa",
+      "asin": "B0GYLZNNNV",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0f04d0d4-11c6-44e3-882e-9b7998c389cb",
+      "asin": "B0GYLSM3NG",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c4b8118a-cefb-43c1-ab6f-9216cf8863b4",
+      "asin": "B0GL3FVMMJ",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "fb824aa7-8997-4df3-aee1-c8942c72b961",
+      "asin": "B0GGHG674H",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "86aa5363-32b5-47c0-bb67-0c6eec6987fd",
+      "asin": "B0F5MFHNMF",
+      "collectedBefore": 15,
+      "collectedAfter": 9,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "dfee1c2c-94bf-4aa8-9088-ba2b4c2f2426",
+      "asin": "B0CKZ2CR85",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "75d9ea3c-4c86-4ee9-8eae-b24059c8c2c2",
+      "asin": "B0F8HLXD6J",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "65a161c4-d8c3-42af-aba1-b462026386d5",
+      "asin": "B0D9LYD67R",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5d4a469c-02fb-47d6-b66c-c93f91840c06",
+      "asin": "B0GS4VLRBD",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "49a920d1-cdaa-44ab-be8d-cd02c650e068",
+      "asin": "B0FJXBG9BR",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b67154fc-125c-4e4d-9a82-0c44f3cadc91",
+      "asin": "B0CPYB1CH9",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6ff48dbe-d238-445d-9979-aae7a28da1b6",
+      "asin": "B0HHRHW1KV",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8e21c6e1-30fd-47a5-9ebc-f864caf7a958",
+      "asin": "B0CJ52PGT4",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d69ce942-b448-413a-ac8b-d67cbf7ba35b",
+      "asin": "B0HCHGL5P5",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "fd16acb9-64ef-4971-9884-1347417cbed3",
+      "asin": "B0DLKS99H3",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b9454038-7cc0-4a2b-bb7d-eb0971b5d6d3",
+      "asin": "B0HJ81LLG4",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "525a2cad-1c2c-4a19-99dc-670be69879c2",
+      "asin": "B0GYWJGXRR",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "71091d31-408a-4e51-bbfa-d09cbb51788e",
+      "asin": "B0D186L3F5",
+      "collectedBefore": 14,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1759742f-8e56-49d7-89b0-368f09b1ffd6",
+      "asin": "B0HDS96LFG",
+      "collectedBefore": 9,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e0933f4e-f53a-4d7d-a2e2-84e104d180e6",
+      "asin": "B0H4YZX813",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8257118b-a3b0-46d0-a6fd-2cfd0b79a5e2",
+      "asin": "B0H94G8CP1",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "dda42883-e503-4eea-9985-26695260b334",
+      "asin": "B0CX9J3VPS",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "cb9d5920-2371-46e9-a318-9d0dbd9176e7",
+      "asin": "B0H6RT9ZJP",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "3be6803d-7e04-49c9-8da2-7c16e7f27644",
+      "asin": "B0CNVPXHMR",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "41f1b9f3-d982-4361-8da7-5819dd6606aa",
+      "asin": "B0FLQ9NQXQ",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "df463dc2-2d80-4a1d-a6ba-4e2fb72f95b3",
+      "asin": "B09MM7J1W2",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8d4a6337-48a3-4ee6-8c77-9158d4f0c969",
+      "asin": "B0B21WZLKX",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d169b22d-3446-4981-aff8-f965038a3112",
+      "asin": "B0HB4PR2Y3",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "817926af-1e07-4f1c-8e7e-67cb82e41e27",
+      "asin": "B0FJY5ZZ9S",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "704c9a08-5eae-4dde-aade-4efc3a97a161",
+      "asin": "B0H744ZL19",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4ab3b7e3-866f-4309-b0d2-cdfe80f0a58d",
+      "asin": "B0FVX4BVCV",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8a7b6d58-d65a-430a-87d8-9e354e44a237",
+      "asin": "B09ZQ81QRQ",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9b84cf6f-7a97-4d31-8973-9695926a3f0e",
+      "asin": "B0HC7FQR12",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "cf7ed08e-45a9-4ab1-b7e9-db4de2f0e612",
+      "asin": "B0H59M21TG",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6c663f08-bbde-4a34-a7ae-3be2335badc6",
+      "asin": "B0GHPDXFSL",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "fb714126-3424-49b8-b360-30b7c5bd22f6",
+      "asin": "B0DBLVZTRH",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "41e34467-695d-4b0d-82e6-11543ac64a61",
+      "asin": "B0HC7BGL7Z",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e675eb38-5124-4577-8248-05efac1fd745",
+      "asin": "B0CD69RK33",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a2e0409d-e534-4a33-a8c9-78f788e85748",
+      "asin": "B0FHH81M1N",
+      "collectedBefore": 12,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "23ac73f2-b05b-4b5c-b1e2-c421ed146452",
+      "asin": "B0GYLZDQNC",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5129ea7f-8618-4abf-8b3f-4017e60efec3",
+      "asin": "B0CNVRGSXD",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8ba6d001-0288-454c-b40c-0894a22f96c8",
+      "asin": "B09ZQ857C7",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "32d0da3d-2b25-44e8-a0e8-7f4fd842cc55",
+      "asin": "B09ZQ8BH8K",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "245a52ce-aebe-4a8d-ac68-c48f9dce878d",
+      "asin": "B0CNVN3791",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "943112e0-03c3-408e-b15a-0f9bf2ed9cc8",
+      "asin": "B0FL7JV4S9",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1e77aed2-1198-41c8-a722-9ab6a4c0e07e",
+      "asin": "B0CPY8BRRG",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c5bdff96-0ba4-4396-8c65-46b7381aaba1",
+      "asin": "B004DVRIDE",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d8597a56-fd7d-4714-ae23-f5d6174850ac",
+      "asin": "B0HFK5MPTC",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "2704af47-1ed6-4714-b9dd-0ce0217db223",
+      "asin": "B0CPY9TV65",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b1c7a547-0bbc-466b-90c6-775b0c296c13",
+      "asin": "B0F1DP4YRN",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d3f6d808-ab2c-420c-bf81-bb62c621711e",
+      "asin": "B0DMP8VTMN",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "240f7bfc-f957-40f2-be4a-95ec6213d977",
+      "asin": "B0H8S7MMHY",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4db2b1be-27db-46d5-9f94-55b7dcb6acea",
+      "asin": "B0FZLW6RZ8",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "61df1275-e83a-4b9f-aaa5-b81e4d4024b2",
+      "asin": "B0G1BRV1C3",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "43bebcbe-a6d5-4764-95a0-18c45c5963b5",
+      "asin": "B08FBD9W6L",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8d63f20b-3c1c-4d89-90df-216d5f9fb3ed",
+      "asin": "B0H4LV6CKG",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "19f2ebf9-2b1e-4f35-a2f2-c7bb2c792191",
+      "asin": "B0CNVR1GV7",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ae2ede96-642e-4e75-b55e-f4398699471d",
+      "asin": "B0FR8WF1XH",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c8847b7a-5fe4-4b88-84fa-08a9773d612b",
+      "asin": "B0GHPSMX22",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8d466bd3-e408-44a3-903f-5649ee624c79",
+      "asin": "B0CNVR1TR7",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "771bccb8-d7bd-45ac-818c-4f1d374b92a5",
+      "asin": "B0CN9JCHTV",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "3d851491-7e8c-403a-bd96-48f77f486b72",
+      "asin": "B0CNVRP3YS",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9e43ab53-d119-4a80-bc34-182605aac896",
+      "asin": "B0CP3T76L8",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9b81c2b0-f346-4964-89f5-4bcc3d532580",
+      "asin": "B0GHPCVF1L",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "3e3845fe-8759-425a-a265-ecab6473ff32",
+      "asin": "B0GHPS9FC5",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1c6489cd-f4a5-4f5a-956d-9bfc823003f4",
+      "asin": "B07PL3XCJM",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d306a511-9520-4c9f-a9a8-534eeb85afd6",
+      "asin": "B0GYLXKNDR",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "bddece68-2403-4692-91a9-5e543dbfc72c",
+      "asin": "B0H9LTQTBH",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "83db4b1d-0337-4a05-a8f9-74b48b46f620",
+      "asin": "B0CPY9MNMF",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "510d2db4-d0e3-4124-a52f-c2b8c8fe9f31",
+      "asin": "B0CRTNPJRQ",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6eeabed7-453e-4f10-bb36-1abf43c21be9",
+      "asin": "B0FK53SBG8",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d5a78ec2-4d36-4571-b498-f5a0aa0229ed",
+      "asin": "B0FKG2LNRD",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0e52d6cf-f5df-4ea0-924c-3553b4a5ba1e",
+      "asin": "B0C6914CQT",
+      "collectedBefore": 11,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9e736404-1a5e-439a-8d15-aeee4dd6eb24",
+      "asin": "B0GYM47B75",
+      "collectedBefore": 2,
+      "collectedAfter": 1,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "2b562238-cc55-4faf-b2ab-02c25214fab2",
+      "asin": "B0CPYB2JQT",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6c278943-e3e9-4f47-9c73-e3ceb075116d",
+      "asin": "B0CP3S2XTC",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4baa00e2-d585-4731-964a-1e852ae61c57",
+      "asin": "B0CNVRYTGY",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1a155a97-d168-4934-9287-d263b627d3a0",
+      "asin": "B0GYCKTYGW",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "dc42ca72-db88-4776-9436-c25b1a4445ca",
+      "asin": "B0H6S35DWH",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f64a6e16-c0c3-4786-98b9-09de0e746fc2",
+      "asin": "B09D3ZH5MX",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9782eb62-e2fc-406f-b1fe-c82f912e5468",
+      "asin": "B0FGXNYFVF",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e3d9ea1d-3b9c-40ab-a8a5-73c94f233a26",
+      "asin": "B0H9M8J29Q",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c22b443e-a27c-49b2-8b08-9c7e0ef104ec",
+      "asin": "B0CNVQSZ5T",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9aad0ab1-ab6c-42a0-95bb-7da330117169",
+      "asin": "B0CQLNXSMR",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1fcec2f3-4e42-49db-90eb-6713e0ea650f",
+      "asin": "B0CRTS94L7",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c2135c87-5c14-45f6-b373-2bdb45aa8526",
+      "asin": "B08WCD9RDY",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e3d39497-c9f8-437d-8af7-a4f4a971e8bc",
+      "asin": "B0C2J85D8Y",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "adbfff6e-3680-457c-b100-142426018f7f",
+      "asin": "B0FMHFVTK6",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5da4644a-88b3-4469-a9f6-f24cfd97da4b",
+      "asin": "B0969H2B86",
+      "collectedBefore": 3,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "984c10c7-85b3-43d1-8d3a-da6a9fb40d50",
+      "asin": "B0CNZ97BZW",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9df04191-7e7e-4c50-b814-22e13b340105",
+      "asin": "B0HKF64WSJ",
+      "collectedBefore": 3,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "2d94dc03-ddcf-4a83-b71a-1f4fdd768faa",
+      "asin": "B0HKJ9R5M5",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e9e67c95-ab6d-4f11-8db9-759eb3f61bf0",
+      "asin": "B0G35WPSMZ",
+      "collectedBefore": 3,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a5c9edff-ade4-45d2-b903-1b8d9d478c2d",
+      "asin": "B0H5TCT7LQ",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "15d22b36-ae07-435c-9581-b59b87d16b3c",
+      "asin": "B086PWZPV2",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b990985d-f17f-427f-a4e1-614e59e43a64",
+      "asin": "B0GSQ2T1K8",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c1e20ef5-bc07-40b4-93c4-d2ee2667d500",
+      "asin": "B0CTTH2SSC",
+      "collectedBefore": 3,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "77f2f896-bf2e-413b-a6a6-fddcf93b1ac0",
+      "asin": "B08TJ19J5R",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d2ba1d38-e8be-4cd5-b7c2-35d237fa7260",
+      "asin": "B0CL4ZMXWS",
+      "collectedBefore": 3,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "7f4a0a89-2474-481c-b13b-db9179d409b7",
+      "asin": "B0CN3P4KCQ",
+      "collectedBefore": 3,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e1a1ab08-bb70-40a1-b355-47e856d9895a",
+      "asin": "B0CNHBXQSS",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "39028231-554d-448f-8bf4-dc2bd32c817f",
+      "asin": "B0FXR4K77B",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "3dd134e2-417d-4842-8b8c-262bf8be1da8",
+      "asin": "B0CL5119ZV",
+      "collectedBefore": 3,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6eca6296-800e-4cb9-9a96-45b01a137216",
+      "asin": "B0FR95KD7D",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "de4aa862-244f-4f9c-867d-d0168ca1f364",
+      "asin": "B0CKBX8G4Z",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "dc5ebd00-7516-48b2-9d54-8ee40470ddb6",
+      "asin": "B0F2C8RG1Y",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "265ea4da-ea1b-4809-a5e0-0a5ce5b4a956",
+      "asin": "B0HMPJVX8X",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ba32e8a7-da1b-4f3d-87ba-4df0fdd37264",
+      "asin": "B0H2V8H93M",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "dcf4c7ec-a996-410a-9667-2eadbac7471f",
+      "asin": "B0CN3MNX8Y",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8d0cef5c-159d-4a12-b4f3-0c47ef62471f",
+      "asin": "B0F8VY3HM7",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9ffb682c-7b5e-4441-bd26-b557a0143108",
+      "asin": "B0CN3PSXFT",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e21ed545-f98c-4622-a1a2-a333707dfa17",
+      "asin": "B0FPFMZ4MY",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0d40089f-3b59-43d9-b360-b766055d97a0",
+      "asin": "B0G359VL32",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ae45462e-f3d1-4d50-9e0b-263da4147a07",
+      "asin": "B09L273L2S",
+      "collectedBefore": 2,
+      "collectedAfter": 1,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0adf682f-be75-4f39-892b-9a6e203512be",
+      "asin": "B0CL55NXRV",
+      "collectedBefore": 3,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "7a2fa3b4-8080-43a4-bc75-483edf195209",
+      "asin": "B0CW6PHJ9V",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6214438c-df6d-44d7-ae34-9fd68ca4cb5c",
+      "asin": "B0085SFZZE",
+      "collectedBefore": 15,
+      "collectedAfter": 9,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ab5e5147-d2ba-4c28-88e9-2a700035b68f",
+      "asin": "B08PWY7DFZ",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5423ecd3-679b-494e-9290-624dc27c9e4c",
+      "asin": "B0GZ5MXD3B",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8d970a97-5f7e-4863-842e-103554a2baef",
+      "asin": "B0DXQDRL1G",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "7098fb25-2812-4ee5-bac7-b139a6c94dc8",
+      "asin": "B0GK8NNYVW",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "341ff213-cddc-4eb5-b05b-2ad085eda494",
+      "asin": "B09FLBH54F",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d2592305-f707-4377-a1a4-6482dcfe93ca",
+      "asin": "B0HPY96KFS",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6c61e1a4-a7f9-480e-b22c-fe88317a2d3d",
+      "asin": "B0CP5H6GSD",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "25074bd4-4577-42af-a1bc-5207d26010d0",
+      "asin": "B09VVXG2NN",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ee1811b1-e246-4899-9660-c7d1ec77a8c2",
+      "asin": "B0H2SCZK1D",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "eb5b7822-982d-4248-a89b-7f6781ba5501",
+      "asin": "B0HGB3KFST",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "983caec7-12b0-4299-a229-dc43ff4d6511",
+      "asin": "B0FH9ST9GF",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "21525a51-1912-4b7d-a083-b9f1d06d8810",
+      "asin": "B0BMQWQYHJ",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "34902e33-90d9-4eff-b05c-74dcba01faae",
+      "asin": "B09JKLJRT2",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "3c933dfe-1dc5-472e-bead-166b2e41c1a8",
+      "asin": "B0FDGK7N6X",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "81c00bbe-84ab-4911-a647-fad2779fee78",
+      "asin": "B0GZHKM1DP",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "237c7899-dced-4889-83e9-b93698e69602",
+      "asin": "B09L1QN97S",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4eb4090e-c007-4961-9d90-45259eab06fe",
+      "asin": "B0CP7D1V93",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9adc5416-4d8e-4608-8aea-1cb4370eb79a",
+      "asin": "B0D1BZVYJ6",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "63936d1d-b001-4034-be2d-53a4b42380b0",
+      "asin": "B0CJTZ1DBK",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c936282f-1ccf-41d8-9282-7c4a0e224d19",
+      "asin": "B0BL41RGPW",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "21948fff-6bcf-456c-a41f-546a6cff9c26",
+      "asin": "B01MSHVNHB",
+      "collectedBefore": 2,
+      "collectedAfter": 1,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "93e17104-3241-4373-bf9b-ac46b214467b",
+      "asin": "B0CXTLRXY7",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d61a54e9-260c-4b9b-b21f-cc706c4214c2",
+      "asin": "B0FJ9T8HX5",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "635f45e7-3ca3-492d-ab33-83d3775c9809",
+      "asin": "B077C1WY1C",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9ddb60fc-7cab-435a-9901-e67fc398e365",
+      "asin": "B08KHKJ9B8",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c728c745-c5a1-4423-b275-22fc7800be52",
+      "asin": "B0BPDHKKHL",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "bfaa48d3-85f4-47ae-a0fc-55820b304233",
+      "asin": "B0HC3GR152",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "220558a2-fa9e-421d-8948-62a487933cd9",
+      "asin": "B0FR9SX629",
+      "collectedBefore": 3,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c2eb177b-c9be-41df-8e14-f07202bacfd4",
+      "asin": "B0H6VHQJKJ",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "50aaa914-e454-4889-9196-e6c1f8255def",
+      "asin": "B0HNMVBNDT",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9f9bf152-bfb4-4954-870f-5e517200a641",
+      "asin": "B0HGYRCXT3",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "cd9b4493-f351-41c8-862a-53b93469a00e",
+      "asin": "B0D1ZZPT6T",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9a8f149e-00f8-42a3-b102-88f1b413c6c7",
+      "asin": "B0D347TZML",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6d7d3c3a-ad0f-4088-849c-6b78a4b2432e",
+      "asin": "B09MWC9R4P",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8a789b18-1024-47db-a124-b463eb86308d",
+      "asin": "B08DJVS4R3",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "7b9f61cd-5cb9-4094-ab4f-e9eec106e369",
+      "asin": "B099CLF8F6",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "360095f4-adb1-48f5-b679-924d0847e909",
+      "asin": "B0FV7WFSZG",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "78ba16a5-99f7-41d9-bffe-eadf22e7f02d",
+      "asin": "B09MY5RJ43",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "672cf38e-ef09-48be-adea-cc7f8f19fa72",
+      "asin": "B0HQSB7TNR",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9f1992b1-a859-4b43-9792-b590e05ab81e",
+      "asin": "B0CP5PP3RY",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ae3668c0-91ef-4534-8d09-5db90ce91751",
+      "asin": "B00JBBO2J4",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "85d9457c-ec6c-4a87-9c93-d852f4c5563c",
+      "asin": "B09N7F3HQ2",
+      "collectedBefore": 2,
+      "collectedAfter": 1,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "fd793178-0b64-470c-8ff7-cb3492f5143a",
+      "asin": "B0C3D1TT9D",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "509e098d-6b13-4656-8505-d2c1c780f0e9",
+      "asin": "B08LZ91Y67",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "694fd1c4-a1f6-4d04-b08a-c435537f0243",
+      "asin": "B076PJ8RLK",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "28923661-0e80-47e1-96f4-af41e6eaa79b",
+      "asin": "B0GLPT6Y5H",
+      "collectedBefore": 7,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9e0f4932-71c8-4d63-92ce-77831ae7d2fd",
+      "asin": "B0HQCJ4F9S",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c521026a-7854-409d-b655-45c4a7d491ed",
+      "asin": "B0HLCQPSM2",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0a190df9-0851-4cff-9594-e18ff2cc287c",
+      "asin": "B0FH9W7YR9",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ae1adb15-3813-4dec-be5c-5ede5d3c5c65",
+      "asin": "B0HP591YS6",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "07c0a74b-81b8-4ad1-bba4-02463c13da5b",
+      "asin": "B0FLDF45V2",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "537553ca-4f72-41a8-8d77-ea89b0ad30ea",
+      "asin": "B08R6D8J4C",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "400d1a69-9912-4a0b-a05a-3522621163fe",
+      "asin": "B07773G3QH",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "208acf7b-e699-40fc-8ccc-ea1d0ebd4d8c",
+      "asin": "B0817LP7JD",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b7559b56-e079-4e2f-8e41-6c212c38151e",
+      "asin": "B0FGBCK5Y2",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c6b819b6-fb5e-41bf-8793-cd4e279c6ace",
+      "asin": "B0HM9Y6FT3",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "22f10c0b-cbc4-4ae7-8182-0ef34b10854b",
+      "asin": "B0HMZ8RBX6",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8b63fe2f-d995-4876-9e69-403616d99e17",
+      "asin": "B0FNC26KHW",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "7e1bd1a7-e872-44c6-9888-ab849ce5b584",
+      "asin": "B0G4WRT798",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6bc4aac3-a05a-4661-95fe-db23706ff810",
+      "asin": "B0GLPHF885",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "efefad0a-7b02-440c-af89-fa21658af5e8",
+      "asin": "B0DPCJ5PY1",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f9398451-1c2e-4a6a-ab1b-8eb4bb9a6c01",
+      "asin": "B0DPB94WK1",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "3e1e9598-706b-4d53-a060-46f6d072c4a0",
+      "asin": "B09KS5XKYL",
+      "collectedBefore": 5,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f9ea83d8-ad28-4ca2-97ee-a2450eb5c98a",
+      "asin": "B0C92W34DX",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0c0e8a8f-1f58-4e14-98f0-60fcf7b36e0a",
+      "asin": "B0DHCT1Y4N",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4b5e68f5-fd49-4c0b-8ee6-d3282f3db11b",
+      "asin": "B08CDZWK6X",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "006fbab2-957b-49d6-b3d7-5990c3c08482",
+      "asin": "B07S6K77P2",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1778f51b-32e1-47f7-b1d3-98430f39faad",
+      "asin": "B0HJ5P5T1V",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "239673f2-8557-42f2-87f4-4eb9e450bcbf",
+      "asin": "B0DPR35NZW",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1697e6f9-146a-4c7f-9c53-0d469371a89d",
+      "asin": "B0CNW2BK25",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "42e3a0fa-eff7-4992-89f4-e03a5b68c46a",
+      "asin": "B0CNH57QZT",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "2130a60e-23d1-43ba-97f9-84b579daba99",
+      "asin": "B0HLT99QJ5",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9e81bcac-b8fb-4f9a-bd32-795abe2c4298",
+      "asin": "B0GZ35KVXP",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4e5efd95-519c-4622-a24b-f4b7cf84422d",
+      "asin": "B0CNW1JD4X",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "59ce0dcb-4e24-45d6-bef8-a809516c5711",
+      "asin": "B0CNTQCMXN",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1c77c5f8-7e26-4c75-b886-a16fa3c58481",
+      "asin": "B0CNCGWMZ4",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d1cc54ca-46e1-4dcb-b8cc-fe06c6346eac",
+      "asin": "B0DNCTYGJX",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d12d9dd7-92cc-41cf-92e4-8e69a8f25e58",
+      "asin": "B0CN97XSK2",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "15150842-04b5-4610-88a4-56c3efaf386c",
+      "asin": "B09WYXTLVT",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "51751c1e-c064-4121-b903-11885a3105cf",
+      "asin": "B0H8SBN6Y9",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "bf698ecb-8a3a-4470-89c5-687398ca1438",
+      "asin": "B07K733WTX",
+      "collectedBefore": 11,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "dcc165f0-9c3e-47cb-a4dd-6bc3f63bad72",
+      "asin": "B09JB7JMGP",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1f8d5b3c-e9ab-40f9-9670-050ecf5e1b11",
+      "asin": "B0CSYYQ7LL",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4256b0f9-273c-4cf1-834e-90c7389f8aa5",
+      "asin": "B0FG89NZMJ",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "36832e8d-be86-4f9c-887f-9d915568a059",
+      "asin": "B09LGGKB3P",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "71158e7a-03b9-4e1e-ae1d-4b783a3ddddf",
+      "asin": "B0CNTP8JFS",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ef8f40f7-1e4a-44ad-a151-21871b25c303",
+      "asin": "B0FJQJSNM9",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6a544415-a13a-4475-b07b-efb7ac04a7b5",
+      "asin": "B0HMBF34P3",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9d712f89-fc7c-40ae-8852-e50679a6634c",
+      "asin": "B09G73QRT8",
+      "collectedBefore": 11,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "13a66096-54aa-4859-8574-4d011d584dde",
+      "asin": "B0DPQMD3V7",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ce0e1cd5-3d6e-4066-a7de-4e251ef9f59a",
+      "asin": "B0FLQMDQZ8",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b4572a22-802c-4b49-97be-2b26f66e232b",
+      "asin": "B0CNCGWM2X",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "57bdfb8f-41f7-4bbb-81cb-fe391f8651df",
+      "asin": "B0G3M3XLD8",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b7764ddc-81d9-4780-ba2c-1a8a51f67a63",
+      "asin": "B0BHJ9BM9W",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "67a156f4-c205-42f5-b564-58122e4051d6",
+      "asin": "B0HQFM4XFB",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "325d2c74-d555-4cdc-9f8e-bf05b3edeaeb",
+      "asin": "B0968FWGX6",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "2c7de8ca-ef54-4670-85b5-6740529ec1fc",
+      "asin": "B0D6RYR9L5",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c3e88cec-2489-4f6c-bd24-2cc50b63d15c",
+      "asin": "B09M55D2RV",
+      "collectedBefore": 9,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d7af78f4-f84e-49c7-b0c2-ca180d364342",
+      "asin": "B0BHYY9XWN",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f5901d9c-6c1c-45fb-911e-44feba893f2f",
+      "asin": "B0H79QD2GX",
+      "collectedBefore": 11,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "88003f37-6424-4b89-9754-32eda7e7a48b",
+      "asin": "B09N6LMS3R",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "7a1e6c47-062b-4f2a-a9df-fc90f50d6e4f",
+      "asin": "B0DVGZZLDH",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4269a236-d95d-4059-87e5-477607d75a12",
+      "asin": "B089QG3CP4",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b441be51-960e-49ef-82fa-ce566ca1465b",
+      "asin": "B0H3F26X3D",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a595c665-295b-4f69-bb86-b9ca05325f55",
+      "asin": "B0DNCZF55D",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "7a8a113a-7c2b-41ad-b70c-f4131b5ff2f5",
+      "asin": "B0BZXRTY2K",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "aaf6a481-0156-470e-9984-2eda72c9cb4c",
+      "asin": "B0DQPWM5F5",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "80e517a8-4217-42cc-a45b-2e8c0d146ef8",
+      "asin": "B0C7HHFJT2",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "fce1d3ac-7060-4004-99b3-47a9f59af773",
+      "asin": "B09DTP6KMP",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d42d8fb0-18a9-432f-b0e9-449c10affe25",
+      "asin": "B0BN6NSFJK",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "3ff4c7ad-cc9e-43d7-93eb-49aa1daf69d8",
+      "asin": "B0H6NCMQRN",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "065180f4-18ca-4049-9ca1-9c2654a2c0a7",
+      "asin": "B0933NW1C9",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "457372e8-4179-4da4-b12a-bde4bc60c2a1",
+      "asin": "B00LXC6BOS",
+      "collectedBefore": 2,
+      "collectedAfter": 1,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d6706ca4-fe0a-4343-9900-fce0ad6101e0",
+      "asin": "B0969HSCNQ",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f7e8ab9c-44ff-4e6c-8d1e-73de08495a81",
+      "asin": "B096BBMSDT",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5fc59035-e4a0-478b-935d-5bf6b3d0bb25",
+      "asin": "B0FTTDKXVC",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5536893e-f4bb-4796-b92f-3a4f8217e156",
+      "asin": "B00PK273GW",
+      "collectedBefore": 7,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e86d521f-63f4-48a4-af21-b245e984de7e",
+      "asin": "B0CNH52F2L",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "7470791b-4875-4bf2-b1a1-88d4a40c3711",
+      "asin": "B0B7K7SLRL",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c9552a2a-f237-4287-87d5-993c3e7b26ad",
+      "asin": "B08Z4GZT9S",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f3e42ea5-4482-4f34-8326-20b7cc28697b",
+      "asin": "B0FJQL81YH",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b9e3e339-5036-47c9-8a71-6fa4f2dbce07",
+      "asin": "B0DQ5HMJLJ",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ee0a1205-c49c-4747-ab86-f1d81c5fb272",
+      "asin": "B0CWYKJ1SR",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "eab61e8e-8363-4621-b18a-e03d3bc9d2ef",
+      "asin": "B0HPKBH1F2",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "193b3ac7-617c-4dc9-9143-d5ca0fbeed61",
+      "asin": "B09KCKZM74",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a38341bf-c9e8-484b-87e2-0aba11f1abaf",
+      "asin": "B0HMXFJY1S",
+      "collectedBefore": 2,
+      "collectedAfter": 1,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f6054024-45b9-4a3c-9777-59c20d66c8fd",
+      "asin": "B09K5VZL6F",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "2d9ab14d-5c35-4f9d-8b73-e054dd9b0188",
+      "asin": "B0CN9R1NZS",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c3ce0b7b-0dfe-4100-b1e7-b86bd5c7e8de",
+      "asin": "B0CNH5R539",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "66976c52-1e23-46c4-bcb0-4ecf775f2651",
+      "asin": "B0HC1R9PW5",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d45a8391-8735-447a-97a4-8813bedd2dc2",
+      "asin": "B07QD27R86",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ec5acb03-b49a-47cc-a757-975b186fe315",
+      "asin": "B0H3TF7CDP",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "2b129290-c3f9-4a9a-8271-f7aaf9f40c5b",
+      "asin": "B0BT4RMKHD",
+      "collectedBefore": 10,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a1a6508e-8e27-45e3-826b-2f3604f0b17d",
+      "asin": "B0G4R3KFK9",
+      "collectedBefore": 7,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a9959f02-49e0-4d1a-a85a-9a5f304ea179",
+      "asin": "B0H3Q2ND7Q",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b627ed69-a96e-49d8-9cf8-ca0a81984e7a",
+      "asin": "B0DMP1GFFQ",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6d11662a-919d-44c3-b0ab-144a927b1664",
+      "asin": "B0CNW25FM8",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9b5d7b0b-f200-4602-af13-fa50e5aca56d",
+      "asin": "B0CNJYJTKF",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "fef28c29-a628-47c9-a6b8-9df9fb8b31de",
+      "asin": "B0HDST4R46",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "97c64baa-d5c4-4f7a-b72a-b79a1fca3536",
+      "asin": "B0CNCHCTSV",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f06d8dad-5695-4d7e-bb9c-dbf094bb9601",
+      "asin": "B0CNH5HSR5",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1376d1da-e92c-412c-a5fb-17cd9cb97a3c",
+      "asin": "B0HD76TQSN",
+      "collectedBefore": 2,
+      "collectedAfter": 1,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b54af3dd-fdc8-4cc9-984a-8b4258b9a01b",
+      "asin": "B0HN1SNQ48",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1d1ebfaf-1e85-4e43-8767-805156497149",
+      "asin": "B0FJF8C51L",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "db1fb5f9-e5e0-4c2a-b103-49cefda720f2",
+      "asin": "B0CT91S8CH",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "85656401-5aea-4f63-b398-86709081c908",
+      "asin": "B0CNH5YMQ2",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "11aeaba9-7a76-4fd8-a948-01701a0b8e27",
+      "asin": "B0H62WGWPK",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9d38b406-105e-427a-838c-324582b0b751",
+      "asin": "B0FJFB4V62",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0c49a304-f11f-47f3-9740-a6d5339cafa0",
+      "asin": "B0HGPMNS13",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f6793b26-c959-43d5-8e5f-308c7054dad9",
+      "asin": "B0FHQBJX6Z",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "98be1e29-2d26-4569-af34-152f75fc712c",
+      "asin": "B0CNTPSPHR",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b18533f6-0973-4911-b487-209136bc951c",
+      "asin": "B0CNJZRSZR",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "3855e90e-57d7-4a69-9779-ec15a3bf9a64",
+      "asin": "B0CNJZW5JT",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "bbeab991-18df-438d-abfe-d5c747408242",
+      "asin": "B0FJFBJZ7N",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9ad633b1-27dd-41e4-a8b1-1254facb6fba",
+      "asin": "B0CY9KHNP8",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c9ed04b7-a02e-490d-9829-676476b8788c",
+      "asin": "B0CNH5S66W",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "31156c38-fd5f-4db5-86b4-80f034a210a2",
+      "asin": "B09LHW33P8",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5cf41b47-8fb8-4f6a-aac0-1bb1c18e0fad",
+      "asin": "B0HBCV55YG",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "297f3971-5cde-4ac3-89b4-f065565faf6d",
+      "asin": "B0B6Q9QHDG",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4f901cca-0e96-4351-90da-188fc6537eca",
+      "asin": "B093N2W2M4",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c1918c06-626d-4d44-b4db-e0d254ebc976",
+      "asin": "B09MPLHXL9",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "53121d1e-1d09-467e-aa23-e34bca5ea1ae",
+      "asin": "B0GN1YTK68",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8bd7d4ab-e190-455b-8ba0-a9541b4723bc",
+      "asin": "B09WH8HPYL",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5f593b40-5e3c-494b-99ae-e2c6fd627fec",
+      "asin": "B0HNGRKG1F",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0c75f595-6373-4931-b899-528a9ccbd3e2",
+      "asin": "B09MV2DKM5",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "98464c71-1d12-4e72-a14c-5b988ceb61de",
+      "asin": "B0955RKQ5H",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ea882334-9fc0-4b80-bd95-bf40bcbb7b69",
+      "asin": "B0DMP2WQHY",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4490c09e-8da2-4b1d-95cc-5dd3e752301b",
+      "asin": "B09HCFTKMF",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4c57cf29-7dcd-4d0a-ac04-67d26d1c7f7f",
+      "asin": "B09LRL3FM9",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c6f113eb-fed6-4046-919a-d1c63c96f264",
+      "asin": "B0GFW99W37",
+      "collectedBefore": 11,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4e4dbe9f-41f6-497f-931f-522c2d377ec8",
+      "asin": "B09F6DYKH5",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b143aa38-3a04-42d3-b217-7afe71d072eb",
+      "asin": "B09TWZ3JBR",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c40c91e1-eb64-4e53-9f5f-9479eea26590",
+      "asin": "B0FPFX3W14",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b4faddd9-c1d6-47b6-b5b2-4ceafa133097",
+      "asin": "B0FH79KHC1",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ad27dbc3-7a54-4339-828d-760ff05698a3",
+      "asin": "B00EZ5IY9U",
+      "collectedBefore": 14,
+      "collectedAfter": 9,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1f699fec-bcc6-424e-bff9-de08ae9b702e",
+      "asin": "B0FC2DRWS8",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "20bb2b82-eaf0-4117-b28c-006747ec8b7e",
+      "asin": "B0CFVC7R8D",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d5244708-a399-480d-9218-78e000e032e9",
+      "asin": "B0CY1HCD61",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "df0d6d79-aadb-446c-8cfd-140ed6c30af4",
+      "asin": "B09YVXTW7V",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4a5a88f3-ad1c-45c8-ade7-f28acea613c9",
+      "asin": "B0969R5XTY",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e4309746-d8be-4c6e-b9fc-58f0484fd706",
+      "asin": "B0BLKS9HCQ",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d7df075e-b4b5-47c5-9df6-6349a6471416",
+      "asin": "B0DHCV32QT",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d5e932f2-109e-484f-9ba3-f55ca9450b6d",
+      "asin": "B0CNQ847N2",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6750684e-4166-47c7-9beb-e9cfdb7dfe54",
+      "asin": "B0CNTQ6JMV",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "33eb361d-f588-44c6-a529-31859064f953",
+      "asin": "B0DH8JKM32",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8c25fa7e-b484-481e-9483-2c4b1dbd2f26",
+      "asin": "B0BWGRTV59",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "79fce48a-65bd-41ea-a1d7-5132b610f6ce",
+      "asin": "B0H2DXQZYG",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "339b8495-a8fc-416d-8802-7dbd50f135e6",
+      "asin": "B0D4GD3J7C",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "67645de7-a0bf-4059-932f-7c64a933265a",
+      "asin": "B0HP9FNTX7",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1e1cb07c-fcaf-43e9-b18f-46e9e61ceefa",
+      "asin": "B0DC685G9M",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1034207f-15ac-46d8-b2d1-ce3d9c7a0133",
+      "asin": "B09GVQWC8N",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "aa9577eb-3ce4-4458-ada0-2261c76babf9",
+      "asin": "B0BSFJRWN7",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "281a239c-9355-4530-9a21-6da5af7540e6",
+      "asin": "B0DY1W4WV2",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ac3464bc-e078-4efe-802b-ade5983aef66",
+      "asin": "B0B99243NM",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8e567ba1-1926-4b96-a55b-5e283c46ef9b",
+      "asin": "B08DYYLVRT",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b224ebd1-9269-45b0-977b-68531f3a93bd",
+      "asin": "B0DG74RSH5",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f2593bd3-deaf-42b8-bdc2-8d57427ec15e",
+      "asin": "B0HDTHKL44",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b60cabf7-d336-47b9-ae76-6b3ee881bc18",
+      "asin": "B0CW6QFN1Y",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "05f22d52-6d6f-4c10-a41d-e1cf0669ba7c",
+      "asin": "B0DR9BTYT6",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5395aaa8-60d8-41c1-8319-5a2ee60d5d42",
+      "asin": "B0B9RCJK23",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "55491811-df2c-447a-ad6d-92954d1fcb62",
+      "asin": "B0GLPXSWRY",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "bae735d5-532d-4201-b87d-9e34a1de943e",
+      "asin": "B0FSS8B6N9",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "69fcaaa3-a12f-4f43-bb33-10aec91c3e66",
+      "asin": "B0931SWLW1",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ecba1357-023b-4b9e-adb2-55cbd0bc34e6",
+      "asin": "B0F38PDJKV",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a0d5e012-c8cd-4332-a38d-79ae83d903e4",
+      "asin": "B08JJX8KGB",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "3c0311a5-0840-4014-9b0d-029bf16de87c",
+      "asin": "B09G22539W",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "3a7328ab-1eea-4464-a609-426c282c327d",
+      "asin": "B083HVFC89",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ac4ea6d5-9f8a-4f0d-ac1a-58cc99e7b677",
+      "asin": "B0D3VF9QYN",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "7a7f827f-45ad-418a-8f83-64415bf5a7b0",
+      "asin": "B0D8JGQJ18",
+      "collectedBefore": 5,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "25a755de-ff26-4795-bc7e-d62509dfb82a",
+      "asin": "B0F66TWKVQ",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b01432cf-97f9-45a4-8f07-fb4c92b73101",
+      "asin": "B0F9WZD5VR",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f054e023-e305-451d-9c2f-afb0689381aa",
+      "asin": "B0CTBHRSM5",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8b4ca935-dc76-41f6-bde5-7cfa147465a4",
+      "asin": "B0DS8W8DLT",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6979fc15-c079-4854-aa03-6b9933e20049",
+      "asin": "B0DBGRQXV5",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "3f9f11f6-9a0f-4c0b-9e4b-f501307bcc6a",
+      "asin": "B0C7F3NJ44",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b35ff989-2d15-499b-b9b7-64881bdc10f2",
+      "asin": "B0CBFQBWP1",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0c8f9307-a8ea-40d6-81bd-ce401b467cd5",
+      "asin": "B0842ST87H",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1170db43-20b3-4551-95f9-77a702097663",
+      "asin": "B0H51LHW42",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b615338a-d799-4569-86fa-5c63c7147f25",
+      "asin": "B07KQR34T6",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "3c5742c4-d498-4817-b224-08e5b3d663f3",
+      "asin": "B098YKGNT7",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b7c8d321-847b-4d26-b8f9-d665f54ece2f",
+      "asin": "B0BSS3V7KN",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6a3ed66f-9131-4080-934e-b27a45104c8f",
+      "asin": "B0H2F4VJ7J",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ddfc5c43-c7c4-4440-87d9-e39da6b03210",
+      "asin": "B0995MBDFS",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6d8ee3cc-5648-4207-9be9-9947020f132f",
+      "asin": "B08Z64PQBK",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e5c42d25-e1e2-413f-8f84-694b29b0ac3a",
+      "asin": "B08BXK1WKX",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "bf35ce69-244b-4519-93cc-7a44f9fef4fe",
+      "asin": "B0CGW2BMJ4",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "93f56fa1-7a33-4416-91a8-80f91f583474",
+      "asin": "B0D5WGLVSM",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6f4223a9-5de4-4e3d-935f-43d7a0952a84",
+      "asin": "B0CCY4BCB4",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d38a2286-8feb-486e-a7cd-f15001eec410",
+      "asin": "B0F4XQNCBD",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e6bc3053-c34e-4662-8213-dcdb0ccfd1c7",
+      "asin": "B09N7FLFTD",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ca83b740-807b-4104-878d-2deff6b11a83",
+      "asin": "B0HJXRLQ87",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "421ed8e3-f659-4e04-a23a-a8c2d9966e54",
+      "asin": "B0FLRS3HMD",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0c1c1471-b372-4e94-960a-0401843d0845",
+      "asin": "B0H7PW2VZV",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6b33aaf6-a1d1-4e0c-b856-32b1403d7810",
+      "asin": "B07WXF3ST1",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "635e902b-752c-47cc-a23f-e794ea4cb9c8",
+      "asin": "B0GVN8T1LH",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f8fe9e04-8961-4caf-a311-1f531f765e72",
+      "asin": "B0F979HM4H",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b52b7167-0dc7-4bb3-b714-f68a0b35a6b5",
+      "asin": "B0C6BPYD1B",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c3bf27cf-1b6d-4d02-ab17-2e632bd0acaf",
+      "asin": "B0H9C16TT3",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "2406f9c6-5c91-49cd-8fa7-2fb2ea94ad56",
+      "asin": "B0D7Q47B7G",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "913aef4d-b8dc-4b0a-a766-7961a11b50df",
+      "asin": "B0G6KHR8L9",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "083ff3a6-207f-4265-96bf-ca902a8f2cc6",
+      "asin": "B0DH3Y3HN8",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5c45e6e9-c522-4779-b73b-0c60caa47e28",
+      "asin": "B094VGZNQK",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "46e54481-0857-4238-96fa-a7a65d7861c3",
+      "asin": "B0GV8YT381",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b0a12aac-c645-4a99-9a7c-a4ad15d0fbb6",
+      "asin": "B07VB49KVK",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0c1ff8f4-d12a-4bcd-b036-14380337f39c",
+      "asin": "B00D1RT9Z6",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d3323a3e-3b87-4355-9b04-ff55ba1c027b",
+      "asin": "B0BH1G6LL6",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": 2,
+      "editedAfter": 1
+    },
+    {
+      "id": "af68fa0f-e4ef-4db4-bcd0-dcc0fe72fa72",
+      "asin": "B0F5QLPC49",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": 1,
+      "editedAfter": 1
+    },
+    {
+      "id": "746904b1-ba2d-471e-bc5a-f1411bf3699b",
+      "asin": "B0CFM4NL8G",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": 1,
+      "editedAfter": 1
+    },
+    {
+      "id": "d262789f-0236-4642-8931-938409508c97",
+      "asin": "B0CCCWFWCM",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": 1,
+      "editedAfter": 1
+    },
+    {
+      "id": "59ef8fa3-401e-438d-b92e-848172ba16b7",
+      "asin": "B0DWJK6CVC",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": 1,
+      "editedAfter": 1
+    },
+    {
+      "id": "c10cd617-a737-4d94-8a56-e511eaa595b7",
+      "asin": "B09R8S57K6",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": 2,
+      "editedAfter": 1
+    },
+    {
+      "id": "e4970f72-0439-4ca1-b138-65c3c9828aa0",
+      "asin": "B07KRYV22H",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": 2,
+      "editedAfter": 1
+    },
+    {
+      "id": "e1cda3e6-03e6-475b-ab42-ba99143ec26b",
+      "asin": "B0HQV42YRL",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": 2,
+      "editedAfter": 1
+    },
+    {
+      "id": "0002a9e0-1dd8-4bfb-8dda-640fddc44763",
+      "asin": "B0D5RP2HP2",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": 2,
+      "editedAfter": 1
+    },
+    {
+      "id": "a7c60ddf-e9c5-4cca-8a29-2174074092dc",
+      "asin": "B0FDR6SWWT",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": 2,
+      "editedAfter": 1
+    },
+    {
+      "id": "952d55d4-f834-4b5d-8962-85737f805d02",
+      "asin": "B0DN3QF7SK",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": 2,
+      "editedAfter": 1
+    },
+    {
+      "id": "f233afef-542b-404f-a36b-e372fde5f1f3",
+      "asin": "B09CV91MY1",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": 2,
+      "editedAfter": 1
+    },
+    {
+      "id": "9f18a09a-06ca-4c7f-8c85-9c9c4688797d",
+      "asin": "B0D9KLDRHY",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": 2,
+      "editedAfter": 1
+    },
+    {
+      "id": "bbff86b9-8372-4c4d-b123-f1723d101e5c",
+      "asin": "B098Z5D6N2",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": 2,
+      "editedAfter": 1
+    },
+    {
+      "id": "6e6eb43f-13b6-42ee-8f17-d94522ae8bf4",
+      "asin": "B09N4MY7GF",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": 2,
+      "editedAfter": 1
+    },
+    {
+      "id": "5d5747c8-b2db-4b55-b7f6-c99efb17489d",
+      "asin": "B0BRVQ1K49",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": 2,
+      "editedAfter": 1
+    },
+    {
+      "id": "e444d434-3917-404c-adfb-2b3b93214f58",
+      "asin": "B0HKDJRLBJ",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": 2,
+      "editedAfter": 1
+    },
+    {
+      "id": "e6014295-4ea8-428d-96dc-2424f96680ef",
+      "asin": "B0G45CH8XT",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "41249826-c8d1-415f-9df8-845f9a1cf29e",
+      "asin": "B0DMF4Z8DN",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d3433d70-fc5e-40ad-b583-a18ea73c1c22",
+      "asin": "B0BVMB5YKY",
+      "collectedBefore": 11,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b8b08b60-bb4f-4a16-b1a0-9962869a726d",
+      "asin": "B0DR2T5K76",
+      "collectedBefore": 9,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e2626234-e098-4758-9b06-47059e6f4058",
+      "asin": "B08B3BNL8V",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a6a447be-12b3-44fd-be7f-4f98fc4d507a",
+      "asin": "B0CPJ5KPF2",
+      "collectedBefore": 9,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6aa8c10e-0c61-4507-871f-4cf973ec0807",
+      "asin": "B01HBP20OA",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a2303c83-77d6-4759-b8ce-43666afb8780",
+      "asin": "B0G2CRKFHX",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "50f78714-220c-4ae0-915b-13350f087608",
+      "asin": "B0DMTSZSH8",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "478cebfa-ffb7-4901-b1d9-d15fee5447b8",
+      "asin": "B0CRP9CF5N",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "2d3498ae-9eb0-4ace-8edf-1212e1ad6659",
+      "asin": "B09JSRKPRM",
+      "collectedBefore": 9,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6e3df7dd-c4c7-40ad-8c91-b6f8b1beb810",
+      "asin": "B08HHFT5J5",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "506b979a-132c-441d-a061-f9c12681616e",
+      "asin": "B0DX7BH4XB",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f40a65a8-63a4-4eaa-ad91-acea0256abec",
+      "asin": "B0946M7ZYG",
+      "collectedBefore": 11,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c2bc04e4-d1f5-45b2-bbd1-2fb99a20fb15",
+      "asin": "B0DY4PN2W1",
+      "collectedBefore": 11,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "628a568d-b783-4adb-86ae-2464a708f969",
+      "asin": "B0FHKYLZXP",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ccc58f81-2183-4dae-ad3d-e94a9a416c5e",
+      "asin": "B0DZY6CWMJ",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "dd97e1b4-04c8-48ea-bf2a-efaa076f27fd",
+      "asin": "B0GN3RG63F",
+      "collectedBefore": 11,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "45ee8d62-641c-4d0a-936c-bc8bb840b31a",
+      "asin": "B0FT3PWYLF",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "da75473b-0f38-42e6-b57b-694ed8ea61d9",
+      "asin": "B0CWBY6MRY",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9b5e85c0-7d8d-47b4-b8c4-3fb9b8fbdc16",
+      "asin": "B0GQK2GJNY",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "08599a5b-b5ef-4bef-acc9-41304ef1c47e",
+      "asin": "B0GBWFRT5Q",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5f8ee949-fbee-47ac-bac4-1145fac04b18",
+      "asin": "B0F32CYRDF",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "94a043f9-2c52-43af-bb69-d08c99689136",
+      "asin": "B0GZVSTFLQ",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4f8810b7-d938-4657-9cd4-0421a32a7f62",
+      "asin": "B09M178XPT",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "da441c33-e0cb-4b0c-afac-8d109497d48d",
+      "asin": "B0F63VZV6Z",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "41f635a9-2bab-4207-87a4-c92fd52cbff6",
+      "asin": "B0CKKLDPJ1",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c7e20eb4-8eac-42ae-839d-0bc243433fc3",
+      "asin": "B098BD96C8",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "cb2f17f8-393a-4310-8d36-4be4b9056136",
+      "asin": "B0GYSBTYT6",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5b0cb090-1d45-4c8c-bf9b-741551b70729",
+      "asin": "B0GTHSH5JP",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5d460dae-4bda-4f82-9a2a-64adbeab8f95",
+      "asin": "B0GZVCF1V3",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0b8b9e66-22c9-47ed-bee3-17fe2ba9446e",
+      "asin": "B00L6HDJW2",
+      "collectedBefore": 2,
+      "collectedAfter": 1,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8c210350-6d5d-465a-b2ab-e55b240e72e9",
+      "asin": "B0CP6FXMJJ",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "94f1d39f-47a0-44ed-816d-50598cfd7322",
+      "asin": "B0FWQB8WRV",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "184b1122-d19e-4190-8a56-88bf7345f3bd",
+      "asin": "B0GMS74FR9",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "60fe7eab-795c-4dfe-bd01-019631605b06",
+      "asin": "B0H6JX479Y",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "bf839a6a-cb03-47d3-b283-d53c1dcea3e2",
+      "asin": "B0GHPGDHF2",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5aa23896-4339-4a44-b424-098a017ca7dc",
+      "asin": "B0FWKRNMB9",
+      "collectedBefore": 2,
+      "collectedAfter": 1,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8f296447-c409-4f3d-ae5d-8df471daa4e3",
+      "asin": "B07FZY2THS",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1fa92418-6027-4095-bc59-1e3d6911d03f",
+      "asin": "B0FPFSXGJT",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9f30f6ae-5b8a-4891-8293-68383116f7e9",
+      "asin": "B0H38P1431",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4c607c60-2c8e-404f-9f91-3d398a0f17fa",
+      "asin": "B07PZ7765H",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a91a1c83-0245-4f78-a8ca-90662b629300",
+      "asin": "B07X7KPSQP",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "af8cbfd3-e407-41f6-9fbc-85463ffbdd08",
+      "asin": "B0FH37Y1PZ",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "decdc8eb-59d9-4452-acac-8408db235669",
+      "asin": "B0GVBYCH89",
+      "collectedBefore": 2,
+      "collectedAfter": 1,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "2b2a40f3-5fcd-4582-bd5c-64a4648c7059",
+      "asin": "B0GLNWN149",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5b641f8d-068e-4acf-9a5c-f53b5a730278",
+      "asin": "B08YNZVXTB",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "bb16d15b-f4b2-4f5c-b36b-0f334207ab44",
+      "asin": "B0GDF9JP32",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "aaab6046-4782-4ba1-bc99-18a18d869283",
+      "asin": "B0BPR4SGWL",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "69fe9b96-60e8-4604-a542-6ca73f06c347",
+      "asin": "B0FHBGJFW5",
+      "collectedBefore": 2,
+      "collectedAfter": 1,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "3826fb42-a8bf-4b41-aceb-59e71d223fbe",
+      "asin": "B0F7GJZYH4",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "08e75de3-31c5-4a85-8904-64bba1156c68",
+      "asin": "B0DVLDY3FZ",
+      "collectedBefore": 7,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e2bcf2ab-48ce-471a-835d-2b3d0a5a49f3",
+      "asin": "B09T252R7D",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5ff59c45-1de1-4a73-b070-bf8bfc6147f1",
+      "asin": "B0CV11P75P",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1506ce4b-fe80-43d2-883d-80243eff358f",
+      "asin": "B0HCXMG85J",
+      "collectedBefore": 2,
+      "collectedAfter": 1,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "2cff37f2-fad4-45f3-b0df-b2a1dd66bfa3",
+      "asin": "B07GN84W8K",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9be72088-88cc-4a66-8d5a-bc5533c08cdc",
+      "asin": "B0GVC7Z19G",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b7b2485b-e5db-48aa-9fb1-9b5b0ab12076",
+      "asin": "B0GXFYJ2SL",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "32d0d402-332c-44c3-8d06-13880f6c339c",
+      "asin": "B0BW8WLDNR",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "80d73949-a927-4102-9146-cf6fa5e67e94",
+      "asin": "B0GDW26RW7",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5ccb154f-c699-4157-ab75-c2b0c4fa8331",
+      "asin": "B0GNKTWQ1D",
+      "collectedBefore": 9,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4bede22d-8bd6-4952-a151-b9e7d085469b",
+      "asin": "B0GSGK7C2S",
+      "collectedBefore": 11,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "296a9551-0f22-4fe3-97b5-3ed804efbfc0",
+      "asin": "B0DHZ87WN8",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ab160a82-73a3-491a-b136-03eea4c9ebe5",
+      "asin": "B0G3Q3F8B5",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d44e9e1b-2242-4da7-97a6-8a1aba610d5a",
+      "asin": "B0D8C1KDHL",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8db8f437-1918-427c-93ab-3a4edffd1a12",
+      "asin": "B0F86XXP8P",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e4c75f65-b5e1-45ea-8a10-c1318a27bf34",
+      "asin": "B07QX6PCB3",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "916e513f-7326-4baf-8b9f-0391cb484a25",
+      "asin": "B0CTKXJLYZ",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a76dc558-fd94-4153-b1b1-3205eea0acca",
+      "asin": "B0F8KT288N",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "049f05b8-6a90-4415-aca1-9230bb9935f2",
+      "asin": "B07L5PX5Z2",
+      "collectedBefore": 15,
+      "collectedAfter": 9,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "250b8288-05bb-45f9-bb89-09790c6c4a59",
+      "asin": "B07XC2WXBQ",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "78f54993-e606-439f-a0a4-b3dc8836b175",
+      "asin": "B0FDGP2794",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b862ddfc-502f-4f68-8676-dabbcc2c1d38",
+      "asin": "B0FH34XDVW",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8fafabd1-c32c-4092-a867-57eaa193a53f",
+      "asin": "B0GQ8WRLH5",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8987055b-0be3-42b9-8610-8f3e148497ed",
+      "asin": "B0DG3XQYTF",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9d0e6ecd-1ea1-4d83-861b-08fe51a12b87",
+      "asin": "B0CZS2T65M",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "85670b4f-9436-4948-9e16-4d181ea4c6b9",
+      "asin": "B0G13PTRY8",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "7554db2e-e76c-45bc-8553-35f8a67cd0c1",
+      "asin": "B09ZQ7H7T8",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9c79f41e-c6e8-45cb-9ecf-ad62dd413974",
+      "asin": "B07SW72JLZ",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c53a5a5e-6ceb-42c7-9e5c-3278fae1ba3e",
+      "asin": "B0F6QLJXZ2",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a78f82be-646a-4fad-be6d-551da698b1eb",
+      "asin": "B0FHBH9RPZ",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "48797a0c-ff50-4046-8709-5a877caa829e",
+      "asin": "B0D8C1DMDT",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "acdd5679-82e1-4c31-a7cf-9eb817e04b89",
+      "asin": "B0FHBL37PF",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "86f5bbb3-570f-4df4-a045-47e27a71b81d",
+      "asin": "B0GH7YW271",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a70132ae-94de-4204-86e9-99a7c50e1529",
+      "asin": "B0GH86JXC1",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "3d6255db-663d-4622-9882-56c4c8bc741b",
+      "asin": "B0FPG23PTD",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "078ff0a1-9be2-428d-aff5-751b9114d92c",
+      "asin": "B0H4W2HHYP",
+      "collectedBefore": 14,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "bd81d7eb-62be-4b73-8d9e-8c895e61c05c",
+      "asin": "B0BR5V2PBD",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "96fe551b-d006-4180-a8b8-bbcd752b04fa",
+      "asin": "B0H25CQ9MT",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d56ed2e9-4040-43f6-9464-3bb6c70db564",
+      "asin": "B0F43WH9G9",
+      "collectedBefore": 16,
+      "collectedAfter": 9,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "40e8e615-8b6b-4f96-99d9-751d34f84f54",
+      "asin": "B0GF1T35CX",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a80a07ee-de3e-468b-bed2-4867c3f87108",
+      "asin": "B0G13BG3ZN",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "db4651da-7c8a-4b64-b056-4a7c479d8327",
+      "asin": "B0DZ5KMBZD",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "7f90aa63-61c0-4fd2-ab95-54220ef41176",
+      "asin": "B0DRPDR8YW",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "34a20aaa-39b9-49c2-a120-17c60db295dd",
+      "asin": "B0FG2X76JG",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4d36eb1a-d6e4-4743-a662-128ef525a220",
+      "asin": "B0GHQX88XG",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1e896588-804c-49e6-b006-0f8bc73de7cf",
+      "asin": "B0HGG1BXBB",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1d3580ec-5942-4458-91f3-67e994281dac",
+      "asin": "B0CZP6N3R7",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8979e0c1-806f-465b-b058-b343cc108561",
+      "asin": "B0GPQZL2S6",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "28ac92bc-c91f-4f05-b183-b7daaf35dce4",
+      "asin": "B09DWMYVS2",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "28973023-feb4-4d01-bf2e-6625eaabc407",
+      "asin": "B0DKK3LMG1",
+      "collectedBefore": 16,
+      "collectedAfter": 9,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "bf796d22-45f4-4aa4-b31f-5a38631f8afb",
+      "asin": "B0F38BG31Y",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6aeb3442-66c8-4805-9455-ed9a8b6e9b1f",
+      "asin": "B0GH7WCDJ7",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "3746115f-6433-4225-bfcf-a1505a2df3f3",
+      "asin": "B0DN18DWFQ",
+      "collectedBefore": 14,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "300208bd-b1d8-49e8-a9c7-1d3facba3b04",
+      "asin": "B0GQ29CSSM",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ccb8656f-47b5-4dad-92d5-3afc13646a09",
+      "asin": "B0GSGQR69N",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "bd6d37b7-039a-435f-abaf-58d4c9c2f30d",
+      "asin": "B0BKYBWCKZ",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "7b04ba94-0ba0-4524-819f-ab345518d847",
+      "asin": "B0FTLX6BWQ",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "380fddec-e999-4378-af84-553f5bee4cdf",
+      "asin": "B0DJBBXFBN",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f39a2717-e963-4432-a27a-63a3e611ef23",
+      "asin": "B0FLRJZPC7",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0c8e6fcb-7b0a-4fd6-a9c3-cfc83bf50c68",
+      "asin": "B0F2GSBCQ3",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "bc973849-1721-4175-b4ff-51430396bea3",
+      "asin": "B0CXZBLZRD",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4c4088d5-646e-4aa6-b6d9-6391551c8331",
+      "asin": "B0HRFP7XC6",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "714cc910-5734-4531-98e8-cad2d5cc42af",
+      "asin": "B09WNDTW2X",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ef36f933-0d4f-4621-9c77-eedc0cd5b987",
+      "asin": "B07QYP1F4Z",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "257385fb-8491-4a05-b98c-973989e7d006",
+      "asin": "B085SD3TDV",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "3c48c56c-9726-4b91-af3e-8be321d90540",
+      "asin": "B0BJSD3NLH",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "00add9d2-662f-4d40-8215-fcb5dca1efff",
+      "asin": "B0H41XFJ4P",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b676f14b-0b61-4916-82ca-9ac5269f8124",
+      "asin": "B0CN7FFRGR",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b3b05587-d965-44bf-a731-49622f5d073a",
+      "asin": "B0FP5KKQFY",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "14cfcb88-e7f8-4765-b7a8-177663493a79",
+      "asin": "B09CYNCN6D",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "2fcaa7c8-ce0a-4938-8b60-9439f540cf01",
+      "asin": "B0C8CHS37M",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "dd293ffe-85ab-42de-97f3-6b359fa4c578",
+      "asin": "B099Y29RPD",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d1f25b1b-6845-416b-a667-f53d2455a3c8",
+      "asin": "B0HJLH9XZL",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a923f128-caae-4030-9e67-a4af572f77c5",
+      "asin": "B08WJ2JQ33",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "513da310-630f-430d-ba16-5d4155c6c907",
+      "asin": "B0HGGLX532",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f599bc97-5c45-4dfe-8cb1-8f4adfd50e17",
+      "asin": "B0FLKKRPMB",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "be11ff67-feac-4569-b81d-cccc8cc7381f",
+      "asin": "B0FHKNNL2Q",
+      "collectedBefore": 2,
+      "collectedAfter": 1,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "519894f0-5082-44c9-abea-8a82dd4cc8cf",
+      "asin": "B0GYDC1BHR",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b0e85dc7-814e-4ec5-a6f0-b085eca1ad1a",
+      "asin": "B0HP5S7R67",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "de497c81-dca3-444c-bcea-93ba89f22cd2",
+      "asin": "B0HHWFVB4R",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "7e6f4cb1-e1f0-42a4-8771-eb3943924b44",
+      "asin": "B0FL22CNTM",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1ea26731-01d5-4f4b-8942-89cfcf56ebee",
+      "asin": "B0HHS1YMW7",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1c154cbb-3ff9-49d1-bf90-29592ee87268",
+      "asin": "B0HMRXWR6N",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4a45af4a-0d61-4ac4-b1ea-80cc135779ee",
+      "asin": "B0FY2Y5TRV",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ef81ab24-8999-46c9-a199-45a6bcce946b",
+      "asin": "B0H8F5SWZ1",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "fd82bfda-b9e2-4592-9478-15e5684b3327",
+      "asin": "B0FL7JBXQ3",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "337f765c-e89b-49d4-929f-5f27eb2edbae",
+      "asin": "B0HJFXW48P",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "13f9533e-5ad3-4216-8976-742038c050db",
+      "asin": "B0HLDZ6Z1H",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5f1edc0e-df56-40eb-aeb7-d52d40c4575b",
+      "asin": "B0HGMD7Z6H",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d18e25ea-22ec-4a40-af6b-05064fcc245b",
+      "asin": "B0HHRYRMDM",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1c687962-1dc7-4a40-9828-b6ac2e0666cc",
+      "asin": "B0HJCWPWFC",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "7aa6efe2-a778-4c96-9a06-7451ac8d8fdc",
+      "asin": "B0HLDM733X",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "aa0f90d5-5145-4e93-b96f-6aed8c4889be",
+      "asin": "B0HLDQVP3S",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5e2ca996-5dc2-4b45-a3c8-6b6f0031bb1e",
+      "asin": "B0HGLZS4CF",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "adf492e3-7dec-4c40-a5be-761366a3b77d",
+      "asin": "B0HLDNQRRW",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "beeaebea-067d-4d0e-adf2-f99d11dd5ad8",
+      "asin": "B0H7JXV1CS",
+      "collectedBefore": 2,
+      "collectedAfter": 1,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d49d184a-a8ad-411d-bd7e-48dfa101076a",
+      "asin": "B08WK64V7R",
+      "collectedBefore": 5,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "03f26ac9-8e7a-4770-aa4a-e9cb5ff41ce6",
+      "asin": "B0B8MJ2YKN",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a14db226-f1e6-4f3a-8a4b-dae38ee94fb5",
+      "asin": "B0HKWBVJN4",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "72e394dd-8449-48ce-ab33-cc014eecff32",
+      "asin": "B0D3PN8N5X",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e2344d4f-a342-4902-9678-610bfb2ec153",
+      "asin": "B07PZ8LLVB",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "db513d1a-857e-4ae3-b455-6dd4346e3c59",
+      "asin": "B0DLB3ZGF1",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ff8a5cb7-9f87-4955-b198-e383ddf57cf7",
+      "asin": "B08WK5QCHW",
+      "collectedBefore": 5,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a729338b-3b08-449d-9f0b-40a80c256697",
+      "asin": "B0HGGBTBFQ",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f53c9075-aa3c-4c54-bce0-7f14a082411c",
+      "asin": "B0CZP7F911",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9aca8a95-fbec-442e-bd8c-12e273e87070",
+      "asin": "B0HJ5CBH5F",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "61c6d998-3ee9-48d7-9f95-5dde5c761618",
+      "asin": "B0H6NZBFNT",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e6cfee0b-9508-4b57-9c88-7e2736997079",
+      "asin": "B0F8BYFP7D",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "12fe9501-2d6e-4d08-8892-0da6c1345787",
+      "asin": "B07K9VCGKW",
+      "collectedBefore": 14,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "11660547-3a83-44f3-b4d5-2c429315bb57",
+      "asin": "B0GYCNCF5V",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0e866781-98ef-46d1-8591-83bae8fb54d4",
+      "asin": "B0D31R713P",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f2f59255-7239-40c6-b6c3-d1c688cc61e6",
+      "asin": "B0H6PYZHFL",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0fb876f6-0ad7-45fd-b6bf-effffdd29643",
+      "asin": "B0FL68GZ4J",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8a5bd3be-5eab-4554-9e93-982bac08dbfa",
+      "asin": "B0HDYZR3NG",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "51f946f2-adb3-4223-903a-e4b02fc48038",
+      "asin": "B0D7C6HWN4",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "81be1b3c-aa11-4fae-a8f2-69a34d0d676c",
+      "asin": "B0FL6GLKZD",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c771d99a-38c8-4b82-91a8-8ddc74a6d6db",
+      "asin": "B0CT2DFYZM",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e52fe3ce-5cfd-4ce1-ab06-ec57820323fd",
+      "asin": "B0B42F63CK",
+      "collectedBefore": 2,
+      "collectedAfter": 1,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d497df02-a700-4a62-a49c-aea14fe3673f",
+      "asin": "B0CVB19Y68",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f37de9f9-66a2-4b0a-b37c-81a8c133ac8a",
+      "asin": "B0C4PFT3WJ",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4d53c217-088c-4f14-8a61-6bbd2ded4a87",
+      "asin": "B0D98DC2JZ",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9d11c66d-2c40-4a07-ba97-e31590c8ae25",
+      "asin": "B0FT8QZ3DP",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "af369b61-aa0b-4e3c-a13e-502961ee0fa9",
+      "asin": "B0H3KRPSFW",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c086fa87-55e2-47f8-a3af-9ad3df983c36",
+      "asin": "B0CVB36B5S",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "29f58b18-11b4-43d4-8191-6eab28875817",
+      "asin": "B07KC412BT",
+      "collectedBefore": 14,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "264e42c6-6e0d-464e-a438-73ca00b38f38",
+      "asin": "B0DJR2Z5KZ",
+      "collectedBefore": 11,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f7ead0bd-2eea-4a61-a425-681f7d19984e",
+      "asin": "B0BDZ5YCWD",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "aeac4a10-b3d4-46a5-98e7-ea72c404a10a",
+      "asin": "B0DLB7WKS3",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "cca598bb-9546-4d6c-bfcb-c07e74f0fc25",
+      "asin": "B0DLB3C4TY",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "fe71aedd-10c4-4c36-85a6-3fd1d5d37a1e",
+      "asin": "B0D9JXD841",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1de3fea4-2e4c-42e4-82d2-b0e28dd9b143",
+      "asin": "B0DLB44GS9",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c308a587-c976-403c-9a35-a20a8a2767a7",
+      "asin": "B0FL6MC3PV",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8991b2cc-dcc3-4abc-9b07-78eae24920d3",
+      "asin": "B0DLB4G4QN",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f882f87b-b2e0-413d-9241-235a24b202c6",
+      "asin": "B0DLB37Q4Q",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "87721ce8-1e1a-447c-b364-d5eb3c0b817e",
+      "asin": "B0DLB41MBG",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "2eded40b-1fe1-44bf-87c1-688aa7a8d154",
+      "asin": "B0C9LYKCZH",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a9538a76-657a-40ce-bbac-090fbdda2e03",
+      "asin": "B0FHQF15LR",
+      "collectedBefore": 2,
+      "collectedAfter": 1,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ca088d42-1bcd-49a1-9599-09e0ec7dd82d",
+      "asin": "B09CYF8F7Y",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a3e872b7-74b4-49ad-86d7-dc907ac4330e",
+      "asin": "B0FPQFRC3F",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "723a3fbd-ee2d-4939-8f68-7395969e9709",
+      "asin": "B0D5LCH8DZ",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "74b9060d-4d2a-4de9-afa0-e5eb7d90377c",
+      "asin": "B0FLKM6LGF",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5ce7c1e6-913d-413f-9577-735699e00075",
+      "asin": "B0FHP6C411",
+      "collectedBefore": 11,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "edc679b8-0495-4bd2-9a46-3e51d8deab5f",
+      "asin": "B0FJ8BG5SP",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "609e565a-c922-4ded-b4a6-0badcc407b48",
+      "asin": "B0HJCMX66J",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "18360829-0708-47e2-83c0-f354c37835e9",
+      "asin": "B0HCZ73TSC",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0e269842-8d0d-430e-a5b4-d2cbd6060d51",
+      "asin": "B0GL3HZXB4",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "963fc6df-717d-4e05-8a69-4e1e5ae10a60",
+      "asin": "B0H6P23M9P",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f8c045c7-aa68-451e-b2f1-44699d39df15",
+      "asin": "B0CD6BCYN1",
+      "collectedBefore": 9,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "62320964-cca5-4e35-af4a-d427aa9f8d79",
+      "asin": "B08DL9GSPB",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "201c3f09-7fb2-47a0-a96e-1c1fd33ccc0b",
+      "asin": "B0H6SCK8DS",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "818fef38-d2fb-41f2-9452-ba60ce63ae5d",
+      "asin": "B0H7XRJGM5",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1a83f091-815f-4d32-9ee8-e048cd7dbc63",
+      "asin": "B0CLGK1HM3",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5254e9ee-cc88-4073-a38c-2a50245b4570",
+      "asin": "B0D4VKYMHB",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "295a6280-ac3b-4227-bf75-f948234edf9d",
+      "asin": "B0FKH2DFXV",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "cd57c2fa-d112-4386-bf15-79e1d10bc2aa",
+      "asin": "B0HG4GF6ZQ",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9d41879d-45e6-4717-84c1-91786663127d",
+      "asin": "B0H5XJWN28",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "59189760-c8d8-4921-a614-310dc0781050",
+      "asin": "B0HG4NWKJM",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e848db8b-c5a0-4a7d-9efc-65ab51ae791b",
+      "asin": "B0HG4KSMTJ",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "76b5b1e6-2ff3-4cd7-a23b-b7c477cfdd53",
+      "asin": "B0HG4TLQLJ",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "01f64900-b4e0-4815-a895-cbb87647e6ac",
+      "asin": "B0HGQWCD1Y",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8439aa2e-e2fe-4645-8014-148452b9b893",
+      "asin": "B0HP1S99PR",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0d744ad7-3adb-49cf-9021-11c289543673",
+      "asin": "B0DJRML7PB",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b69eda4c-20c0-4e23-a440-2e127a860551",
+      "asin": "B0HFKBK64H",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "afddaddd-e06a-4ed0-8dd7-3aebbd09db9e",
+      "asin": "B0HLDP4KPB",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8df09d5f-2437-4012-b431-9514c98d0e68",
+      "asin": "B0HF4VTRM9",
+      "collectedBefore": 16,
+      "collectedAfter": 9,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ad017ee6-e448-4683-a304-4aac75c070b0",
+      "asin": "B0HBB8TK2K",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8c20966f-468a-48a4-ab33-01383e0f5b50",
+      "asin": "B0HF4TCM5G",
+      "collectedBefore": 16,
+      "collectedAfter": 9,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b590b601-bd68-446a-9191-1fd5f5230d6c",
+      "asin": "B0HPSBKBM5",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d2a30bd5-9b27-4846-bc6e-123011aee72f",
+      "asin": "B0HLDMN814",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a5e654d7-e603-49a4-a3c2-bc2ac877c51d",
+      "asin": "B0G465RSY4",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "53b7e662-9c29-47e1-98a8-2a05b1bd84c2",
+      "asin": "B0FL1ZVZSM",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "68b73cdf-a91d-48cb-b31d-5b7f7a567102",
+      "asin": "B0GTTZG611",
+      "collectedBefore": 11,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6a397251-29d1-497d-976f-3f81574a71b6",
+      "asin": "B0FQV65X8P",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "919e6206-7103-452c-a647-9c80397ed37e",
+      "asin": "B0882B1BSX",
+      "collectedBefore": 7,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8f3f5e47-4200-4059-a154-caedee76bfac",
+      "asin": "B0FHWMYG9N",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "bfb41dff-9a5f-4c4f-aefa-1ddfa1fc8185",
+      "asin": "B09R51LCCN",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a3d14c99-0b32-4849-8875-cebf43db2336",
+      "asin": "B0BN7D86DX",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "32e975fc-863c-4b09-bcd3-bfc9c6320c22",
+      "asin": "B0CLM8HZCQ",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5c9f6c95-7c54-4099-95d0-c246646d1d73",
+      "asin": "B0DFXYP3ZN",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "32a08c89-379a-4a81-a81b-74f91db5878c",
+      "asin": "B0HKWXPX9S",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0dba6c6e-8b46-4d18-aada-2d574a87d6dc",
+      "asin": "B0FNLD7144",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "11c0a4e2-0c4a-48ba-8b13-eb6fd4a4a80a",
+      "asin": "B09ZQ7VRHN",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "543474df-9187-4f99-82c2-af260f24885b",
+      "asin": "B0C9R55RW8",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "87361b00-a8b4-4f68-84ee-d90b3641892f",
+      "asin": "B08YDB47TB",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5496b792-559b-4c51-837a-07b4b40fde6d",
+      "asin": "B0DJZHKZPH",
+      "collectedBefore": 2,
+      "collectedAfter": 1,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "dcb4688c-12f2-47a8-ae2a-abc7ec29ceaa",
+      "asin": "B0FLQ8XMJG",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8dcc190b-5b23-481d-b156-16ff7b3b0525",
+      "asin": "B09N5MJXPS",
+      "collectedBefore": 7,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e4172286-53f0-4e93-abf4-1fc28c04d8f2",
+      "asin": "B0HJ8X4HSW",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "7f78b3e5-50f3-4c5d-b2fd-4b3793bb7806",
+      "asin": "B09ZQ9CG7S",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5bf7fc81-763c-49d9-9b0e-8e8e4a17cc56",
+      "asin": "B0HJ2RPYG6",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a30093af-9278-4389-927d-920bc0d73233",
+      "asin": "B0HBQ4VYMX",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "effbe590-2142-4342-b297-2d8e54b29684",
+      "asin": "B0HRCPMDMG",
+      "collectedBefore": 9,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "00674bff-fa35-483d-b73c-7dda1df1a4ed",
+      "asin": "B0FJRDHCDV",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9049d8b0-7760-4d06-a8f9-de58e6a99d5f",
+      "asin": "B0HJHFT6ZT",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "57104bfe-aeaa-4502-a9c0-08b0b0767b9e",
+      "asin": "B0HJH83FVH",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6a06e907-3299-44fa-a644-9874553b81db",
+      "asin": "B0HF53SHJS",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8630ea1c-90b0-4ad1-9003-7cc7b5c12b0c",
+      "asin": "B0HPB8K537",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a2da004c-e7d0-4d68-a023-499d74b68926",
+      "asin": "B0HJ59TZJS",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "7b4730d9-d8de-43f0-b980-1b00559f2860",
+      "asin": "B0BGYFP3D9",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4d83b788-c8d7-40ca-9781-8ac27e70add2",
+      "asin": "B0CLWB7GSX",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c138a750-9883-44a9-8ea9-7c99a2e3b68d",
+      "asin": "B0HK84V2YT",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "387da100-40fc-4732-ba52-f1c2f5f2ba0d",
+      "asin": "B0DX78G54W",
+      "collectedBefore": 11,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "42f32d53-5e6e-4a0f-9a58-e8159e9b8c08",
+      "asin": "B08YZ7HXQK",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ab63331a-c631-4a20-84e3-6aea2d3f98a4",
+      "asin": "B0HP1YMJ2X",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d5f26dd9-1d34-44a7-a642-9477b4ec89ed",
+      "asin": "B0HC3YKWY9",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f2d265b0-93b3-47da-8d46-6e0051453602",
+      "asin": "B0HJD45P5D",
+      "collectedBefore": 15,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9588e59d-da1a-4fb5-bda3-2a600ce6787d",
+      "asin": "B0GH6KS4X7",
+      "collectedBefore": 7,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d24c747d-6764-46e2-b51e-a35ae61b5dfa",
+      "asin": "B0GH6P774R",
+      "collectedBefore": 6,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9b19dcb3-4ae9-472b-9213-f8c0b598c4ea",
+      "asin": "B0HRB3Q9ZN",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f71c90e9-10d3-46de-8fd7-f76dd942fc12",
+      "asin": "B0HMD8HND4",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "6536fa31-4597-4832-9737-aa2595dbdff2",
+      "asin": "B0HQBWLF3N",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "1909a9c8-8830-4f7f-85e1-50b42c5fa15a",
+      "asin": "B0H6X6WPMD",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "fc654568-963e-4c09-bf8c-6a98d2c359e8",
+      "asin": "B0HP1VLC7L",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ef55ed68-75f3-4b17-8463-0e7f48841f80",
+      "asin": "B0HMWMF1JR",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "3803e339-ccdc-4b8d-9b15-2f3eaad84df8",
+      "asin": "B0HM3VC3YR",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "02c341ee-386f-42e1-b9ea-fb836114091d",
+      "asin": "B0H6XL3FS8",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "cad4c65b-5144-410c-b389-554ad62cdf68",
+      "asin": "B0DGTBG1VS",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4d4e3779-46f5-4e24-a09e-a8982c3b4570",
+      "asin": "B0HP1W82L6",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f786c998-756e-4809-8455-890a2595e050",
+      "asin": "B0HN72CX2M",
+      "collectedBefore": 14,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "139a7731-0676-4b23-b52b-6244ca470987",
+      "asin": "B0HP1NSBCD",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "60d278c5-84dd-4244-8b59-e67268d81b48",
+      "asin": "B0CLLY2T5V",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "7dd1ecec-c885-4b02-81cb-0664574ec885",
+      "asin": "B0F55KCC3T",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "df73b1ec-0d44-4e07-8ae3-8d8e23be30da",
+      "asin": "B0HP1MZQLP",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "c4d30580-4750-4a51-b336-af1c051ea85d",
+      "asin": "B00AYVOENE",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "60395644-2b7b-46f2-ad36-e6b8c723ec89",
+      "asin": "B07F7NMNBD",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "454e8639-f2d4-4e47-acea-94aa55294908",
+      "asin": "B0HMS1SJ1S",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "28f3a07a-777b-4b72-ad02-c3e52d1ff38b",
+      "asin": "B092DDBDVR",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "000eb65b-1470-430c-b078-39cc1f83ce84",
+      "asin": "B0788D1LG2",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a9d95404-1c86-4d3d-8e0a-36f85625ca0f",
+      "asin": "B08Y95G7XP",
+      "collectedBefore": 5,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ced37c14-fe9c-4bb1-9bdf-f16f0e360c6f",
+      "asin": "B0CB3QFKV8",
+      "collectedBefore": 7,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b32ca734-1b22-4436-8556-df55f14e5157",
+      "asin": "B08GK37HCP",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d81ef6d7-e246-4603-835d-924a9a8cc72a",
+      "asin": "B07CPG1YFV",
+      "collectedBefore": 7,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "cebdd898-14c1-414d-99c7-af07989f7b0d",
+      "asin": "B09L57B6L6",
+      "collectedBefore": 7,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "20337695-34e8-424d-90a3-be7916d5400c",
+      "asin": "B0D5DFY6GX",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "346083c1-9f54-4cdd-8b1f-d8b1c658b6ee",
+      "asin": "B0CZ7JKYZJ",
+      "collectedBefore": 14,
+      "collectedAfter": 8,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d36dad94-6dd8-4706-9252-19924dcbe67b",
+      "asin": "B01GRF79B4",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d4bab676-9c08-40fe-b788-468e4aec70ec",
+      "asin": "B0D22KN8M5",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "bc672e91-61b0-413a-8c94-b527cb336d82",
+      "asin": "B09RN9QHPS",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4a25540d-9916-4f68-a567-5800dc9c353d",
+      "asin": "B0F55GHDK3",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9aded68d-136b-401b-a977-b4c3f37cea9d",
+      "asin": "B0BMG6HVYP",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "25767d34-9e68-4cdb-8d10-5e491933e0c8",
+      "asin": "B09XJFSJS9",
+      "collectedBefore": 9,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "edb7cb43-015b-4519-a760-1d0ee58e9934",
+      "asin": "B0C5F1VJM4",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b71e234a-3c33-493c-b618-0783a5651e45",
+      "asin": "B0BMNB87DC",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "363e4b27-af16-4ef7-a95a-a7538235a3ab",
+      "asin": "B096QPV2FN",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8eced133-54b2-4a9e-95df-be6936242efc",
+      "asin": "B0FN4NW6Y8",
+      "collectedBefore": 3,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "bf18ab1a-55e4-42b0-9d15-c525bb9d050e",
+      "asin": "B0FQ3FMYBS",
+      "collectedBefore": 11,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "93bbc643-8bf6-47e3-8e6c-935f92ea682b",
+      "asin": "B0D2Y9MQQ3",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a8e40b69-9013-44d8-b9fe-227977194cbb",
+      "asin": "B0F8NXFK3J",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4b83e4da-42dc-4e3b-8967-679f7c31d366",
+      "asin": "B0GYLZ8638",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "dcd8b8e7-c891-4735-be60-747b5e33d770",
+      "asin": "B08QMDMP9G",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "7444be5f-2ecc-4f9d-8940-ad5b4b3f2092",
+      "asin": "B0814X32V2",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "3cb095e1-c6d1-4228-beae-ea375049b480",
+      "asin": "B0DFXPB3WQ",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f1b7d7aa-a3c3-4b10-9936-f4ffbf9cb2c2",
+      "asin": "B0DFXQDN27",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "a51dd525-3b07-4424-86a4-6762cab997b2",
+      "asin": "B0HSM1JWN3",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "90c469be-1441-4b7e-abef-f21eee1cb899",
+      "asin": "B0DGTBD1HY",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "690ef0a4-ed89-4126-83fe-6b1656903859",
+      "asin": "B0DGTBS2CP",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "2872f74c-b30c-4ebe-8918-99667af043f0",
+      "asin": "B0HSM5TSCH",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "dd23f882-90c9-4f2b-b0e4-8568a80fb3f4",
+      "asin": "B0DGTBVTGV",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "5ca21412-b226-4d9a-8580-38aa692c35d4",
+      "asin": "B0D6T33KLF",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4557e3e2-52a1-42ee-8045-034945effa6f",
+      "asin": "B0BJBF3F3H",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "539aeb80-f1ad-4c41-9e02-3f54d6274aab",
+      "asin": "B0FRF6682Q",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f3727ca4-bf58-43e0-b3be-ab1843a0e794",
+      "asin": "B096QQ39YR",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "604e03a3-0ef5-41ec-80dd-9b686aad58a1",
+      "asin": "B0HN49T2CY",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "256dbc6b-1c2d-4ee5-8f30-f5e62248e057",
+      "asin": "B0HDMYLPC2",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "f7688df2-f910-4b25-a0a0-39d44634cb96",
+      "asin": "B0HK8M1NQ6",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "8f061474-fcc0-40b4-ae33-cb0f71490b8f",
+      "asin": "B0HMD3PTBY",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ea7f2a3c-98aa-4189-970a-eba9b982ece7",
+      "asin": "B0DBZ2CMX2",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "b61d2867-0061-4bca-9881-cfb9db5b763f",
+      "asin": "B0HDCHPXPX",
+      "collectedBefore": 8,
+      "collectedAfter": 4,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "13ce02f6-895e-4d4e-a30e-336494b379cb",
+      "asin": "B0HDC9NP9H",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "db981a5c-e981-4627-a113-cc8af88d8bf3",
+      "asin": "B0FN4K5Q8X",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "4b37ff39-20d2-4409-b76d-4ce1fb6afdb3",
+      "asin": "B0FN4Q1LWR",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "97e9c0d0-ea2e-4afc-844f-906f820af104",
+      "asin": "B0DH4T8NTL",
+      "collectedBefore": 11,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "36fbb965-f4d1-48ab-8b50-dcc7c74e5c3e",
+      "asin": "B0FN4LZQMQ",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "7e132f9b-dfad-4486-ae80-cdab61aa46d6",
+      "asin": "B09R515WL6",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "51fe80ef-3b1b-42f5-ad11-65c0ffb37876",
+      "asin": "B09R4X2FLG",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "9fef5bd0-0e7e-4a9b-84bf-03bf978c2211",
+      "asin": "B0GMJC7S8L",
+      "collectedBefore": 10,
+      "collectedAfter": 5,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "ba5de960-896c-46e0-90b5-4543f8efeb4a",
+      "asin": "B09R5139B9",
+      "collectedBefore": 4,
+      "collectedAfter": 2,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "31514bdd-0ead-4ef2-a24f-85a24a558e35",
+      "asin": "B09R4ZJMQG",
+      "collectedBefore": 6,
+      "collectedAfter": 3,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "d7dddaaf-f127-4f0f-8cb7-5560ab305830",
+      "asin": "B099ZJ2HQG",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "e6d8e0f0-8db8-40d3-84ed-a5aaf98bd67a",
+      "asin": "B0H4ZCN2DR",
+      "collectedBefore": 14,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "0723127f-12fa-4ec3-96de-ddf238a6a033",
+      "asin": "B09FFHQBQF",
+      "collectedBefore": 12,
+      "collectedAfter": 6,
+      "editedBefore": null,
+      "editedAfter": null
+    },
+    {
+      "id": "fba95b52-566f-4d94-b9a2-979cd512cbe9",
+      "asin": "B0FLKL9QJN",
+      "collectedBefore": 13,
+      "collectedAfter": 7,
+      "editedBefore": null,
+      "editedAfter": null
+    }
+  ]
+}

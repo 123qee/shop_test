@@ -1,0 +1,96 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B08C355SVK",
+  "sourceProductId": "B08C355SVK",
+  "title": "Marvel Spider-Man Captain America Hulk Spider Vers Avengers Miles Morales Fleece Half Zip Hoodie Toddler to Big Kid, black",
+  "description": "Your little hero will feel like he's one of the Avengers in this awesome cute and stylish sweatshirt from Marvel.",
+  "images": [
+    "https://m.media-amazon.com/images/I/81LBgfDcIYL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71DKaCvNJ+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71k78+PKKGL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81-4sqw5MhL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71srlm+72GL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/618+vGum8gL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61+HcBDv67L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41QgMn9QvZL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51Fiwjru4gL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41pi76OSrOL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51zxr7MJ8NL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/418ttsKD73L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31AHsW-GFPL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31rRHQUln9L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 58.02,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B08C355SVK",
+      "options": {
+        "Size": "3 Jahre",
+        "Color": "Iron Man"
+      },
+      "price": 58.02,
+      "image": "https://m.media-amazon.com/images/I/81LBgfDcIYL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B07R42WKNY",
+      "options": {
+        "Size": "4 Jahre",
+        "Color": "Red/Black"
+      },
+      "price": 58.02
+    },
+    {
+      "sourceSkuId": "B085F2MQNY",
+      "options": {
+        "Size": "14-44",
+        "Color": "Black/Red"
+      },
+      "price": 58.02
+    },
+    {
+      "sourceSkuId": "B08C3699FG",
+      "options": {
+        "Size": "4 Jahre",
+        "Color": "Black, Silver"
+      },
+      "price": 58.02
+    }
+  ],
+  "attributes": {
+    "Product Dimensions ": "27.94 x 22.86 x 1.91 cm",
+    "Date First Available ": "22 Jun 2021",
+    "Manufacturer ": "Bentex Group, Inc.",
+    "ASIN ": "B097QDYDWK",
+    "Item model number ": "B0H2143AG",
+    "Department ": "Sweatshirt",
+    "Customer reviews": "4.6 4.6 out of 5 stars (618) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function "
+  },
+  "store": {
+    "name": "Marvel",
+    "url": "https://www.amazon.de/-/en/stores/MARVEL/page/A2F20140-D263-4640-8AE2-CE07B4536B2D?lp_asin=B08C355SVK&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 4,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n100% Polyester\nCare instructions\nMachine Wash\nCountry of origin\nUSA\nAbout this item\nMarvel Avengers Iron Man Toddler Boys Cute and Stylish Sweatshirt\nThe artwork on the sweater features a screen printed design of Iron Man with the words \"Iron Man\" and his iconic logo in gold metallic ink\nHalf Zip Hoodie\nPerfect as a birthday gift, everyday wear, outdoor play\nMachine wash cold, officially licensed product",
+    "observedAt": "2026-11-27T07:50:38.327Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B08C355SVK",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/81LBgfDcIYL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B08C355SVK?th=1&psc=1",
+    "observedExtraDescription": "Your little hero will feel like he's one of the Avengers in this awesome cute and stylish sweatshirt from Marvel.",
+    "observedSelectedColor": "Iron Man",
+    "observedSelectedSize": "3 Jahre",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 4,
+    "normalPageObserved": true
+  }
+}

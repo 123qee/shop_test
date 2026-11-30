@@ -1,0 +1,14 @@
+{
+  "recommendation_id": "joom-cpm2-remove-candidate-4373",
+  "recorded_at": "2026-11-27T11:34:32.683688+08:00",
+  "event_type": "scheduled_readonly_followup",
+  "status": "已执行后观察",
+  "previous_status": "观察中/建议未执行",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/广告/2026-11-27/104100-joom-cpm2-remove-candidate-4373.json",
+  "observation": "本次49款全量列表未含4373；纠正此前建议未执行的模糊标注，不重复移出",
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-27/113432.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/广告/2026-11-27/113432.json",
+  "execution_evidence": null,
+  "review_condition": "按原条件复查，未执行建议不叠加增幅"
+}

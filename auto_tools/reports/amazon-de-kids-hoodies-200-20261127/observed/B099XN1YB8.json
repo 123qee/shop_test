@@ -1,0 +1,115 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B099XN1YB8",
+  "sourceProductId": "B099XN1YB8",
+  "title": "TOM TAILOR Boys Children's Sweat Jacket with Print Made of Organic Cotton",
+  "description": "Tom Tailor Kids The Kids line from Tom Tailor stands for children's fashion for teens (size 128-176) and kids (size 92-134). The collections embody sporty and casual styles with loving details for young children. With BE PART, Tom Tailor pursues the vision of a more sustainable present. All styles made from sustainable fabric or material can be recognised by the BE PART hangtag",
+  "images": [
+    "https://m.media-amazon.com/images/I/61bfR+u6KsL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61IYEy6dKbL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71dBhOrFnEL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41SNYu-eZEL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41U9W756dML._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51wpvuOPE2L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "sourceSkuId": "B099Y29RPD",
+      "options": {
+        "Size": "152",
+        "Color": "10668 - Sky Captain Blue"
+      }
+    },
+    {
+      "sourceSkuId": "B099XN1YB8",
+      "options": {
+        "Size": "128",
+        "Color": "15398 Light Stone Grey Melange"
+      },
+      "image": "https://m.media-amazon.com/images/I/61bfR+u6KsL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B099XDFM26",
+      "options": {
+        "Size": "140",
+        "Color": "10668 - Sky Captain Blue"
+      }
+    },
+    {
+      "sourceSkuId": "B099XGBHM4",
+      "options": {
+        "Size": "176",
+        "Color": "15398 Light Stone Grey Melange"
+      }
+    },
+    {
+      "sourceSkuId": "B099XCQ4HY",
+      "options": {
+        "Size": "176",
+        "Color": "10668 - Sky Captain Blue"
+      }
+    },
+    {
+      "sourceSkuId": "B099XB8QKR",
+      "options": {
+        "Size": "128",
+        "Color": "10668 - Sky Captain Blue"
+      }
+    },
+    {
+      "sourceSkuId": "B099XDZ53T",
+      "options": {
+        "Size": "140",
+        "Color": "15398 Light Stone Grey Melange"
+      }
+    },
+    {
+      "sourceSkuId": "B099YDTBV3",
+      "options": {
+        "Size": "152",
+        "Color": "15398 Light Stone Grey Melange"
+      }
+    },
+    {
+      "sourceSkuId": "B099YDTBV4",
+      "options": {
+        "Size": "164",
+        "Color": "10668 - Sky Captain Blue"
+      }
+    },
+    {
+      "sourceSkuId": "B099XFSDYJ",
+      "options": {
+        "Size": "164",
+        "Color": "15398 Light Stone Grey Melange"
+      }
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "20 July 2021",
+    "Manufacturer ": "TOM TAILOR GmbH",
+    "ASIN ": "B099XVDJ8W",
+    "Item model number ": "1029982",
+    "Department ": "Boy's",
+    "Best Sellers Rank": "32,441 in Fashion (See Top 100 in Fashion) 72 in Boys' Hoodies",
+    "Customer reviews": "4.6 4.6 out of 5 stars (224) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function "
+  },
+  "store": {
+    "name": "TOM TAILOR",
+    "url": "https://www.amazon.de/-/en/stores/TOMTAILOR/page/B57185DC-C261-4402-9912-2B075F17D5F7?lp_asin=B099XN1YB8&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 10,
+    "variantPriceSource": "landing-asin",
+    "observedProductFacts": "Material composition 100% Cotton Care instructions Machine Wash Closure type Zipper Weave type Woven About this item Basic sweatshirt with hood and logo print on the front Fit: Regular Fit With ribbed cuffs on the hem With pockets on the front side and a hood at the collar Washing instructions: do not dry clean, do not tumble dry, do not bleach, iron at high temperature (200 °C), normal wash cycle at max. 40 °C See more About this item",
+    "observedAt": "2026-11-27T06:33:55.017Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "capturedAllVariantCount": 10,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B099XN1YB8?th=1&psc=1",
+    "candidateCategory": "kids-hoodie"
+  }
+}

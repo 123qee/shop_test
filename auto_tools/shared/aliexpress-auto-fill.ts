@@ -18,6 +18,7 @@ export const ALIEXPRESS_AUTO_FILL_DEFAULTS: AliExpressAutoFillConfig = {
   fields: [
     { id: 'titleMaxChars', group: '标题与基础', label: '标题上限', value: '128', enabled: true, kind: 'number', help: '超过此字符数时自动截短。' },
     { id: 'sizeList', group: '标题与基础', label: '目标尺码', value: 'XXS|XS|S|M|L|XL|XXL|XXXL', enabled: true, kind: 'text', help: '用 | 分隔尺码，顺序即 ERP 显示顺序。' },
+    { id: 'targetShop', group: '分类与基础', label: '新建商品的目标店铺', value: '', enabled: true, kind: 'text', help: '全球交易助手 Web 端显示的完整店铺名称。仅用于素材库新建商品；请明确选择目标，避免创建到错误店铺。' },
     { id: 'categoryPath', group: '分类与基础', label: '产品分类路径', value: '男装|上衣，T恤|T恤', enabled: true, kind: 'text', help: '从一级到末级分类用 | 分隔；当前页面分类不一致时自动选择。' },
     { id: 'brand', group: '商品属性', label: '品牌', value: 'NONE', enabled: true, kind: 'text', help: '目标选项。' },
     { id: 'origin', group: '商品属性', label: '产地', value: '中国大陆|Mainland China', enabled: true, kind: 'text', help: '多个可匹配选项用 | 分隔。' },

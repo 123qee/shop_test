@@ -1,0 +1,94 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0F8HTTDWY",
+  "sourceProductId": "B0F8HTTDWY",
+  "title": "s.Oliver Cosy Hooded Sweatshirt",
+  "description": "Sweat jacket.",
+  "images": [
+    "https://m.media-amazon.com/images/I/71twxq+vbeL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81AflR-Cj4L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71gCGMwOEVL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/811Pgm7I0CL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71-lobsH56L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71UYN8TuTtL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31CPW6iDZ+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41snwHGal-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31Yar3W0z8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41mTUMzHWyL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31WPwzKu1lL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31FjAJWVxTL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 23.21,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0F8HF1NBH",
+      "options": {
+        "Size": "92-98",
+        "Color": "8844_dark Brown"
+      },
+      "price": 23.21
+    },
+    {
+      "sourceSkuId": "B0F8H9Z8RN",
+      "options": {
+        "Size": "116-122",
+        "Color": "8844_dark Brown"
+      },
+      "price": 23.21
+    },
+    {
+      "sourceSkuId": "B0F8HTTDWY",
+      "options": {
+        "Size": "104-110",
+        "Color": "8844_dark Brown"
+      },
+      "price": 23.21,
+      "image": "https://m.media-amazon.com/images/I/71twxq+vbeL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0F8HGG3WQ",
+      "options": {
+        "Size": "128-134",
+        "Color": "8844_dark Brown"
+      },
+      "price": 23.21
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "1 x 1 x 1 cm; 5 g",
+    "Date First Available ": "5 Nov 2025",
+    "Manufacturer ": "s.Oliver Junior",
+    "ASIN ": "B0G26QDGJ5",
+    "Item model number ": "2173452",
+    "Department ": "Boy's",
+    "Best Sellers Rank": "614,289 in Fashion (See Top 100 in Fashion) 625 in Girls' Hoodies"
+  },
+  "store": {
+    "name": "s.Oliver",
+    "url": "https://www.amazon.de/-/en/stores/EntdeckedieWeltvonsOliver/page/3CC2D299-1AED-42E5-BE08-C32A70D74586?lp_asin=B0F8HTTDWY&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 4,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\nOuter Material: 90% Cotton, 10% Polyester; Hood: 68% Cotton, 22% Viscose, 10% Polyester; Cuff/Waistband: 95% Cotton, 5% Elastane\nCare instructions\nMachine Wash\nClosure type\nZipper\nWeave type\nOuter Material: 90% Cotton, 10% Polyester; Hood: 68% Cotton, 22% Viscose, 10% Polyester; Cuff/Waistband: 95% Cotton, 5% Elastane\nCountry of origin\nBangladesh\nAbout this item\nSweat jacket",
+    "observedAt": "2026-11-27T08:12:47.654Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0F8HTTDWY",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/71twxq+vbeL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0F8HTTDWY?th=1&psc=1",
+    "observedExtraDescription": "Sweat jacket.",
+    "observedSelectedColor": "8844_dark Brown",
+    "observedSelectedSize": "104-110",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 4,
+    "normalPageObserved": true
+  }
+}

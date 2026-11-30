@@ -1,0 +1,125 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0DY7Z8CYY",
+  "sourceProductId": "B0DY7Z8CYY",
+  "title": "s.Oliver Mädchen 2170634 Sweatshirt mit Kapuze",
+  "description": "Sweatshirt mit Kapuze.",
+  "images": [
+    "https://m.media-amazon.com/images/I/61SNvvMs1LL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81BkEQmUQTL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61L4VxiPGcL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71hMsRPE6nL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/615Csljz7OL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61fXtkvgC1L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21daxFlTzJL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31K5efjClHL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21LwqSLfg2L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31xiIczNQpL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21mX-0P6fmL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/213jR3+4sHL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 32.19,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0DY7WWHS8",
+      "options": {
+        "Size": "146-152 Große Größen",
+        "Color": "9999_black"
+      },
+      "price": 32.19
+    },
+    {
+      "sourceSkuId": "B0DY7ZZ5GY",
+      "options": {
+        "Size": "170-176 Große Größen",
+        "Color": "4670"
+      },
+      "price": 32.19
+    },
+    {
+      "sourceSkuId": "B0DY7Z8CYY",
+      "options": {
+        "Size": "158-164 Große Größen",
+        "Color": "9999_black"
+      },
+      "price": 32.19,
+      "image": "https://m.media-amazon.com/images/I/61SNvvMs1LL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0DY81MC73",
+      "options": {
+        "Size": "134-140 Große Größen",
+        "Color": "4670"
+      },
+      "price": 32.19
+    },
+    {
+      "sourceSkuId": "B0DY81FTSS",
+      "options": {
+        "Size": "134-140 Große Größen",
+        "Color": "9999_black"
+      },
+      "price": 32.19
+    },
+    {
+      "sourceSkuId": "B0DY821MG7",
+      "options": {
+        "Size": "158-164 Große Größen",
+        "Color": "4670"
+      },
+      "price": 32.19
+    },
+    {
+      "sourceSkuId": "B0DY81SQTS",
+      "options": {
+        "Size": "146-152 Große Größen",
+        "Color": "4670"
+      },
+      "price": 32.19
+    },
+    {
+      "sourceSkuId": "B0DY7Z4GWG",
+      "options": {
+        "Size": "170-176 Große Größen",
+        "Color": "9999_black"
+      },
+      "price": 32.19
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "26 Oct 2025",
+    "Manufacturer ": "s.Oliver Junior",
+    "ASIN ": "B0FXVHZQBW",
+    "Item model number ": "2170634",
+    "Department ": "Mädchen",
+    "Best Sellers Rank": "1,446,386 in Fashion (See Top 100 in Fashion) 1,434 in Girls' Hoodies"
+  },
+  "store": {
+    "name": "s.Oliver",
+    "url": "https://www.amazon.de/-/en/stores/EntdeckedieWeltvonsOliver/page/3CC2D299-1AED-42E5-BE08-C32A70D74586?lp_asin=B0DY7Z8CYY&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 8,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\nOuter Material: 60% Cotton, 40% Polyester; Cuff/Waistband: 77% Cotton, 19% Polyester, 4% Elastane\nCare instructions\nMachine Wash\nClosure type\nPull On\nWeave type\nPlain\nCountry of origin\nBangladesh\nAbout this item\nSweatshirt with hood",
+    "observedAt": "2026-11-27T08:12:53.991Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0DY7Z8CYY",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/61SNvvMs1LL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0DY7Z8CYY?th=1&psc=1",
+    "observedExtraDescription": "Sweatshirt mit Kapuze.",
+    "observedSelectedColor": "9999_black",
+    "observedSelectedSize": "158-164 Große Größen",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 8,
+    "normalPageObserved": true
+  }
+}

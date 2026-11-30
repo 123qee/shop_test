@@ -1,0 +1,22 @@
+{
+  "recommendation_id": "joom-cpa-cpm-migration-observe-20261127",
+  "recorded_at": "2026-11-29T11:05:58.602019+08:00",
+  "event_type": "scheduled_readonly_followup",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/广告/2026-11-29/092846-joom-cpa-cpm-migration-observe-20261127.json",
+  "previous_status": "已执行后观察/本轮未改动",
+  "status": "已执行后观察/本轮未改动",
+  "observation": {
+    "new_cpm_campaigns": 6,
+    "daily_budget_each_usd": 5,
+    "spend_usd": 2.54,
+    "purchases": 0,
+    "clicks": 57,
+    "carts": 3,
+    "status": "六个新CPM仍开，旧六CPA仍关；不以历史CPA表现认定新CPM成功"
+  },
+  "review_condition": "11/30核同步和新增漏斗，12/4按真实启用日满7天评估，考虑14天归因",
+  "no_new_evidence_reason": "本轮未对该项取得新的逐项证据，保留此前状态；不推进执行或关闭",
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-29/110558.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/广告/2026-11-29/110558.json"
+}

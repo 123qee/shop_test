@@ -1,0 +1,20 @@
+{
+  "recommendation_id": "joom-cr7-price-weight-20261129",
+  "product_id": "6aaa83a2fb5605019bbfb9c9",
+  "status": "观察中",
+  "event_type": "same_day_execution_evidence_review",
+  "before": "210变型价格和重量不一",
+  "after": "同日授权任务已核全部210变型20美元、0.5kg；本轮不重复修改",
+  "captured_at": null,
+  "evidence": "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-29/CR7价格重量-1007/执行核验.json",
+  "review_condition": "11/30核重点国家到手总价/配送，12/2三日、12/6七日；旧价订单不回改，价格与投放变化均作混杂因素",
+  "rules": [
+    "S10",
+    "S23"
+  ],
+  "recorded_at": "2026-11-29T11:24:05.194501+08:00",
+  "business_changes_this_run": false,
+  "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-29/112405.json",
+  "rule_verified_on": "2026-11-26",
+  "rule_scope": "中国卖家服装类目；逐目的国及商品适用，项目建议不等于平台效果保证"
+}

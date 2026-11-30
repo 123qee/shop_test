@@ -4,6 +4,7 @@ import { collectBatchApi, sortBatchUrl } from '../common/collect-batch-api.js';
 import { collectionSourceForUrl, isBatchProductUrl } from '@shared/collect-batches';
 import type { SourcePlatform } from '@shared/types';
 import './erp-batch.js';
+import './library-create.js';
 import type { CollectTally, Message, MessageResponse, VideoBackfillStatus } from '../common/messages.js';
 import { cleanOzonProductUrl, ozonProductId } from '../extractors/ozon.js';
 import {

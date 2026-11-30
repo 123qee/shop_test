@@ -1,0 +1,51 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0H2GYMFC6",
+  "sourceProductId": "B0H2GYMFC6",
+  "title": "Get Trend Minecraft Boys' Long-Sleeved Hoodie 128-164 cm",
+  "images": [
+    "https://m.media-amazon.com/images/I/81CZPt3jXxL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/813ZjYmzZ0L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81HSJtvAxmL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/811TxXouq+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81OZauvX6eL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91dS5b-9gOL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81hSBeb1JJL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/417yhZSh8IL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/5165ZC0elVL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51-QMBo6lDL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51On9a930iL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51BPEuk40UL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51i9+L5ml7L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51lh2Lj-UCL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "sourceSkuId": "B0H2GYMFC6",
+      "options": {},
+      "image": "https://m.media-amazon.com/images/I/81CZPt3jXxL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {},
+  "store": {
+    "name": "Brand: Get Trend",
+    "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Get+Trend"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "observedAt": "2026-11-27T08:29:13.365Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/81CZPt3jXxL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0H2GYMFC6?th=1&psc=1",
+    "observedExtraDescription": "",
+    "observedSelectedColor": "Multi Steve",
+    "observedSelectedSize": "164",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 1,
+    "normalPageObserved": true
+  }
+}

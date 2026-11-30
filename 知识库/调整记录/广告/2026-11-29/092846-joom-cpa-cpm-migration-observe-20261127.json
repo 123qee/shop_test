@@ -1,0 +1,24 @@
+{
+  "recommendation_id": "joom-cpa-cpm-migration-observe-20261127",
+  "recorded_at": "2026-11-29T09:28:46.244613+08:00",
+  "event_type": "scheduled_readonly_followup",
+  "status": "已执行后观察/本轮未改动",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/广告/2026-11-27/113432-joom-cpa-cpm-migration-observe-20261127.json",
+  "previous_status": "用户单次授权已执行，定时任务只读复查，观察中",
+  "observation": {
+    "id": "joom-cpa-cpm-migration-observe-20261127",
+    "scope": "六组新CPM",
+    "status": "已执行后观察/本轮未改动",
+    "current": "各$5/天；商品初始CPM$0.65",
+    "suggested": "各$5/天；已读取商品竞价保持原值，新增预算$0",
+    "reason": "5065曝光57点击3加购0购买、花费$2.54；热销/折扣两组仍零曝光。预算未显示限制，不因零曝光提价。",
+    "risk": "低样本与详情延迟，旧CPA好表现不能证明新CPM盈利",
+    "review": "11/30核同步和新增漏斗，12/4按真实启用日满7天评估，考虑14天归因",
+    "stop": "零曝光组先查商品可售和地区；新组若再增30点击仍无加购/购买，先钻SKU再提降价/暂停方案",
+    "confidence": "配置高，稳定效果低"
+  },
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-29/092846.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/广告/2026-11-29/092846.json",
+  "review_condition": "11/30核同步和新增漏斗，12/4按真实启用日满7天评估，考虑14天归因"
+}

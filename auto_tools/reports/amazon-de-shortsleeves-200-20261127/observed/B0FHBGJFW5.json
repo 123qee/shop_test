@@ -1,0 +1,166 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0FHBGJFW5",
+  "sourceProductId": "B0FHBGJFW5",
+  "title": "s.Oliver Junior Girls T-Shirt",
+  "description": "T-shirt.",
+  "images": [
+    "https://m.media-amazon.com/images/I/311LEdWyYrL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21CAwE3grvL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 5.59,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0FHBFY8QY",
+      "options": {
+        "Size": "116-122",
+        "Color": "Orange"
+      },
+      "price": 5.59
+    },
+    {
+      "sourceSkuId": "B0FHBGZ2MJ",
+      "options": {
+        "Size": "128-134",
+        "Color": "White"
+      },
+      "price": 5.59
+    },
+    {
+      "sourceSkuId": "B0FHBH9TQJ",
+      "options": {
+        "Size": "128-134",
+        "Color": "Orange"
+      },
+      "price": 5.59
+    },
+    {
+      "sourceSkuId": "B0FHBGJZ84",
+      "options": {
+        "Size": "128-134",
+        "Color": "Purple / Pink"
+      },
+      "price": 5.59
+    },
+    {
+      "sourceSkuId": "B0FHBGLLCS",
+      "options": {
+        "Size": "140",
+        "Color": "Purple / Pink"
+      },
+      "price": 5.59
+    },
+    {
+      "sourceSkuId": "B0FHBHLWWP",
+      "options": {
+        "Size": "140",
+        "Color": "Orange"
+      },
+      "price": 5.59
+    },
+    {
+      "sourceSkuId": "B0FHBGJFW5",
+      "options": {
+        "Size": "116-122",
+        "Color": "White"
+      },
+      "price": 5.59,
+      "image": "https://m.media-amazon.com/images/I/311LEdWyYrL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0FHBKY581",
+      "options": {
+        "Size": "104-110",
+        "Color": "Orange"
+      },
+      "price": 5.59
+    },
+    {
+      "sourceSkuId": "B0FHBHW8WZ",
+      "options": {
+        "Size": "92-98",
+        "Color": "Orange"
+      },
+      "price": 5.59
+    },
+    {
+      "sourceSkuId": "B0FHBFMCSN",
+      "options": {
+        "Size": "92-98",
+        "Color": "Purple / Pink"
+      },
+      "price": 5.59
+    },
+    {
+      "sourceSkuId": "B0FHBGLKV6",
+      "options": {
+        "Size": "104-110",
+        "Color": "White"
+      },
+      "price": 5.59
+    },
+    {
+      "sourceSkuId": "B0FHBHMLYJ",
+      "options": {
+        "Size": "140",
+        "Color": "White"
+      },
+      "price": 5.59
+    },
+    {
+      "sourceSkuId": "B0FHBG3QNH",
+      "options": {
+        "Size": "104-110",
+        "Color": "Purple / Pink"
+      },
+      "price": 5.59
+    },
+    {
+      "sourceSkuId": "B0FHBD7JWF",
+      "options": {
+        "Size": "92-98",
+        "Color": "White"
+      },
+      "price": 5.59
+    },
+    {
+      "sourceSkuId": "B0FHBHTYLY",
+      "options": {
+        "Size": "116-122",
+        "Color": "Purple / Pink"
+      },
+      "price": 5.59
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "11 July 2025",
+    "Manufacturer ": "s.Oliver Junior",
+    "ASIN ": "B0FHBJGQC8",
+    "Item model number ": "2176142",
+    "Department ": "Girl's",
+    "Best Sellers Rank": "101,556 in Fashion (See Top 100 in Fashion) 106 in Girls' T-Shirts",
+    "Customer reviews": "5.0 5.0 out of 5 stars (2) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+  },
+  "store": {
+    "name": "s.Oliver",
+    "url": "https://www.amazon.de/-/en/stores/EntdeckedieWeltvonsOliver/page/3CC2D299-1AED-42E5-BE08-C32A70D74586?lp_asin=B0FHBGJFW5&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 15,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 100% Cotton Care instructions Machine Wash Closure type Pull On Neck style Round Neck Country of origin Bangladesh About this item SOFT JERSEY MATERIAL – The short-sleeved t-shirt for girls is made from soft jersey and offers high comfort for everyday wear and leisure activities Round neck - The classic crew neck provides a timeless look and can be easily put on and taken off VIBRANT PRINT – Glitter print and foam print set cheerful accents on the shirt and make it an eye-catcher A-SHAPE FIT – The loose A-line offers plenty of freedom of movement and sits comfortably without constricting VERSATILE COMBINABLE – The solid-colored top with print detail matches jeans, leggings, or skirts and is a practical basic for every season See more About this item",
+    "observedAt": "2026-11-27T06:00:42.579Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 15,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0FHBGJFW5?th=1&psc=1",
+    "candidateCategory": "kids-short"
+  }
+}

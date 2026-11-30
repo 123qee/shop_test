@@ -1,0 +1,23 @@
+{
+  "recommendation_id": "ml-ad-access-20261129",
+  "recorded_at": "2026-11-29T09:28:46.244613+08:00",
+  "event_type": "scheduled_readonly_followup",
+  "status": "需恢复登录",
+  "previous_event": null,
+  "previous_status": null,
+  "observation": {
+    "id": "ml-ad-access-20261129",
+    "scope": "MX/BR/AR/CL/CO",
+    "status": "需恢复登录",
+    "current": null,
+    "suggested": null,
+    "reason": "销售汇总跳邮箱登录页，未取得广告账号和明细，UY未访问",
+    "review": "登录恢复后核对站点入口advertiserId与最终账户归属；此前未执行建议不叠加",
+    "stop": "不得用Joom成本或数据代替ML",
+    "confidence": "访问状态高/广告建议缺失"
+  },
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-29/092846.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/广告/2026-11-29/092846.json",
+  "review_condition": "登录恢复后核对站点入口advertiserId与最终账户归属；此前未执行建议不叠加"
+}

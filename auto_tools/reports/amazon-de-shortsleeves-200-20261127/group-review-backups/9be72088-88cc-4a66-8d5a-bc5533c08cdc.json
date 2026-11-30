@@ -1,0 +1,206 @@
+{
+  "id": "9be72088-88cc-4a66-8d5a-bc5533c08cdc",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0GVC7Z19G",
+    "sourceProductId": "B0GVC7Z19G",
+    "title": "s.Oliver Reversible Sequin T-Shirt",
+    "description": "Reversible Sequin T-Shirt",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71ywfza%2B-3L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91qtN4bgrmL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61yk4bjpsPL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F918yluCE3DL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F717VzJpRsXL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71UJB7GhKzL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31wRHds1exL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41-lL513wcL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F2193ZG45jWL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41VkhrYQ9KL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31ZIij16iuL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F211go7865kL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 13.49,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0GVC7Z19G",
+        "options": {
+          "Size": "116",
+          "Color": "5305_sky Blue"
+        },
+        "price": 13.49,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71ywfza%2B-3L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B0HGGJYRK7",
+        "options": {
+          "Size": "140",
+          "Color": "5305_sky Blue"
+        },
+        "price": 13.49
+      },
+      {
+        "sourceSkuId": "B0GVCFFLQD",
+        "options": {
+          "Size": "128",
+          "Color": "3101_light Red"
+        },
+        "price": 13.49
+      },
+      {
+        "sourceSkuId": "B0GVC2NQS2",
+        "options": {
+          "Size": "104",
+          "Color": "3101_light Red"
+        },
+        "price": 13.49
+      },
+      {
+        "sourceSkuId": "B0GVC9RYJ5",
+        "options": {
+          "Size": "104",
+          "Color": "Blue"
+        },
+        "price": 13.49
+      },
+      {
+        "sourceSkuId": "B0GVC2F9JY",
+        "options": {
+          "Size": "116",
+          "Color": "Blue"
+        },
+        "price": 13.49
+      },
+      {
+        "sourceSkuId": "B0HGGLCCKT",
+        "options": {
+          "Size": "140",
+          "Color": "5207_light Turquoise"
+        },
+        "price": 13.49
+      },
+      {
+        "sourceSkuId": "B0GVC28YW6",
+        "options": {
+          "Size": "128",
+          "Color": "Blue"
+        },
+        "price": 13.49
+      },
+      {
+        "sourceSkuId": "B0GVCC89R1",
+        "options": {
+          "Size": "116",
+          "Color": "3101_light Red"
+        },
+        "price": 13.49
+      },
+      {
+        "sourceSkuId": "B0GVC9P73X",
+        "options": {
+          "Size": "92",
+          "Color": "3101_light Red"
+        },
+        "price": 13.49
+      },
+      {
+        "sourceSkuId": "B0GVC9TYCH",
+        "options": {
+          "Size": "104",
+          "Color": "5952_navy"
+        },
+        "price": 13.49
+      },
+      {
+        "sourceSkuId": "B0GVC38BR5",
+        "options": {
+          "Size": "92",
+          "Color": "Blue"
+        },
+        "price": 13.49
+      },
+      {
+        "sourceSkuId": "B0GVCFMYWF",
+        "options": {
+          "Size": "128",
+          "Color": "5952_navy"
+        },
+        "price": 13.49
+      },
+      {
+        "sourceSkuId": "B0HGGTCFJP",
+        "options": {
+          "Size": "140",
+          "Color": "3101_light Red"
+        },
+        "price": 13.49
+      }
+    ],
+    "attributes": {
+      "Package Dimensions ": "1 x 1 x 1 cm; 5 g",
+      "Date First Available ": "29 Mar 2026",
+      "Manufacturer ": "s.Oliver Junior",
+      "ASIN ": "B0GVC7Q69G",
+      "Item model number ": "2179322",
+      "Department ": "Boy's",
+      "Best Sellers Rank": "114,152 in Fashion (See Top 100 in Fashion) 206 in Girls' T-Shirts",
+      "Customer reviews": "4.8 4.8 out of 5 stars (6) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+    },
+    "store": {
+      "name": "s.Oliver",
+      "url": "https://www.amazon.de/-/en/stores/EntdeckedieWeltvonsOliver/page/3CC2D299-1AED-42E5-BE08-C32A70D74586?lp_asin=B0GVC7Z19G&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "variantCount": 14,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR",
+      "observedProductFacts": "Material composition Outer Material: 100% Cotton; Collar: 95% Cotton, 5% Elastane Care instructions Hand Wash Only Closure type Pull On Neck style Crew Neck Country of origin Bangladesh About this item Reversible sequin detail - This girls' t-shirt made of soft jersey offers a special highlight: the front print with reversible sequins can be redesigned again and again and ensures playful fun in everyday life Soft to wear - The short-sleeved shirt made of pleasantly soft jersey material is comfortable on the skin and is perfect for leisure, school and active days Round neck with ribbed trim: The classic crew neck with ribbed trim ensures an optimal fit and makes the children's T-shirt an uncomplicated basic for any occasion Regular fit - The comfortable regular fit silhouette offers plenty of freedom of movement and can be combined with jeans, leggings or skirts Everyday basic - A robust short-sleeved shirt for girls that looks both casual and exciting thanks to the playful sequin print Occasion: N/A See more About this item",
+      "observedAt": "2026-11-27T06:01:39.924Z",
+      "collectionTask": "amazon-de-shortsleeves-200-20261127",
+      "capturedAllVariantCount": 14,
+      "capturedAllFitTypes": [],
+      "observedDetailUrl": "https://www.amazon.de/dp/B0GVC7Z19G?th=1&psc=1",
+      "candidateCategory": "kids-short",
+      "retainedVariantCount": 14,
+      "ageScopeFiltered": true,
+      "ageEvidence": {
+        "fitTypes": [],
+        "sizes": [
+          "104",
+          "116",
+          "128",
+          "140",
+          "92"
+        ]
+      },
+      "collectionReview": {
+        "task": "amazon-de-shortsleeves-200-20261127",
+        "status": "qualified",
+        "audience": "kids",
+        "category": "kids-short",
+        "reviewedAt": "2026-11-27T06:13:28.582237+00:00",
+        "evidence": "Source size/fit options and actual primary-image short-sleeve crewneck structure were reviewed"
+      }
+    },
+    "generatedSku": "5505291866883537"
+  },
+  "grouping": {
+    "groupId": "short",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1787322369866_0",
+  "createdAt": "2026-11-27T06:13:34.509Z",
+  "updatedAt": "2026-11-27T06:13:34.509Z",
+  "joomListings": []
+}

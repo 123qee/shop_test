@@ -1,0 +1,168 @@
+{
+  "id": "d49d184a-a8ad-411d-bd7e-48dfa101076a",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B08WK64V7R",
+    "sourceProductId": "B08WK64V7R",
+    "title": "Amazon Essentials Girls' Sweat Jacket Fleece Hoodie with Zip",
+    "description": "Essentials you can wear with good feeling",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91o4Jxgg0bL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81RQk9J1uiL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41jVrCgl43L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/51LbRhWnSOL._AC_SL1500_.jpg",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41Y2F9vyNvL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 12.5,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B08WK4G33L",
+        "options": {
+          "Size": "L (10)",
+          "Color": "Mottled Light Grey"
+        },
+        "price": 12.5
+      },
+      {
+        "sourceSkuId": "B08WK5RV6X",
+        "options": {
+          "Size": "2 years",
+          "Color": "Mottled Light Grey"
+        },
+        "price": 12.5
+      },
+      {
+        "sourceSkuId": "B08WK6CQC4",
+        "options": {
+          "Size": "3T",
+          "Color": "Mottled Light Grey"
+        },
+        "price": 12.5
+      },
+      {
+        "sourceSkuId": "B08WK4LFGH",
+        "options": {
+          "Size": "5 years",
+          "Color": "Mottled Light Grey"
+        },
+        "price": 12.5
+      },
+      {
+        "sourceSkuId": "B08WK64V7R",
+        "options": {
+          "Size": "XXL",
+          "Color": "Mottled Light Grey"
+        },
+        "price": 12.5,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91o4Jxgg0bL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B08WK5NSHN",
+        "options": {
+          "Size": "10 years",
+          "Color": "Mottled Light Grey"
+        },
+        "price": 12.5
+      },
+      {
+        "sourceSkuId": "B08WK6X47T",
+        "options": {
+          "Size": "M",
+          "Color": "Mottled Light Grey"
+        },
+        "price": 12.5
+      },
+      {
+        "sourceSkuId": "B08WK5T3NS",
+        "options": {
+          "Size": "S",
+          "Color": "Mottled Light Grey"
+        },
+        "price": 12.5
+      },
+      {
+        "sourceSkuId": "B08WK5WBSN",
+        "options": {
+          "Size": "4T",
+          "Color": "Mottled Light Grey"
+        },
+        "price": 12.5
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "19 Aug 2024",
+      "Manufacturer ": "Amazon Essentials",
+      "ASIN ": "B0DDN69SCJ",
+      "Item model number ": "AE1892834",
+      "Department ": "Girl's",
+      "Best Sellers Rank": "4,550 in Fashion (See Top 100 in Fashion) 1 in Girls' Hoodies",
+      "Customer reviews": "4.7 4.7 out of 5 stars (16,211) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, functi"
+    },
+    "store": {
+      "name": "Amazon Essentials",
+      "url": "https://www.amazon.de/-/en/stores/AmazonEssentials/page/FFFAD58C-CFD5-4079-80F6-1CD2540EDF9E?lp_asin=B08WK64V7R&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "variantCount": 116,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR",
+      "observedProductFacts": "Material composition Body: 56% Cotton, 44% Polyester; Hood Lining: 60% Cotton, 40% Polyester Care instructions Machine wash warm, tumble dry on low heat Closure type Zipper Weave type Rib Country of origin Indonesia About this item RELAXED FIT: Loose, comfortable fit on the body SOFT FLEECE WITH BRUSHED INTERIOR: Soft, comfortable cotton-polyester blend midweight fabric with brushed interior for a cozy, warm feel READY FOR RELAXATION OR ADVENTURE: This classic zip-up hoodie is an essential basic for any wardrobe. Ideal for adventures or everyday play Details: Lined hood. Front pockets with decorative stitching. Rib knit at cuffs, pocket edge and hem See more About this item",
+      "observedAt": "2026-11-27T06:29:55.855Z",
+      "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+      "capturedAllVariantCount": 116,
+      "capturedAllFitTypes": [],
+      "observedDetailUrl": "https://www.amazon.de/dp/B08WK64V7R?th=1&psc=1",
+      "candidateCategory": "kids-zip-hoodie-with-pockets",
+      "selectedStyleScope": {
+        "color": "Mottled Light Grey",
+        "style": null
+      },
+      "retainedVariantCount": 9,
+      "familyFingerprint": "e51288f28108f8827e37759b9fe5147840db2f756868ffaad5eced0465274eb9",
+      "ageEvidence": {
+        "fitTypes": [],
+        "sizes": [
+          "10 years",
+          "2 years",
+          "3T",
+          "4T",
+          "5 years",
+          "L (10)",
+          "M",
+          "S",
+          "XXL"
+        ]
+      },
+      "collectionReview": {
+        "task": "amazon-de-kids-hoodies-200-20261127",
+        "status": "qualified",
+        "category": "kids-zip-hoodie-with-pockets",
+        "hood": true,
+        "zipper": true,
+        "pockets": true,
+        "evidence": "Main image reviewed: hood, full zip and two front/side pockets; child sizes verified",
+        "reviewedAt": "2026-11-27T07:07:52.037185+00:00"
+      }
+    },
+    "generatedSku": "2046505557944228"
+  },
+  "grouping": {
+    "groupId": "kids-sweat",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1788938884901_0",
+  "createdAt": "2026-11-27T07:07:54.658Z",
+  "updatedAt": "2026-11-27T07:07:54.658Z",
+  "joomListings": []
+}

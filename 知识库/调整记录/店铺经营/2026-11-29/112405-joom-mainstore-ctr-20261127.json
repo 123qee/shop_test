@@ -1,0 +1,29 @@
+{
+  "recommendation_id": "joom-mainstore-ctr-20261127",
+  "priority": "P2",
+  "status": "待确认",
+  "object": "主店低点击率款及高销量保护",
+  "before": {
+    "CTR28": 0.0334,
+    "previous_CTR28": 0.0451,
+    "impressions28": 145349,
+    "clicks28": 4855
+  },
+  "after": {
+    "action": "高销量Paul Frank/Deftones/Carhartt/NBHD保持稳定；Alvin待Label修复后单独观察，再用真实主图做小批对照",
+    "business_value": null
+  },
+  "expected": "点击效率",
+  "review_condition": "3完整日看CTR、7日看购买；Alvin全店7加购1购买与CPM某活动0成交是不同口径；Gothic高销量先保留",
+  "rules": [
+    "S02",
+    "S04",
+    "S20",
+    "S26"
+  ],
+  "recorded_at": "2026-11-29T11:24:05.194501+08:00",
+  "business_changes_this_run": false,
+  "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-29/112405.json",
+  "rule_verified_on": "2026-11-26",
+  "rule_scope": "中国卖家服装类目；逐目的国及商品适用，项目建议不等于平台效果保证"
+}

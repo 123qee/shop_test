@@ -1,0 +1,2489 @@
+{
+  "captured_at": "2026-11-26T17:28:25.460931+08:00",
+  "new_amazon_total": 7,
+  "new_count": 7,
+  "records": [
+    {
+      "id": "adbfff6e-3680-457c-b100-142426018f7f",
+      "status": "collected",
+      "createdAt": "2026-11-26T09:20:51.316Z",
+      "category": "adult-long-sleeve",
+      "candidateGroup": "men-long-1",
+      "selectionEvidence": "Observed Amazon search title; adult sizing and construction must be verified from the product detail before counting.",
+      "collected": {
+        "source": "amazon",
+        "sourceUrl": "https://www.amazon.de/dp/B0FMHFVTK6",
+        "sourceProductId": "B0FMHFVTK6",
+        "title": "ROADSIGN australia Men's Long-Sleeved Shirt with Branded Print",
+        "description": "This straight-cut long-sleeved shirt proves that a classic basic top can also become a sought-after style favourite. While crew neck, straight fit and lightweight jersey material ensure the usual basic look, the front print with its vintage design stands for a high level of casuality.",
+        "images": [
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F816tbz8ThPL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71JXVVHcAiL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41ZW827iHzL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F314VrGShFML._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+        ],
+        "videos": [],
+        "price": {
+          "value": 8.49,
+          "currency": "EUR"
+        },
+        "variants": [
+          {
+            "sourceSkuId": "B0FMHWQJSX",
+            "options": {
+              "Special Size": "Standard",
+              "Size": "XXL",
+              "Color": "Blue"
+            },
+            "price": 8.49
+          },
+          {
+            "sourceSkuId": "B0FMHWWFG7",
+            "options": {
+              "Special Size": "Plus Size",
+              "Size": "3XL",
+              "Color": "Blue"
+            },
+            "price": 8.49
+          },
+          {
+            "sourceSkuId": "B0FMHFVTK6",
+            "options": {
+              "Special Size": "Standard",
+              "Size": "L",
+              "Color": "Black"
+            },
+            "price": 8.49,
+            "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F816tbz8ThPL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+          },
+          {
+            "sourceSkuId": "B0FMHR8KGP",
+            "options": {
+              "Special Size": "Standard",
+              "Size": "XL",
+              "Color": "Blue"
+            },
+            "price": 8.49
+          },
+          {
+            "sourceSkuId": "B09CJY72CF",
+            "options": {
+              "Special Size": "Standard",
+              "Size": "XL",
+              "Color": "Charcoal"
+            },
+            "price": 8.49
+          },
+          {
+            "sourceSkuId": "B09DTP6KMP",
+            "options": {
+              "Special Size": "Standard",
+              "Size": "XXL",
+              "Color": "Charcoal"
+            },
+            "price": 8.49
+          },
+          {
+            "sourceSkuId": "B0FMH3BR94",
+            "options": {
+              "Special Size": "Standard",
+              "Size": "XL",
+              "Color": "Black"
+            },
+            "price": 8.49
+          },
+          {
+            "sourceSkuId": "B0FMHP1R98",
+            "options": {
+              "Special Size": "Standard",
+              "Size": "XXL",
+              "Color": "Black"
+            },
+            "price": 8.49
+          },
+          {
+            "sourceSkuId": "B0FMHNXV1K",
+            "options": {
+              "Special Size": "Standard",
+              "Size": "M",
+              "Color": "Black"
+            },
+            "price": 8.49
+          },
+          {
+            "sourceSkuId": "B09CKHLB4S",
+            "options": {
+              "Special Size": "Standard",
+              "Size": "L",
+              "Color": "Charcoal"
+            },
+            "price": 8.49
+          },
+          {
+            "sourceSkuId": "B09CK6F4NB",
+            "options": {
+              "Special Size": "Plus Size",
+              "Size": "3XL",
+              "Color": "Charcoal"
+            },
+            "price": 8.49
+          },
+          {
+            "sourceSkuId": "B0FMHP7LCY",
+            "options": {
+              "Special Size": "Standard",
+              "Size": "L",
+              "Color": "Blue"
+            },
+            "price": 8.49
+          },
+          {
+            "sourceSkuId": "B0FMHRT97V",
+            "options": {
+              "Special Size": "Plus Size",
+              "Size": "3XL",
+              "Color": "Black"
+            },
+            "price": 8.49
+          },
+          {
+            "sourceSkuId": "B09CKCGQBR",
+            "options": {
+              "Special Size": "Standard",
+              "Size": "M",
+              "Color": "Charcoal"
+            },
+            "price": 8.49
+          }
+        ],
+        "attributes": {
+          "Package Dimensions ": "35 x 35 x 10 cm; 200 g",
+          "Date First Available ": "11 Aug 2021",
+          "Manufacturer ": "Jansen Fashion Group GmbH",
+          "ASIN ": "B0C33SZ71Z",
+          "Manufacturer reference ": "Langarmshirt",
+          "Department ": "Men's",
+          "Best Sellers Rank": "12,570 in Fashion (See Top 100 in Fashion) 117 in Men's Button-Down Shirts",
+          "Customer reviews": "4.4 4.4 out of 5 stars (63) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+        },
+        "store": {
+          "name": "ROADSIGN australia",
+          "url": "https://www.amazon.de/-/en/stores/ROADSIGNaustralia/page/B0AD6796-B689-4BD9-8C47-5D5BD792A61E?lp_asin=B0FMHFVTK6&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+        },
+        "raw": {
+          "platform": "amazon",
+          "parser": "dom+inline-json",
+          "variantCount": 14,
+          "variantPriceSource": "landing-asin",
+          "displayedCurrency": "EUR"
+        },
+        "generatedSku": "3703976336899451"
+      },
+      "qualityExclusion": null
+    },
+    {
+      "id": "5da4644a-88b3-4469-a9f6-f24cfd97da4b",
+      "status": "collected",
+      "createdAt": "2026-11-26T09:24:07.965Z",
+      "category": "adult-long-sleeve",
+      "candidateGroup": "men-long-1",
+      "selectionEvidence": "Observed Amazon search title; adult sizing and construction must be verified from the product detail before counting.",
+      "collected": {
+        "source": "amazon",
+        "sourceUrl": "https://www.amazon.de/dp/B0969H2B86",
+        "sourceProductId": "B0969H2B86",
+        "title": "Star Wars Rebel Schematic Grid Long Sleeve Shirt",
+        "description": "Stop looking for fashion help in Alderaan places! Add a little out-of-this-world style to your wardrobe with some truly epic Star Wars shirts, sweatshirts, and hoodies! Transport yourself to a galaxy far, far away with a cool new Star Wars shirt featuring Darth Vader, Luke Skywalker, Yoda, Chewbacca, Princess Leia, Boba Fett, and all your favourite Star Wars characters!",
+        "images": [
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2FA18Zbr2L5LL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81ue6qlIVLL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51c%2BqJCOWzL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+        ],
+        "videos": [],
+        "price": {
+          "value": 24.69,
+          "currency": "EUR"
+        },
+        "variants": [
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RYLLL6",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Royal Blue",
+              "Size": "M"
+            },
+            "price": 24.69
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RXPPT1",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Dark Heather Grey",
+              "Size": "XL"
+            },
+            "price": 24.69
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RYQ516",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Black",
+              "Size": "XL"
+            },
+            "price": 24.69
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RYLLL5",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Navy",
+              "Size": "S"
+            },
+            "price": 24.69
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RWWH1X",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Dark Heather Grey",
+              "Size": "M"
+            },
+            "price": 24.69
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RZR8ZR",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Black",
+              "Size": "M"
+            },
+            "price": 24.69
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RWWH1Y",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Dark Heather Grey",
+              "Size": "XXL"
+            },
+            "price": 24.69
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RYVSZH",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Royal Blue",
+              "Size": "XL"
+            },
+            "price": 24.69
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RZNR9S",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Black",
+              "Size": "L"
+            },
+            "price": 24.69
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RWWH1W",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Navy",
+              "Size": "L"
+            },
+            "price": 24.69
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RZNR9T",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Royal Blue",
+              "Size": "S"
+            },
+            "price": 24.69
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RWDLDT",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Navy",
+              "Size": "M"
+            },
+            "price": 24.69
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RWLY49",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Black",
+              "Size": "S"
+            },
+            "price": 24.69
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RYN55C",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Dark Heather Grey",
+              "Size": "L"
+            },
+            "price": 24.69
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RYK52D",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Navy",
+              "Size": "XL"
+            },
+            "price": 24.69
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RYVNKK",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Navy",
+              "Size": "XXL"
+            },
+            "price": 24.69
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RYVNKL",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Dark Heather Grey",
+              "Size": "S"
+            },
+            "price": 24.69
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RV2JNW",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Black",
+              "Size": "XXL"
+            },
+            "price": 24.69
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RXV65C",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Royal Blue",
+              "Size": "XXL"
+            },
+            "price": 24.69
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RWY6LN",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Royal Blue",
+              "Size": "L"
+            },
+            "price": 24.69
+          }
+        ],
+        "attributes": {
+          "Package Dimensions ": "25.4 x 25.4 x 5.08 cm; 226.8 g",
+          "Date First Available ": "1 Jun 2021",
+          "Manufacturer ": "Star Wars",
+          "ASIN ": "B0969H2B86",
+          "Manufacturer reference ": "A1SBCRJXADN",
+          "Department ": "Unisex",
+          "Best Sellers Rank": "169,651 in Fashion (See Top 100 in Fashion) 61 in Novelty Tank Tops 615 in Boys' Tops, T-Shirts & Shirts",
+          "Customer reviews": "4.6 4.6 out of 5 stars (18) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+        },
+        "store": {
+          "name": "Star Wars",
+          "url": "https://www.amazon.de/-/en/stores/StarWars/page/FE241724-D295-4A02-B0ED-38C3E80F8161?lp_asin=B0969H2B86&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+        },
+        "raw": {
+          "platform": "amazon",
+          "parser": "dom+inline-json",
+          "variantCount": 20,
+          "variantPriceSource": "landing-asin",
+          "displayedCurrency": "EUR"
+        },
+        "generatedSku": "6170597589717780"
+      },
+      "qualityExclusion": null
+    },
+    {
+      "id": "984c10c7-85b3-43d1-8d3a-da6a9fb40d50",
+      "status": "collected",
+      "createdAt": "2026-11-26T09:24:09.138Z",
+      "category": "adult-crew-sweatshirt",
+      "candidateGroup": "men-sweat-1",
+      "selectionEvidence": "Observed Amazon search title; adult sizing and construction must be verified from the product detail before counting.",
+      "collected": {
+        "source": "amazon",
+        "sourceUrl": "https://www.amazon.de/dp/B0CNZ97BZW",
+        "sourceProductId": "B0CNZ97BZW",
+        "title": "Neverless® Sweatshirt Men's Odin Ragnar God Nordic Runes Valhalla Viking Norse Pullover",
+        "description": "Neverless sweatshirts - timeless evergreen with modern design The classic men's sweatshirt actually comes from the sports sector. However, sweatshirts are now as versatile as never before. The classic crew neck jumpers are not only plain colours. Brands such as Neverless put the popular classic in a new light with creative designs. Trendy prints and a casual cut ensure a casual look with a modern, urban handwriting. They can be combined in many ways and can be worn almost anytime and anywhere. Relaxed comfort with the modern casual sweaters from Neverless The sweatshirts without zip and hood are made from high-quality materials and are soft brushed inside. This ensures a particularly soft feeling on the skin. The casual regular cut and the elastic cuffs offer optimal and relaxed wearing comfort - simply a men's jumper as it should be. Motif: Motif: Odin, Wotan, Rune Sign, Viking Symbols Pleasantly soft sweatware - soft combed material mix on the inside. Neckline: classic crew neck. Fit: regular fit. Elasticated cuffs. Care instructions: machine wash up to 30 degrees, wash and iron inside out, do not iron on the print. Available up to plus sizes: S / M / L / XL / XXL / 3XL / 4XL. Please refer to the picture for size chart.",
+        "images": [
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71kCRl27dEL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71adfFqtfNL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71F%2BotETf6L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F814ywNWZdjL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F7190jT9OZXL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81nrAzBJ3ZL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F413vb0MLuPL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41dtAVyf3uL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41fAll3-D1L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41YT5o8XQOL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31YuOnHeu8L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51LYO2dA3WL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+        ],
+        "videos": [],
+        "price": {
+          "value": 34.9,
+          "currency": "EUR"
+        },
+        "variants": [
+          {
+            "sourceSkuId": "B0CNZ7WPHX",
+            "options": {
+              "Color": "Berserker Black",
+              "Size": "5XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ8Z8YR",
+            "options": {
+              "Color": "Vegvisir 1 Black",
+              "Size": "XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ8QG12",
+            "options": {
+              "Color": "Fenrir Odin Black",
+              "Size": "XS"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ9T5R6",
+            "options": {
+              "Color": "Odin Raven Black",
+              "Size": "M"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ98NZ2",
+            "options": {
+              "Color": "Vegvisir 1 Navy",
+              "Size": "XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZB8WK2",
+            "options": {
+              "Color": "Odin Runes Black",
+              "Size": "M"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ98NZ1",
+            "options": {
+              "Color": "Odin Runes Black",
+              "Size": "XS"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZBDJ5J",
+            "options": {
+              "Color": "Fenrir Odin Black",
+              "Size": "M"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ98CTP",
+            "options": {
+              "Color": "Fenrir Compass 1 Black",
+              "Size": "S"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ8NNY5",
+            "options": {
+              "Color": "Odin Runes Black",
+              "Size": "5XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ9DB1F",
+            "options": {
+              "Color": "Fenrir Compass 1 Black",
+              "Size": "XXL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ7T8X9",
+            "options": {
+              "Color": "Odin Raven Black",
+              "Size": "XXL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ8JR67",
+            "options": {
+              "Color": "Fenrir Compass 1 Black",
+              "Size": "4XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ9RFXH",
+            "options": {
+              "Color": "Odin Runes Black",
+              "Size": "XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ9QY82",
+            "options": {
+              "Color": "Vegvisir 1 Navy",
+              "Size": "3 XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ98SNB",
+            "options": {
+              "Color": "Vegvisir 1 Navy",
+              "Size": "S"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZB7VVZ",
+            "options": {
+              "Color": "Fenrir Odin Black",
+              "Size": "5XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ9V763",
+            "options": {
+              "Color": "Odin Raven Black",
+              "Size": "5XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZB4HD7",
+            "options": {
+              "Color": "Vegvisir 1 Black",
+              "Size": "3 XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ9QY81",
+            "options": {
+              "Color": "Berserker Black",
+              "Size": "4XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ9CL3Q",
+            "options": {
+              "Color": "Odin Runes Black",
+              "Size": "4XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ9GWZ3",
+            "options": {
+              "Color": "Fenrir Odin Black",
+              "Size": "4XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ8R8XT",
+            "options": {
+              "Color": "Odin Runes Black",
+              "Size": "3 XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ9H135",
+            "options": {
+              "Color": "Berserker Black",
+              "Size": "L"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ8LSKD",
+            "options": {
+              "Color": "Fenrir Compass 2 Black",
+              "Size": "4XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ93FGZ",
+            "options": {
+              "Color": "Fenrir Compass 1 Black",
+              "Size": "L"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ88G76",
+            "options": {
+              "Color": "Odin Raven Black",
+              "Size": "3 XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ8WV3N",
+            "options": {
+              "Color": "Vegvisir 1 Navy",
+              "Size": "5XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ97FBC",
+            "options": {
+              "Color": "Fenrir Compass 2 Black",
+              "Size": "XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ8LKB3",
+            "options": {
+              "Color": "Fenrir Compass 1 Black",
+              "Size": "M"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ97BZW",
+            "options": {
+              "Color": "Fenrir Compass 2 Black",
+              "Size": "XXL"
+            },
+            "price": 34.9,
+            "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71kCRl27dEL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+          },
+          {
+            "sourceSkuId": "B0CNZ92HYS",
+            "options": {
+              "Color": "Odin Raven Black",
+              "Size": "XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZBS282",
+            "options": {
+              "Color": "Vegvisir 1 Black",
+              "Size": "XS"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZB4G8L",
+            "options": {
+              "Color": "Fenrir Compass 1 Black",
+              "Size": "5XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZB3FS6",
+            "options": {
+              "Color": "Odin Raven Black",
+              "Size": "4XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ8THYH",
+            "options": {
+              "Color": "Odin Raven Black",
+              "Size": "XS"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZB7LFM",
+            "options": {
+              "Color": "Vegvisir 1 Navy",
+              "Size": "M"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZBBXMP",
+            "options": {
+              "Color": "Fenrir Compass 2 Black",
+              "Size": "3 XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ9TDY4",
+            "options": {
+              "Color": "Odin Runes Black",
+              "Size": "S"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ8NFBF",
+            "options": {
+              "Color": "Fenrir Compass 1 Black",
+              "Size": "XS"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ98ZWZ",
+            "options": {
+              "Color": "Fenrir Compass 2 Black",
+              "Size": "L"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ7YH45",
+            "options": {
+              "Color": "Fenrir Odin Black",
+              "Size": "3 XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ8NDC3",
+            "options": {
+              "Color": "Fenrir Odin Black",
+              "Size": "S"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ8TGNY",
+            "options": {
+              "Color": "Berserker Black",
+              "Size": "XXL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ86CVX",
+            "options": {
+              "Color": "Fenrir Odin Black",
+              "Size": "L"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ8ZCYK",
+            "options": {
+              "Color": "Vegvisir 1 Black",
+              "Size": "4XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ8CL31",
+            "options": {
+              "Color": "Fenrir Compass 1 Black",
+              "Size": "3 XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZC43QD",
+            "options": {
+              "Color": "Vegvisir 1 Black",
+              "Size": "M"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZBSBJQ",
+            "options": {
+              "Color": "Berserker Black",
+              "Size": "XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZB1MDK",
+            "options": {
+              "Color": "Fenrir Compass 2 Black",
+              "Size": "M"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZB1JK6",
+            "options": {
+              "Color": "Fenrir Compass 1 Black",
+              "Size": "XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZB46JJ",
+            "options": {
+              "Color": "Odin Raven Black",
+              "Size": "L"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ7Y8JM",
+            "options": {
+              "Color": "Vegvisir 1 Black",
+              "Size": "5XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ9L2LD",
+            "options": {
+              "Color": "Fenrir Compass 2 Black",
+              "Size": "S"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ9F57F",
+            "options": {
+              "Color": "Berserker Black",
+              "Size": "S"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ89G2H",
+            "options": {
+              "Color": "Fenrir Odin Black",
+              "Size": "XXL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ92BPW",
+            "options": {
+              "Color": "Berserker Black",
+              "Size": "3 XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ9KGQ7",
+            "options": {
+              "Color": "Berserker Black",
+              "Size": "M"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ838WQ",
+            "options": {
+              "Color": "Odin Runes Black",
+              "Size": "L"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ95VFQ",
+            "options": {
+              "Color": "Odin Raven Black",
+              "Size": "S"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ9T6HG",
+            "options": {
+              "Color": "Vegvisir 1 Black",
+              "Size": "XXL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ9PDH6",
+            "options": {
+              "Color": "Odin Runes Black",
+              "Size": "XXL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ927X1",
+            "options": {
+              "Color": "Fenrir Compass 2 Black",
+              "Size": "5XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ8Q1T1",
+            "options": {
+              "Color": "Vegvisir 1 Navy",
+              "Size": "L"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZB4LZQ",
+            "options": {
+              "Color": "Vegvisir 1 Black",
+              "Size": "S"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ9HCQG",
+            "options": {
+              "Color": "Fenrir Compass 2 Black",
+              "Size": "XS"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ96X7P",
+            "options": {
+              "Color": "Berserker Black",
+              "Size": "XS"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ9QQ5J",
+            "options": {
+              "Color": "Vegvisir 1 Navy",
+              "Size": "4XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZBBZXQ",
+            "options": {
+              "Color": "Vegvisir 1 Navy",
+              "Size": "XXL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ951S6",
+            "options": {
+              "Color": "Vegvisir 1 Navy",
+              "Size": "XS"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ97T4T",
+            "options": {
+              "Color": "Fenrir Odin Black",
+              "Size": "XL"
+            },
+            "price": 34.9
+          },
+          {
+            "sourceSkuId": "B0CNZ87WXD",
+            "options": {
+              "Color": "Vegvisir 1 Black",
+              "Size": "L"
+            },
+            "price": 34.9
+          }
+        ],
+        "attributes": {
+          "Date First Available ": "25 Nov 2023",
+          "Manufacturer ": "Neverless",
+          "ASIN ": "B0CNZBY4JH",
+          "Item model number ": "m22771",
+          "Department ": "Men's",
+          "Best Sellers Rank": "69,155 in Fashion (See Top 100 in Fashion) 432 in Men's Sweatshirts",
+          "Customer reviews": "4.6 4.6 out of 5 stars (78) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+        },
+        "store": {
+          "name": "Neverless",
+          "url": "https://www.amazon.de/-/en/stores/Neverless%C2%AE/page/5AB6F864-372E-4ABF-B95C-053CB44AC575?lp_asin=B0CNZ97BZW&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+        },
+        "raw": {
+          "platform": "amazon",
+          "parser": "dom+inline-json",
+          "variantCount": 72,
+          "variantPriceSource": "landing-asin",
+          "displayedCurrency": "EUR"
+        },
+        "generatedSku": "3660667874303755"
+      },
+      "qualityExclusion": null
+    },
+    {
+      "id": "9df04191-7e7e-4c50-b814-22e13b340105",
+      "status": "collected",
+      "createdAt": "2026-11-26T09:24:33.346Z",
+      "category": "adult-long-sleeve",
+      "candidateGroup": "men-long-1",
+      "selectionEvidence": "Observed Amazon search title; adult sizing and construction must be verified from the product detail before counting.",
+      "collected": {
+        "source": "amazon",
+        "sourceUrl": "https://www.amazon.de/dp/B0HKF64WSJ",
+        "sourceProductId": "B0HKF64WSJ",
+        "title": "Viking Stag Eikthyrnir Vikings Runes Valhalla Celts Long Sleeve Shirt",
+        "description": "Eikthyrnir is a deer of Norse mythology. He stands on the roof of Walhalls and gnaws the branches of the tree Lärad. Ideal for any Viking and Viking fan who loves Germanic and Celtic culture. Odin & Valhalla design with a deer head. For men, men, women, children, boys & girls. Unique Viking Raven by Odin Hugin & Munin. Celtic symbol for the pagans, northmen, vikings. Valhalla shirt, Viking clothing, Vikings shirt, wolves Odin's wolf gift idea.",
+        "images": [
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2FA18Zbr2L5LL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81ue6qlIVLL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51c%2BqJCOWzL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+        ],
+        "videos": [],
+        "price": {
+          "value": 19.99,
+          "currency": "EUR"
+        },
+        "variants": [
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RZR8ZR",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Black",
+              "Size": "M"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RYN55C",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Dark Heather Grey",
+              "Size": "L"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RXSSLY",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Heather Grey",
+              "Size": "XXL"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RYK52D",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Navy",
+              "Size": "XL"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RYVNKK",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Navy",
+              "Size": "XXL"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RYVNKL",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Dark Heather Grey",
+              "Size": "S"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RXGK4C",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Heather Grey",
+              "Size": "XL"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RV2JNW",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Black",
+              "Size": "XXL"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RWY6LN",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Royal Blue",
+              "Size": "L"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RYLLL6",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Royal Blue",
+              "Size": "M"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RXPPT1",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Dark Heather Grey",
+              "Size": "XL"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RYQ516",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Black",
+              "Size": "XL"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RWTFSV",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Heather Grey",
+              "Size": "S"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RYLLL5",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Navy",
+              "Size": "S"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RYVSZJ",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Heather Grey",
+              "Size": "L"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RWWH1X",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Dark Heather Grey",
+              "Size": "M"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RWWH1Y",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Dark Heather Grey",
+              "Size": "XXL"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RYVSZH",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Royal Blue",
+              "Size": "XL"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RZNR9S",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Black",
+              "Size": "L"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RWWH1W",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Navy",
+              "Size": "L"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RZNR9T",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Royal Blue",
+              "Size": "S"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RWDLDT",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Navy",
+              "Size": "M"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RWLY49",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Black",
+              "Size": "S"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RZW7F4",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Heather Grey",
+              "Size": "M"
+            },
+            "price": 19.99
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RXV65C",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Royal Blue",
+              "Size": "XXL"
+            },
+            "price": 19.99
+          }
+        ],
+        "attributes": {
+          "Package Dimensions ": "25.4 x 25.4 x 5.08 cm; 226.8 g",
+          "Date First Available ": "19 Sep 2026",
+          "Manufacturer ": "Wikinger Store IBK",
+          "ASIN ": "B0HKF64WSJ",
+          "Manufacturer reference ": "GTHWRSR4CY4",
+          "Department ": "Unisex",
+          "Best Sellers Rank": "443,822 in Fashion (See Top 100 in Fashion) 773 in Novelty Tank Tops"
+        },
+        "store": {
+          "name": "Brand: Wikinger Store IBK",
+          "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Wikinger+Store+IBK"
+        },
+        "raw": {
+          "platform": "amazon",
+          "parser": "dom+inline-json",
+          "variantCount": 25,
+          "variantPriceSource": "landing-asin",
+          "displayedCurrency": "EUR"
+        },
+        "generatedSku": "6021223683231569"
+      },
+      "qualityExclusion": null
+    },
+    {
+      "id": "2d94dc03-ddcf-4a83-b71a-1f4fdd768faa",
+      "status": "collected",
+      "createdAt": "2026-11-26T09:24:33.778Z",
+      "category": "adult-crew-sweatshirt",
+      "candidateGroup": "men-sweat-1",
+      "selectionEvidence": "Observed Amazon search title; adult sizing and construction must be verified from the product detail before counting.",
+      "collected": {
+        "source": "amazon",
+        "sourceUrl": "https://www.amazon.de/dp/B0HKJ9R5M5",
+        "sourceProductId": "B0HKJ9R5M5",
+        "title": "Personalisierte Sweatshirt Herren - Casual Pullover Selbst Gestalten mit Foto Text Vorder/Rückseite, Custom Arbeitspullover Herbst Outfit Sport Oberteile Langarmshirt Pulli Sweater Longsleeve",
+        "description": "Individualisierbar: Gestalte deinen Sweatshirt mit deinem eigenen Foto oder Text für einen individuellen LookBequem: Die weiche, dehnbare Baumwollmischung ist atmungsaktiv, warm und knitterarmVielseitig: Der lässige, sportliche Style passt zu verschiedenen Hosen für den Alltag und Outdoor-Aktivitäten wie Spazierengehen, Joggen, Radfahren und WandernStretchmaterial: Das Material ist hochelastisch und strapazierfähig, widerstandsfähig gegen tägliche Beanspruchung und somit für häufigen Gebrauch geeignet. Bei richtiger Pflege (Handwäsche/Maschinenwäsche in kaltem Wasser, Trocknen im Schatten) behält es lange-zeit seine Form und Struktur und beugt so Falten und Verformungen vorGrößentipp: Wähle deine Wunschgröße mithilfe der Größentabelle – egal, ob du eine enge oder lockere Passform bevorzugstVielseitiger Stil: Der lässige, sportliche Stil lässt sich leicht mit verschiedenen Hosen kombinieren und ist somit ideal für den Alltag, die Schule, jedes Wetter und Outdoor-Aktivitäten wie Spazierengehen und Joggen",
+        "images": [
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71dWXdTaUrL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61zBo1PWuQL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61C878Lwd6L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F711wKT8a9hL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61S31SbHJsL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41pKNVFh9vL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41g93Kh-g5L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31f-Whk8PwL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51A6zxnolWL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31BTH5u30cL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+        ],
+        "videos": [],
+        "price": {
+          "value": 19.97,
+          "currency": "EUR"
+        },
+        "variants": [
+          {
+            "sourceSkuId": "B0HKJKPHD4",
+            "options": {
+              "Size": "3XL",
+              "Color": "White"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJ98Q8R",
+            "options": {
+              "Size": "L",
+              "Color": "Yellow"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJ9XK5Z",
+            "options": {
+              "Size": "XL",
+              "Color": "01 Black"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJKMHQ4",
+            "options": {
+              "Size": "L",
+              "Color": "Navy"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJGD6B4",
+            "options": {
+              "Size": "L",
+              "Color": "Mint Green"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJDCLT9",
+            "options": {
+              "Size": "M",
+              "Color": "Gray"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJH332K",
+            "options": {
+              "Size": "3XL",
+              "Color": "Green"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJG12NX",
+            "options": {
+              "Size": "3XL",
+              "Color": "Navy"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJ7DW45",
+            "options": {
+              "Size": "4XL",
+              "Color": "White"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJCF7DX",
+            "options": {
+              "Size": "3XL",
+              "Color": "Gray"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJ93X4R",
+            "options": {
+              "Size": "M",
+              "Color": "Red"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJHHN5F",
+            "options": {
+              "Size": "XL",
+              "Color": "Navy"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJ9BPMY",
+            "options": {
+              "Size": "M",
+              "Color": "Darkgray"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJ9R5M5",
+            "options": {
+              "Size": "4XL",
+              "Color": "Red"
+            },
+            "price": 19.97,
+            "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71dWXdTaUrL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+          },
+          {
+            "sourceSkuId": "B0HKJHGLZD",
+            "options": {
+              "Size": "M",
+              "Color": "Pink"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJM2QWW",
+            "options": {
+              "Size": "XXL",
+              "Color": "Wine Red"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJH71D2",
+            "options": {
+              "Size": "M",
+              "Color": "Wine Red"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJ8VFBM",
+            "options": {
+              "Size": "4XL",
+              "Color": "Olive Green"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJB4FWW",
+            "options": {
+              "Size": "XXL",
+              "Color": "Green"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJDSHKK",
+            "options": {
+              "Size": "3XL",
+              "Color": "Pink"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJ8512T",
+            "options": {
+              "Size": "XL",
+              "Color": "Mint Green"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJ9ZC3L",
+            "options": {
+              "Size": "XL",
+              "Color": "White"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJ9B9PB",
+            "options": {
+              "Size": "XXL",
+              "Color": "01 Black"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJDHKRQ",
+            "options": {
+              "Size": "XL",
+              "Color": "Wine Red"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJC71JB",
+            "options": {
+              "Size": "XL",
+              "Color": "Red"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJFX8T8",
+            "options": {
+              "Size": "4XL",
+              "Color": "Mint Green"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJGN96V",
+            "options": {
+              "Size": "4XL",
+              "Color": "Purple"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJD6V46",
+            "options": {
+              "Size": "L",
+              "Color": "Red"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJHP3XL",
+            "options": {
+              "Size": "XXL",
+              "Color": "Gray"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJL1M1T",
+            "options": {
+              "Size": "XL",
+              "Color": "Gray"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJC8DXY",
+            "options": {
+              "Size": "XL",
+              "Color": "Purple"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJHCHTC",
+            "options": {
+              "Size": "XL",
+              "Color": "Blue"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJHNBCF",
+            "options": {
+              "Size": "XXL",
+              "Color": "Yellow"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJJ1LMQ",
+            "options": {
+              "Size": "M",
+              "Color": "01 Black"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJL8Y4Q",
+            "options": {
+              "Size": "M",
+              "Color": "Orange"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJNJ2YK",
+            "options": {
+              "Size": "3XL",
+              "Color": "Red"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJLPZWQ",
+            "options": {
+              "Size": "L",
+              "Color": "Gray"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJF3NM9",
+            "options": {
+              "Size": "XXL",
+              "Color": "Mint Green"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJHKQJS",
+            "options": {
+              "Size": "XXL",
+              "Color": "Purple"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJ9CPWQ",
+            "options": {
+              "Size": "3XL",
+              "Color": "Darkgray"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJH9HNG",
+            "options": {
+              "Size": "L",
+              "Color": "Darkgray"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJMM4M9",
+            "options": {
+              "Size": "M",
+              "Color": "Green"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJHRTL5",
+            "options": {
+              "Size": "XXL",
+              "Color": "Blue"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJ6R4LS",
+            "options": {
+              "Size": "XL",
+              "Color": "Yellow"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJGH8FS",
+            "options": {
+              "Size": "XL",
+              "Color": "Green"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJGVGZV",
+            "options": {
+              "Size": "4XL",
+              "Color": "Pink"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJHDHML",
+            "options": {
+              "Size": "3XL",
+              "Color": "Wine Red"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJHQN1Y",
+            "options": {
+              "Size": "4XL",
+              "Color": "Green"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJGVGZS",
+            "options": {
+              "Size": "4XL",
+              "Color": "Orange"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJHMHJQ",
+            "options": {
+              "Size": "4XL",
+              "Color": "Navy"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJL9KVR",
+            "options": {
+              "Size": "3XL",
+              "Color": "Blue"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJJSKZD",
+            "options": {
+              "Size": "4XL",
+              "Color": "Yellow"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJHJB25",
+            "options": {
+              "Size": "M",
+              "Color": "Navy"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJDLQLS",
+            "options": {
+              "Size": "L",
+              "Color": "White"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJPNDJ8",
+            "options": {
+              "Size": "XXL",
+              "Color": "Olive Green"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJ9G612",
+            "options": {
+              "Size": "M",
+              "Color": "White"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJL6632",
+            "options": {
+              "Size": "XXL",
+              "Color": "Red"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJDC462",
+            "options": {
+              "Size": "4XL",
+              "Color": "Gray"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJD5MY7",
+            "options": {
+              "Size": "L",
+              "Color": "Purple"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJPQNDC",
+            "options": {
+              "Size": "M",
+              "Color": "Purple"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJ8Z7SS",
+            "options": {
+              "Size": "4XL",
+              "Color": "Darkgray"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJJH3XS",
+            "options": {
+              "Size": "M",
+              "Color": "Blue"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJD2CJG",
+            "options": {
+              "Size": "M",
+              "Color": "Olive Green"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJCFLQ2",
+            "options": {
+              "Size": "XXL",
+              "Color": "White"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJLWZ17",
+            "options": {
+              "Size": "L",
+              "Color": "Orange"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJ9PS77",
+            "options": {
+              "Size": "4XL",
+              "Color": "Blue"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJFX5W9",
+            "options": {
+              "Size": "XXL",
+              "Color": "Orange"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJC913W",
+            "options": {
+              "Size": "XL",
+              "Color": "Pink"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJH8BQ6",
+            "options": {
+              "Size": "XXL",
+              "Color": "Pink"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJQZJNR",
+            "options": {
+              "Size": "XL",
+              "Color": "Darkgray"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJKSKVP",
+            "options": {
+              "Size": "XL",
+              "Color": "Olive Green"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJGN3D2",
+            "options": {
+              "Size": "XL",
+              "Color": "Orange"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJ9YY9W",
+            "options": {
+              "Size": "3XL",
+              "Color": "Purple"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJGK2DH",
+            "options": {
+              "Size": "L",
+              "Color": "Blue"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJNN7LT",
+            "options": {
+              "Size": "3XL",
+              "Color": "Olive Green"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJFPFDX",
+            "options": {
+              "Size": "L",
+              "Color": "Olive Green"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJ6HXSQ",
+            "options": {
+              "Size": "L",
+              "Color": "Green"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJ6PSNF",
+            "options": {
+              "Size": "L",
+              "Color": "Pink"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJ9VNZ6",
+            "options": {
+              "Size": "L",
+              "Color": "Wine Red"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJK8MKD",
+            "options": {
+              "Size": "L",
+              "Color": "01 Black"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJHJQL3",
+            "options": {
+              "Size": "M",
+              "Color": "Yellow"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJGLQW3",
+            "options": {
+              "Size": "3XL",
+              "Color": "Mint Green"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJL8L17",
+            "options": {
+              "Size": "4XL",
+              "Color": "01 Black"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJHFB1C",
+            "options": {
+              "Size": "M",
+              "Color": "Mint Green"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJNHSFQ",
+            "options": {
+              "Size": "XXL",
+              "Color": "Darkgray"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJD6JSR",
+            "options": {
+              "Size": "3XL",
+              "Color": "Yellow"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJ73KXH",
+            "options": {
+              "Size": "3XL",
+              "Color": "Orange"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJD5KLH",
+            "options": {
+              "Size": "4XL",
+              "Color": "Wine Red"
+            },
+            "price": 19.97
+          },
+          {
+            "sourceSkuId": "B0HKJDGK1P",
+            "options": {
+              "Size": "XXL",
+              "Color": "Navy"
+            },
+            "price": 19.97
+          }
+        ],
+        "attributes": {
+          "Date First Available ": "19 Nov 2026",
+          "Manufacturer ": "herren pullover selbst gestalten",
+          "ASIN ": "B0HS8DL3TL",
+          "Best Sellers Rank": "71,711 in Fashion (See Top 100 in Fashion) 448 in Men's Sweatshirts"
+        },
+        "store": {
+          "name": "Brand: Generisch",
+          "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Generisch"
+        },
+        "raw": {
+          "platform": "amazon",
+          "parser": "dom+inline-json",
+          "variantCount": 89,
+          "variantPriceSource": "landing-asin",
+          "displayedCurrency": "EUR"
+        },
+        "generatedSku": "7788811510762952"
+      },
+      "qualityExclusion": null
+    },
+    {
+      "id": "e9e67c95-ab6d-4f11-8db9-759eb3f61bf0",
+      "status": "collected",
+      "createdAt": "2026-11-26T09:24:56.591Z",
+      "category": "adult-long-sleeve",
+      "candidateGroup": "men-long-1",
+      "selectionEvidence": "Observed Amazon search title; adult sizing and construction must be verified from the product detail before counting.",
+      "collected": {
+        "source": "amazon",
+        "sourceUrl": "https://www.amazon.de/dp/B0G35WPSMZ",
+        "sourceProductId": "B0G35WPSMZ",
+        "title": "Ford Mustang Horse Long Sleeve Shirt",
+        "description": "This bold and nostalgic design brings the legendary Mustang spirit roaring in sight with a fusion of classic style, raw horsepower, and cinematic energy. Front and center glides the distinctive 1967 Ford Mustang, caught in a rich, shiny red that seems to shimmer with the promise of open roads and memorable travels. Its polished chrome details capture the light as if reflecting miles of adventure, while the iconic Mustang emblem anchors the grille with quiet authority. The car feels alive with momentum, almost ready to rise forward from the artwork itself. Behind it loads a powerful wild mustang, the mane flows and muscles tense with fearless movements. This spirited companion feels like the vivid embodiment of Mustang heritage, a reminder that the heart of the vehicle has always been rooted in freedom, strength, and the untamed beauty of the American landscape. The backdrop extends into a dramatic desert scene, with towering rock formations standing under a sky with warm sunset tones, grounding the design in a timeless, harsh atmosphere. The name Ford rises boldly across the scene, adding a touch of heritage that connects each element together. The Mustang lettering underneath reinforces the distinctive identity of a vehicle that has inspired generations of drivers and dreamers. Every detail in this artwork is thoughtfully layered to evoke emotions, whether you admire the precision of the classic 1967 model, the wild grace of the galloping horse, or the evocative environment that hints at endless possibilities. This design captures not just a car, but a legacy based on speed, passion and the thrill of forging your own path. It invites anyone who sees it to feel the onslaught of ignition, the pull of the horizon, and the unforgettable spirit that Mustang represents.",
+        "images": [
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2FA18Zbr2L5LL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81ue6qlIVLL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51c%2BqJCOWzL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+        ],
+        "videos": [],
+        "price": {
+          "value": 19.54,
+          "currency": "EUR"
+        },
+        "variants": [
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RXPPT1",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Dark Heather Grey",
+              "Size": "XL"
+            },
+            "price": 19.54
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RYQ516",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Black",
+              "Size": "XL"
+            },
+            "price": 19.54
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RYLLL5",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Navy",
+              "Size": "S"
+            },
+            "price": 19.54
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RWWH1X",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Dark Heather Grey",
+              "Size": "M"
+            },
+            "price": 19.54
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RZR8ZR",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Black",
+              "Size": "M"
+            },
+            "price": 19.54
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RWWH1Y",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Dark Heather Grey",
+              "Size": "XXL"
+            },
+            "price": 19.54
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RZNR9S",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Black",
+              "Size": "L"
+            },
+            "price": 19.54
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RWWH1W",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Navy",
+              "Size": "L"
+            },
+            "price": 19.54
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RWDLDT",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Navy",
+              "Size": "M"
+            },
+            "price": 19.54
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RWLY49",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Black",
+              "Size": "S"
+            },
+            "price": 19.54
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RYN55C",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Dark Heather Grey",
+              "Size": "L"
+            },
+            "price": 19.54
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RYK52D",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Navy",
+              "Size": "XL"
+            },
+            "price": 19.54
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RYVNKK",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Navy",
+              "Size": "XXL"
+            },
+            "price": 19.54
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RYVNKL",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Dark Heather Grey",
+              "Size": "S"
+            },
+            "price": 19.54
+          },
+          {
+            "sourceSkuId": "MC_Assembly_1#B078RV2JNW",
+            "options": {
+              "Fit Type": "Adult Unisex",
+              "Color": "Black",
+              "Size": "XXL"
+            },
+            "price": 19.54
+          }
+        ],
+        "attributes": {
+          "Package Dimensions ": "25.4 x 25.4 x 5.08 cm; 226.8 g",
+          "Date First Available ": "20 Nov 2025",
+          "Manufacturer ": "Ford",
+          "ASIN ": "B0G35WPSMZ",
+          "Manufacturer reference ": "T9SB3WA0Z8J",
+          "Department ": "Unisex",
+          "Best Sellers Rank": "191,720 in Fashion (See Top 100 in Fashion) 94 in Novelty Tank Tops"
+        },
+        "store": {
+          "name": "Ford",
+          "url": "https://www.amazon.de/-/en/stores/FORD/page/2C72007A-3417-44D8-AF03-6688289AB783?lp_asin=B0G35WPSMZ&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+        },
+        "raw": {
+          "platform": "amazon",
+          "parser": "dom+inline-json",
+          "variantCount": 15,
+          "variantPriceSource": "landing-asin",
+          "displayedCurrency": "EUR"
+        },
+        "generatedSku": "1222049882835869"
+      },
+      "qualityExclusion": null
+    },
+    {
+      "id": "a5c9edff-ade4-45d2-b903-1b8d9d478c2d",
+      "status": "collected",
+      "createdAt": "2026-11-26T09:25:25.086Z",
+      "category": "adult-crew-sweatshirt",
+      "candidateGroup": "men-sweat-1",
+      "selectionEvidence": "Observed Amazon search title; adult sizing and construction must be verified from the product detail before counting.",
+      "collected": {
+        "source": "amazon",
+        "sourceUrl": "https://www.amazon.de/dp/B0H5TCT7LQ",
+        "sourceProductId": "B0H5TCT7LQ",
+        "title": "Baxboy Men's Sweatshirt Biker Long Sleeve Crew Neck Men's Jumper Sweater Shirt with Print 607",
+        "description": "Details and highlights: round neck, straight hem, print on the front, fabric patch on the front hem. 2 different print options. Timeless, classic men's jumper made from high-quality and comfortable cotton blend. Whether at home, at a party or as a work jumper - these stylish and fashionable sweatshirts are a must-have in any wardrobe. Long sleeve. This jumper is super comfortable to wear thanks to its high-quality and soft material quality. This sweatshirt makes comfortable, stylish and casual looks a breeze. Whether with jeans, chinos or jogging bottoms, this hooded shirt is an indispensable and always easy to combine basic for your wardrobe. What you get: exactly what you ordered - impeccable quality, great and modern styles",
+        "images": [
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91Ilrgn2gpL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91vYz5dlvdL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91ZzqlL97VL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91YP6A27bNL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F516a8okfprL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51dzxliZQBL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51LjQEFx6zL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+          "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51wyWwv9usL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+        ],
+        "videos": [],
+        "price": {
+          "value": 29.95,
+          "currency": "EUR"
+        },
+        "variants": [
+          {
+            "sourceSkuId": "B0H5TQY2GN",
+            "options": {
+              "Size": "XL",
+              "Color": "Bordeaux Red"
+            },
+            "price": 29.95
+          },
+          {
+            "sourceSkuId": "B0H5TT4LR1",
+            "options": {
+              "Size": "S",
+              "Color": "Gray"
+            },
+            "price": 29.95
+          },
+          {
+            "sourceSkuId": "B0H5TCT7LQ",
+            "options": {
+              "Size": "L",
+              "Color": "Gray"
+            },
+            "price": 29.95,
+            "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91Ilrgn2gpL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+          },
+          {
+            "sourceSkuId": "B0H5T1SYG9",
+            "options": {
+              "Size": "XL",
+              "Color": "Gray"
+            },
+            "price": 29.95
+          },
+          {
+            "sourceSkuId": "B0H5TG7SDY",
+            "options": {
+              "Size": "XXL",
+              "Color": "Navy"
+            },
+            "price": 29.95
+          },
+          {
+            "sourceSkuId": "B0H5TJZCC9",
+            "options": {
+              "Size": "L",
+              "Color": "Bordeaux Red"
+            },
+            "price": 29.95
+          },
+          {
+            "sourceSkuId": "B0H5SYFWWP",
+            "options": {
+              "Size": "XXL",
+              "Color": "Bordeaux Red"
+            },
+            "price": 29.95
+          },
+          {
+            "sourceSkuId": "B0H5T8JV7D",
+            "options": {
+              "Size": "XXL",
+              "Color": "Gray"
+            },
+            "price": 29.95
+          },
+          {
+            "sourceSkuId": "B0H5TJR3F7",
+            "options": {
+              "Size": "L",
+              "Color": "Charcoal"
+            },
+            "price": 29.95
+          },
+          {
+            "sourceSkuId": "B0H5TGJQRQ",
+            "options": {
+              "Size": "M",
+              "Color": "Charcoal"
+            },
+            "price": 29.95
+          },
+          {
+            "sourceSkuId": "B0H5TZW9T6",
+            "options": {
+              "Size": "S",
+              "Color": "Navy"
+            },
+            "price": 29.95
+          },
+          {
+            "sourceSkuId": "B0H5TDL4KG",
+            "options": {
+              "Size": "S",
+              "Color": "Charcoal"
+            },
+            "price": 29.95
+          },
+          {
+            "sourceSkuId": "B0H5T4LXBH",
+            "options": {
+              "Size": "S",
+              "Color": "Bordeaux Red"
+            },
+            "price": 29.95
+          },
+          {
+            "sourceSkuId": "B0H5TT73BV",
+            "options": {
+              "Size": "XXL",
+              "Color": "Charcoal"
+            },
+            "price": 29.95
+          },
+          {
+            "sourceSkuId": "B0H5TZVP5G",
+            "options": {
+              "Size": "M",
+              "Color": "Bordeaux Red"
+            },
+            "price": 29.95
+          },
+          {
+            "sourceSkuId": "B0H5SVM47Q",
+            "options": {
+              "Size": "XL",
+              "Color": "Navy"
+            },
+            "price": 29.95
+          },
+          {
+            "sourceSkuId": "B0H5TL8BRT",
+            "options": {
+              "Size": "L",
+              "Color": "Navy"
+            },
+            "price": 29.95
+          },
+          {
+            "sourceSkuId": "B0H5THGPPG",
+            "options": {
+              "Size": "XL",
+              "Color": "Charcoal"
+            },
+            "price": 29.95
+          },
+          {
+            "sourceSkuId": "B0H5TL5VKS",
+            "options": {
+              "Size": "M",
+              "Color": "Navy"
+            },
+            "price": 29.95
+          },
+          {
+            "sourceSkuId": "B0H5TBTDMP",
+            "options": {
+              "Size": "M",
+              "Color": "Gray"
+            },
+            "price": 29.95
+          }
+        ],
+        "attributes": {
+          "Item Weight ": "400 g",
+          "Date First Available ": "17 Jun 2026",
+          "Manufacturer ": "Baxboy",
+          "ASIN ": "B0H5TL4MYS",
+          "Department ": "Men's",
+          "Best Sellers Rank": "42,800 in Fashion (See Top 100 in Fashion) 263 in Men's Sweatshirts",
+          "Customer reviews": "5.0 5.0 out of 5 stars (1) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+        },
+        "store": {
+          "name": "Brand: Baxboy",
+          "url": "https://www.amazon.de/-/en/Baxboy/b/ref=bl_sl_s_ap_web_19170965031?ie=UTF8&node=19170965031&field-lbr_brands_browse-bin=Baxboy"
+        },
+        "raw": {
+          "platform": "amazon",
+          "parser": "dom+inline-json",
+          "variantCount": 20,
+          "variantPriceSource": "landing-asin",
+          "displayedCurrency": "EUR"
+        },
+        "generatedSku": "6944564931755401"
+      },
+      "qualityExclusion": null
+    }
+  ]
+}

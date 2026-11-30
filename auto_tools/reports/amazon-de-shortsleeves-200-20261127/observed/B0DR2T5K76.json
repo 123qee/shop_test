@@ -1,0 +1,74 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0DR2T5K76",
+  "sourceProductId": "B0DR2T5K76",
+  "title": "TOMEEK T Shirt Women's Summer Basic Shirt Crew Neck Short Sleeve T-Shirts Cotton Summer Tops Printed Casual Tee Shirts Black Tops Loose",
+  "images": [
+    "https://m.media-amazon.com/images/I/61SOAf6K4hL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71B8IHDNS4L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/710EMnZFqeL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71epMuuldBL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41o9kG3DoNL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41k2mNh2C0L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41JIcEFw9vL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41dQq5DtpVL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/5181V2JbuNL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 9.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0DR2Q8V3J",
+      "options": {
+        "Color": "Dandelion",
+        "Size": "XL"
+      },
+      "price": 9.99
+    },
+    {
+      "sourceSkuId": "B0DR2R7YHD",
+      "options": {
+        "Color": "Yellow (Sunflower)",
+        "Size": "XXL"
+      },
+      "price": 9.99
+    },
+    {
+      "sourceSkuId": "B0DR2T5K76",
+      "options": {
+        "Color": "Planets",
+        "Size": "L"
+      },
+      "price": 9.99,
+      "image": "https://m.media-amazon.com/images/I/61SOAf6K4hL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "26 Dec 2024",
+    "ASIN ": "B0DRKF6S1L",
+    "Department ": "Women's",
+    "Best Sellers Rank": "309,034 in Fashion (See Top 100 in Fashion) 3,232 in Women's T-Shirts",
+    "Customer reviews": "4.3 4.3 out of 5 stars (294) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function "
+  },
+  "store": {
+    "name": "TOMEEK",
+    "url": "https://www.amazon.de/-/en/stores/TOMEEK%E5%86%AC%E5%AD%A3/page/FB6BCEEA-F299-4A15-8638-427AF6E39AEE?lp_asin=B0DR2T5K76&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 3,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 100% Cotton Care instructions Machine Wash Closure type Pull On Neck style Crew Neck Country of origin China About this item High-quality fabric: this black printed summer T-shirt for women is made from 100% cotton. Fabric is soft and stretchy, breathable and comfortable. (Women's tops/t-shirt women's cotton/short sleeve summer t-shirt/cotton tops) Design: The TOMEEK T-shirt for women is a classic style with crew neck and a variety of different prints, including hearts, feathers, cats, puppies, sunflowers, and more. PERFECT COMBINATION This comfortable and lightweight women's t-shirt is very versatile and can be easily paired with shorts, jeans, pants, bustiers, leggings and much more. Occasion: This women's top is suitable for all occasions, whether you are at home, on a date, shopping, at work, school, traveling, sports, or other occasions, this T-shirt can be perfectly adapted. Washing recommendation: The women's T-shirt is machine washable, please air dry naturally, do not bleach, hang to dry. If you have any questions, please contact us directly. See more About this item",
+    "observedAt": "2026-11-27T05:57:55.044Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 3,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0DR2T5K76?th=1&psc=1",
+    "candidateCategory": "adult-short"
+  }
+}

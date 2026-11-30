@@ -7,6 +7,11 @@
       "runtimeArgs": ["--prefix", "server", "run", "dev"],
       "port": 8787,
       "url": "http://localhost:8787"
+    },
+    {
+      "name": "library-verify",
+      "port": 5199,
+      "url": "http://localhost:5199"
     }
   ]
 }

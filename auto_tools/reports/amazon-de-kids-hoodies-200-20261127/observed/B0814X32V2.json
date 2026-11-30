@@ -1,0 +1,55 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0814X32V2",
+  "sourceProductId": "B0814X32V2",
+  "title": "Champion Boys Boy-Graphic Full Zip Hoodie Hoodie, Green (Gs511), XL",
+  "description": "Our Graphic Shop line is inspired by our graphic print logo with a comfortable fit and summer colors.",
+  "images": [
+    "https://m.media-amazon.com/images/I/61ccN3KKIPL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71r8grEpkcL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71OinnCU3VL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/718hik2OULL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/310cBxUDb8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31zyNlRIeEL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31wO5MPyPgL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31xdOY3E6bL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 37.54,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0814X32V2",
+      "options": {},
+      "price": 37.54,
+      "image": "https://m.media-amazon.com/images/I/61ccN3KKIPL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "40 x 30 x 4 cm; 300 g",
+    "Date First Available ": "15 July 2025",
+    "Manufacturer ": "Champion",
+    "ASIN ": "B0814X32V2",
+    "Item model number ": "307549",
+    "Department ": "Boy's"
+  },
+  "store": {
+    "name": "Champion",
+    "url": "https://www.amazon.de/-/en/stores/CHAMPION/page/D275F2DE-919A-4F03-A081-7F3848FF7D8B?lp_asin=B0814X32V2&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 55% Cotton, 45% Polyester Care instructions Machine Wash About this item Made with durable materials and construction Deep front pockets Smooth zip See more About this item",
+    "observedAt": "2026-11-27T06:28:57.832Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "capturedAllVariantCount": 1,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0814X32V2?th=1&psc=1",
+    "candidateCategory": "kids-hoodie"
+  }
+}

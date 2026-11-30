@@ -1,0 +1,20 @@
+{
+  "recommendation_id": "joom-top-products-preserve-20261127",
+  "recorded_at": "2026-11-27T11:51:50.831690+08:00",
+  "event_type": "readonly_followup",
+  "status": "观察中/建议未执行",
+  "previous_event": null,
+  "previous_status": null,
+  "observation": {
+    "id": "joom-top-products-preserve-20261127",
+    "priority": "P2",
+    "status": "观察中/建议未执行",
+    "scope": "高销量商品",
+    "reason": "NBHD7天56点击17加购8购买；CR7套装107点击24加购5购买。",
+    "action": "保留当前商品内容，优先保障尺码供给和履约；广告沿用本日广告报告观察建议。",
+    "review": "本次未提高预算。全CPA转CPM已由此前用户授权执行；不能继续沿用旧CPA建议。"
+  },
+  "business_changes": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/店铺经营/2026-11-27/115150.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+}

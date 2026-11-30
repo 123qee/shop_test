@@ -1,0 +1,3557 @@
+{
+  "schema_version": 3,
+  "automation_id": "joom-2",
+  "recorded_at": "2026-11-29T09:31:51.161905+08:00",
+  "trigger_at": "2026-11-29T01:29:27.871Z",
+  "report_timezone": "Asia/Shanghai",
+  "run_status": "partial_blocked_by_pending_manual_browser_takeover",
+  "browser_used_this_run": false,
+  "business_settings_changed_this_run": false,
+  "blocker": {
+    "reason": "前一广告任务已交接美客多登录，用户尚未回复完成或返回控制；等待期间不能进行任何CUA操作",
+    "joom_login_status": null,
+    "mercadolibre_login_status": "登录页（来自同日广告任务），尚无完成证据",
+    "not_a_joom_auth_failure": true
+  },
+  "coverage": [
+    {
+      "platform": "Joom",
+      "store": "jh",
+      "country": null,
+      "source": "https://merchant.joom.com/panel/analytics/orders",
+      "captured_at": null,
+      "evaluated_at": "2026-11-29T09:31:51.161905+08:00",
+      "platform_timezone": null,
+      "window_start": null,
+      "window_end": null,
+      "data_updated_at": null,
+      "currency": null,
+      "completeness": "未采集：此前美客多登录人工接管仍在等待用户返回，本轮未操作浏览器",
+      "windows": {
+        "latest_complete_day": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous_complete_day": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "last7": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous7": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "last28": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous28": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        }
+      },
+      "reason": "manual_browser_takeover_pending"
+    },
+    {
+      "platform": "Joom",
+      "store": "jwh second",
+      "country": null,
+      "source": "https://merchant.joom.com/panel/analytics/orders",
+      "captured_at": null,
+      "evaluated_at": "2026-11-29T09:31:51.161905+08:00",
+      "platform_timezone": null,
+      "window_start": null,
+      "window_end": null,
+      "data_updated_at": null,
+      "currency": null,
+      "completeness": "未采集：此前美客多登录人工接管仍在等待用户返回，本轮未操作浏览器",
+      "windows": {
+        "latest_complete_day": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous_complete_day": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "last7": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous7": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "last28": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous28": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        }
+      },
+      "reason": "manual_browser_takeover_pending"
+    },
+    {
+      "platform": "Joom",
+      "store": "Nineteen Wear",
+      "country": null,
+      "source": "https://merchant.joom.com/panel/analytics/orders",
+      "captured_at": null,
+      "evaluated_at": "2026-11-29T09:31:51.161905+08:00",
+      "platform_timezone": null,
+      "window_start": null,
+      "window_end": null,
+      "data_updated_at": null,
+      "currency": null,
+      "completeness": "未采集：此前美客多登录人工接管仍在等待用户返回，本轮未操作浏览器",
+      "windows": {
+        "latest_complete_day": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous_complete_day": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "last7": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous7": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "last28": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous28": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        }
+      },
+      "reason": "manual_browser_takeover_pending"
+    },
+    {
+      "platform": "Mercado Libre",
+      "store": null,
+      "country": "MX",
+      "source": "https://sellers.mercadolibre.com/sales-summary",
+      "captured_at": null,
+      "evaluated_at": "2026-11-29T09:31:51.161905+08:00",
+      "platform_timezone": null,
+      "window_start": null,
+      "window_end": null,
+      "data_updated_at": null,
+      "currency": null,
+      "completeness": "未采集：此前美客多登录人工接管仍在等待用户返回，本轮未操作浏览器",
+      "windows": {
+        "latest_complete_day": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous_complete_day": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "last7": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous7": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "last28": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous28": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        }
+      },
+      "reason": "manual_browser_takeover_pending"
+    },
+    {
+      "platform": "Mercado Libre",
+      "store": null,
+      "country": "BR",
+      "source": "https://sellers.mercadolibre.com/sales-summary",
+      "captured_at": null,
+      "evaluated_at": "2026-11-29T09:31:51.161905+08:00",
+      "platform_timezone": null,
+      "window_start": null,
+      "window_end": null,
+      "data_updated_at": null,
+      "currency": null,
+      "completeness": "未采集：此前美客多登录人工接管仍在等待用户返回，本轮未操作浏览器",
+      "windows": {
+        "latest_complete_day": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous_complete_day": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "last7": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous7": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "last28": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous28": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        }
+      },
+      "reason": "manual_browser_takeover_pending"
+    },
+    {
+      "platform": "Mercado Libre",
+      "store": null,
+      "country": "AR",
+      "source": "https://sellers.mercadolibre.com/sales-summary",
+      "captured_at": null,
+      "evaluated_at": "2026-11-29T09:31:51.161905+08:00",
+      "platform_timezone": null,
+      "window_start": null,
+      "window_end": null,
+      "data_updated_at": null,
+      "currency": null,
+      "completeness": "未采集：此前美客多登录人工接管仍在等待用户返回，本轮未操作浏览器",
+      "windows": {
+        "latest_complete_day": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous_complete_day": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "last7": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous7": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "last28": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous28": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        }
+      },
+      "reason": "manual_browser_takeover_pending"
+    },
+    {
+      "platform": "Mercado Libre",
+      "store": null,
+      "country": "CL",
+      "source": "https://sellers.mercadolibre.com/sales-summary",
+      "captured_at": null,
+      "evaluated_at": "2026-11-29T09:31:51.161905+08:00",
+      "platform_timezone": null,
+      "window_start": null,
+      "window_end": null,
+      "data_updated_at": null,
+      "currency": null,
+      "completeness": "未采集：此前美客多登录人工接管仍在等待用户返回，本轮未操作浏览器",
+      "windows": {
+        "latest_complete_day": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous_complete_day": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "last7": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous7": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "last28": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous28": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        }
+      },
+      "reason": "manual_browser_takeover_pending"
+    },
+    {
+      "platform": "Mercado Libre",
+      "store": null,
+      "country": "CO",
+      "source": "https://sellers.mercadolibre.com/sales-summary",
+      "captured_at": null,
+      "evaluated_at": "2026-11-29T09:31:51.161905+08:00",
+      "platform_timezone": null,
+      "window_start": null,
+      "window_end": null,
+      "data_updated_at": null,
+      "currency": null,
+      "completeness": "未采集：此前美客多登录人工接管仍在等待用户返回，本轮未操作浏览器",
+      "windows": {
+        "latest_complete_day": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous_complete_day": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "last7": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous7": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "last28": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        },
+        "previous28": {
+          "impressions": null,
+          "clicks_or_visits": null,
+          "purchases_or_orders": null,
+          "sales_units": null,
+          "gmv_or_sales": null,
+          "ctr": null,
+          "cr": null
+        }
+      },
+      "reason": "manual_browser_takeover_pending"
+    }
+  ],
+  "store_list_current": null,
+  "last_known_stores": [
+    "jh",
+    "jwh second",
+    "Nineteen Wear"
+  ],
+  "store_list_note": "当前店铺列表未实时重核，不断言仍只有三店；以上为待复查范围",
+  "excluded_countries": [
+    "UY"
+  ],
+  "countries_current": null,
+  "traffic_sources_current": null,
+  "product_metrics_current": null,
+  "inventory_current": null,
+  "fulfillment_current": null,
+  "reputation_current": null,
+  "historical_store_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json",
+  "historical_store_report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/店铺经营/2026-11-27/115150.md",
+  "same_day_ad_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/广告/2026-11-29/092846.json",
+  "same_day_ad_report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-29/092846.md",
+  "reused_refund_summary": {
+    "platform": "Joom",
+    "country": null,
+    "source": "https://merchant.joom.com/panel/analytics/refunds",
+    "captured_at": "2026-11-29T01:23:21.095Z",
+    "platform_timezone": null,
+    "window_start": "2026-10-03",
+    "window_end": "2026-11-27",
+    "data_updated_at": "2026年11月28日 13:01:25",
+    "currency": "USD",
+    "completeness": "三店全部原因退款汇总已读；逐单归属及卖家实际责任额未读",
+    "stores": [
+      {
+        "store": "Nineteen Wear",
+        "approved": 433,
+        "approved_gmv": 2124.86,
+        "refunded": 19,
+        "refund_gmv": 88.85,
+        "refund_rate": 0.0439
+      },
+      {
+        "store": "jwh second",
+        "approved": 145,
+        "approved_gmv": 1054.89,
+        "refunded": 5,
+        "refund_gmv": 39.98,
+        "refund_rate": 0.0345
+      },
+      {
+        "store": "jh",
+        "approved": 28,
+        "approved_gmv": 329,
+        "refunded": 1,
+        "refund_gmv": 10,
+        "refund_rate": 0.0357
+      }
+    ],
+    "reuse_note": "来自同日广告任务，当前经营任务没有重新打开页面；汇总不替代全店经营漏斗"
+  },
+  "product_tracking": [
+    {
+      "product_id": "6aaa83a2fb5605019bbfb9c9",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6aaa83a2fb5605019bbfb9c9",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": {
+          "purchases": 5,
+          "sales_units": 5,
+          "impressions": 1239,
+          "clicks": 107,
+          "carts": 24
+        },
+        "metrics_missing_reason": null,
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6a844ff5f5f49401f2c57cb8",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6a844ff5f5f49401f2c57cb8",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": {
+          "purchases": 2,
+          "sales_units": 2,
+          "impressions": 1076,
+          "clicks": 47,
+          "carts": 16
+        },
+        "metrics_missing_reason": null,
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6a9d3659018d89019e5b223f",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6a9d3659018d89019e5b223f",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6aaa9d193f35da0146b4137e",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6aaa9d193f35da0146b4137e",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6a9c2ac53f8ce801f4d022c1",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6a9c2ac53f8ce801f4d022c1",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6a844e24312d3d019e785eed",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6a844e24312d3d019e785eed",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": {
+          "purchases": 2,
+          "sales_units": 2,
+          "impressions": 9,
+          "clicks": 3,
+          "carts": 2
+        },
+        "metrics_missing_reason": null,
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6a868a318809ae01f99f4373",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6a868a318809ae01f99f4373",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "在售",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": {
+          "purchases": 1,
+          "sales_units": 1,
+          "impressions": 3576,
+          "clicks": 9,
+          "carts": 7
+        },
+        "metrics_missing_reason": null,
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6acb84c3ea271001b5e62c86",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6acb84c3ea271001b5e62c86",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": {
+          "purchases": 1,
+          "sales_units": 1,
+          "impressions": 209,
+          "clicks": 23,
+          "carts": 4
+        },
+        "metrics_missing_reason": null,
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6aba11f93296da01504106d5",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6aba11f93296da01504106d5",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6aaaa454117009011e8406ee",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6aaaa454117009011e8406ee",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6a844efff5f49401f2c577b3",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6a844efff5f49401f2c577b3",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": {
+          "purchases": 1,
+          "sales_units": 1,
+          "impressions": 429,
+          "clicks": 9,
+          "carts": 4
+        },
+        "metrics_missing_reason": null,
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6aad3c16572aa0016f88ec15",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6aad3c16572aa0016f88ec15",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6aaaa4403f35da0146b464fe",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6aaaa4403f35da0146b464fe",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": true,
+        "published_date": "2026-11-26",
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false,
+        "verification": "巴萨短袖新标题、单件包装与尺码表已在售；此前没有在售版本的状态已过时。",
+        "active_url": "https://merchant.joom.com/panel/products/6aaaa4403f35da0146b464fe/active",
+        "followup_due_dates": [
+          "2026-11-29",
+          "2026-12-03",
+          "2026-12-10"
+        ]
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6aca4e88c936e8010af8fb45",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6aca4e88c936e8010af8fb45",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6aaa9d48117009011e83bd72",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6aaa9d48117009011e83bd72",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6acb1556209fdc01301e852b",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6acb1556209fdc01301e852b",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": {
+          "purchases": 3,
+          "sales_units": 3,
+          "impressions": 279,
+          "clicks": 35,
+          "carts": 4
+        },
+        "metrics_missing_reason": null,
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6aba59d7f8dad801a1e28aff",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6aba59d7f8dad801a1e28aff",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": {
+          "purchases": 1,
+          "sales_units": 1,
+          "impressions": 182,
+          "clicks": 18,
+          "carts": 2
+        },
+        "metrics_missing_reason": null,
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6aaa9da23f35da0146b41b77",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6aaa9da23f35da0146b41b77",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6acb8578c936e8010a0b726e",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6acb8578c936e8010a0b726e",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6af26eae91f35a019a24246a",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6af26eae91f35a019a24246a",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": {
+          "purchases": 0,
+          "sales_units": 0,
+          "impressions": 185,
+          "clicks": 23,
+          "carts": 9
+        },
+        "metrics_missing_reason": null,
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6acb848bea271001b5e628ae",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6acb848bea271001b5e628ae",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": {
+          "purchases": 1,
+          "sales_units": 1,
+          "impressions": 110,
+          "clicks": 13,
+          "carts": 2
+        },
+        "metrics_missing_reason": null,
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6ab0de9efba191018889abaf",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6ab0de9efba191018889abaf",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6a9bf7e53f8ce801f4cec087",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6a9bf7e53f8ce801f4cec087",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6a847121c0b112015bfa29b5",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6a847121c0b112015bfa29b5",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": {
+          "purchases": 1,
+          "sales_units": 1,
+          "impressions": 191,
+          "clicks": 9,
+          "carts": 2
+        },
+        "metrics_missing_reason": null,
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6a8e93bd17a6590152d59f47",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6a8e93bd17a6590152d59f47",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": {
+          "purchases": 1,
+          "sales_units": 1,
+          "impressions": 97,
+          "clicks": 10,
+          "carts": 1
+        },
+        "metrics_missing_reason": null,
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6abdb3b8f4213201673d5ca2",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6abdb3b8f4213201673d5ca2",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6ab0de7e3da82a014a5b5217",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6ab0de7e3da82a014a5b5217",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6aad47c3c423af01296b808d",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6aad47c3c423af01296b808d",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6aad3c73fb803b01aabdbf08",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6aad3c73fb803b01aabdbf08",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": {
+          "purchases": 1,
+          "sales_units": 1,
+          "impressions": 39,
+          "clicks": 8,
+          "carts": 3
+        },
+        "metrics_missing_reason": null,
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6aba58eb5ef7d90176397e63",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6aba58eb5ef7d90176397e63",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": {
+          "purchases": 1,
+          "sales_units": 1,
+          "impressions": 70,
+          "clicks": 5,
+          "carts": 3
+        },
+        "metrics_missing_reason": null,
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6acacbe8c936e8010a00028b",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6acacbe8c936e8010a00028b",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6aaa9dc0df1875012fb9d7b4",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6aaa9dc0df1875012fb9d7b4",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6aaa83d0fb5605019bbfbdb9",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6aaa83d0fb5605019bbfbdb9",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6ac2453ee6eb45016fa3507f",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6ac2453ee6eb45016fa3507f",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6a9670b0838e7601026c9c92",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6a9670b0838e7601026c9c92",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "在售",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6a8555fc22882d01e960880d",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6a8555fc22882d01e960880d",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": {
+          "purchases": 1,
+          "sales_units": 1,
+          "impressions": 895,
+          "clicks": 25,
+          "carts": 5
+        },
+        "metrics_missing_reason": null,
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6a8b9573ab1469014ebf1813",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6a8b9573ab1469014ebf1813",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6ab9d78178409e01c28d548a",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6ab9d78178409e01c28d548a",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6a9d41b23f8ce801f4da5a56",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6a9d41b23f8ce801f4da5a56",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "在售",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6a9913389afb930121412339",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6a9913389afb930121412339",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "在售",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": {
+          "purchases": 1,
+          "sales_units": 1,
+          "impressions": 79,
+          "clicks": 4,
+          "carts": 2
+        },
+        "metrics_missing_reason": null,
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6a8c5ad5535d350144b5e91a",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6a8c5ad5535d350144b5e91a",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "在售",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": {
+          "purchases": 2,
+          "sales_units": 2,
+          "impressions": 58,
+          "clicks": 9,
+          "carts": 3
+        },
+        "metrics_missing_reason": null,
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6aca2186545d2a013047ebfd",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6aca2186545d2a013047ebfd",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "在售",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6aaa9d243f35da0146b4155a",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6aaa9d243f35da0146b4155a",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6a87c669fa1f4801e8bb31fe",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6a87c669fa1f4801e8bb31fe",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "在售",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6a87c6eb35e86a010857c9b7",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6a87c6eb35e86a010857c9b7",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6aca4f01c936e8010af90676",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6aca4f01c936e8010af90676",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6abf6d2fe037ee011e75d4dc",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6abf6d2fe037ee011e75d4dc",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6a842f66e32015012461bc44",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6a842f66e32015012461bc44",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": true,
+        "published_date": "2026-11-26",
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false,
+        "verification": "描述Material: Polyester；属性Material: polyester，原棉/涤纶冲突已修正。",
+        "active_url": "https://merchant.joom.com/panel/products/6a842f66e32015012461bc44/active",
+        "followup_due_dates": [
+          "2026-11-29",
+          "2026-12-03",
+          "2026-12-10"
+        ]
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6aad3c05572aa0016f88e8b4",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6aad3c05572aa0016f88e8b4",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": {
+          "purchases": 1,
+          "sales_units": 1,
+          "impressions": 1174,
+          "clicks": 65,
+          "carts": 9
+        },
+        "metrics_missing_reason": null,
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6a9d63aed2a23f016e4359ed",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6a9d63aed2a23f016e4359ed",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "在售",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": null,
+        "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6ac4e7d566bc81018cd91fa2",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6ac4e7d566bc81018cd91fa2",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom四款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": {
+          "purchases": 4,
+          "sales_units": 4,
+          "impressions": 2165,
+          "clicks": 154,
+          "carts": 19
+        },
+        "metrics_missing_reason": null,
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6a85abb71fe9fe0103bd458d",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6a85abb71fe9fe0103bd458d",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom四款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": {
+          "purchases": 3,
+          "sales_units": 3,
+          "impressions": 1116,
+          "clicks": 48,
+          "carts": 8
+        },
+        "metrics_missing_reason": null,
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6aad547abaf5a401f56aeddf",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6aad547abaf5a401f56aeddf",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom四款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": true,
+        "published_date": "2026-11-26",
+        "post_change_effect": null,
+        "metrics_d7": {
+          "purchases": 1,
+          "sales_units": 1,
+          "impressions": 280,
+          "clicks": 21,
+          "carts": 5
+        },
+        "metrics_missing_reason": null,
+        "current_run_changes": false,
+        "verification": "短袖标题、短袖描述与移除异常袖长已生效；叶子类目仍为Hoodies & Sweatshirts (kids unisex)，类目问题未解决。",
+        "active_url": "https://merchant.joom.com/panel/products/6aad547abaf5a401f56aeddf/active",
+        "followup_due_dates": [
+          "2026-11-29",
+          "2026-12-03",
+          "2026-12-10"
+        ]
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6ad07ab3303ef201d397e7ce",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6ad07ab3303ef201d397e7ce",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom四款调整/执行核验.json"
+        ],
+        "has_active_version": true,
+        "list_status": "在售",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": {
+          "purchases": 0,
+          "sales_units": 0,
+          "impressions": 52,
+          "clicks": 7,
+          "carts": 3
+        },
+        "metrics_missing_reason": null,
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    },
+    {
+      "product_id": "6af2725f91f35a019a244aea",
+      "last_verified_at": "2026-11-27",
+      "historical_observation": {
+        "id": "6af2725f91f35a019a244aea",
+        "historical_sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/104100.json"
+        ],
+        "has_active_version": true,
+        "list_status": "待优化",
+        "current_edit_published": null,
+        "published_date": null,
+        "post_change_effect": null,
+        "metrics_d7": {
+          "purchases": 0,
+          "sales_units": 0,
+          "impressions": 17,
+          "clicks": 13,
+          "carts": 4
+        },
+        "metrics_missing_reason": null,
+        "current_run_changes": false
+      },
+      "current_active_version": null,
+      "current_edit_published": null,
+      "post_change_metrics": null,
+      "status": "等待当前在售和效果复核；保留历史已核验事实",
+      "source": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+    }
+  ],
+  "optimization_record_inventory": {
+    "discovered_product_ids": 139,
+    "interpretation": "本地商品优化JSON明确商品字段与报告商品链接索引，可能含候选和参考商品，不是全部已修改或已生效数量",
+    "records": [
+      {
+        "product_id": "6a842f66e32015012461bc44",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a844ac2188e7701741500a5",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6a844ac2188e7701741500a5-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6a844ac2188e7701741500a5-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6a844ac2188e7701741500a5-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a844e24312d3d019e785eed",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a844efff5f49401f2c577b3",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/完成汇总.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a844ff5f5f49401f2c57cb8",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a847121c0b112015bfa29b5",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a85180213cc3a011ed38089",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a85180213cc3a011ed38089-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a85180213cc3a011ed38089-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a85180213cc3a011ed38089-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/buyer-checks.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a8555fc22882d01e960880d",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a85570322882d01e960926e",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a85abb71fe9fe0103bd458d",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom四款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom四款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a864b821fe9fe0103c252eb",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6a864b821fe9fe0103c252eb-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6a864b821fe9fe0103c252eb-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6a864b821fe9fe0103c252eb-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a868a318809ae01f99f4373",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a8697798809ae01f9a08124",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a869941e92f3801c6c78d20",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a869941e92f3801c6c78d20-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a869941e92f3801c6c78d20-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a869941e92f3801c6c78d20-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/buyer-checks.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a869ee0e84e05012d269a52",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/XXS-XS规格补齐/final-result.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/XXS-XS规格补齐/result.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/XXS-XS规格补齐/修正记录.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6a869ee0e84e05012d269a52-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6a869ee0e84e05012d269a52-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6a869ee0e84e05012d269a52-decoration-verified.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6a869ee0e84e05012d269a52-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6a869ee0e84e05012d269a52-plan.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6a869ee0e84e05012d269a52-postcheck.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a86a092f99c740147b3204d",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6a86a092f99c740147b3204d-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6a86a092f99c740147b3204d-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6a86a092f99c740147b3204d-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a87c65a35e86a010857bb2f",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a87c65a35e86a010857bb2f-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a87c65a35e86a010857bb2f-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a87c65a35e86a010857bb2f-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/buyer-checks.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/完成汇总.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a87c669fa1f4801e8bb31fe",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a87c67afa1f4801e8bb3334",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6a87c67afa1f4801e8bb3334-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6a87c67afa1f4801e8bb3334-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6a87c67afa1f4801e8bb3334-finalcheck.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6a87c67afa1f4801e8bb3334-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6a87c67afa1f4801e8bb3334-plan.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a87c67efa1f4801e8bb33b3",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a87c67efa1f4801e8bb33b3-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a87c67efa1f4801e8bb33b3-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a87c67efa1f4801e8bb33b3-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/buyer-checks.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a87c6a5fa1f4801e8bb36ec",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6a87c6a5fa1f4801e8bb36ec-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6a87c6a5fa1f4801e8bb36ec-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6a87c6a5fa1f4801e8bb36ec-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a87c6eb35e86a010857c9b7",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/完成汇总.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a87c830237ea601558de2eb",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6a87c830237ea601558de2eb-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6a87c830237ea601558de2eb-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6a87c830237ea601558de2eb-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a87c88c93749b019b381e23",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/6a87c88c93749b019b381e23-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/6a87c88c93749b019b381e23-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a87c89a35e86a010857e3d2",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-17/第二批/6a87c89a35e86a010857e3d2-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-17/第二批/6a87c89a35e86a010857e3d2-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-17/第二批/product-optimize-r2-20261117-hooded.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-17/第二批/优化报告.md"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a8866ac19cb59010d7809e2",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a8866ac19cb59010d7809e2-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a8866ac19cb59010d7809e2-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a8866ac19cb59010d7809e2-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/buyer-checks.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a8b9573ab1469014ebf1813",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/完成汇总.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a8c4744b1e18101d91fa55b",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6a8c4744b1e18101d91fa55b-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6a8c4744b1e18101d91fa55b-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6a8c4744b1e18101d91fa55b-finalcheck.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6a8c4744b1e18101d91fa55b-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6a8c4744b1e18101d91fa55b-plan.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a8c47e4c9ba4101fc3762f0",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/完成汇总.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6a8c47e4c9ba4101fc3762f0-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6a8c47e4c9ba4101fc3762f0-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6a8c47e4c9ba4101fc3762f0-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a8c47e7c9ba4101fc376356",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6a8c47e7c9ba4101fc376356-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6a8c47e7c9ba4101fc376356-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6a8c47e7c9ba4101fc376356-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a8c48f88f3b2901f210a32b",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6a8c48f88f3b2901f210a32b-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6a8c48f88f3b2901f210a32b-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6a8c48f88f3b2901f210a32b-finalcheck.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6a8c48f88f3b2901f210a32b-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6a8c48f88f3b2901f210a32b-plan.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a8c5ad5535d350144b5e91a",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a8c60edb1e18101d921d8a1",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a8cd65bc9ba4101fc3e0305",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a8cd88e8f3b2901f216fe60",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/6a8cd88e8f3b2901f216fe60-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/6a8cd88e8f3b2901f216fe60-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a8dad6ef788ec01b9ae4b61",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6a8dad6ef788ec01b9ae4b61-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6a8dad6ef788ec01b9ae4b61-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6a8dad6ef788ec01b9ae4b61-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a8e2395f381b601c5ac9427",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a8e2395f381b601c5ac9427-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a8e2395f381b601c5ac9427-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a8e2395f381b601c5ac9427-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/buyer-checks.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a8e23a397c06c01c9e13f08",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a8e23a397c06c01c9e13f08-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a8e23a397c06c01c9e13f08-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a8e23a397c06c01c9e13f08-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/buyer-checks.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a8e79f917a6590152d2b248",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a8e93bd17a6590152d59f47",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a8ea4c5f788ec01b9bdd504",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a8ea4c5f788ec01b9bdd504-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a8ea4c5f788ec01b9bdd504-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a8ea4c5f788ec01b9bdd504-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/buyer-checks.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a9670b0838e7601026c9c92",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a980514f3bf72019f23b034",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a980514f3bf72019f23b034-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a980514f3bf72019f23b034-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6a980514f3bf72019f23b034-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/buyer-checks.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a980518ca0387012ba6e097",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a98053dee82bc015073fe63",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a980c1bd39fbe01c00051c8",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/6a980c1bd39fbe01c00051c8-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/6a980c1bd39fbe01c00051c8-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a9913389afb930121412339",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a9aade3f5f51101463a1bf2",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6a9aade3f5f51101463a1bf2-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6a9aade3f5f51101463a1bf2-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6a9aade3f5f51101463a1bf2-decoration-verified.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6a9aade3f5f51101463a1bf2-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6a9aade3f5f51101463a1bf2-plan.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6a9aade3f5f51101463a1bf2-postcheck.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a9adcba018d89019e3d2761",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a9bf7e53f8ce801f4cec087",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a9c2a3043fae501818bc9d8",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6a9c2a3043fae501818bc9d8-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6a9c2a3043fae501818bc9d8-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6a9c2a3043fae501818bc9d8-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a9c2a3a3f8ce801f4d01f8e",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/6a9c2a3a3f8ce801f4d01f8e-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/6a9c2a3a3f8ce801f4d01f8e-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a9c2abc43fae501818bcc59",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a9c2ac53f8ce801f4d022c1",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-17/6a9c2ac53f8ce801f4d022c1-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-17/6a9c2ac53f8ce801f4d022c1-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-17/product-optimize-20261117-abstract-hoodie.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-17/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a9c2bba3f8ce801f4d0241f",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6a9c2bba3f8ce801f4d0241f-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6a9c2bba3f8ce801f4d0241f-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6a9c2bba3f8ce801f4d0241f-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a9d3655ad688a01ff5ff270",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6a9d3655ad688a01ff5ff270-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6a9d3655ad688a01ff5ff270-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6a9d3655ad688a01ff5ff270-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/完成汇总.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a9d3659018d89019e5b223f",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a9d36ac3f8ce801f4d96f4d",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/6a9d36ac3f8ce801f4d96f4d-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/6a9d36ac3f8ce801f4d96f4d-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a9d36e83f8ce801f4d97508",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/6a9d36e83f8ce801f4d97508-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/6a9d36e83f8ce801f4d97508-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a9d41b23f8ce801f4da5a56",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a9d41b7ad688a01ff60ef65",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/6a9d41b7ad688a01ff60ef65-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/6a9d41b7ad688a01ff60ef65-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6a9d63aed2a23f016e4359ed",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/两平台经营优化-155018/核验记录.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aa1163c365a0701ec26bd46",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aa1163e365a0701ec26bdd4",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/6aa1163e365a0701ec26bdd4-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/6aa1163e365a0701ec26bdd4-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aa1164f365a0701ec26c1cb",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aa1166ced97a90165b916c2",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6aa1166ced97a90165b916c2-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6aa1166ced97a90165b916c2-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/6aa1166ced97a90165b916c2-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/buyer-checks.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/加购低成交10款优化/完成汇总.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aa1168d2da705017517684d",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/6aa1168d2da705017517684d-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/6aa1168d2da705017517684d-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aa1264982f25701b417df7e",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-17/第二批/6aa1264982f25701b417df7e-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-17/第二批/6aa1264982f25701b417df7e-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-17/第二批/6aa1264982f25701b417df7e-plan.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-17/第二批/product-optimize-r2-20261117-bikini.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-17/第二批/优化报告.md"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aa12654365a0701ec2995ec",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-17/第二批/6aa12654365a0701ec2995ec-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-17/第二批/6aa12654365a0701ec2995ec-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-17/第二批/product-optimize-r2-20261117-dolphin.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-17/第二批/优化报告.md"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aa1265e2da70501751a27e9",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/6aa1265e2da70501751a27e9-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/6aa1265e2da70501751a27e9-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aa279c96e5bd0017fdb037c",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-17/6aa279c96e5bd0017fdb037c-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-17/6aa279c96e5bd0017fdb037c-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-17/product-optimize-20261117-circuit-tee.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-17/优化报告.md"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aa279e81ec12401beb5028f",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6aa279e81ec12401beb5028f-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6aa279e81ec12401beb5028f-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6aa279e81ec12401beb5028f-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aa27a29c430af01a1af7d67",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6aa27a29c430af01a1af7d67-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6aa27a29c430af01a1af7d67-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6aa27a29c430af01a1af7d67-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aa27a6433883401e8442178",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/6aa27a6433883401e8442178-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/6aa27a6433883401e8442178-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aa27aa333883401e8442c95",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6aa27aa333883401e8442c95-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6aa27aa333883401e8442c95-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6aa27aa333883401e8442c95-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aaa83a2fb5605019bbfb9c9",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aaa83d0fb5605019bbfbdb9",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aaa9d193f35da0146b4137e",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aaa9d243f35da0146b4155a",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aaa9d48117009011e83bd72",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aaa9da23f35da0146b41b77",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aaa9dc0df1875012fb9d7b4",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aaaa4403f35da0146b464fe",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aaaa454117009011e8406ee",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aad3bbe0693f601e0325e8e",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aad3bbe0693f601e0325e8e-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aad3bbe0693f601e0325e8e-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aad3bbe0693f601e0325e8e-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aad3bbe0693f601e0325e8e-plan.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aad3bbe0693f601e0325e8e-postcheck.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aad3c05572aa0016f88e8b4",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aad3c16572aa0016f88ec15",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aad3c73fb803b01aabdbf08",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aad47c3c423af01296b808d",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aad547abaf5a401f56aeddf",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom四款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom四款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aae091df2db5501fef4ce19",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aae091df2db5501fef4ce19-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aae091df2db5501fef4ce19-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aae091df2db5501fef4ce19-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aae091df2db5501fef4ce19-plan.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aae091df2db5501fef4ce19-postcheck.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aae0920d978cd01274473fa",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aae0920d978cd01274473fa-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aae0920d978cd01274473fa-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aae0920d978cd01274473fa-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aae0920d978cd01274473fa-plan.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aae0920d978cd01274473fa-postcheck.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6ab0de7e3da82a014a5b5217",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6ab0de9efba191018889abaf",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6ab9d78178409e01c28d548a",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aba11f93296da01504106d5",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/完成汇总.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aba48a845408d0115eecde3",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aba48a845408d0115eecde3-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aba48a845408d0115eecde3-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aba48a845408d0115eecde3-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aba48a845408d0115eecde3-plan.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aba48a845408d0115eecde3-postcheck.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aba48d42611ba0106b21b88",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/6aba48d42611ba0106b21b88-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/6aba48d42611ba0106b21b88-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aba4901772f9801e29c5a45",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/6aba4901772f9801e29c5a45-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/6aba4901772f9801e29c5a45-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aba573ef8dad801a1e24fee",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6aba573ef8dad801a1e24fee-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6aba573ef8dad801a1e24fee-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6aba573ef8dad801a1e24fee-finalcheck.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6aba573ef8dad801a1e24fee-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6aba573ef8dad801a1e24fee-plan.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aba58305ef7d90176396d41",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/6aba58305ef7d90176396d41-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/6aba58305ef7d90176396d41-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aba58eb5ef7d90176397e63",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aba59bc5ef7d90176399158",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6aba59bc5ef7d90176399158-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6aba59bc5ef7d90176399158-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6aba59bc5ef7d90176399158-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aba59cdf8dad801a1e28955",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/6aba59cdf8dad801a1e28955-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/6aba59cdf8dad801a1e28955-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aba59d7f8dad801a1e28aff",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aba5a595ef7d9017639a1c6",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6aba5a595ef7d9017639a1c6-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6aba5a595ef7d9017639a1c6-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6aba5a595ef7d9017639a1c6-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aba5a6e45408d0115f00d34",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/6aba5a6e45408d0115f00d34-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/6aba5a6e45408d0115f00d34-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aba5b035ef7d9017639ae42",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/完成汇总.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6aba5b035ef7d9017639ae42-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6aba5b035ef7d9017639ae42-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6aba5b035ef7d9017639ae42-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6abdb3ae1bfb960155e400ad",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/6abdb3ae1bfb960155e400ad-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/6abdb3ae1bfb960155e400ad-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6abdb3b8f4213201673d5ca2",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6abf0e24c84a3d01b95959a5",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6abf0e24c84a3d01b95959a5-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6abf0e24c84a3d01b95959a5-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6abf0e24c84a3d01b95959a5-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6abf0e24c84a3d01b95959a5-plan.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6abf0e24c84a3d01b95959a5-postcheck.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6abf6d2fe037ee011e75d4dc",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6ac0698f6079a001ca690d45",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6ac0698f6079a001ca690d45-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6ac0698f6079a001ca690d45-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6ac0698f6079a001ca690d45-finalcheck.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6ac0698f6079a001ca690d45-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6ac0698f6079a001ca690d45-plan.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6ac2453ee6eb45016fa3507f",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6ac4e7d566bc81018cd91fa2",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom四款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom四款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6ac7a3665c2438011cc81578",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/6ac7a3665c2438011cc81578-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/6ac7a3665c2438011cc81578-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6ac7a4095c2438011cc838fc",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/6ac7a4095c2438011cc838fc-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/6ac7a4095c2438011cc838fc-attempt1-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/6ac7a4095c2438011cc838fc-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6ac7aa5e5c2438011cc961fa",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6ac7aa5e5c2438011cc961fa-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6ac7aa5e5c2438011cc961fa-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6ac7aa5e5c2438011cc961fa-decoration-verified.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6ac7aa5e5c2438011cc961fa-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6ac7aa5e5c2438011cc961fa-plan.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6ac7aa5e5c2438011cc961fa-postcheck.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6ac859735c2438011cd4d229",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6ac859735c2438011cd4d229-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6ac859735c2438011cd4d229-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6ac859735c2438011cd4d229-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6ac885fa450f1c01f9b9b59b",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6ac885fa450f1c01f9b9b59b-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6ac885fa450f1c01f9b9b59b-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/6ac885fa450f1c01f9b9b59b-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第四批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aca1d74545d2a013047913c",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6aca1d74545d2a013047913c-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6aca1d74545d2a013047913c-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6aca1d74545d2a013047913c-finalcheck.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6aca1d74545d2a013047913c-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6aca1d74545d2a013047913c-plan.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aca2186545d2a013047ebfd",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aca4e88c936e8010af8fb45",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aca4f01c936e8010af90676",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aca4f1773f58001bf6ce79c",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aca4f1773f58001bf6ce79c-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aca4f1773f58001bf6ce79c-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aca4f1773f58001bf6ce79c-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aca4f1773f58001bf6ce79c-plan.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6aca4f1773f58001bf6ce79c-postcheck.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6acacbe8c936e8010a00028b",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6acb1556209fdc01301e852b",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6acb848bea271001b5e628ae",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6acb84c3ea271001b5e62c86",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6acb8578c936e8010a0b726e",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6acb8592c936e8010a0b7433",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6acb8592c936e8010a0b7433-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6acb8592c936e8010a0b7433-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6acb8592c936e8010a0b7433-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6acb8592c936e8010a0b7433-plan.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/6acb8592c936e8010a0b7433-postcheck.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6ad07974212bfd01ab429537",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6ad07974212bfd01ab429537-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6ad07974212bfd01ab429537-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6ad07974212bfd01ab429537-finalcheck.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6ad07974212bfd01ab429537-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6ad07974212bfd01ab429537-plan.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6ad07a17212bfd01ab42b072",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6ad07a17212bfd01ab42b072-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6ad07a17212bfd01ab42b072-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6ad07a17212bfd01ab42b072-finalcheck.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6ad07a17212bfd01ab42b072-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6ad07a17212bfd01ab42b072-plan.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6ad07ab3303ef201d397e7ce",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6ad07ab3303ef201d397e7ce-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6ad07ab3303ef201d397e7ce-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6ad07ab3303ef201d397e7ce-finalcheck.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6ad07ab3303ef201d397e7ce-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6ad07ab3303ef201d397e7ce-plan.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/完成汇总.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom四款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom四款调整/执行核验.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6ad0b7d1303ef201d3a3f24b",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/6ad0b7d1303ef201d3a3f24b-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/6ad0b7d1303ef201d3a3f24b-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第二批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6ad0bbb3303ef201d3a460b2",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6ad0bbb3303ef201d3a460b2-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6ad0bbb3303ef201d3a460b2-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/6ad0bbb3303ef201d3a460b2-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-18/第三批10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6aefdeef1b779d01d3d01325",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6aefdeef1b779d01d3d01325-after.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6aefdeef1b779d01d3d01325-before.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6aefdeef1b779d01d3d01325-finalcheck.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6aefdeef1b779d01d3d01325-inspection.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/6aefdeef1b779d01d3d01325-plan.json",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/优化报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-19/第二批加购低成交10款优化/完成汇总.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6af26eae91f35a019a24246a",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom新30款调整/执行报告.md",
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      },
+      {
+        "product_id": "6af2725f91f35a019a244aea",
+        "sources": [
+          "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+        ],
+        "live_status_this_run": null
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "joom-refunds-review-20261127",
+      "priority": "P1",
+      "scope": "Joom / jwh second",
+      "status": "建议未执行/待退款明细",
+      "evidence": "同日广告任务已读10/3–11/27滚动退款5/145=3.45%、退款GMV39.98美元；11/27经营快照为3/127=2.36%，窗口不同。",
+      "action": "浏览器归还后优先按退款原因和商品核对，确认错货、尺码、物流或其他原因，再提出商品或履约修复。",
+      "expected": "减少售后损失",
+      "review": "恢复浏览器后当天；不能将滚动差值当新增2单，不能直接扣本期广告销售额",
+      "confidence": "汇总中高、原因低"
+    },
+    {
+      "id": "joom-fulfillment-20261127",
+      "priority": "P1",
+      "scope": "Joom三店待处理/待上网订单",
+      "status": "本轮未复核，保留原建议",
+      "evidence": "此前11/27经营报告18待处理、63待上网仅为旧值；11/29广告任务导航显示订单33不等于已核实待处理订单数。",
+      "action": "恢复读取后按真实倒计时升序核对待处理及物流扫描，并确认是否有即将取消订单。",
+      "expected": "避免取消和迟发",
+      "review": "恢复浏览器后首先检查，当前数量和截止时间未取得",
+      "confidence": "当前证据不足"
+    },
+    {
+      "id": "joom-tee-category-6aad547abaf5a401f56aeddf",
+      "priority": "P1",
+      "scope": "Joom短袖尾号eddf",
+      "product_id": "6aad547abaf5a401f56aeddf",
+      "status": "历史部分修复生效；当前类目未复核",
+      "evidence": "11/27在售核验：11/26发布短袖标题/描述，但叶子类目仍为卫衣。",
+      "action": "重开在售版本核对类目；若仍错，通过平台允许的建议类目/复核流程处理；不重复改已正确的短袖信息。",
+      "expected": "提高商品匹配准确性",
+      "review": "本日应做3天观察，但未取得新数据；取得新窗口后再评估",
+      "confidence": "历史问题高，当前低",
+      "rules": [
+        "S02",
+        "S03",
+        "S10",
+        "S12"
+      ]
+    },
+    {
+      "id": "joom-cart-products-review-20261127",
+      "priority": "P2",
+      "scope": "Huntrix/AllSaints/Montirex/KATSEYE四款",
+      "status": "待新窗口复查，未再次编辑",
+      "evidence": "11/27读取11/20–26分别23/9/0、15/5/0、17/5/0、13/4/0（点击/加购/购买），本轮无全店新商品漏斗。",
+      "action": "取得新数据后核尺码可售、地区限制、到手总价与运费时效；从真实在售生效日计算3/7/14天，保留高销量商品。",
+      "expected": "减少加购到成交的流失",
+      "review": "恢复后先核实际生效日，低样本继续观察；不把旧7天当优化后结果",
+      "confidence": "历史中、当前低",
+      "rules": [
+        "S03",
+        "S06",
+        "S11",
+        "S16"
+      ]
+    },
+    {
+      "id": "ml-store-login-20261127",
+      "priority": "P1",
+      "scope": "美客多MX/BR/AR/CL/CO，不含UY",
+      "status": "人工登录等待中",
+      "evidence": "同日广告任务已观察邮箱登录页并调用人工接管，用户尚未返回。",
+      "action": "等待用户完成登录并返回控制后，核当前账号，再逐国读取业务指标、商品、库存、信誉和履约。",
+      "expected": "恢复完整经营诊断",
+      "review": "登录完成并返回控制后；不重复发起接管，不操作等待中的浏览器",
+      "confidence": "访问状态高"
+    }
+  ],
+  "latest_record_count": 163,
+  "profit_break_even_acos": null,
+  "profit_note": "没有本轮匹配结算、汇率及售后责任，不计算利润或统一保本线",
+  "missing": [
+    "三店最新完整日及前一日",
+    "近7天vs前7天",
+    "近28天vs前28天",
+    "店铺×目的国及来源",
+    "当前高流量/低转化商品",
+    "库存可售、价格及运费",
+    "健康信誉和逐单履约",
+    "实际在售生效及优化后增量",
+    "美客多五国全部经营指标"
+  ]
+}

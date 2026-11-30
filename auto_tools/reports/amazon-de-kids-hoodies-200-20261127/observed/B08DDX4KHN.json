@@ -1,0 +1,46 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B08DDX4KHN",
+  "sourceProductId": "B08DDX4KHN",
+  "title": "Star Wars The Force Awakens Bold Print Zip Hoodie",
+  "images": [
+    "https://m.media-amazon.com/images/I/713onjoSRrL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41Z4ZO2tfVL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 112.07,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B08DDX4KHN",
+      "options": {},
+      "price": 112.07,
+      "image": "https://m.media-amazon.com/images/I/713onjoSRrL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "30.48 x 30.48 x 12.7 cm; 589.67 g",
+    "Date First Available ": "30 Jun 2026",
+    "ASIN ": "B08DDX4KHN",
+    "Manufacturer reference ": "CXQC36R30G6"
+  },
+  "store": {
+    "name": "Star Wars",
+    "url": "https://www.amazon.de/-/en/stores/StarWars/page/FE241724-D295-4A02-B0ED-38C3E80F8161?lp_asin=B08DDX4KHN&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Pattern Buchstabenmuster About this item Hoodie See more About this item",
+    "observedAt": "2026-11-27T06:27:52.878Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "capturedAllVariantCount": 1,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B08DDX4KHN?th=1&psc=1",
+    "candidateCategory": "kids-hoodie"
+  }
+}

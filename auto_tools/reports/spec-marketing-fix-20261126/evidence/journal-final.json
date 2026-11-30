@@ -1,0 +1,183 @@
+{
+  "sourceProductId": "28574320",
+  "approvedGroups": 16,
+  "draftOnly": true,
+  "groups": {
+    "1": {
+      "state": "verified",
+      "payloadHash": "5d460c5af70570d812fb672e65d5b1b44a1c6a9dcff681e92247b51760cb3040",
+      "preparedPath": "/tmp/erp-spec-ready/group-01.json",
+      "scriptPath": "/tmp/erp-create-group-01.js",
+      "startedAt": "2026-11-26T09:58:21.799Z",
+      "productId": "28655161",
+      "receiptPath": "/tmp/erp-spec-receipt-01.json",
+      "issues": [],
+      "verifiedAt": "2026-11-26T09:59:27.385Z"
+    },
+    "2": {
+      "state": "verified",
+      "payloadHash": "317d67fa51078ef10f214931d2ba5a67521e8cbef56bb6d1dd3a92cb842a7b40",
+      "preparedPath": "/tmp/erp-spec-ready/group-02.json",
+      "scriptPath": "/tmp/erp-create-group-02.js",
+      "startedAt": "2026-11-26T10:03:41.118Z",
+      "productId": "28655162",
+      "receiptPath": "/tmp/erp-spec-receipt-02.json",
+      "issues": [],
+      "verifiedAt": "2026-11-26T10:04:12.176Z"
+    },
+    "3": {
+      "state": "verified",
+      "payloadHash": "0d90dc85ff0cc45867c7a2113baf84f4f74c33fddc79f2257b8726e280a98074",
+      "preparedPath": "/tmp/erp-spec-ready/group-03.json",
+      "scriptPath": "/tmp/erp-create-group-03.js",
+      "startedAt": "2026-11-26T10:04:19.782Z",
+      "productId": "28655163",
+      "receiptPath": "/tmp/erp-spec-receipt-03.json",
+      "issues": [],
+      "verifiedAt": "2026-11-26T10:04:49.825Z"
+    },
+    "4": {
+      "state": "verified",
+      "payloadHash": "ed2d10a10c90e1f459021037018f18eb32261a1562a9868f05f30bc09d71853a",
+      "preparedPath": "/tmp/erp-spec-ready/group-04.json",
+      "scriptPath": "/tmp/erp-create-group-04.js",
+      "startedAt": "2026-11-26T10:04:19.820Z",
+      "productId": "28655164",
+      "receiptPath": "/tmp/erp-spec-receipt-04.json",
+      "issues": [],
+      "verifiedAt": "2026-11-26T10:04:49.887Z"
+    },
+    "5": {
+      "state": "verified",
+      "payloadHash": "bf7fb06a0590a8e351d4df41d7074139e1cb1401fbd4d8646b99d98d60273b51",
+      "preparedPath": "/tmp/erp-spec-ready/group-05.json",
+      "scriptPath": "/tmp/erp-create-group-05.js",
+      "startedAt": "2026-11-26T10:04:19.857Z",
+      "productId": "28655165",
+      "receiptPath": "/tmp/erp-spec-receipt-05.json",
+      "issues": [],
+      "verifiedAt": "2026-11-26T10:04:49.950Z"
+    },
+    "6": {
+      "state": "verified",
+      "payloadHash": "450d8ea92a7293b8afc306d8250536507d8366755767cf8257108aa9e1fd5e12",
+      "preparedPath": "/tmp/erp-spec-ready/group-06.json",
+      "scriptPath": "/tmp/erp-create-group-06.js",
+      "startedAt": "2026-11-26T10:04:19.893Z",
+      "productId": "28655166",
+      "receiptPath": "/tmp/erp-spec-receipt-06.json",
+      "issues": [],
+      "verifiedAt": "2026-11-26T10:04:50.003Z"
+    },
+    "7": {
+      "state": "verified",
+      "payloadHash": "7cd10c58efffdbad7629b3c8f7fbb6c59d2d1343e3811772b4058b8b56bb4b2e",
+      "preparedPath": "/tmp/erp-spec-ready/group-07.json",
+      "scriptPath": "/tmp/erp-create-group-07.js",
+      "startedAt": "2026-11-26T10:05:05.942Z",
+      "productId": "28655167",
+      "receiptPath": "/tmp/erp-spec-receipt-07.json",
+      "issues": [],
+      "verifiedAt": "2026-11-26T10:05:27.534Z"
+    },
+    "8": {
+      "state": "verified",
+      "payloadHash": "e5c6d9e4e15ee78198d533f4bcf0d56d3752360445195431d5cfc37b8469e73a",
+      "preparedPath": "/tmp/erp-spec-ready/group-08.json",
+      "scriptPath": "/tmp/erp-create-group-08.js",
+      "startedAt": "2026-11-26T10:05:05.979Z",
+      "productId": "28655168",
+      "receiptPath": "/tmp/erp-spec-receipt-08.json",
+      "issues": [],
+      "verifiedAt": "2026-11-26T10:05:27.586Z"
+    },
+    "9": {
+      "state": "verified",
+      "payloadHash": "9dc4f07045d18e4f01e6b7582725a52fa4b97234e8c4b1623702bbfa61e34930",
+      "preparedPath": "/tmp/erp-spec-ready/group-09.json",
+      "scriptPath": "/tmp/erp-create-group-09.js",
+      "startedAt": "2026-11-26T10:05:06.015Z",
+      "productId": "28655169",
+      "receiptPath": "/tmp/erp-spec-receipt-09.json",
+      "issues": [],
+      "verifiedAt": "2026-11-26T10:05:27.637Z"
+    },
+    "10": {
+      "state": "verified",
+      "payloadHash": "148fa5c71c03928ee632045c6743513d11ced45b836964b2983a134bc0dc5afd",
+      "preparedPath": "/tmp/erp-spec-ready/group-10.json",
+      "scriptPath": "/tmp/erp-create-group-10.js",
+      "startedAt": "2026-11-26T10:05:06.053Z",
+      "productId": "28655170",
+      "receiptPath": "/tmp/erp-spec-receipt-10.json",
+      "issues": [],
+      "verifiedAt": "2026-11-26T10:05:50.833Z"
+    },
+    "11": {
+      "state": "verified",
+      "payloadHash": "1134d51fb4919b6f05440f337eb34b02c5f3b9cda2ee4d24da0fbcb260fb2034",
+      "preparedPath": "/tmp/erp-spec-ready/group-11.json",
+      "scriptPath": "/tmp/erp-create-group-11.js",
+      "startedAt": "2026-11-26T10:05:06.091Z",
+      "productId": "28655171",
+      "receiptPath": "/tmp/erp-spec-receipt-11.json",
+      "issues": [],
+      "verifiedAt": "2026-11-26T10:05:51.014Z"
+    },
+    "12": {
+      "state": "verified",
+      "payloadHash": "b59b624e20691dcebb5516470978b774970333e3c6f623b0bc1622d165d0fda4",
+      "preparedPath": "/tmp/erp-spec-ready/group-12.json",
+      "scriptPath": "/tmp/erp-create-group-12.js",
+      "startedAt": "2026-11-26T10:05:06.130Z",
+      "productId": "28655172",
+      "receiptPath": "/tmp/erp-spec-receipt-12.json",
+      "issues": [],
+      "verifiedAt": "2026-11-26T10:05:51.146Z"
+    },
+    "13": {
+      "state": "verified",
+      "payloadHash": "7f67aa127231c460c66eee47dfb65445e2c2eb78d65cf620a2e98eadd09dad13",
+      "preparedPath": "/tmp/erp-spec-ready/group-13.json",
+      "scriptPath": "/tmp/erp-create-group-13.js",
+      "startedAt": "2026-11-26T10:05:06.168Z",
+      "productId": "28655173",
+      "receiptPath": "/tmp/erp-spec-receipt-13.json",
+      "issues": [],
+      "verifiedAt": "2026-11-26T10:05:51.253Z"
+    },
+    "14": {
+      "state": "verified",
+      "payloadHash": "0cd2fd4c71a36ed4417ce6153a137e8e10435f3498331ba53011de1a223a5184",
+      "preparedPath": "/tmp/erp-spec-ready/group-14.json",
+      "scriptPath": "/tmp/erp-create-group-14.js",
+      "startedAt": "2026-11-26T10:05:06.205Z",
+      "productId": "28655174",
+      "receiptPath": "/tmp/erp-spec-receipt-14.json",
+      "issues": [],
+      "verifiedAt": "2026-11-26T10:05:51.456Z"
+    },
+    "15": {
+      "state": "verified",
+      "payloadHash": "1e0097f3a7b0bab875dfbd99b237b558c964a328b50a7054d6cac780600611b1",
+      "preparedPath": "/tmp/erp-spec-ready/group-15.json",
+      "scriptPath": "/tmp/erp-create-group-15.js",
+      "startedAt": "2026-11-26T10:05:06.243Z",
+      "productId": "28655175",
+      "receiptPath": "/tmp/erp-spec-receipt-15.json",
+      "issues": [],
+      "verifiedAt": "2026-11-26T10:05:51.601Z"
+    },
+    "16": {
+      "state": "verified",
+      "payloadHash": "2603b19b283ac670ab88172d6a53383864aae83870a8109fe0ee170845a52ef5",
+      "preparedPath": "/tmp/erp-spec-ready/group-16.json",
+      "scriptPath": "/tmp/erp-create-group-16.js",
+      "startedAt": "2026-11-26T10:05:06.286Z",
+      "productId": "28655176",
+      "receiptPath": "/tmp/erp-spec-receipt-16.json",
+      "issues": [],
+      "verifiedAt": "2026-11-26T10:05:51.776Z"
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0FHBL37PF",
+  "sourceProductId": "B0FHBL37PF",
+  "title": "s.Oliver Junior Boys T-Shirt - Jersey, All Over Print, Regular Fit",
+  "description": "Print t-shirt in all-over design",
+  "images": [
+    "https://m.media-amazon.com/images/I/71IErPsWRHL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/9198jyayoaL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71vxyzNOO1L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81krrkruiwL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71KbK64Nf6L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71FjsTUrwEL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41MHcB9f9QL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/419wAN-t0WL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/4125ARDOwCL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41PQ6zUl95L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41yJK+0XH-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41Ck0zYO7dL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 15.77,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0FHBJ62BQ",
+      "options": {
+        "Size": "128-134",
+        "Color": "59a1_navy"
+      },
+      "price": 15.77
+    },
+    {
+      "sourceSkuId": "B0FHBLWC6L",
+      "options": {
+        "Size": "116-122",
+        "Color": "72a1_sage Green"
+      },
+      "price": 15.77
+    },
+    {
+      "sourceSkuId": "B0HGGB728W",
+      "options": {
+        "Size": "140",
+        "Color": "59a1_navy"
+      },
+      "price": 15.77
+    },
+    {
+      "sourceSkuId": "B0FHBJ5NTW",
+      "options": {
+        "Size": "92-98",
+        "Color": "59a1_navy"
+      },
+      "price": 15.77
+    },
+    {
+      "sourceSkuId": "B0HGGH9R7J",
+      "options": {
+        "Size": "140",
+        "Color": "72a1_sage Green"
+      },
+      "price": 15.77
+    },
+    {
+      "sourceSkuId": "B0FHBL37PF",
+      "options": {
+        "Size": "128-134",
+        "Color": "72a1_sage Green"
+      },
+      "price": 15.77,
+      "image": "https://m.media-amazon.com/images/I/71IErPsWRHL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0FHBHHZGD",
+      "options": {
+        "Size": "92-98",
+        "Color": "72a1_sage Green"
+      },
+      "price": 15.77
+    },
+    {
+      "sourceSkuId": "B0FHBLCV9K",
+      "options": {
+        "Size": "104-110",
+        "Color": "72a1_sage Green"
+      },
+      "price": 15.77
+    },
+    {
+      "sourceSkuId": "B0FHBJ12FH",
+      "options": {
+        "Size": "104-110",
+        "Color": "59a1_navy"
+      },
+      "price": 15.77
+    },
+    {
+      "sourceSkuId": "B0FHBHZJ39",
+      "options": {
+        "Size": "116-122",
+        "Color": "59a1_navy"
+      },
+      "price": 15.77
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "1 x 1 x 1 cm; 5 g",
+    "Date First Available ": "11 July 2025",
+    "Manufacturer ": "s.Oliver Junior",
+    "ASIN ": "B0FHBMQY1Z",
+    "Item model number ": "2175751",
+    "Department ": "Boy's",
+    "Best Sellers Rank": "518,816 in Fashion (See Top 100 in Fashion) 1,553 in Boys' T-Shirts",
+    "Customer reviews": "5.0 5.0 out of 5 stars (1) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+  },
+  "store": {
+    "name": "s.Oliver",
+    "url": "https://www.amazon.de/-/en/stores/EntdeckedieWeltvonsOliver/page/3CC2D299-1AED-42E5-BE08-C32A70D74586?lp_asin=B0FHBL37PF&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 10,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 100% Cotton Care instructions Machine Wash Closure type Pull On Neck style Crew Neck Country of origin Bangladesh About this item Ribbed trim Short sleeve Pull-over Fit: regular fit Details: all-over print See more About this item",
+    "observedAt": "2026-11-27T06:02:16.518Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 10,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0FHBL37PF?th=1&psc=1",
+    "candidateCategory": "kids-short"
+  }
+}

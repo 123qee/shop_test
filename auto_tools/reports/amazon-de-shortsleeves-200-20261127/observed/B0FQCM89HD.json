@@ -1,0 +1,114 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0FQCM89HD",
+  "sourceProductId": "B0FQCM89HD",
+  "title": "NAME IT Girl's Organic Cotton T-Shirt",
+  "description": "Discover the nkfhasel ss short top box from name it - the perfect T-shirt for the summer! This casual top combines style and comfort and is ideal for warm days. Made from a breathable material, it ensures that your child feels comfortable all around. The loose fit allows unrestricted freedom of movement, while the trendy design enhances any look. A must-have for the summer that should not be missing in any wardrobe. Add a touch of freshness and fun to everyday life with this t-shirt.",
+  "images": [
+    "https://m.media-amazon.com/images/I/61j0EkThdfL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61NdBw7EY2L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61vPCr-F+aL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/314FvXtatmL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21h1B1WgOwL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31Vnqi2qD8L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 9.32,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0FQCGZTWV",
+      "options": {
+        "Size": "116",
+        "Color": "Chateau Gray"
+      },
+      "price": 9.32
+    },
+    {
+      "sourceSkuId": "B0FQCHQFHL",
+      "options": {
+        "Size": "122-128",
+        "Color": "Chateau Gray"
+      },
+      "price": 9.32
+    },
+    {
+      "sourceSkuId": "B0FQCH143J",
+      "options": {
+        "Size": "134-140",
+        "Color": "Brown Lentil"
+      },
+      "price": 9.32
+    },
+    {
+      "sourceSkuId": "B0FQCJ295B",
+      "options": {
+        "Size": "116",
+        "Color": "Brown Lentil"
+      },
+      "price": 9.32
+    },
+    {
+      "sourceSkuId": "B0FQCM89HD",
+      "options": {
+        "Size": "134-140",
+        "Color": "Chateau Gray"
+      },
+      "price": 9.32,
+      "image": "https://m.media-amazon.com/images/I/61j0EkThdfL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0FQCLRL28",
+      "options": {
+        "Size": "146-152",
+        "Color": "Chateau Gray"
+      },
+      "price": 9.32
+    },
+    {
+      "sourceSkuId": "B0FQCK919C",
+      "options": {
+        "Size": "146-152",
+        "Color": "Brown Lentil"
+      },
+      "price": 9.32
+    },
+    {
+      "sourceSkuId": "B0FQCLHX9R",
+      "options": {
+        "Size": "122-128",
+        "Color": "Brown Lentil"
+      },
+      "price": 9.32
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "9 Sep 2025",
+    "Manufacturer ": "Bestseller A/S",
+    "ASIN ": "B0FQCQDGNG",
+    "Item model number ": "13255456",
+    "Department ": "Girl's",
+    "Best Sellers Rank": "295,442 in Fashion (See Top 100 in Fashion) 401 in Girls' T-Shirts",
+    "Customer reviews": "4.0 4.0 out of 5 stars (2) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+  },
+  "store": {
+    "name": "NAME IT",
+    "url": "https://www.amazon.de/-/en/stores/Nameit/page/591D8109-F55E-46B4-BFD6-4609B8ADFB3F?lp_asin=B0FQCM89HD&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 8,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 100% Cotton Care instructions Machine washable, half load, short spin cycle 40°, do not tumble dry, iron on medium temperature. Highest temperature 150 °C, do not dry clean, do not bleach Closure type Pull On Neck style Round Neck Country of origin Bangladesh About this item Product type: T-shirt Print: print on the front of the product Neckline: Round neck Material composition: 100% organic cotton See more About this item",
+    "observedAt": "2026-11-27T06:03:08.084Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 8,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0FQCM89HD?th=1&psc=1",
+    "candidateCategory": "kids-short"
+  }
+}

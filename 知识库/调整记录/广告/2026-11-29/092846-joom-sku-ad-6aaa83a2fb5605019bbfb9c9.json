@@ -1,0 +1,13 @@
+{
+  "recommendation_id": "joom-sku-ad-6aaa83a2fb5605019bbfb9c9",
+  "recorded_at": "2026-11-29T09:28:46.244613+08:00",
+  "event_type": "scheduled_readonly_followup",
+  "status": "旧CPA建议已被11/27迁移取代，不恢复CPA",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/广告/2026-11-27/113432-joom-sku-ad-6aaa83a2fb5605019bbfb9c9.json",
+  "previous_status": "原CPA建议由20261127用户授权迁移取代",
+  "observation": null,
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-29/092846.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/广告/2026-11-29/092846.json",
+  "review_condition": "按原条件复查，未取得新证据的已执行/待处理状态不变，不每日叠加调整"
+}

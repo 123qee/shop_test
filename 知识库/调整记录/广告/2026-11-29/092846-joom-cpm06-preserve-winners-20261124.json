@@ -1,0 +1,13 @@
+{
+  "recommendation_id": "joom-cpm06-preserve-winners-20261124",
+  "recorded_at": "2026-11-29T09:28:46.244613+08:00",
+  "event_type": "scheduled_readonly_followup",
+  "status": "保留此前状态/本轮未逐项核验，不推进执行或关闭",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/广告/2026-11-27/113432-joom-cpm06-preserve-winners-20261124.json",
+  "previous_status": "保留此前状态，本轮未重核该项，不推进执行",
+  "observation": null,
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-29/092846.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/广告/2026-11-29/092846.json",
+  "review_condition": "按原条件复查，未取得新证据的已执行/待处理状态不变，不每日叠加调整"
+}

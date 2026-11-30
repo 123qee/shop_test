@@ -1,0 +1,127 @@
+{
+  "id": "51f946f2-adb3-4223-903a-e4b02fc48038",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0D7C6HWN4",
+    "sourceProductId": "B0D7C6HWN4",
+    "title": "Quiksilver Boys' Basic Hood Zip Youth Pullover Sweater",
+    "description": "Long sleeve pullover hoodie for boys 8-16. Features include: Fabric: Cotton polyester blend fabric, Neck: Hooded neck, Sleeves: Long sleeves, Pockets: Kangaroo pouch pockets.",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51nG4ASETLL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41PRcI8LL%2BL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51fLg-Q4sEL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F21T9Qgh-4fL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F21K-%2Bx5qtGL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31UmkSoGyhL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 21.99,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0D7C6JXMD",
+        "options": {
+          "Size": "8 Jahre",
+          "Color": "Birch"
+        },
+        "price": 21.99
+      },
+      {
+        "sourceSkuId": "B0D7C6HWN4",
+        "options": {
+          "Size": "12 years",
+          "Color": "Birch"
+        },
+        "price": 21.99,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51nG4ASETLL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B0D7C5886B",
+        "options": {
+          "Size": "10 years",
+          "Color": "Birch"
+        },
+        "price": 21.99
+      },
+      {
+        "sourceSkuId": "B0D7C6FMK4",
+        "options": {
+          "Size": "14 Jahre",
+          "Color": "Birch"
+        },
+        "price": 21.99
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "21 Dec 2023",
+      "Manufacturer ": "Quiksilver",
+      "ASIN ": "B0CQQCR31L",
+      "Department ": "Boy's",
+      "Best Sellers Rank": "163,256 in Sports & Outdoors (See Top 100 in Sports & Outdoors) 988 in Boys' Hoodies 5,875 in Hunting (Sports & Outdoors)",
+      "Customer reviews": "4.5 4.5 out of 5 stars (21) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+    },
+    "store": {
+      "name": "Quiksilver",
+      "url": "https://www.amazon.de/-/en/stores/QUIKSILVER/page/0CB8CC5C-3A61-4CF3-B012-B4BE74451716?lp_asin=B0D7C6HWN4&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "variantCount": 24,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR",
+      "observedProductFacts": "Material composition\nCotton\nCare instructions\nMachine Wash\nClosure type\nPull On\nWeave type\nBraided\nCountry of origin\nIndia\nAbout this item\nInsulating fleece material for lightweight warmth\nHigh collar for extra protection against the cold\nFlat seams prevent friction during movement\nElastic material for added comfort and flexibility\nEasy to match or wear alone",
+      "observedAt": "2026-11-27T06:44:30.075Z",
+      "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+      "candidateCategory": "kids-zip-hoodie-with-pockets",
+      "observedDetailUrl": "https://www.amazon.de/dp/B0D7C6HWN4?th=1&psc=1",
+      "observedExtraDescription": "Long sleeve pullover hoodie for boys 8-16. Features include: Fabric: Cotton polyester blend fabric, Neck: Hooded neck, Sleeves: Long sleeves, Pockets: Kangaroo pouch pockets.",
+      "observedSelectedColor": "Birch",
+      "observedSelectedSize": "12 years",
+      "capturedAllFitTypes": [],
+      "capturedAllVariantCount": 24,
+      "normalPageObserved": true,
+      "selectedStyleScope": {
+        "color": "Birch",
+        "style": null
+      },
+      "retainedVariantCount": 4,
+      "familyFingerprint": "eb49b97d0be0555cfc07dcf186af8cb3bc46cd12cb6c5dab877226ddf1ed81a1",
+      "ageEvidence": {
+        "fitTypes": [],
+        "sizes": [
+          "10 years",
+          "12 years",
+          "14 Jahre",
+          "8 Jahre"
+        ]
+      },
+      "collectionReview": {
+        "task": "amazon-de-kids-hoodies-200-20261127",
+        "status": "qualified",
+        "category": "kids-zip-hoodie-with-pockets",
+        "hood": true,
+        "zipper": true,
+        "pockets": true,
+        "evidence": "Main image reviewed: hood, full zip and two front/side pockets; child sizes verified",
+        "reviewedAt": "2026-11-27T07:08:10.009967+00:00"
+      }
+    },
+    "generatedSku": "5655248778262701"
+  },
+  "grouping": {
+    "groupId": "kids-top",
+    "material": "blend",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1788938884901_0",
+  "createdAt": "2026-11-27T07:08:11.253Z",
+  "updatedAt": "2026-11-27T07:08:11.253Z",
+  "joomListings": []
+}

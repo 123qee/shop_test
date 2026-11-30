@@ -1,0 +1,31 @@
+{
+  "recommendation_id": "joom-cpm2-paulwalker-observe",
+  "recorded_at": "2026-11-29T09:28:46.244613+08:00",
+  "event_type": "scheduled_readonly_followup",
+  "status": "观察中/维持0.60",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/广告/2026-11-27/113432-joom-cpm2-paulwalker-observe.json",
+  "previous_status": "观察中/本轮建议未执行",
+  "observation": {
+    "id": "joom-cpm2-paulwalker-observe",
+    "scope": "cpm2/Paul Walker尾号c594",
+    "campaign_id": "6af7c2a5822a8100076caff6",
+    "product_id": "6a87c6a7237ea601558dc594",
+    "status": "观察中/维持0.60",
+    "current": {
+      "bid": 0.6,
+      "daily_budget": 10
+    },
+    "suggested": {
+      "bid": 0.6,
+      "daily_budget": 10
+    },
+    "reason": "28天33点击6加购0购买$1.68，比11/27旧窗口31点击仅增加2；不是同窗增量且远未达到此前再20点击条件",
+    "review": "12/1复查新增点击和归因；条件达到后再讨论0.60→0.55（-0.05/-8.33%）",
+    "stop": "不每天重复降价，不将此前条件视为已经满足",
+    "confidence": "中"
+  },
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-29/092846.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/广告/2026-11-29/092846.json",
+  "review_condition": "12/1复查新增点击和归因；条件达到后再讨论0.60→0.55（-0.05/-8.33%）"
+}

@@ -1,0 +1,14 @@
+{
+  "recommendation_id": "daily-20261118-second-shop-maintain",
+  "recorded_at": "2026-11-27T11:34:32.683688+08:00",
+  "event_type": "scheduled_readonly_followup",
+  "status": "原CPA建议由20261127用户授权迁移取代",
+  "previous_status": "保留此前执行或待处理状态；本轮未重新核验该项具体生效及效果，不推进执行或关闭",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/广告/2026-11-26/111340-daily-20261118-second-shop-maintain.json",
+  "observation": "6个旧CPA已关闭，对应有效商品转入手动CPM0.65；CR7新竞价已读，不继续按旧CPA百分比建议",
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-27/113432.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/广告/2026-11-27/113432.json",
+  "execution_evidence": "/Users/didi/Desktop/s_test/shop_test/知识库/执行记录/广告/2026-11-27/CPA转CPM-110041/执行结果.json",
+  "review_condition": "按原条件复查，未执行建议不叠加增幅"
+}

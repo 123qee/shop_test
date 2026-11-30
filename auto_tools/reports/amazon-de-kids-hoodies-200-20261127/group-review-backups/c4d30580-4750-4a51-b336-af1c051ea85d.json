@@ -1,0 +1,90 @@
+{
+  "id": "c4d30580-4750-4a51-b336-af1c051ea85d",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B00AYVOENE",
+    "sourceProductId": "B00AYVOENE",
+    "title": "adidas Young Essentials Children's Hooded Jacket Full Zip",
+    "description": "When the sport is over and warmth is exactly your wish, then the young essential full zip jacket from adidas comes into use. The warm jacket is classically designed and has the typical 3-stripe look in white, with two side pockets.",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F8171Ri9baRL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71zErpkRowL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41PPPh8KYyL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41upqlIAXlL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "variants": [
+      {
+        "sourceSkuId": "B00AYVOENE",
+        "options": {
+          "Size": "128",
+          "Color": "White/Joy S13"
+        },
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F8171Ri9baRL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "17 Jan 2013",
+      "Manufacturer ": "Adidas",
+      "ASIN ": "B00B24720E",
+      "Item model number ": "Z27812",
+      "Department ": "Unisex Kids",
+      "Customer reviews": "4.7 4.7 out of 5 stars (2) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "variantCount": 1,
+      "variantPriceSource": "landing-asin",
+      "observedProductFacts": "Material composition\n100% Cotton\nCare instructions\nHand Wash Only\nAbout this item\nDrawstring in the hood\nZip on the front\nVisible seams",
+      "observedAt": "2026-11-27T08:10:01.814Z",
+      "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+      "observedPrimaryAsin": "B00AYVOENE",
+      "observedHeroImage": "https://m.media-amazon.com/images/I/8171Ri9baRL._AC_SL1500_.jpg",
+      "candidateCategory": "kids-zip-hoodie-with-pockets",
+      "observedDetailUrl": "https://www.amazon.de/dp/B00AYVOENE?th=1&psc=1",
+      "observedExtraDescription": "When the sport is over and warmth is exactly your wish, then the young essential full zip jacket from adidas comes into use. The warm jacket is classically designed and has the typical 3-stripe look in white, with two side pockets.",
+      "observedSelectedColor": "White/Joy S13",
+      "observedSelectedSize": "128",
+      "capturedAllFitTypes": [],
+      "capturedAllVariantCount": 1,
+      "normalPageObserved": true,
+      "selectedStyleScope": {
+        "color": "White/Joy S13",
+        "style": null
+      },
+      "retainedVariantCount": 1,
+      "familyFingerprint": "fa8f58680b4b3f4767434883ece77504e137e5e91c3630f85cf40a15bfe9659a",
+      "ageEvidence": {
+        "fitTypes": [],
+        "sizes": [
+          "128"
+        ]
+      },
+      "collectionReview": {
+        "task": "amazon-de-kids-hoodies-200-20261127",
+        "status": "qualified",
+        "category": "kids-zip-hoodie-with-pockets",
+        "hood": true,
+        "zipper": true,
+        "pockets": true,
+        "evidence": "Child source sizes and normal Amazon.de detail saved. Image/source description shows hood, full front zip and front or side pockets. Category review 31",
+        "reviewedAt": "2026-11-27T08:15:39.870313+00:00"
+      }
+    },
+    "generatedSku": "8823579044328455"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "原商品信息不足，请手动确认分组"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1788938884901_0",
+  "createdAt": "2026-11-27T08:15:43.170Z",
+  "updatedAt": "2026-11-27T08:15:43.170Z",
+  "joomListings": []
+}

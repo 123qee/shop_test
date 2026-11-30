@@ -1,0 +1,24 @@
+{
+  "recommendation_id": "joom-split-groups-observe-20261123",
+  "recorded_at": "2026-11-27T11:34:32.683688+08:00",
+  "event_type": "scheduled_readonly_followup",
+  "status": "观察中/本轮建议未执行",
+  "previous_status": "观察中/建议未执行",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/广告/2026-11-27/104100-joom-split-groups-observe-20261123.json",
+  "observation": {
+    "id": "joom-split-groups-observe-20261123",
+    "scope": "29个拆分测试组",
+    "current": "每组5美元/天",
+    "proposed": "维持每组5美元/天，不重新开启已关闭原大活动",
+    "budget_delta_usd_per_day": 0,
+    "reason": "本次总表仍开启，前期拆分观察样本很小；11/27 10:41归档累计117点击18加购6购买仅为同日此前观察",
+    "review": "11月30日按同批商品比较新增点击、加购及购买",
+    "stop_condition": "零销售ACOS记null，不因界面0%加预算",
+    "evidence_strength": "中低"
+  },
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-27/113432.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/广告/2026-11-27/113432.json",
+  "execution_evidence": null,
+  "review_condition": "11月30日按同批商品比较新增点击、加购及购买"
+}

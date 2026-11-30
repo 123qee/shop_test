@@ -1,0 +1,31 @@
+{
+  "recommendation_id": "joom-cr7-price-weight-observe-20261129",
+  "recorded_at": "2026-11-29T11:05:58.602019+08:00",
+  "event_type": "new_observation_recommendation",
+  "status": "价格重量已获单次授权执行；本轮维持广告设置、观察中",
+  "observation": {
+    "id": "joom-cr7-price-weight-observe-20261129",
+    "scope": "商品",
+    "product_id": "6aaa83a2fb5605019bbfb9c9",
+    "campaign_id": "6b08f574822a8100076cb37a",
+    "current": {
+      "bid_cpm_usd": 0.65,
+      "daily_budget_usd": 5,
+      "price_usd": 20,
+      "shipping_weight_kg": 0.5
+    },
+    "suggested": {
+      "bid_cpm_usd": 0.65,
+      "daily_budget_usd": 5
+    },
+    "status": "价格重量已获单次授权执行；本轮维持广告设置、观察中",
+    "reason": "调价前新CPM仅116曝光、2点击、1加购、0购买、$0.07；不能评价调价后转化",
+    "review": "11/30核可售和报价；12/2后看至少3完整平台日，12/6看7天，归因继续回补",
+    "stop": "新价下再积累20点击仍无加购/购买或加购转化下降，先核商品价+目的国运费，不同步抬竞价",
+    "confidence": "配置高；增量效果低"
+  },
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-29/110558.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/广告/2026-11-29/110558.json",
+  "review_condition": "11/30核可售和报价；12/2后看至少3完整平台日，12/6看7天，归因继续回补"
+}

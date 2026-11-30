@@ -1,0 +1,36 @@
+{
+  "recommendation_id": "product-live-followup-6aad547abaf5a401f56aeddf",
+  "recorded_at": "2026-11-27T11:51:50.831690+08:00",
+  "event_type": "readonly_product_check",
+  "status": "具体修改在售生效已核验",
+  "observation": {
+    "id": "6aad547abaf5a401f56aeddf",
+    "historical_sources": [
+      "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom四款调整/执行核验.json"
+    ],
+    "has_active_version": true,
+    "list_status": "待优化",
+    "current_edit_published": true,
+    "published_date": "2026-11-26",
+    "post_change_effect": null,
+    "metrics_d7": {
+      "purchases": 1,
+      "sales_units": 1,
+      "impressions": 280,
+      "clicks": 21,
+      "carts": 5
+    },
+    "metrics_missing_reason": null,
+    "current_run_changes": false,
+    "verification": "短袖标题、短袖描述与移除异常袖长已生效；叶子类目仍为Hoodies & Sweatshirts (kids unisex)，类目问题未解决。",
+    "active_url": "https://merchant.joom.com/panel/products/6aad547abaf5a401f56aeddf/active",
+    "followup_due_dates": [
+      "2026-11-29",
+      "2026-12-03",
+      "2026-12-10"
+    ]
+  },
+  "business_changes": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/店铺经营/2026-11-27/115150.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+}

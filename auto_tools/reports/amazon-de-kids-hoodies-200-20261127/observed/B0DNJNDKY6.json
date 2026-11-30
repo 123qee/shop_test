@@ -1,0 +1,58 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0DNJNDKY6",
+  "sourceProductId": "B0DNJNDKY6",
+  "title": "Champion Legacy Boys' Graphic Full Zip Hoodie XXS, Green, XXS",
+  "description": "The Graphic Shop line is inspired by the graphic print logo with a comfortable fit and winter colors.",
+  "images": [
+    "https://m.media-amazon.com/images/I/71IpUF1nahL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71m6HmkeyzL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61yDK6lszkL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71qj9P98krL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81ncrqveBlL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31KY6bfRv9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41P8Z-vJkBL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31RoHa3plAL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31iI88kYZqL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41ivMcPf69L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 23.18,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0DNJNDKY6",
+      "options": {},
+      "price": 23.18,
+      "image": "https://m.media-amazon.com/images/I/71IpUF1nahL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "34.5 x 32.2 x 5.8 cm; 630 g",
+    "Date First Available ": "20 Nov 2024",
+    "Manufacturer ": "Champion",
+    "ASIN ": "B0DNJNDKY6",
+    "Item model number ": "307255",
+    "Country of origin ": "Cambodia",
+    "Department ": "Boy's"
+  },
+  "store": {
+    "name": "Champion",
+    "url": "https://www.amazon.de/-/en/stores/CHAMPION/page/D275F2DE-919A-4F03-A081-7F3848FF7D8B?lp_asin=B0DNJNDKY6&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 54% Cotton, 46% Polyester Care instructions Machine Wash Closure type Zipper Weave type Dobby Country of origin Cambodia About this item Made from durable and high quality materials and construction Deep front pockets Features graphic logo on front See more About this item",
+    "observedAt": "2026-11-27T06:28:55.316Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "capturedAllVariantCount": 1,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0DNJNDKY6?th=1&psc=1",
+    "candidateCategory": "kids-hoodie"
+  }
+}

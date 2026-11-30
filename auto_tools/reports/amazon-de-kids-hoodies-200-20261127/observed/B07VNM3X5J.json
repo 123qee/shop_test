@@ -1,0 +1,583 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B07VNM3X5J",
+  "sourceProductId": "B07VNM3X5J",
+  "title": "Alisister Unisex 3D-Hoodie for Kids, Girls, Boys, Funny Printed Hoodie, Long Sleeve Sweatshirt, Age 4-16",
+  "images": [
+    "https://m.media-amazon.com/images/I/71aVuRFoD0L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71j-iPryohL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51zuXyo3eAL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51dUBf9n73L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/619Hdxq3epL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61gqipc8AnL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61s6-jI8wFL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61NqM3uLRuL._AC_SL1500_.jpg"
+  ],
+  "videos": [
+    {
+      "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-eu-west-1-prod/316c6650-7ef1-42fc-8129-53a61ce7c1c1/default.vertical.jobtemplate.mp4.480.mp4",
+      "poster": "https://m.media-amazon.com/images/I/619Hdxq3epL.SX522_.jpg"
+    }
+  ],
+  "price": {
+    "value": 18.52,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0D9212B44",
+      "options": {
+        "Size": "L",
+        "Color": "Flash 4"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0CC5R8Y6L",
+      "options": {
+        "Size": "2-XL",
+        "Color": "Flash 2"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B08XMDJ2KL",
+      "options": {
+        "Size": "S",
+        "Color": "Galaxy Dragon-2"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B082FHYKV6",
+      "options": {
+        "Size": "S",
+        "Color": "A3-geometry 1"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B08D6CN562",
+      "options": {
+        "Size": "M",
+        "Color": "Blue Tuxedo"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B08XLXQM32",
+      "options": {
+        "Size": "M",
+        "Color": "Galaxy Dragon-2"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B08BP8QNHR",
+      "options": {
+        "Size": "S",
+        "Color": "Galaxy Dragon-1"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B07VPPSB8S",
+      "options": {
+        "Size": "2-XL",
+        "Color": "A-colorful Tuxedo"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0H8YTPT1W",
+      "options": {
+        "Size": "S",
+        "Color": "A-gingerbread Man"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0D91ZNX4T",
+      "options": {
+        "Size": "M",
+        "Color": "Flash 3"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0H8Z4Q9FV",
+      "options": {
+        "Size": "M",
+        "Color": "A-flame Wolf"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B08D6GLXZC",
+      "options": {
+        "Size": "L",
+        "Color": "Blue Tuxedo"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0B5TDL16T",
+      "options": {
+        "Size": "L",
+        "Color": "F-wolf"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B082FGXGYG",
+      "options": {
+        "Size": "2-XL",
+        "Color": "A3-geometry 1"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B082FH954W",
+      "options": {
+        "Size": "M",
+        "Color": "A3-geometry 1"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0H8YT5KRH",
+      "options": {
+        "Size": "L",
+        "Color": "A-christmas Tree"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0H8YPBDY3",
+      "options": {
+        "Size": "2-XL",
+        "Color": "A-gingerbread Man"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0HBPDYP44",
+      "options": {
+        "Size": "L",
+        "Color": "Flash 3"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B082FGTHFV",
+      "options": {
+        "Size": "L",
+        "Color": "A3-geometry 1"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B07VRQYNMQ",
+      "options": {
+        "Size": "S",
+        "Color": "A-colorful Tuxedo"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0HBPH57GN",
+      "options": {
+        "Size": "L",
+        "Color": "Flash 2"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B08XMD4S8H",
+      "options": {
+        "Size": "2-XL",
+        "Color": "Galaxy Dragon-2"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B08XM1JFBJ",
+      "options": {
+        "Size": "L",
+        "Color": "Galaxy Dragon-2"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0CC5QLM5W",
+      "options": {
+        "Size": "S",
+        "Color": "Flash 1"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B08BP8XR3P",
+      "options": {
+        "Size": "M",
+        "Color": "Galaxy Dragon-1"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0CC5QYNDW",
+      "options": {
+        "Size": "S",
+        "Color": "Flash 2"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0HBPBTSZ7",
+      "options": {
+        "Size": "L",
+        "Color": "Flash 1"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B08BP6QDJM",
+      "options": {
+        "Size": "S",
+        "Color": "C1-geometry1"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0HBPDHG8L",
+      "options": {
+        "Size": "2-XL",
+        "Color": "Flash 4"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B08G4TQ3NG",
+      "options": {
+        "Size": "S",
+        "Color": "A2-optical Illusion 2"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B09XV64ZPB",
+      "options": {
+        "Size": "2-XL",
+        "Color": "Geometry Green"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B08BPC7WS7",
+      "options": {
+        "Size": "2-XL",
+        "Color": "C1-geometry1"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0CC5R1XH7",
+      "options": {
+        "Size": "2-XL",
+        "Color": "Flash 1"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0BD7NY1J4",
+      "options": {
+        "Size": "2-XL",
+        "Color": "Blue Cat"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0B5TBRB11",
+      "options": {
+        "Size": "S",
+        "Color": "F-wolf"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B08G4VT3Y6",
+      "options": {
+        "Size": "M",
+        "Color": "A2-optical Illusion 2"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0H8Z4S5FW",
+      "options": {
+        "Size": "S",
+        "Color": "A-flame Wolf"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B09XV3BJT2",
+      "options": {
+        "Size": "M",
+        "Color": "Geometry Green"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B07VNM3X5J",
+      "options": {
+        "Size": "L",
+        "Color": "A-colorful Tuxedo"
+      },
+      "price": 18.52,
+      "image": "https://m.media-amazon.com/images/I/71aVuRFoD0L._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0B5TDCK46",
+      "options": {
+        "Size": "M",
+        "Color": "F-wolf"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0H8YBV76C",
+      "options": {
+        "Size": "2-XL",
+        "Color": "A-christmas Tree"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B09XV558GW",
+      "options": {
+        "Size": "S",
+        "Color": "Geometry Green"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B08G4TXT8P",
+      "options": {
+        "Size": "L",
+        "Color": "A2-optical Illusion 2"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B08BP8KMJQ",
+      "options": {
+        "Size": "L",
+        "Color": "Galaxy Dragon-1"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0HBPJX8KN",
+      "options": {
+        "Size": "M",
+        "Color": "C1-geometry1"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B07VNM4JCS",
+      "options": {
+        "Size": "M",
+        "Color": "A-colorful Tuxedo"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0D921R76K",
+      "options": {
+        "Size": "2-XL",
+        "Color": "Flash 3"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0B5T87341",
+      "options": {
+        "Size": "2-XL",
+        "Color": "F-wolf"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0D91Y1R39",
+      "options": {
+        "Size": "M",
+        "Color": "Flash 4"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0BD7P2MF3",
+      "options": {
+        "Size": "M",
+        "Color": "Blue Cat"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B08D6GB31N",
+      "options": {
+        "Size": "S",
+        "Color": "Blue Tuxedo"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0HBPFPCS4",
+      "options": {
+        "Size": "L",
+        "Color": "C1-geometry1"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0BD7M4MDF",
+      "options": {
+        "Size": "S",
+        "Color": "Blue Cat"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0CC5V37Z7",
+      "options": {
+        "Size": "M",
+        "Color": "Flash 2"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B09XV54N22",
+      "options": {
+        "Size": "L",
+        "Color": "Geometry Green"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0BD7PGH18",
+      "options": {
+        "Size": "L",
+        "Color": "Blue Cat"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0D921CR1T",
+      "options": {
+        "Size": "S",
+        "Color": "Flash 3"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B08D6GV62Z",
+      "options": {
+        "Size": "2-XL",
+        "Color": "Blue Tuxedo"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0CC5T9ZDH",
+      "options": {
+        "Size": "M",
+        "Color": "Flash 1"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0H8Z29ZT4",
+      "options": {
+        "Size": "2-XL",
+        "Color": "A-flame Wolf"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0H8YRQHPK",
+      "options": {
+        "Size": "S",
+        "Color": "A-christmas Tree"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0D921J8B7",
+      "options": {
+        "Size": "S",
+        "Color": "Flash 4"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B0H8YQ373W",
+      "options": {
+        "Size": "L",
+        "Color": "A-flame Wolf"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B08G4T9WFT",
+      "options": {
+        "Size": "2-XL",
+        "Color": "A2-optical Illusion 2"
+      },
+      "price": 18.52
+    },
+    {
+      "sourceSkuId": "B08BP8HLS4",
+      "options": {
+        "Size": "2-XL",
+        "Color": "Galaxy Dragon-1"
+      },
+      "price": 18.52
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "20 x 15 x 3 cm; 200 g",
+    "Date First Available ": "24 Oct 2018",
+    "Manufacturer ": "Foshan GALAXY CLOTHING Co., LTD",
+    "ASIN ": "B07JQ5K1FT",
+    "Item model number ": "HYLN181023",
+    "Department ": "Baby Boys",
+    "Best Sellers Rank": "17,511 in Fashion (See Top 100 in Fashion) 37 in Boys' Hoodies",
+    "Customer reviews": "4.0 4.0 out of 5 stars (4,511) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, functio"
+  },
+  "store": {
+    "name": "ALISISTER",
+    "url": "https://www.amazon.de/-/en/stores/ALISISTER/page/67D9DD52-1E78-4ACA-B9B9-28823D88323B?lp_asin=B07VNM3X5J&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 65,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n95% polyester, 5% elastane\nCare instructions\nMachine Wash\nClosure type\nZipper\nWeave type\nPlain\nCountry of origin\nChina\nAbout this item\nSoft material: 3D fun hoodies for children are made of flexible fabric, it is very breathable and comfortable to wear\nFun 3D printed hoodie for children: full print makes your children's hoodie shirts more personalised and fun, a front pocket makes the perfect place to keep your hands warm\n100% no fading: Adopts 3D digital printing technology to ensure that the 3D pullover sweatshirt for children without ever fading, peeling\nOccasion: children's sweatshirt hoodie for Christmas holidays, party, resort wear, casual wear, also a best Christmas gift for children/boys/girls\nCustomer service: If you are not satisfied, please contact us by email first. We will try our best to solve the problem for you\nSee more\nAbout this item",
+    "observedAt": "2026-11-27T07:59:52.775Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B07VNM3X5J",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/71aVuRFoD0L._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B07VNM3X5J?th=1&psc=1",
+    "observedExtraDescription": "",
+    "observedSelectedColor": "A-colorful Tuxedo",
+    "observedSelectedSize": "L",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 65,
+    "normalPageObserved": true
+  }
+}

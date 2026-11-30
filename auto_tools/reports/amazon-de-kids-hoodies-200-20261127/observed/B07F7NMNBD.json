@@ -1,0 +1,133 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B07F7NMNBD",
+  "sourceProductId": "B07F7NMNBD",
+  "title": "adidas Boys' 3 Stripes Full Zip Hood Jacket",
+  "description": "The adidas Essentials 3 Stripes hoodie is made from soft cotton and polyester fleece that provides comfort and keeps you dry and warm. It has a regular fit for a perfect balance of freedom of movement. It has a full zip front and a lined hood for easy on and off and better coverage. It is equipped with kangaroo pockets for extra storage when needed. The cuffs and hem have a ribbed construction for durability and a snug fit. The adidas logo and the 3 stripes on the sleeves are recognisable for an authentic style.",
+  "images": [
+    "https://m.media-amazon.com/images/I/81dtZUieCzL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/918tsbYL7bL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81KBJzscAZL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91MudYsS83L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41heFpJUqwL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51cIxhERExL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41ux8AHC7YL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/518uu6cBiUL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 49.95,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B07F7X367G",
+      "options": {
+        "Size": "152",
+        "Color": "Dark Grey Heather/White"
+      },
+      "price": 49.95
+    },
+    {
+      "sourceSkuId": "B07F7NMNBD",
+      "options": {
+        "Size": "128",
+        "Color": "Dark Grey Heather/White"
+      },
+      "price": 49.95,
+      "image": "https://m.media-amazon.com/images/I/81dtZUieCzL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B07G5CJ5WD",
+      "options": {
+        "Size": "116",
+        "Color": "Dark Grey Heather/White"
+      },
+      "price": 49.95
+    },
+    {
+      "sourceSkuId": "B07F7PYWTR",
+      "options": {
+        "Size": "164",
+        "Color": "Dark Grey Heather/White"
+      },
+      "price": 49.95
+    },
+    {
+      "sourceSkuId": "B07F7YN6LK",
+      "options": {
+        "Size": "176",
+        "Color": "Dark Grey Heather/White"
+      },
+      "price": 49.95
+    },
+    {
+      "sourceSkuId": "B07F3Y8QMM",
+      "options": {
+        "Size": "128",
+        "Color": "Noble Green Melange/Noble Green/White"
+      },
+      "price": 49.95
+    },
+    {
+      "sourceSkuId": "B07G5MYL57",
+      "options": {
+        "Size": "110",
+        "Color": "Dark Grey Heather/White"
+      },
+      "price": 49.95
+    },
+    {
+      "sourceSkuId": "B07FMVDYRN",
+      "options": {
+        "Size": "116",
+        "Color": "Noble Green Melange/Noble Green/White"
+      },
+      "price": 49.95
+    },
+    {
+      "sourceSkuId": "B07F7X35CQ",
+      "options": {
+        "Size": "140",
+        "Color": "Dark Grey Heather/White"
+      },
+      "price": 49.95
+    },
+    {
+      "sourceSkuId": "B07F45FQTH",
+      "options": {
+        "Size": "140",
+        "Color": "Noble Green Melange/Noble Green/White"
+      },
+      "price": 49.95
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "12 July 2024",
+    "Manufacturer ": "adidas",
+    "Amazon.de Return Policy": ": Regardless of your statutory right of withdrawal, you enjoy a 30-day right of return for many products. For exceptions and conditions, see Return details.",
+    "ASIN ": "B0D9BKWHMB",
+    "Department ": "Boy's",
+    "Customer reviews": "3.6 3.6 out of 5 stars (4) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 10,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n70% Cotton, 30% Polyester\nCare instructions\nHand Wash Only\nClosure type\nZipper\nNeck style\nHooded Neck\nAbout this item\nEquipped with kangaroo pockets for extra storage\nFull zip with hood with contrast lining\nTaped neck; ribbed cuffs and hem\n3 stripes on the sleeves for an authentic style\nThe product is produced according to the sustainable product program to save resources and reduce emissions",
+    "observedAt": "2026-11-27T08:09:55.619Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B07F7NMNBD",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/81dtZUieCzL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B07F7NMNBD?th=1&psc=1",
+    "observedExtraDescription": "The adidas Essentials 3 Stripes hoodie is made from soft cotton and polyester fleece that provides comfort and keeps you dry and warm. It has a regular fit for a perfect balance of freedom of movement. It has a full zip front and a lined hood for easy on and off and better coverage. It is equipped with kangaroo pockets for extra storage when needed. The cuffs and hem have a ribbed construction for durability and a snug fit. The adidas logo and the 3 stripes on the sleeves are recognisable for an authentic style.",
+    "observedSelectedColor": "Dark Grey Heather/White",
+    "observedSelectedSize": "128",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 10,
+    "normalPageObserved": true
+  }
+}

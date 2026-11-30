@@ -1,0 +1,39 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0HHDFSG3Y",
+  "sourceProductId": "B0HHDFSG3Y",
+  "title": "Boys Sports Tracksuit 2 Pieces Zip Up Hooded Jacket Joggers Pants Matching Lifestyle Outfit for Daily Outdoor Use Black 130cm",
+  "images": [
+    "https://m.media-amazon.com/images/I/71ZQQXRkBkL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81dLMrWmHLL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71jrJoh1qlL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41pxBnv4Y+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41-yrr0YFnL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51KDFMhVTGL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/413a+mi+crL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "sourceSkuId": "B0HHDFSG3Y",
+      "options": {},
+      "image": "https://m.media-amazon.com/images/I/71ZQQXRkBkL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {},
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "observedAt": "2026-11-27T06:56:25.184Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0HHDFSG3Y",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/71ZQQXRkBkL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0HHDFSG3Y?ie=UTF8&psc=1&ASIN=B0HHDFSG3Y&s=bazaar&th=1",
+    "observedExtraDescription": "",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 1,
+    "normalPageObserved": true
+  }
+}

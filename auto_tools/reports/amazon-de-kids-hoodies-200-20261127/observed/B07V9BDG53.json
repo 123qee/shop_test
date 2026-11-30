@@ -1,0 +1,78 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B07V9BDG53",
+  "sourceProductId": "B07V9BDG53",
+  "title": "NAME IT Children's Hooded Sweat Jacket for Girls",
+  "images": [
+    "https://m.media-amazon.com/images/I/71oF8htf0UL._AC_SL1024_.jpg",
+    "https://m.media-amazon.com/images/I/71oF8htf0UL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71ctZl1orGL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51Wf4kQkPnL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/413J-up-KNL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 34.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B07V78RCL3",
+      "options": {
+        "Size": "116",
+        "Color": "Gray"
+      },
+      "price": 34.99
+    },
+    {
+      "sourceSkuId": "B07V9BDG53",
+      "options": {
+        "Size": "134-140",
+        "Color": "Gray"
+      },
+      "price": 34.99,
+      "image": "https://m.media-amazon.com/images/I/71oF8htf0UL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B07V78FY7F",
+      "options": {
+        "Size": "122",
+        "Color": "Gray"
+      },
+      "price": 34.99
+    },
+    {
+      "sourceSkuId": "B07V8CWK21",
+      "options": {
+        "Size": "116",
+        "Color": "Blue / Dark Sapphire"
+      },
+      "price": 34.99
+    }
+  ],
+  "attributes": {},
+  "store": {
+    "name": "NAME IT",
+    "url": "https://www.amazon.de/-/en/stores/Nameit/page/591D8109-F55E-46B4-BFD6-4609B8ADFB3F?lp_asin=B07V9BDG53&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 4,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n98% Cotton, 2% Elastane\nCare instructions\nMachine washable at max. 40°C on a gentle cycle, do not bleach, do not tumble dry.\nClosure type\nZipper\nNeck style\nHooded Neck\nAbout this item\nCotton hoodie with sequin details on the sleeves of NAME IT.\nSoft hooded jacket in grey with refined details: print on the chest, sequins on the sleeves and inserted cords on the hood,\nSee more\nAbout this item",
+    "observedAt": "2026-11-27T08:10:54.071Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B07V9BDG53",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/71oF8htf0UL._AC_SL1024_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B07V9BDG53?th=1&psc=1",
+    "observedExtraDescription": "",
+    "observedSelectedColor": "Gray",
+    "observedSelectedSize": "134-140",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 4,
+    "normalPageObserved": true
+  }
+}

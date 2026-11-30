@@ -34,9 +34,11 @@ import {
   fileSize,
   parseShopKey,
   PROFILE_STORAGE_KEY,
+  rangeText,
   readStored,
   relativeTime,
   shopRefKey,
+  statusText,
   writeStored,
 } from './order-ui';
 
@@ -128,7 +130,8 @@ export function OrderExportTab({ profiles, active, exporting, exportedId, onMana
 
   const allShops = useMemo(() => sources?.platforms.flatMap((platform) => platform.shops) ?? [], [sources]);
 
-  // 切换方案时套用该方案记住的店铺和条件；没记住店铺时默认勾选全部已授权店铺
+  // 初次进入或切换方案时，Joom 默认全选已授权店铺；其他平台沿用方案记忆。
+  // 同一方案导出后更新默认值时，保留本次手动选择的店铺范围。
   useEffect(() => {
     if (!profile || !sources) return;
     const previous = appliedProfile.current;
@@ -137,7 +140,8 @@ export function OrderExportTab({ profiles, active, exporting, exportedId, onMana
     if (sameProfile && JSON.stringify(previous.defaults) === JSON.stringify(profile.defaults)) return;
     const connected = allShops.filter((shop) => shop.connected).map(shopRefKey);
     const remembered = profile.defaults.shops.map(shopRefKey).filter((key) => connected.includes(key));
-    setShopKeys(new Set(remembered.length ? remembered : connected));
+    const defaultJoomShops = sameProfile ? [] : allShops.filter((shop) => shop.connected && shop.platform === 'joom').map(shopRefKey);
+    setShopKeys(new Set([...(remembered.length ? remembered : connected), ...defaultJoomShops]));
     setStatuses(new Set(profile.defaults.statuses));
     setOnlyNew(profile.defaults.onlyNew);
     if (sameProfile) return;
@@ -205,12 +209,6 @@ export function OrderExportTab({ profiles, active, exporting, exportedId, onMana
     }
   }, [profile?.updatedAt, exportedId]);
 
-  useEffect(() => {
-    if (active && !exporting && query && !invalidReason && hasPreview.current) void runPreview(query);
-    // 导出结束（包括云端响应待确认）时刷新标记；普通条件变化由下面的防抖 effect 处理。
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [exporting]);
-
   async function syncCloudMarks() {
     setCloudBusy(true);
     try {
@@ -238,14 +236,15 @@ export function OrderExportTab({ profiles, active, exporting, exportedId, onMana
     hasPreview.current = Boolean(preview);
   }, [preview]);
 
-  // 已经预览过时，条件一改就用本地数据自动刷新预览（不重新同步）
+  // 店铺和方案就绪后自动读取本机已同步订单；进入页面、修改条件或导出结束都会更新。
+  // 不触发平台订单同步，刷新页面也无需再次手动点击「查看已同步订单」。
   useEffect(() => {
-    if (!active || !hasPreview.current || !query || invalidReason) return;
+    if (!active || exporting || !query || invalidReason) return;
     setPreviewing(true);
     const timer = window.setTimeout(() => void runPreview(query), 250);
     return () => window.clearTimeout(timer);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [active, queryKey]);
+  }, [active, queryKey, exporting]);
 
   async function syncAndPreview() {
     if (!query || invalidReason) {
@@ -356,26 +355,33 @@ export function OrderExportTab({ profiles, active, exporting, exportedId, onMana
   const cloudBlocked = !cloudSync ? '正在检查云端导出标记…'
     : cloudSync.enabled ? cloudSync.error || (cloudSync.pendingExports ? '有导出批次待确认，请先同步云端标记。' : !cloudSync.lastSyncedAt ? '请先同步云端标记。' : '') : '';
 
+  // 云端标记正常时只在筛选卡片里显示一行状态；同步失败或有待确认批次时才单独提醒。
+  const cloudAlert = Boolean(cloudSync?.enabled && (cloudSync.error || cloudSync.pendingExports));
+  const rangeSummary = rangePreset === 'all' ? '下单时间不限'
+    : rangePreset === 'custom' ? rangeText(range.from, range.to)
+      : `${ORDER_RANGE_PRESETS.find((item) => item.id === rangePreset)?.label ?? ''}下单`;
+  const conditionSummary = [
+    profile?.name,
+    rangeSummary,
+    statuses.size ? statusText(ORDER_STATUSES.filter((status) => statuses.has(status))) : '未选订单状态',
+  ].filter(Boolean).join(' · ');
+
   return (
     <div className="orders-export" hidden={!active}>
-      <section className={`orders-card orders-cloud-status${cloudSync?.error ? ' has-error' : ''}`}>
-        <div>
-          <h3>跨电脑导出标记</h3>
-          <p role="status">{!cloudSync ? '正在检查云端状态…' : !cloudSync.enabled ? '仅本机保存，尚未启用云端共享。'
-            : cloudSync.error ? '云端尚未同步，暂不能导出；仍可查看本机订单。'
-              : `已同步 ${cloudSync.markCount} 条订单商品标记${cloudSync.lastSyncedAt ? ` · ${formatChinaDateTime(cloudSync.lastSyncedAt)}` : ''}`}</p>
-          {cloudSync?.error && <p role="alert" className="orders-error-text">{cloudSync.error}</p>}
-          {Boolean(cloudSync?.pendingExports) && <p>有 {cloudSync?.pendingExports} 个批次待确认；文件已保留，同步成功后可到「导出记录」下载。</p>}
-          {cloudSync?.notice && <p>{cloudSync.notice}</p>}
-          <small className="orders-hint">自动共享已导出时间，默认跳过其他设备已导出的订单。Excel 文件保存在导出时使用的电脑上。</small>
-        </div>
-        <button type="button" className="ghost" disabled={cloudBusy || busy || cloudSync?.enabled === false} onClick={() => void syncCloudMarks()}>{cloudBusy ? '正在同步…' : '同步云端标记'}</button>
-      </section>
-      <section className="orders-card">
-        <div className="orders-preview-head"><div><h3>1. 选择店铺，同步订单</h3><span className="orders-hint">默认查看待发货订单，已导出的仍显示并自动跳过。Joom 按批准时间从新到旧排列。自用 Excel 按平台生成；供应商 Excel 跨平台合并为成人棉、童装棉两份，只保留拿货尺码。</span></div></div>
-        <div className="orders-row">
-          <span className="orders-label">店铺</span>
-          <div className="orders-control orders-shop-groups">
+      {cloudAlert && cloudSync && (
+        <section className="orders-card orders-cloud-alert" role="alert">
+          <div>
+            <h3>{cloudSync.error ? '云端导出标记未同步，暂不能导出' : `有 ${cloudSync.pendingExports} 个导出批次待确认`}</h3>
+            {cloudSync.error && <p>{cloudSync.error}（仍可查看本机订单）</p>}
+            {Boolean(cloudSync.pendingExports) && <p>有 {cloudSync.pendingExports} 个批次待确认；文件已保留，同步成功后可到「导出记录」下载。</p>}
+            {cloudSync.notice && <p>{cloudSync.notice}</p>}
+          </div>
+          <button type="button" className="ghost" disabled={cloudBusy || busy} onClick={() => void syncCloudMarks()}>{cloudBusy ? '正在同步…' : '同步云端标记'}</button>
+        </section>
+      )}
+      <section className="orders-card orders-filters">
+        <div className="orders-filters-main">
+          <div className="orders-shop-groups" role="group" aria-label="店铺">
             {sourcesError && <span className="orders-error-text">{sourcesError}</span>}
             {!sources && !sourcesError && <span className="orders-hint">正在读取店铺…</span>}
             {sources?.platforms.map((platform) => (
@@ -383,7 +389,6 @@ export function OrderExportTab({ profiles, active, exporting, exportedId, onMana
                 <span className="orders-platform">{platform.label}</span>
                 {platform.error && <span className="orders-error-text">读取店铺失败：{platform.error}</span>}
                 {platform.shops.length === 0 && <span className="orders-hint">还没有店铺</span>}
-                {platform.platform === 'mercadolibre' && <Link className="orders-shop-link" to="/miaoshou/settings">妙手连接设置</Link>}
                 {platform.shops.map((shop) => (
                   <ShopOption
                     key={shopRefKey(shop)}
@@ -393,13 +398,31 @@ export function OrderExportTab({ profiles, active, exporting, exportedId, onMana
                     onToggle={(on) => toggleShop(shopRefKey(shop), on)}
                   />
                 ))}
+                {/* 连接设置只在读取失败、没有店铺或同步失败时出现 */}
+                {platform.platform === 'mercadolibre'
+                  && (Boolean(platform.error) || !platform.shops.length || platform.shops.some((shop) => Boolean(shop.lastError)))
+                  && <Link className="orders-shop-link" to="/miaoshou/settings">妙手连接设置</Link>}
               </div>
             ))}
           </div>
+          <div className="orders-filters-side">
+            <button
+              type="button"
+              disabled={busy || Boolean(invalidReason)}
+              title={`从平台拉取最新订单；首次同步回溯 ${sources?.lookbackDays ?? 30} 天，选更早的日期会自动补拉`}
+              onClick={() => void syncAndPreview()}
+            >
+              {syncing ? '正在同步…' : '同步订单'}
+            </button>
+            {invalidReason
+              ? <span className="orders-error-text">{invalidReason}</span>
+              : !cloudAlert && <CloudStatus status={cloudSync} busy={cloudBusy} disabled={busy} onSync={() => void syncCloudMarks()} />}
+          </div>
         </div>
+        {!cloudAlert && cloudSync?.notice && <p className="orders-hint orders-cloud-notice">{cloudSync.notice}</p>}
 
         <details className="orders-advanced">
-          <summary>更多选项 · 日期、订单状态、导出格式</summary>
+          <summary>更多条件<span>{conditionSummary}</span></summary>
         <div className="orders-row">
           <span className="orders-label">导出方案</span>
           <div className="orders-control">
@@ -468,22 +491,17 @@ export function OrderExportTab({ profiles, active, exporting, exportedId, onMana
 
         </details>
 
-        <div className="orders-actions">
-          <span className={invalidReason ? 'orders-error-text' : 'orders-hint'}>
-            {invalidReason || `首次同步回溯 ${sources?.lookbackDays ?? 30} 天，选更早的日期会自动补拉。`}
-          </span>
-          <button type="button" className="ghost" disabled={busy || previewing || Boolean(invalidReason)} onClick={() => void previewLocal()}>
-            查看已同步订单
-          </button>
-          <button type="button" disabled={busy || Boolean(invalidReason)} onClick={() => void syncAndPreview()}>
-            {syncing ? '正在同步…' : '同步订单'}
-          </button>
-        </div>
-
         {syncJob && <SyncProgress job={syncJob} />}
       </section>
 
-      {previewError && <div className="error">{previewError}</div>}
+      {/* 已同步订单会在进入页面、修改条件和每分钟自动刷新，只在读取失败时提供手动重试 */}
+      {previewError && (
+        <div className="error">
+          读取已同步订单失败：{previewError}{' '}
+          <button type="button" className="ghost orders-small" disabled={busy || previewing} onClick={() => void previewLocal()}>重试</button>
+        </div>
+      )}
+      {!preview && previewing && <div className="orders-loading">正在读取本机已同步订单…</div>}
 
       {preview && (
         <PreviewPanel
@@ -564,6 +582,26 @@ function SyncProgress({ job }: { job: OrderSyncJob }) {
   );
 }
 
+/** 云端导出标记正常时的一行状态；出错或有待确认批次时由顶部提醒卡片显示。 */
+function CloudStatus({ status, busy, disabled, onSync }: {
+  status: OrderCloudSyncStatus | null;
+  busy: boolean;
+  disabled: boolean;
+  onSync: () => void;
+}) {
+  if (!status) return <span className="orders-hint">正在检查云端导出标记…</span>;
+  if (!status.enabled) return <span className="orders-hint" title="已导出标记只保存在这台电脑">云端共享未启用，导出标记仅存本机</span>;
+  return (
+    <span
+      className="orders-cloud-line"
+      title={`共 ${status.markCount} 条订单商品标记；其他设备导出过的订单会自动跳过。Excel 文件保存在导出时使用的电脑上。`}
+    >
+      {status.lastSyncedAt ? `云端导出标记已同步 · ${relativeTime(status.lastSyncedAt)}` : '云端导出标记尚未同步'}
+      <button type="button" className="orders-text-button" disabled={busy || disabled} onClick={onSync}>{busy ? '同步中…' : '同步'}</button>
+    </span>
+  );
+}
+
 function PreviewPanel({ preview, active, refreshing, blockedReason, exporting, remember, onlyNew, onOnlyNewChange, selectedImages,
   excludedLineUids, sortOrder, onSortChange, onChangeExport,
   onRememberChange, onChangeMaterial, onChangePolyesterType, onChangeImages, onExport, disabled,
@@ -607,26 +645,23 @@ function PreviewPanel({ preview, active, refreshing, blockedReason, exporting, r
   const skipped = ready.length - selected.length;
   const exportedCount = items.filter(({ line }) => line.exportedAt).length;
   const bulkPolyester = eligible.filter((line) => line.material === 'polyester' && !excludedLineUids.has(line.uid));
+  const checkedEligible = eligible.filter((line) => !excludedLineUids.has(line.uid)).length;
+  const selectAll = useRef<HTMLInputElement>(null);
+  useEffect(() => {
+    if (selectAll.current) selectAll.current.indeterminate = checkedEligible > 0 && checkedEligible < eligible.length;
+  });
+  const exportDetail = preview.files.length && selected.length
+    ? [
+      `将生成 ${preview.files.length} 个 Excel`,
+      pending ? `${pending} 行待确认不导出` : '',
+      onlyNew && exportedCount ? `已跳过已导出 ${exportedCount} 行` : '',
+      skipped ? `本次跳过 ${skipped} 行` : '',
+    ].filter(Boolean).join(' · ')
+    : ready.length ? '请勾选需要导出的商品'
+      : exportedCount && !pending ? '这些订单已经导出，可到「导出记录」下载原文件'
+        : '没有可导出的订单，请先确认材质';
   return (
     <section className="orders-card orders-preview">
-      <div className="orders-preview-head">
-        <div>
-          <h3>2. 勾选要导出的商品</h3>
-          <span className="orders-hint" role="status">已选 {orders} 单 · {selected.length} 行 · {quantity} 件{onlyNew && exportedCount ? ` · 自动跳过已导出 ${exportedCount} 行` : ''}{skipped ? ` · 本次跳过 ${skipped} 行` : ''} · 待确认 {pending} 行{refreshing ? ' · 正在更新…' : ''}</span>
-        </div>
-        <label className="orders-check">
-          <input type="checkbox" checked={remember} disabled={disabled} onChange={(event) => onRememberChange(event.target.checked)} />记住商品材质
-        </label>
-      </div>
-      <p className="orders-hint">取消商品勾选可跳过本次导出，以后仍可导出。聚酯纤维需选择平板或针眼，拿货尺码保留原值；其他童装拿货尺码增大一码，160 不变；成人棉质尺码按原规则换算。默认只导出订单图；点「选图片」或切换卡片可多选，点图放大。</p>
-      <div className="orders-export-status-tools">
-        <div className="orders-chips" role="group" aria-label="筛选导出状态">
-          {([['all', '全部', items.length], ['new', '未导出', items.length - exportedCount], ['exported', '已导出', exportedCount]] as const).map(([value, label, count]) =>
-            <button type="button" key={value} className={`orders-chip${exportFilter === value ? ' on' : ''}`} aria-pressed={exportFilter === value} onClick={() => setExportFilter(value)}>{label} {count}</button>)}
-        </div>
-        <label className="orders-check"><input type="checkbox" checked={onlyNew} disabled={disabled} onChange={(event) => onOnlyNewChange(event.target.checked)} />跳过已导出订单（跨方案）</label>
-      </div>
-      {!onlyNew && <p className="orders-warn-text" role="status">当前允许重复导出，已导出的商品也会参与勾选。仅需再次下载时，请直接到「导出记录」下载原文件。</p>}
       {preview.warnings.length > 0 && <ul className="orders-warnings">{preview.warnings.map((warning) => <li key={warning}>{warning}</li>)}</ul>}
       <div className="orders-item-toolbar">
         <div className="orders-chips" role="group" aria-label="筛选商品材质">
@@ -634,6 +669,11 @@ function PreviewPanel({ preview, active, refreshing, blockedReason, exporting, r
           {preview.buckets.filter((bucket) => bucket.lines.length).map((bucket) => <button type="button" key={bucket.key} className={`orders-chip${materialFilter === bucket.key ? ' on' : ''}`} aria-pressed={materialFilter === bucket.key} onClick={() => setMaterialFilter(bucket.key)}>{bucket.label} {bucket.lines.length}</button>)}
         </div>
         <div className="orders-item-toolbar-controls">
+          <select className="orders-select" aria-label="按导出状态筛选" value={exportFilter} onChange={(event) => setExportFilter(event.target.value as typeof exportFilter)}>
+            <option value="all">全部状态 {items.length}</option>
+            <option value="new">未导出 {items.length - exportedCount}</option>
+            <option value="exported">已导出 {exportedCount}</option>
+          </select>
           <select className="orders-select" aria-label="订单时间排序" value={sortOrder} disabled={disabled} onChange={(event) => onSortChange(event.target.value as OrderSortOrder)}>
             <option value="platform">平台顺序（Joom 批准时间 ↓）</option><option value="oldest">最早下单在前</option><option value="newest">最新下单在前</option>
           </select>
@@ -643,25 +683,38 @@ function PreviewPanel({ preview, active, refreshing, blockedReason, exporting, r
           </div>
         </div>
       </div>
-      {eligible.length > 0 && <div className="orders-selection-tools">
-        <button type="button" className="ghost orders-small" disabled={disabled} onClick={() => onChangeExport(eligible, true)}>全选当前筛选</button>
-        <button type="button" className="ghost orders-small" disabled={disabled} onClick={() => onChangeExport(eligible, false)}>取消当前筛选</button>
-        <span className="orders-hint">当前筛选 {filtered.length} 行，其中 {eligible.length} 行可勾选；导出包含所有材质中已勾选的商品。</span>
-      </div>}
-      {filtered.some(({ line }) => line.material === 'polyester') && <fieldset className="orders-polyester-bulk">
-        <legend>批量设置聚酯类型</legend>
-        <div className="orders-selection-tools">
-          <button type="button" className="ghost orders-small" disabled={disabled || refreshing || !bulkPolyester.length} onClick={() => onChangePolyesterType(bulkPolyester, 'pinhole')}>一键设为针眼</button>
-          <button type="button" className="ghost orders-small" disabled={disabled || refreshing || !bulkPolyester.length} onClick={() => onChangePolyesterType(bulkPolyester, 'flat')}>一键设为平板</button>
-          <span className="orders-hint" role="status">当前筛选中已勾选的 {bulkPolyester.length} 行聚酯商品；设置后仍可逐行修改。</span>
-        </div>
-      </fieldset>}
+      <div className="orders-bulk-bar">
+        {eligible.length > 0 && (
+          <label className="orders-check" title="勾选或取消当前筛选下所有可导出的商品；导出时包含所有材质中已勾选的商品">
+            <input ref={selectAll} type="checkbox" checked={checkedEligible === eligible.length} disabled={disabled} onChange={(event) => onChangeExport(eligible, event.target.checked)} />
+            全选当前筛选（{eligible.length} 行）
+          </label>
+        )}
+        {filtered.some(({ line }) => line.material === 'polyester') && (
+          <div className="orders-bulk-polyester" role="group" aria-label="批量设置聚酯类型" title="作用于当前筛选中已勾选的聚酯商品，设置后仍可逐行修改">
+            <span>已勾选聚酯 {bulkPolyester.length} 行，一键设为</span>
+            <button type="button" className="ghost orders-small" disabled={disabled || refreshing || !bulkPolyester.length} onClick={() => onChangePolyesterType(bulkPolyester, 'pinhole')}>针眼</button>
+            <button type="button" className="ghost orders-small" disabled={disabled || refreshing || !bulkPolyester.length} onClick={() => onChangePolyesterType(bulkPolyester, 'flat')}>平板</button>
+          </div>
+        )}
+        <label className="orders-check orders-bulk-push" title="其他方案或其他电脑导出过的订单也会自动跳过">
+          <input type="checkbox" checked={onlyNew} disabled={disabled} onChange={(event) => onOnlyNewChange(event.target.checked)} />跳过已导出订单
+        </label>
+        <label className="orders-check" title="修改材质或聚酯类型后记住，以后同一商品自动使用">
+          <input type="checkbox" checked={remember} disabled={disabled} onChange={(event) => onRememberChange(event.target.checked)} />记住商品材质
+        </label>
+      </div>
+      {!onlyNew && <p className="orders-warn-text" role="status">当前允许重复导出，已导出的商品也会参与勾选。仅需再次下载时，请直接到「导出记录」下载原文件。</p>}
       {filtered.length > 0 && <OrderItems key={`${materialFilter}:${exportFilter}:${view}`} items={filtered} view={view} onlyNew={onlyNew} sortOrder={sortOrder} excludedLineUids={excludedLineUids} selectedImages={selectedImages} onChangeExport={onChangeExport} onChangeMaterial={onChangeMaterial} onChangePolyesterType={onChangePolyesterType} onChangeImages={onChangeImages} disabled={disabled} />}
       {items.length > 0 && filtered.length === 0 && <div className="orders-empty">当前筛选下没有商品，可以切换到「全部」。</div>}
       {preview.totals.lines === 0 && <div className="orders-empty">没有符合条件的订单，请检查店铺、日期和订单状态。</div>}
       <div className="orders-export-bar">
-        <div className="orders-export-files"><strong>本次导出 {orders} 单 · {quantity} 件</strong><br />{preview.files.length && selected.length ? <>将生成：{preview.files.map((file) => file.name).join('、')}{pending > 0 ? `；${pending} 行待确认，本次不导出` : ''}</> : ready.length ? '请勾选需要导出的商品' : exportedCount && !pending ? '这些订单已经导出，无需重复导出；可到导出记录下载原文件。' : '没有可导出的订单，请先确认材质'}</div>
-        <button type="button" disabled={disabled || exporting || refreshing || Boolean(blockedReason) || Boolean(missingTypes) || !selected.length || !preview.files.length} onClick={onExport}>{exporting ? '正在下载图片并导出…' : missingTypes ? `请先选择 ${missingTypes} 行聚酯类型` : `3. 导出已选商品（${quantity} 件）`}</button>
+        <div className="orders-export-files" role="status">
+          <strong>已选 {orders} 单 · {quantity} 件{refreshing ? ' · 正在更新…' : ''}</strong>
+          <span title={preview.files.map((file) => file.name).join('\n')}>{exportDetail}</span>
+          {blockedReason && <span className="orders-warn-text">{blockedReason}</span>}
+        </div>
+        <button type="button" disabled={disabled || exporting || refreshing || Boolean(blockedReason) || Boolean(missingTypes) || !selected.length || !preview.files.length} onClick={onExport}>{exporting ? '正在下载图片并导出…' : missingTypes ? `请先选择 ${missingTypes} 行聚酯类型` : `导出已选商品（${quantity} 件）`}</button>
       </div>
     </section>
   );

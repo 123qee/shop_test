@@ -1,0 +1,33 @@
+{
+  "captured_at": "2026-11-26T17:11:57.582127+08:00",
+  "new_source_records": 203,
+  "qualified": 200,
+  "unique_asins": 200,
+  "categories": {
+    "kids-long-sleeve": 165,
+    "kids-zip-hoodie-with-pockets": 33,
+    "kids-pullover-hoodie-without-pockets": 2
+  },
+  "duplicate_primary_images": [],
+  "missing_images": [],
+  "missing_variants": [],
+  "excluded": [
+    {
+      "id": "9b84cf6f-7a97-4d31-8973-9695926a3f0e",
+      "asin": "B0HC7FQR12",
+      "reason": "Identical primary Amazon image ID to B0HC7FVTL1; excluded from 200 distinct styles."
+    },
+    {
+      "id": "6c663f08-bbde-4a34-a7ae-3be2335badc6",
+      "asin": "B0GHPDXFSL",
+      "reason": "Identical primary Amazon image ID to B0GHPPKBLL; excluded from 200 distinct styles."
+    },
+    {
+      "id": "1a155a97-d168-4934-9287-d263b627d3a0",
+      "asin": "B0GYCKTYGW",
+      "reason": "Identical primary Amazon image ID to B0GYCGXJ72; excluded from 200 distinct styles."
+    }
+  ],
+  "total_images": 2096,
+  "source_variant_records": 6149
+}

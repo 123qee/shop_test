@@ -1,0 +1,142 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0DJFFM1Z2",
+  "sourceProductId": "B0DJFFM1Z2",
+  "title": "adidas Girls' Essentials Bra Top",
+  "description": "Brana",
+  "images": [
+    "https://m.media-amazon.com/images/I/81GyEDR2NtL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71gihkLsyqL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61qXT8tujQL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71lgML5Z8xL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71QDKf2qpwL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61dp05X8guL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61ZNh1NVaTL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31FrbRo7N+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/316Omh6KdFL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/3154FpUhkXL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31nLUW7pNNL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31Zb45nsdaL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31g+9i5hWyL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31junCrA3ML._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 7.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0DJFFM1Z2",
+      "options": {
+        "Size": "11-12 Jahre",
+        "Color": "Black / White"
+      },
+      "price": 7.99,
+      "image": "https://m.media-amazon.com/images/I/81GyEDR2NtL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0DJFFN1FC",
+      "options": {
+        "Size": "9-10 Jahre",
+        "Color": "White/Pink Fusion"
+      },
+      "price": 7.99
+    },
+    {
+      "sourceSkuId": "B0F55C1TB3",
+      "options": {
+        "Size": "11-12 Jahre",
+        "Color": "Wonder Sage/White"
+      },
+      "price": 7.99
+    },
+    {
+      "sourceSkuId": "B0F54NNP4F",
+      "options": {
+        "Size": "7-8 Jahre",
+        "Color": "Wonder Sage/White"
+      },
+      "price": 7.99
+    },
+    {
+      "sourceSkuId": "B0F5526BKG",
+      "options": {
+        "Size": "13-14 Jahre",
+        "Color": "Wonder Sage/White"
+      },
+      "price": 7.99
+    },
+    {
+      "sourceSkuId": "B0F54TC8ZH",
+      "options": {
+        "Size": "14-15 Jahre",
+        "Color": "Wonder Sage/White"
+      },
+      "price": 7.99
+    },
+    {
+      "sourceSkuId": "B0DJFH7QPY",
+      "options": {
+        "Size": "9-10 Jahre",
+        "Color": "Black / White"
+      },
+      "price": 7.99
+    },
+    {
+      "sourceSkuId": "B0DJFG5F35",
+      "options": {
+        "Size": "13-14 Jahre",
+        "Color": "White/Pink Fusion"
+      },
+      "price": 7.99
+    },
+    {
+      "sourceSkuId": "B0F5528KLQ",
+      "options": {
+        "Size": "9-10 Jahre",
+        "Color": "Wonder Sage/White"
+      },
+      "price": 7.99
+    },
+    {
+      "sourceSkuId": "B0DJFFF431",
+      "options": {
+        "Size": "13-14 Jahre",
+        "Color": "Black / White"
+      },
+      "price": 7.99
+    },
+    {
+      "sourceSkuId": "B0DJFF87Q5",
+      "options": {
+        "Size": "7-8 Jahre",
+        "Color": "Black / White"
+      },
+      "price": 7.99
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "4 Oct 2024",
+    "Manufacturer ": "adidas",
+    "ASIN ": "B0DJFH1VL7",
+    "Item model number ": "SF070",
+    "Department ": "Girl's",
+    "Best Sellers Rank": "58,857 in Fashion (See Top 100 in Fashion) 48 in Girls' Sports Knickers & Bras",
+    "Customer reviews": "4.3 4.3 out of 5 stars (78) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 11,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 93% cotton, 7% elastane Care instructions Machine Wash Country of origin Pakistan About this item Tight fit Elasticated hem Main Fabric: 93% Cotton / 7% Elastane See more About this item",
+    "observedAt": "2026-11-27T06:02:57.071Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 11,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0DJFFM1Z2?th=1&psc=1",
+    "candidateCategory": "kids-short"
+  }
+}

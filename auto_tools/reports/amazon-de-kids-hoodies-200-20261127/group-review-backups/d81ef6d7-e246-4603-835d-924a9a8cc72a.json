@@ -1,0 +1,139 @@
+{
+  "id": "d81ef6d7-e246-4603-835d-924a9a8cc72a",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B07CPG1YFV",
+    "sourceProductId": "B07CPG1YFV",
+    "title": "Just Hoods - Children's Hooded Sweat Jacket",
+    "description": "Kids hooded jacket with kangaroo pocket from Just Hoods. The hood is made of double fabric and has no drawstring according to EU regulations. Ribbed cuffs and hem. The zip is continuous and covered by the same fabric. The zip ribbon is also colour-coordinated. Double seams ensure a visually beautiful finish and more durability. The jacket is slightly roughened on the inside and is so beautifully cuddly and comfortable to wear. Details: Full-length zip. Brushed inside. Double needle stitching Knitted cuffs. Double-layered hood without drawstring. In the right pocket there is a hidden opening for headphone cable.",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61htQaaPjtL._AC_SL1000_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61htQaaPjtL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51Fy3RvfpKL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51i0jPgiYeL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41-DRb1XSfL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41NyFRZuRBL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41jjlpvOTBL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 20.49,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B07CPKLHLP",
+        "options": {
+          "Size": "9/11 (L)",
+          "Color": "Fire Red"
+        },
+        "price": 20.49
+      },
+      {
+        "sourceSkuId": "B07CPG1YFV",
+        "options": {
+          "Size": "12/13 (XL)",
+          "Color": "Fire Red"
+        },
+        "price": 20.49,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61htQaaPjtL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B07CPKS3ZB",
+        "options": {
+          "Size": "3/4 (XS)",
+          "Color": "Fire Red"
+        },
+        "price": 20.49
+      },
+      {
+        "sourceSkuId": "B07CPFVDWY",
+        "options": {
+          "Size": "5/6 (S)",
+          "Color": "Fire Red"
+        },
+        "price": 20.49
+      },
+      {
+        "sourceSkuId": "B07CPCLLFB",
+        "options": {
+          "Size": "7/8 (M)",
+          "Color": "Fire Red"
+        },
+        "price": 20.49
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "23 April 2018",
+      "ASIN ": "B07CPHW22R",
+      "Item model number ": "JH50J",
+      "Department ": "Boy's",
+      "Best Sellers Rank": "1,494,184 in Fashion (See Top 100 in Fashion) 2,949 in Boys' Hoodies",
+      "Customer reviews": "3.0 3.0 out of 5 stars (1) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+    },
+    "store": {
+      "name": "Brand: AWDis Just Hoods",
+      "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=AWDis+Just+Hoods"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "variantCount": 60,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR",
+      "observedProductFacts": "Material composition\n80% Cotton, 20% Polyester\nCare instructions\nMachine Wash\nClosure type\nZipper\nNeck style\nHooded Neck\nCountry of origin\nPakistan\nAbout this item\nCollar Style: Hooded\nLong Sleeve\nRegular\nClosure: Zipper\n80% Cotton, 20% Polyester\nWith fly\nCare Instructions: Machine Wash\nModel: JH50J",
+      "observedAt": "2026-11-27T08:10:48.557Z",
+      "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+      "observedPrimaryAsin": "B07CPG1YFV",
+      "observedHeroImage": "https://m.media-amazon.com/images/I/61htQaaPjtL._AC_SL1000_.jpg",
+      "candidateCategory": "kids-zip-hoodie-with-pockets",
+      "observedDetailUrl": "https://www.amazon.de/dp/B07CPG1YFV?th=1&psc=1",
+      "observedExtraDescription": "Kids hooded jacket with kangaroo pocket from Just Hoods. The hood is made of double fabric and has no drawstring according to EU regulations. Ribbed cuffs and hem. The zip is continuous and covered by the same fabric. The zip ribbon is also colour-coordinated. Double seams ensure a visually beautiful finish and more durability. The jacket is slightly roughened on the inside and is so beautifully cuddly and comfortable to wear.\n\n\n\nDetails:\n\n\n\n\nFull-length zip.\n\n\nBrushed inside.\n\n\nDouble needle stitching\n\n\nKnitted cuffs.\n\n\nDouble-layered hood without drawstring.\n\n\nIn the right pocket there is a hidden opening for headphone cable.\n\n\n",
+      "observedSelectedColor": "Fire Red",
+      "observedSelectedSize": "12/13 (XL)",
+      "capturedAllFitTypes": [],
+      "capturedAllVariantCount": 60,
+      "normalPageObserved": true,
+      "selectedStyleScope": {
+        "color": "Fire Red",
+        "style": null
+      },
+      "retainedVariantCount": 5,
+      "familyFingerprint": "abc2a4daabb7d1d0e41a39bb2fb98efda58a8257e5f82f229648bd5baf8702b7",
+      "ageEvidence": {
+        "fitTypes": [],
+        "sizes": [
+          "12/13 (XL)",
+          "3/4 (XS)",
+          "5/6 (S)",
+          "7/8 (M)",
+          "9/11 (L)"
+        ]
+      },
+      "collectionReview": {
+        "task": "amazon-de-kids-hoodies-200-20261127",
+        "status": "qualified",
+        "category": "kids-zip-hoodie-with-pockets",
+        "hood": true,
+        "zipper": true,
+        "pockets": true,
+        "evidence": "Child source sizes and normal Amazon.de detail saved. Image/source description shows hood, full front zip and front or side pockets. Category review 45",
+        "reviewedAt": "2026-11-27T08:15:46.353976+00:00"
+      }
+    },
+    "generatedSku": "6982789942148370"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "原商品信息不足，请手动确认分组"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1787322369866_0",
+  "createdAt": "2026-11-27T08:15:48.319Z",
+  "updatedAt": "2026-11-27T08:15:48.319Z",
+  "joomListings": []
+}

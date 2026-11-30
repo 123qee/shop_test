@@ -1,0 +1,35 @@
+{
+  "recommendation_id": "joom-cart-new-candidates-20261129",
+  "priority": "P2",
+  "status": "待确认",
+  "object": "童装字母卫衣6aca4f1773f58001bf6ce79c、MANOWAR及童装97",
+  "before": {
+    "letter_clicks": 33,
+    "letter_carts": 7,
+    "letter_purchases": 0,
+    "letter_variants_loaded": 56,
+    "letter_stock": [
+      998,
+      999
+    ],
+    "letter_price_usd": 9.99
+  },
+  "after": {
+    "action": "先查字母卫衣重点国家到手价、配送、实物尺码及变型图；本轮56变型库存998–999、100–160码，不能归因缺码；其他候选先诊断后修",
+    "business_value": null
+  },
+  "expected": "加购至成交",
+  "review_condition": "7天复查；到手运费未知，不直接降价；丹麦本地法规限制单列，不伪造标签或凭证",
+  "rules": [
+    "S03",
+    "S06",
+    "S10",
+    "S12",
+    "S16"
+  ],
+  "recorded_at": "2026-11-29T11:24:05.194501+08:00",
+  "business_changes_this_run": false,
+  "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-29/112405.json",
+  "rule_verified_on": "2026-11-26",
+  "rule_scope": "中国卖家服装类目；逐目的国及商品适用，项目建议不等于平台效果保证"
+}

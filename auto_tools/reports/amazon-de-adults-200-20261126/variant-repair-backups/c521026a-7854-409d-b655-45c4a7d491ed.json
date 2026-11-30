@@ -1,0 +1,53 @@
+{
+  "id": "c521026a-7854-409d-b655-45c4a7d491ed",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0HLCQPSM2",
+    "sourceProductId": "B0HLCQPSM2",
+    "title": "MODARTIS Unproductive Ente Faul Humor Sarkasmus Statement Langarmshirt",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2FA18Zbr2L5LL._CLa%257C2140%252C2000%257CA1efRSiSUSL.png%257C0%252C0%252C2140%252C2000%252B0.0%252C0.0%252C2140.0%252C2000.0_AC_SL1500_.png&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2FA18Zbr2L5LL._CLa%257C2140%252C2000%257CA1efRSiSUSL.png%257C0%252C0%252C2140%252C2000%252B0.0%252C0.0%252C2140.0%252C2000.0_AC_SX342_SY445_QL70_ML2_.png&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81ue6qlIVLL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51c%2BqJCOWzL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "variants": [
+      {
+        "sourceSkuId": "B0HLCQPSM2",
+        "options": {},
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2FA18Zbr2L5LL._CLa%257C2140%252C2000%257CA1efRSiSUSL.png%257C0%252C0%252C2140%252C2000%252B0.0%252C0.0%252C2140.0%252C2000.0_AC_SL1500_.png&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      }
+    ],
+    "attributes": {},
+    "store": {
+      "name": "Brand: MODARTIS Art",
+      "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=MODARTIS+Art"
+    },
+    "raw": {
+      "observedAt": "2026-11-26T09:49:27.175Z",
+      "parser": "dom+inline-json",
+      "platform": "amazon",
+      "variantCount": 0,
+      "collectionTask": "amazon-de-adults-200-20261126",
+      "candidateCategory": "adult-long-sleeve",
+      "candidateGroup": "men-long-2",
+      "sourceImagesPreserved": true,
+      "imageRepairObservedAt": "2026-11-27T03:33:10.157Z"
+    },
+    "generatedSku": "9161590402363657"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "原商品信息不足，请手动确认分组"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-26T09:49:30.393Z",
+  "updatedAt": "2026-11-27T03:33:14.773Z",
+  "joomListings": []
+}

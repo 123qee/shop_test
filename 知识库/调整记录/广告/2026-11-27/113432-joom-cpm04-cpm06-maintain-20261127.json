@@ -1,0 +1,24 @@
+{
+  "recommendation_id": "joom-cpm04-cpm06-maintain-20261127",
+  "recorded_at": "2026-11-27T11:34:32.683688+08:00",
+  "event_type": "scheduled_readonly_followup",
+  "status": "观察中/本轮建议未执行",
+  "previous_status": null,
+  "previous_event": null,
+  "observation": {
+    "id": "joom-cpm04-cpm06-maintain-20261127",
+    "scope": "CPM_50商品_04、CPM_50商品_06",
+    "current": "各10美元/天",
+    "proposed": "各10美元/天，商品竞价本次不提出新值",
+    "budget_delta_usd_per_day": 0,
+    "reason": "7天分别1.14/7.98美元、2购买，1.80/13.50美元、3购买；日均花费远低于预算但不能证明每小时均不受限",
+    "review": "3至7天；先看商品级加购成交是否持续",
+    "stop_condition": "未核近期售价/售后贡献利润前不扩量",
+    "evidence_strength": "中低"
+  },
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-27/113432.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/广告/2026-11-27/113432.json",
+  "execution_evidence": null,
+  "review_condition": "3至7天；先看商品级加购成交是否持续"
+}

@@ -1,0 +1,63 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0CKM1P7J2",
+  "sourceProductId": "B0CKM1P7J2",
+  "title": "adidas Z.N.E. Unisex Full Zip Hoody Sweatshirt, Black, X-Large, Black/Black, XL, Black/Black, XL, black/black, XL",
+  "description": "adidas Unisex - Z.N.E. Zip up hoodie",
+  "images": [
+    "https://m.media-amazon.com/images/I/61LXey8lc-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81gQ22Ha3PL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71n8JNTEVAL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81Tx5IdOb5L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71mx5h9qlpL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71Ed7g+sgYL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/713H32O4jsL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31Pc2g50ekL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31DnohG930L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31BJCJktL-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31H9G6YH-fL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41UoeKxAeTL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41VJ6rKCCjL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31lR7Y1UyWL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 94.8,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0CKM1P7J2",
+      "options": {},
+      "price": 94.8,
+      "image": "https://m.media-amazon.com/images/I/61LXey8lc-L._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "38.9 x 26.7 x 7.3 cm; 671 g",
+    "Date First Available ": "12 Dec 2024",
+    "Manufacturer ": "adidas",
+    "ASIN ": "B0CKM1P7J2",
+    "Item model number ": "KUI65",
+    "Country of origin ": "Vietnam",
+    "Department ": "Unisex Kids",
+    "Customer reviews": "4.2 4.2 out of 5 stars (9) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n57% Polyester, 43% Cotton\nCare instructions\nMachine Wash\nClosure type\nZipper\nNeck style\nHooded Neck\nCountry of origin\nVietnam\nAbout this item\nadidas Unisex Kids' Sports Sweatshirts",
+    "observedAt": "2026-11-27T08:10:02.156Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0CKM1P7J2",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/61LXey8lc-L._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0CKM1P7J2?th=1&psc=1",
+    "observedExtraDescription": "adidas Unisex - Z.N.E. Zip up hoodie",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 1,
+    "normalPageObserved": true
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "5ca21412-b226-4d9a-8580-38aa692c35d4",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0D6T33KLF",
+    "sourceProductId": "B0D6T33KLF",
+    "title": "ADIDAS Street Jam Full Zip Sweatshirt 9-10 Years, Green",
+    "description": "Presented is the Street Jam Junior Full Zip Hoody, a unisex symbol of urban culture. Tailored for those who dare to stand out, it comes with a loose fit and short length that provides comfort with a certain something. This stylish 77% cotton and 23% recycled polyester hoodie features side seam pockets, a heat transfer logo on the chest and woven 3 stripes along the body - harmonises comfort, style and street spirit in one piece. Features: Loose fit. -Zip with hood. - 77% cotton, 23% polyester (recycled). Side pockets. - Ribbed cuffs and hem. -Contains at least 70% recycled and renewable ingredients. - Made with recycled and removable materials.",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81btpRuH69L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/81d8sF-3y7L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81qFI8YDlSL._AC_SL1500_.jpg",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31Au8WRmqfL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41JApBsyh7L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41zcpWD0DSL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 55,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0D6T33KLF",
+        "options": {
+          "Size": "9-10 Years"
+        },
+        "price": 55,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81btpRuH69L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      }
+    ],
+    "attributes": {
+      "Package Dimensions ": "50 x 30 x 10 cm; 500 g",
+      "Date First Available ": "13 Jun 2024",
+      "ASIN ": "B0D6T33KLF",
+      "Item model number ": "IV9453",
+      "Department ": "Boy's"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "variantCount": 0,
+      "displayedCurrency": "EUR",
+      "observedProductFacts": "Material composition\n77% Cotton, 23% Recycled Polyester\nAbout this item\nTent green / black",
+      "observedAt": "2026-11-27T08:09:55.859Z",
+      "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+      "observedPrimaryAsin": "B0D6T33KLF",
+      "observedHeroImage": "https://m.media-amazon.com/images/I/81btpRuH69L._AC_SL1500_.jpg",
+      "candidateCategory": "kids-zip-hoodie-with-pockets",
+      "observedDetailUrl": "https://www.amazon.de/dp/B0D6T33KLF?th=1&psc=1",
+      "observedExtraDescription": "Presented is the Street Jam Junior Full Zip Hoody, a unisex symbol of urban culture. Tailored for those who dare to stand out, it comes with a loose fit and short length that provides comfort with a certain something. This stylish 77% cotton and 23% recycled polyester hoodie features side seam pockets, a heat transfer logo on the chest and woven 3 stripes along the body - harmonises comfort, style and street spirit in one piece. Features: Loose fit. -Zip with hood. - 77% cotton, 23% polyester (recycled). Side pockets. - Ribbed cuffs and hem. -Contains at least 70% recycled and renewable ingredients. - Made with recycled and removable materials.",
+      "capturedAllFitTypes": [],
+      "capturedAllVariantCount": 1,
+      "normalPageObserved": true,
+      "sourceSizeRecoveredFromObservedTitle": {
+        "size": "9-10 Years",
+        "title": "ADIDAS Street Jam Full Zip Sweatshirt 9-10 Years, Green"
+      },
+      "sourceSizeRecoveredFromObservedLabel": true,
+      "selectedStyleScope": {
+        "color": null,
+        "style": null
+      },
+      "retainedVariantCount": 1,
+      "familyFingerprint": "2a60721db5836997884954a01b1d9932ee7cc658a12aa07179e0b8a141c91f59",
+      "ageEvidence": {
+        "fitTypes": [],
+        "sizes": [
+          "9-10 Years"
+        ]
+      },
+      "collectionReview": {
+        "task": "amazon-de-kids-hoodies-200-20261127",
+        "status": "qualified",
+        "category": "kids-zip-hoodie-with-pockets",
+        "hood": true,
+        "zipper": true,
+        "pockets": true,
+        "evidence": "Actual selected size recovered from observed source title; original source description confirms child sizing, hood, full zip, and pockets. Full-resolution main image reviewed.",
+        "reviewedAt": "2026-11-27T08:18:24.467891+00:00"
+      }
+    },
+    "generatedSku": "6100625129513242"
+  },
+  "grouping": {
+    "groupId": "sweat",
+    "material": "blend",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1788938884901_0",
+  "createdAt": "2026-11-27T08:18:37.748Z",
+  "updatedAt": "2026-11-27T08:18:37.748Z",
+  "joomListings": []
+}

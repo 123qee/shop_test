@@ -1,0 +1,150 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0GHQX88XG",
+  "sourceProductId": "B0GHQX88XG",
+  "title": "PUMA Girls' Essentials No. 1 Logo T-Shirt",
+  "description": "ESS No. 1 Logo Tee G",
+  "images": [
+    "https://m.media-amazon.com/images/I/61J8m6zMlJL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71YvNKOiSML._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71Jlo4R-vbL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61RNKwZyvpL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/617w+599gNL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31v2uIxjnBL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31nYHrsraML._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31XVx7OhP3L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21aaNE1o+NL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31ix0Dk96HL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 12.06,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0H73NQT9D",
+      "options": {
+        "Size": "176",
+        "Color": "Garnet Glow Red"
+      },
+      "price": 12.06
+    },
+    {
+      "sourceSkuId": "B0D2F4MJ28",
+      "options": {
+        "Size": "176",
+        "Color": "Puma Black."
+      },
+      "price": 12.06
+    },
+    {
+      "sourceSkuId": "B0D2DVQYJ8",
+      "options": {
+        "Size": "128",
+        "Color": "Puma Black."
+      },
+      "price": 12.06
+    },
+    {
+      "sourceSkuId": "B0GHQX88XG",
+      "options": {
+        "Size": "164",
+        "Color": "Wild Pink"
+      },
+      "price": 12.06,
+      "image": "https://m.media-amazon.com/images/I/61J8m6zMlJL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0H73SSVM5",
+      "options": {
+        "Size": "164",
+        "Color": "Garnet Glow Red"
+      },
+      "price": 12.06
+    },
+    {
+      "sourceSkuId": "B0H73S6C6R",
+      "options": {
+        "Size": "152",
+        "Color": "Garnet Glow Red"
+      },
+      "price": 12.06
+    },
+    {
+      "sourceSkuId": "B0D2DWC5SH",
+      "options": {
+        "Size": "164",
+        "Color": "Puma Black."
+      },
+      "price": 12.06
+    },
+    {
+      "sourceSkuId": "B0H741BLY9",
+      "options": {
+        "Size": "140",
+        "Color": "Garnet Glow Red"
+      },
+      "price": 12.06
+    },
+    {
+      "sourceSkuId": "B0H73V31NB",
+      "options": {
+        "Size": "128",
+        "Color": "Garnet Glow Red"
+      },
+      "price": 12.06
+    },
+    {
+      "sourceSkuId": "B0D2FD38V4",
+      "options": {
+        "Size": "152",
+        "Color": "Puma Black."
+      },
+      "price": 12.06
+    },
+    {
+      "sourceSkuId": "B0F83SB2Q1",
+      "options": {
+        "Size": "Ages 11 - 12",
+        "Color": "Cool Blue"
+      },
+      "price": 12.06
+    },
+    {
+      "sourceSkuId": "B0DMLMTRK8",
+      "options": {
+        "Size": "9 - 10 years",
+        "Color": "Green Moon"
+      },
+      "price": 12.06
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "22 April 2024",
+    "Manufacturer ": "PUMA",
+    "ASIN ": "B0D2FKLFHF",
+    "Item model number ": "684892",
+    "Department ": "Girl's",
+    "Best Sellers Rank": "54,602 in Fashion (See Top 100 in Fashion) 398 in Girls' T-Shirts",
+    "Customer reviews": "4.7 4.7 out of 5 stars (49) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "store": {
+    "name": "PUMA",
+    "url": "https://www.amazon.de/-/en/stores/PUMASchuheKleidungAccessoires/page/93F31D11-0CCD-4246-B0C3-406A6874ED29?lp_asin=B0GHQX88XG&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 12,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition Outer Material: 100% Cotton; Collar: 70% Cotton, 30% Polyester Care instructions Iron at low temperature; dry flat; do not bleach; do not dry clean; do not tumble dry; gentle cycle 30°C Fit type Regular Fit About this item Regular fit Single jersey Regular length Crew neck Short sleeves PUMA Branding details See more About this item",
+    "observedAt": "2026-11-27T06:03:02.548Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 12,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0GHQX88XG?th=1&psc=1",
+    "candidateCategory": "kids-short"
+  }
+}

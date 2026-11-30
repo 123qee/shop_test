@@ -1,0 +1,37 @@
+{
+  "recommendation_id": "joom-new-original1-4373-observe-20261129",
+  "recorded_at": "2026-11-29T09:28:46.244613+08:00",
+  "event_type": "scheduled_readonly_followup",
+  "status": "观察中/降价未执行",
+  "previous_event": null,
+  "previous_status": null,
+  "observation": {
+    "id": "joom-new-original1-4373-observe-20261129",
+    "scope": "新原活动1/商品6a868a318809ae01f99f4373",
+    "campaign_id": "6b08f6bd0c1d570007035c4c",
+    "product_id": "6a868a318809ae01f99f4373",
+    "status": "观察中/降价未执行",
+    "current": {
+      "bid": 0.65,
+      "daily_budget": 5
+    },
+    "suggested": {
+      "bid": 0.65,
+      "daily_budget": 5
+    },
+    "conditional": {
+      "bid": 0.6,
+      "delta": -0.05,
+      "relative_change": -0.0769230769
+    },
+    "reason": "新活动合计3160曝光24点击0加购0购买$1.34；滞后详情4373为2169曝光13点击0加购0购买$0.79，值得优先盯。",
+    "risk": "不同更新时间不可直接计算最新花费占比；历史cpm2移出不等于全渠道禁投",
+    "review": "11/30；同款再增20点击仍无加购/购买且同步成熟，再建议0.65→0.60，或保留转化更好的单一渠道",
+    "stop": "不重复从cpm2移出；本次不因13点击停投",
+    "confidence": "中低"
+  },
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-29/092846.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/广告/2026-11-29/092846.json",
+  "review_condition": "11/30；同款再增20点击仍无加购/购买且同步成熟，再建议0.65→0.60，或保留转化更好的单一渠道"
+}

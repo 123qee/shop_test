@@ -1,0 +1,105 @@
+{
+  "id": "20337695-34e8-424d-90a3-be7916d5400c",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0D5DFY6GX",
+    "sourceProductId": "B0D5DFY6GX",
+    "title": "adidas G FI 3S FZ,SANPIN/White FTWWHT/Green/GreTWO",
+    "description": "Die 3-Streifen sind ein absolutes Must-have. Mit dieser adidas Kapuzenjacke für Kinder und Teens kannst du sie perfekt zur Schau stellen. Seit Jahrzehnten stehen sie für Performance. Aber bei diesem Piece dreht sich alles ums Chillen. Nach dem Training oder am Wochenende sorgt der weiche Baumwollmix für ultimativen Komfort. Dieses Produkt besteht zu mindestens 70 % aus einem Mix aus recycelten und erneuerbaren Materialien.",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F719QR57zpTL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71FOrnl-%2BPL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71%2Bx%2BRncOLL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71u6mH4-hXL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81VcEbAvE2L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71Z7HB%2BRHiL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31LV5x7SRBL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31Lq19sRBZL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31LHpgUOzdL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31hVClTjV5L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31FhWsxPWGL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31D8WLPcG0L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 39,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0D5DFY6GX",
+        "options": {
+          "Size": "152",
+          "Color": "2-Ftwwht/Green/Gretwo"
+        },
+        "price": 39,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F719QR57zpTL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "30 Nov 2023",
+      "Manufacturer ": "adidas",
+      "ASIN ": "B0D689M5GK",
+      "Item model number ": "IX3623",
+      "Department ": "Mädchen",
+      "Best Sellers Rank": "1,062,772 in Fashion (See Top 100 in Fashion) 2,380 in Boys' Hoodies",
+      "Customer reviews": "4.5 4.5 out of 5 stars (19) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "variantCount": 7,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR",
+      "observedProductFacts": "Neck style\nHooded Neck\nSleeve type\nLong Sleeve\nPattern\nSolid\nAbout this item\nSandy pink / white",
+      "observedAt": "2026-11-27T08:11:15.086Z",
+      "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+      "observedPrimaryAsin": "B0D5DFY6GX",
+      "observedHeroImage": "https://m.media-amazon.com/images/I/719QR57zpTL._AC_SL1500_.jpg",
+      "candidateCategory": "kids-zip-hoodie-with-pockets",
+      "observedDetailUrl": "https://www.amazon.de/dp/B0D5DFY6GX?th=1&psc=1",
+      "observedExtraDescription": "Die 3-Streifen sind ein absolutes Must-have. Mit dieser adidas Kapuzenjacke für Kinder und Teens kannst du sie perfekt zur Schau stellen. Seit Jahrzehnten stehen sie für Performance. Aber bei diesem Piece dreht sich alles ums Chillen. Nach dem Training oder am Wochenende sorgt der weiche Baumwollmix für ultimativen Komfort. Dieses Produkt besteht zu mindestens 70 % aus einem Mix aus recycelten und erneuerbaren Materialien.",
+      "observedSelectedColor": "2-Ftwwht/Green/Gretwo",
+      "observedSelectedSize": "152",
+      "capturedAllFitTypes": [],
+      "capturedAllVariantCount": 7,
+      "normalPageObserved": true,
+      "selectedStyleScope": {
+        "color": "2-Ftwwht/Green/Gretwo",
+        "style": null
+      },
+      "retainedVariantCount": 1,
+      "familyFingerprint": "b8909311685ad798af1395ea7476ea4cc54c6a02b0ea0f5239220cd4908630d3",
+      "ageEvidence": {
+        "fitTypes": [],
+        "sizes": [
+          "152"
+        ]
+      },
+      "collectionReview": {
+        "task": "amazon-de-kids-hoodies-200-20261127",
+        "status": "qualified",
+        "category": "kids-zip-hoodie-with-pockets",
+        "hood": true,
+        "zipper": true,
+        "pockets": true,
+        "evidence": "Child source sizes and normal Amazon.de detail saved. Image/source description shows hood, full front zip and front or side pockets. Category review 51",
+        "reviewedAt": "2026-11-27T08:15:48.276813+00:00"
+      }
+    },
+    "generatedSku": "2908582171588100"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "原商品信息不足，请手动确认分组"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1787322369866_0",
+  "createdAt": "2026-11-27T08:15:50.425Z",
+  "updatedAt": "2026-11-27T08:15:50.425Z",
+  "joomListings": []
+}

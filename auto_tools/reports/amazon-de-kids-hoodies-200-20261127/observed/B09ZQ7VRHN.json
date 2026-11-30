@@ -1,0 +1,89 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B09ZQ7VRHN",
+  "sourceProductId": "B09ZQ7VRHN",
+  "title": "Ragwear HONZA Zip Boys' Sweatshirt",
+  "images": [
+    "https://m.media-amazon.com/images/I/61rVbG4bQiL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81FDkC7piBL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81RsNRLW8HL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81Gnepod7RL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31dMIBgtEEL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31+EFRJ0hsL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/316TEQVbVyL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31qpyvHpCHL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 28,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B09ZQ8XVN9",
+      "options": {
+        "Size": "122-128",
+        "Color": "Gray"
+      },
+      "price": 28
+    },
+    {
+      "sourceSkuId": "B09ZRXSF32",
+      "options": {
+        "Size": "140",
+        "Color": "Gray"
+      },
+      "price": 28
+    },
+    {
+      "sourceSkuId": "B09ZQ7VRHN",
+      "options": {
+        "Size": "122-128",
+        "Color": "Black"
+      },
+      "price": 28,
+      "image": "https://m.media-amazon.com/images/I/61rVbG4bQiL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B09ZQ9NKJV",
+      "options": {
+        "Size": "140",
+        "Color": "Black"
+      },
+      "price": 28
+    }
+  ],
+  "attributes": {
+    "Item Weight ": "180 g",
+    "Date First Available ": "3 Feb 2024",
+    "Manufacturer ": "Ragwear",
+    "ASIN ": "B09SGY7X91",
+    "Department ": "Boy's",
+    "Best Sellers Rank": "526,863 in Fashion (See Top 100 in Fashion) 1,003 in Boys' Hoodies",
+    "Customer reviews": "4.9 4.9 out of 5 stars (10) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "store": {
+    "name": "Brand: Ragwear",
+    "url": "https://www.amazon.de/-/en/Ragwear/b/ref=bl_sl_s_ap_web_19465473031?ie=UTF8&node=19465473031&field-lbr_brands_browse-bin=Ragwear"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 4,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\nMaterial: black, navy: 70% cotton, 30% polyester, grey: 90% cotton, 10% polyester\nCare instructions\nMachine Wash\nClosure type\nZipper\nWeave type\nRib\nCountry of origin\nChina\nAbout this item\nThe vegan sweat jacket 'HONZA Zip' from Ragwear is a great all-rounder, which impresses with its hood and elastic ribbed knit cuffs on the sleeves and hem. The hooded jacket has side pockets and can be combined with anything. The soft sweat material keeps you warm and brings the kids cosy through the cold season.\nVegan sweat jacket, plain or mottled with hood with drawstring. Soft sweat material made of cotton and polyester to feel good\nComfortable cut for action and fun in leisure or school\nLabel appliqués on sleeves and hem, as well as a logo lettering on the chest for the distinctive ragwear look\nHem and sleeves with ribbed knit cuffs for a good fit. Side pockets to warm hands\nFit: total length: 55 cm for size 140, arm length: 49 cm for size 140\nSee more\nAbout this item",
+    "observedAt": "2026-11-27T07:57:52.685Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B09ZQ7VRHN",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/61rVbG4bQiL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B09ZQ7VRHN?th=1&psc=1",
+    "observedExtraDescription": "",
+    "observedSelectedColor": "Black",
+    "observedSelectedSize": "122-128",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 4,
+    "normalPageObserved": true
+  }
+}

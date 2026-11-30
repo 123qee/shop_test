@@ -1,0 +1,597 @@
+{
+  "platform": "Joom",
+  "checked_at": "2026-11-26T15:11:13+08:00",
+  "platform_state_counts": {
+    "warning": 5,
+    "pending": 10,
+    "active": 5
+  },
+  "products": [
+    {
+      "order": 1,
+      "id": "6acacbe8c936e8010a00028b",
+      "store": "jwh second",
+      "title": "Kids' #97 Graphic T-Shirt, Short Sleeve Crew Neck",
+      "update_timestamp_utc": "2026-11-26T06:58:57Z",
+      "platform_state": "warning",
+      "review_codes": [
+        "J1172",
+        "J1173",
+        "J1173"
+      ],
+      "has_active_version": true,
+      "variants": 49,
+      "variant_sizes": [
+        "100",
+        "110",
+        "120",
+        "130",
+        "140",
+        "150",
+        "160"
+      ],
+      "methods": [
+        "merchant_panel"
+      ],
+      "change": "标题统一为童装 #97 圆领短袖，删掉 V 领、成人和定制表述，移除 39–51 cm 袖长，修正描述内 Polyester 拼写。"
+    },
+    {
+      "order": 2,
+      "id": "6aaa9dc0df1875012fb9d7b4",
+      "store": "jwh second",
+      "title": "Kids' 67 Graphic Pullover Hoodie and Joggers Set, 2 Pieces",
+      "update_timestamp_utc": "2026-11-26T07:07:56Z",
+      "platform_state": "pending",
+      "review_codes": [
+        "J1172",
+        "J1107",
+        "J1173",
+        "J1173",
+        "J1173"
+      ],
+      "has_active_version": true,
+      "variants": 98,
+      "variant_sizes": [
+        "100",
+        "110",
+        "120",
+        "130",
+        "140",
+        "150",
+        "160"
+      ],
+      "methods": [
+        "official_products_update"
+      ],
+      "change": "按图把拉链改为套头连帽，写清一件上衣、一条裤子，删除冲突年龄和尺码表中的异常身高列。",
+      "api_verified_unchanged_variant_configuration": true,
+      "api_verified_unchanged_gallery": true
+    },
+    {
+      "order": 3,
+      "id": "6aaa83d0fb5605019bbfbdb9",
+      "store": "jwh second",
+      "title": "Girls' Cat Graphic Crew-Neck Sweatshirt and Joggers Set, 2 Pieces",
+      "update_timestamp_utc": "2026-11-26T07:08:06Z",
+      "platform_state": "pending",
+      "review_codes": [
+        "J1172",
+        "J1107",
+        "J1173",
+        "J1173",
+        "J1173"
+      ],
+      "has_active_version": true,
+      "variants": 77,
+      "variant_sizes": [
+        "100",
+        "110",
+        "120",
+        "130",
+        "140",
+        "150",
+        "160"
+      ],
+      "methods": [
+        "official_products_update"
+      ],
+      "change": "按图改为圆领猫咪印花卫衣和长裤套装，明确两件实物，保留原上衣尺码。",
+      "api_verified_unchanged_variant_configuration": true,
+      "api_verified_unchanged_gallery": true
+    },
+    {
+      "order": 4,
+      "id": "6ac2453ee6eb45016fa3507f",
+      "store": "jh",
+      "title": "Kids Solid Color Hoodie and Sweatpants Set, Unisex 2-Piece Tracksuit",
+      "update_timestamp_utc": "2026-11-26T06:56:44Z",
+      "platform_state": "warning",
+      "review_codes": [
+        "J1172",
+        "J1173",
+        "J1173",
+        "J1173"
+      ],
+      "has_active_version": true,
+      "variants": 56,
+      "variant_sizes": [
+        "100",
+        "110",
+        "120",
+        "130",
+        "140",
+        "150",
+        "160"
+      ],
+      "methods": [
+        "merchant_panel"
+      ],
+      "change": "描述改为纯色、连帽、套头两件套，保留并整理原有上下装成衣尺寸。"
+    },
+    {
+      "order": 5,
+      "id": "6a9670b0838e7601026c9c92",
+      "store": "jh",
+      "title": "Cat Graphic Short-Sleeve Crew-Neck T-Shirt",
+      "update_timestamp_utc": "2026-11-26T07:10:21Z",
+      "platform_state": "pending",
+      "review_codes": [
+        "J1107"
+      ],
+      "has_active_version": true,
+      "variants": 40,
+      "variant_sizes": [
+        "2XS",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "methods": [
+        "merchant_panel",
+        "official_products_update"
+      ],
+      "change": "精简标题为猫咪印花圆领短袖，统一首段和 2XS 选项、去掉冲突人群表述。当前平台归类仍为女装。",
+      "api_verified_unchanged_variant_configuration": true,
+      "api_verified_unchanged_gallery": true
+    },
+    {
+      "order": 6,
+      "id": "6a8555fc22882d01e960880d",
+      "store": "Nineteen Wear",
+      "title": "Logo Graphic Cotton T-Shirt, Short Sleeve Crew Neck",
+      "update_timestamp_utc": "2026-11-26T07:07:58Z",
+      "platform_state": "pending",
+      "review_codes": [
+        "J1107",
+        "J1133",
+        "J1518"
+      ],
+      "has_active_version": true,
+      "variants": 14,
+      "variant_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL",
+        "XS"
+      ],
+      "methods": [
+        "merchant_panel",
+        "official_products_update"
+      ],
+      "change": "去掉未核实的 100% 棉表述和毛皮材质字段，棉保留在服装材质字段，移除规格里不存在的 XXS 尺码行。",
+      "api_verified_unchanged_variant_configuration": true,
+      "api_verified_unchanged_gallery": true
+    },
+    {
+      "order": 7,
+      "id": "6a8b9573ab1469014ebf1813",
+      "store": "Nineteen Wear",
+      "title": "Kids' Pink Sports Car Graphic T-Shirt, Short Sleeve Crew Neck",
+      "update_timestamp_utc": "2026-11-26T06:54:52Z",
+      "platform_state": "warning",
+      "review_codes": [
+        "J1172",
+        "J1135",
+        "J1173",
+        "J1173"
+      ],
+      "has_active_version": true,
+      "variants": 21,
+      "variant_sizes": [
+        "100",
+        "110",
+        "120",
+        "130",
+        "140",
+        "150",
+        "160"
+      ],
+      "methods": [
+        "merchant_panel"
+      ],
+      "change": "标题写清粉色跑车图案、童装圆领短袖，移除 39–51 cm 袖长。"
+    },
+    {
+      "order": 8,
+      "id": "6ab9d78178409e01c28d548a",
+      "store": "jwh second",
+      "title": "Kids' Solid Pullover Hoodie and Sweatpants Set, 2 Pieces",
+      "update_timestamp_utc": "2026-11-26T07:05:06Z",
+      "platform_state": "warning",
+      "review_codes": [
+        "J1172",
+        "J1173",
+        "J1173",
+        "J1173"
+      ],
+      "has_active_version": true,
+      "variants": 56,
+      "variant_sizes": [
+        "100",
+        "110",
+        "120",
+        "130",
+        "140",
+        "150",
+        "160"
+      ],
+      "methods": [
+        "merchant_panel"
+      ],
+      "change": "按图统一纯色套头连帽上衣和运动裤，明确两件实物，保留该款尺码、移除描述中的未经核实棉含量。"
+    },
+    {
+      "order": 9,
+      "id": "6a9d41b23f8ce801f4da5a56",
+      "store": "Nineteen Wear",
+      "title": "Cricket Training Jersey, Polyester Short Sleeve Unisex",
+      "update_timestamp_utc": "2026-11-26T07:01:40Z",
+      "platform_state": "active",
+      "review_codes": [],
+      "has_active_version": true,
+      "variants": 55,
+      "variant_sizes": [
+        "2XS",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL",
+        "4XL",
+        "5XL",
+        "6XL"
+      ],
+      "methods": [
+        "merchant_panel"
+      ],
+      "change": "服装主材质从含塑料的解析结果修正为聚酯纤维，正文同步增加材料行。"
+    },
+    {
+      "order": 10,
+      "id": "6a9913389afb930121412339",
+      "store": "jh",
+      "title": "Paper Beats Rock Graphic T-Shirt, Short Sleeve Crew Neck",
+      "update_timestamp_utc": "2026-11-26T07:01:04Z",
+      "platform_state": "active",
+      "review_codes": [
+        "J1518"
+      ],
+      "has_active_version": true,
+      "variants": 2,
+      "variant_sizes": [
+        "M",
+        "L"
+      ],
+      "methods": [
+        "merchant_panel"
+      ],
+      "change": "标题去掉热销、重磅与宽松等表述，首段讲清 Paper Beats Rock 图案和版型。跨店同名候选保留为核对事项。"
+    },
+    {
+      "order": 11,
+      "id": "6a8c5ad5535d350144b5e91a",
+      "store": "Nineteen Wear",
+      "title": "JDM Sakura Car Graphic T-Shirt, Short Sleeve Crew Neck",
+      "update_timestamp_utc": "2026-11-26T07:01:04Z",
+      "platform_state": "active",
+      "review_codes": [],
+      "has_active_version": true,
+      "variants": 16,
+      "variant_sizes": [
+        "2XS",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "methods": [
+        "merchant_panel"
+      ],
+      "change": "标题写明 JDM 汽车樱花图案，去掉未证实的宽松承诺，补胸围及肩宽选码说明。"
+    },
+    {
+      "order": 12,
+      "id": "6aca2186545d2a013047ebfd",
+      "store": "jwh second",
+      "title": "New York City Yellow Taxi Graphic T-Shirt, Short Sleeve Crew Neck",
+      "update_timestamp_utc": "2026-11-26T07:01:24Z",
+      "platform_state": "active",
+      "review_codes": [],
+      "has_active_version": true,
+      "variants": 16,
+      "variant_sizes": [
+        "2XS",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "methods": [
+        "merchant_panel"
+      ],
+      "change": "标题和首段突出纽约黄色出租车、短袖、圆领，清理模板里的无装饰表述。"
+    },
+    {
+      "order": 13,
+      "id": "6aaa9d243f35da0146b4155a",
+      "store": "jwh second",
+      "title": "Kids' Bold 67 Graphic Pullover Hoodie and Joggers Set, 2 Pieces",
+      "update_timestamp_utc": "2026-11-26T07:10:23Z",
+      "platform_state": "pending",
+      "review_codes": [
+        "J1172",
+        "J1107",
+        "J1173",
+        "J1173",
+        "J1173"
+      ],
+      "has_active_version": true,
+      "variants": 217,
+      "variant_sizes": [
+        "100",
+        "110",
+        "120",
+        "130",
+        "140",
+        "150",
+        "160"
+      ],
+      "methods": [
+        "official_products_update"
+      ],
+      "change": "按图明确为大号 67 字样的套头连帽衫与长裤，区别于第 2 款的不同图案选项，保留本款上衣尺码。",
+      "api_verified_unchanged_variant_configuration": true,
+      "api_verified_unchanged_gallery": true
+    },
+    {
+      "order": 14,
+      "id": "6a87c669fa1f4801e8bb31fe",
+      "store": "Nineteen Wear",
+      "title": "Cotton Short-Sleeve Crew-Neck T-Shirt",
+      "update_timestamp_utc": "2026-11-26T07:08:31Z",
+      "platform_state": "active",
+      "review_codes": [],
+      "has_active_version": true,
+      "variants": 16,
+      "variant_sizes": [
+        "2XS",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "methods": [
+        "merchant_panel"
+      ],
+      "change": "标题去掉 280 GSM、100% 棉和可定制表述，改为棉质短袖圆领并整理详情。"
+    },
+    {
+      "order": 15,
+      "id": "6a87c6eb35e86a010857c9b7",
+      "store": "Nineteen Wear",
+      "title": "Washed Cotton T-Shirt, Short Sleeve Crew Neck",
+      "update_timestamp_utc": "2026-11-26T07:09:38Z",
+      "platform_state": "warning",
+      "review_codes": [
+        "J1539"
+      ],
+      "has_active_version": true,
+      "variants": 8,
+      "variant_sizes": [
+        "2XS",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "methods": [
+        "merchant_panel"
+      ],
+      "change": "标题去掉 325 GSM、100% 棉和可定制表述，保留原水洗款定位，整理详情。主图仍含 Your Design Here，实际定制方式待确认。"
+    },
+    {
+      "order": 16,
+      "id": "6aca4f01c936e8010af90676",
+      "store": "jwh second",
+      "title": "Kids' Paris Eiffel Tower Graphic Pullover Hoodie, Long Sleeve",
+      "update_timestamp_utc": "2026-11-26T07:10:27Z",
+      "platform_state": "pending",
+      "review_codes": [
+        "J1172",
+        "J1107",
+        "J1135",
+        "J1173"
+      ],
+      "has_active_version": true,
+      "variants": 98,
+      "variant_sizes": [
+        "100",
+        "110",
+        "120",
+        "130",
+        "140",
+        "150",
+        "160"
+      ],
+      "methods": [
+        "official_products_update"
+      ],
+      "change": "按图统一巴黎铁塔图案、套头、连帽和长袖。把身高从成衣尺码行去掉，保留原有成衣尺寸。",
+      "api_verified_unchanged_variant_configuration": true,
+      "api_verified_unchanged_gallery": true
+    },
+    {
+      "order": 17,
+      "id": "6abf6d2fe037ee011e75d4dc",
+      "store": "jh",
+      "title": "Kids' Tokyo Retro Graphic Pullover Hoodie, Long Sleeve",
+      "update_timestamp_utc": "2026-11-26T07:10:27Z",
+      "platform_state": "pending",
+      "review_codes": [
+        "J1172",
+        "J1107",
+        "J1173"
+      ],
+      "has_active_version": true,
+      "variants": 56,
+      "variant_sizes": [
+        "100",
+        "110",
+        "120",
+        "130",
+        "140",
+        "150",
+        "160"
+      ],
+      "methods": [
+        "official_products_update"
+      ],
+      "change": "按图整理复古东京图案连帽套头款标题和领型，移除冲突年龄和身高列。",
+      "api_verified_unchanged_variant_configuration": true,
+      "api_verified_unchanged_gallery": true
+    },
+    {
+      "order": 18,
+      "id": "6a842f66e32015012461bc44",
+      "store": "Nineteen Wear",
+      "title": "2025 new Ayrton Senna No.12 racing car 3D printed summer sports casual breathable men's and women's short sleeved T-shirt",
+      "update_timestamp_utc": "2026-11-26T07:08:01Z",
+      "platform_state": "pending",
+      "review_codes": [
+        "J1107",
+        "J1133",
+        "J1518"
+      ],
+      "has_active_version": true,
+      "variants": 121,
+      "variant_sizes": [
+        "XXS",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL",
+        "4XL",
+        "5XL",
+        "6XL"
+      ],
+      "methods": [
+        "official_products_update"
+      ],
+      "change": "按用户已确认的聚酯纤维修正正文和结构化材质，清理棉、毛皮及 100% 说法，保留该款原有可选尺码。",
+      "api_verified_unchanged_variant_configuration": true,
+      "api_verified_unchanged_gallery": true
+    },
+    {
+      "order": 19,
+      "id": "6aad3c05572aa0016f88e8b4",
+      "store": "jwh second",
+      "title": "Kids' One Piece Graphic Zip-Up Hoodie, Long Sleeve",
+      "update_timestamp_utc": "2026-11-26T07:10:28Z",
+      "platform_state": "pending",
+      "review_codes": [
+        "J1172",
+        "J1107",
+        "J1135",
+        "J1173",
+        "J1518"
+      ],
+      "has_active_version": true,
+      "variants": 35,
+      "variant_sizes": [
+        "100",
+        "110",
+        "120",
+        "130",
+        "140",
+        "150",
+        "160"
+      ],
+      "methods": [
+        "official_products_update"
+      ],
+      "change": "按现有图统一为童装全拉链连帽衫，清理成人与套头两处冲突。原印花展示和销售地区沿用，授权仍待核。",
+      "api_verified_unchanged_variant_configuration": true,
+      "api_verified_unchanged_gallery": true
+    },
+    {
+      "order": 20,
+      "id": "6a9d63aed2a23f016e4359ed",
+      "store": "Nineteen Wear",
+      "title": "Y2K Graphic Cotton T-Shirt, Unisex Short Sleeve Crew Neck",
+      "update_timestamp_utc": "2026-11-26T07:10:43Z",
+      "platform_state": "pending",
+      "review_codes": [
+        "J1107"
+      ],
+      "has_active_version": true,
+      "variants": 8,
+      "variant_sizes": [
+        "2XS",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "methods": [
+        "official_products_update"
+      ],
+      "change": "标题与正文移除未充分支持的宽松版说法，保留 2XS–3XL 成衣表和胸围量法。已查三条 1 星评价，均无可见文字，历史退款记录无可归因的原因。",
+      "api_verified_unchanged_variant_configuration": true,
+      "api_verified_unchanged_gallery": true
+    }
+  ],
+  "evidence_scope": "复读官方商品 API 并检查编辑版内容。API 的 hasActiveVersion 表示有在售版本，可能仍是上一个已发布版本。",
+  "submitted_fields": [
+    "title",
+    "description",
+    "material attributes"
+  ],
+  "customer_data_saved": false
+}

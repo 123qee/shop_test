@@ -118,7 +118,7 @@ export function AliExpressAutoFillPage() {
         {config && groups.length === 0 && <div className="autofill-empty">没有找到匹配字段。</div>}
       </div>
 
-      <p className="autofill-footnote">自动化仅填写页面，不会替你保存或发布商品。带有多个匹配值时用 <code>|</code> 分隔；尺寸和多选属性也按页面提示输入。</p>
+      <p className="autofill-footnote">手动填写不会保存；采集箱批量填写和商品素材库新建会在核对通过后保存草稿，均不会发布商品。带有多个匹配值时用 <code>|</code> 分隔；尺寸和多选属性也按页面提示输入。</p>
     </div>
   );
 }

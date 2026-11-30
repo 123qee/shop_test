@@ -1,0 +1,39 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0D556FY26",
+  "sourceProductId": "B0D556FY26",
+  "title": "adidas Unisex Children's U 3s FL Fz Hood Hooded Track Top, Tengrn/Black",
+  "images": [
+    "https://m.media-amazon.com/images/I/81dzhtdParL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91ifFQRMZVL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61n3-03oBcL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91YpbfLXPFL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/417RZtpilAL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41UYETRY-9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41KyjTfGwVL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41yFpQ4hs4L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "sourceSkuId": "B0D556FY26",
+      "options": {},
+      "image": "https://m.media-amazon.com/images/I/81dzhtdParL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {},
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "observedAt": "2026-11-27T08:11:22.252Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/81dzhtdParL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0D556FY26?th=1&psc=1",
+    "observedExtraDescription": "",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 1,
+    "normalPageObserved": true
+  }
+}

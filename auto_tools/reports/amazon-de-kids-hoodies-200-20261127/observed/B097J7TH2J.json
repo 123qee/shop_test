@@ -1,0 +1,47 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B097J7TH2J",
+  "sourceProductId": "B097J7TH2J",
+  "title": "Disney All I Want Are Dogs And Disney Logo Paw Print Zip Hoodie",
+  "images": [
+    "https://m.media-amazon.com/images/I/715m1HQagbL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31GBoACtD9L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 122.3,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B097J7TH2J",
+      "options": {},
+      "price": 122.3,
+      "image": "https://m.media-amazon.com/images/I/715m1HQagbL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "30.48 x 30.48 x 12.7 cm; 589.67 g",
+    "Date First Available ": "31 Mar 2023",
+    "ASIN ": "B097J7TH2J",
+    "Manufacturer reference ": "AZTMAQR48Y1",
+    "Customer reviews": "5.0 5.0 out of 5 stars (1) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+  },
+  "store": {
+    "name": "Disney",
+    "url": "https://www.amazon.de/-/en/stores/Disney/page/82BB687F-C1A6-4C94-BC08-AE4A83B73BE4?lp_asin=B097J7TH2J&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Neck style Mit Kapuze Pattern Buchstabenmuster About this item Hoodie See more About this item",
+    "observedAt": "2026-11-27T06:27:57.955Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "capturedAllVariantCount": 1,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B097J7TH2J?th=1&psc=1",
+    "candidateCategory": "kids-hoodie"
+  }
+}

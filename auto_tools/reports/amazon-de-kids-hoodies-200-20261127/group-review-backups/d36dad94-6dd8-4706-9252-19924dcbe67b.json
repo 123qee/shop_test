@@ -1,0 +1,88 @@
+{
+  "id": "d36dad94-6dd8-4706-9252-19924dcbe67b",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B01GRF79B4",
+    "sourceProductId": "B01GRF79B4",
+    "title": "adidas Boys' all-over print hooded jacket",
+    "description": "The Adidas all-over print hooded jacket for boys is made from soft fleece material. The Climalite technology wicks sweat away from the skin and transports it to the surface of the fabric. The side pockets are convenient for storing small items and the full-length zip is quick and easy to use. The figure-hugging fit and ribbed cuffs on the hem and sleeves ensure a good fit and prevent draughts from coming to the body. The Adidas logo print on the left front is an eye-catcher and rounds off the design.",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71N9hUFZ5jL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71zg5GH5yQL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41EfIpi9srL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41Vwcp9ZOKL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 49.8,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B01GRF79B4",
+        "options": {
+          "Size": "128",
+          "Color": "Utility Black/Black"
+        },
+        "price": 49.8,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71N9hUFZ5jL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      }
+    ],
+    "attributes": {},
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "variantCount": 1,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR",
+      "observedAt": "2026-11-27T08:11:29.615Z",
+      "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+      "observedPrimaryAsin": "B01GRF79B4",
+      "observedHeroImage": "https://m.media-amazon.com/images/I/71N9hUFZ5jL._AC_SL1500_.jpg",
+      "candidateCategory": "kids-zip-hoodie-with-pockets",
+      "observedDetailUrl": "https://www.amazon.de/dp/B01GRF79B4?th=1&psc=1",
+      "observedExtraDescription": "Climalite wicks sweat away from the skin away\nSide pockets\nRibbed cuffs and hem; All-over graphic print\nCut with a body-conscious fit.\n› See more product details\nThe Adidas all-over print hooded jacket for boys is made from soft fleece material. The Climalite technology wicks sweat away from the skin and transports it to the surface of the fabric. The side pockets are convenient for storing small items and the full-length zip is quick and easy to use. The figure-hugging fit and ribbed cuffs on the hem and sleeves ensure a good fit and prevent draughts from coming to the body. The Adidas logo print on the left front is an eye-catcher and rounds off the design.",
+      "observedSelectedColor": "Utility Black/Black",
+      "observedSelectedSize": "128",
+      "capturedAllFitTypes": [],
+      "capturedAllVariantCount": 1,
+      "normalPageObserved": true,
+      "selectedStyleScope": {
+        "color": "Utility Black/Black",
+        "style": null
+      },
+      "retainedVariantCount": 1,
+      "familyFingerprint": "f59e26ac7932edbf1b2fa32fdb3cb392c4c545a7fa10871d2216ef72e4f25d4d",
+      "ageEvidence": {
+        "fitTypes": [],
+        "sizes": [
+          "128"
+        ]
+      },
+      "collectionReview": {
+        "task": "amazon-de-kids-hoodies-200-20261127",
+        "status": "qualified",
+        "category": "kids-zip-hoodie-with-pockets",
+        "hood": true,
+        "zipper": true,
+        "pockets": true,
+        "evidence": "Child source sizes and normal Amazon.de detail saved. Image/source description shows hood, full front zip and front or side pockets. Category review 53",
+        "reviewedAt": "2026-11-27T08:15:49.817850+00:00"
+      }
+    },
+    "generatedSku": "9009137871651956"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "原商品信息不足，请手动确认分组"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1789973437530_0",
+  "createdAt": "2026-11-27T08:15:52.163Z",
+  "updatedAt": "2026-11-27T08:15:52.163Z",
+  "joomListings": []
+}

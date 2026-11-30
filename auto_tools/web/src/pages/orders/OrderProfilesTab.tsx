@@ -844,7 +844,7 @@ export function OrderProfilesTab({ profiles, onChange }: Props) {
               <span className="orders-label">店铺</span>
               <div className="orders-control">
                 <span className="orders-hint">
-                  {draft.defaults.shops.length ? `上次导出时勾选的 ${draft.defaults.shops.length} 家店铺` : '全部已授权的店铺'}
+                  {draft.defaults.shops.length ? 'Joom 默认勾选全部已授权店铺，其他平台沿用上次导出时的选择' : '全部已授权的店铺'}
                 </span>
                 {draft.defaults.shops.length > 0 && (
                   <button type="button" className="ghost orders-small" onClick={() => updateDefaults({ shops: [] })}>改为全部店铺</button>
@@ -1033,23 +1033,24 @@ function MaterialRules() {
                       <div className="orders-sub mono">{ids}</div>
                     </td>
                     <td>
-                      <select
-                        className="orders-select small"
-                        value={known ? rule.material : ''}
-                        disabled={busyId === rule.id}
-                        aria-label={`${rule.title || rule.productSku || rule.productId || '商品'}的材质`}
-                        onChange={(event) => void changeMaterial(rule, event.target.value as ExportMaterial)}
-                      >
-                        {!known && <option value="" disabled>{materialLabel(rule.material)}</option>}
-                        {MATERIAL_OPTIONS.map((option) => <option key={option.id} value={option.id}>{option.label}</option>)}
-                      </select>
-                      {rule.material === 'polyester' && <label className="orders-polyester-type">
-                        <span>聚酯类型</span>
-                        <select className="orders-select" value={rule.polyesterType ?? ''} disabled={busyId === rule.id} aria-label={`${rule.title || rule.productSku || rule.productId || '商品'}的聚酯类型`} onChange={(event) => void changeMaterial(rule, 'polyester', event.target.value as PolyesterType || null)}>
-                          <option value="">请选择平板 / 针眼</option>
-                          {POLYESTER_TYPES.map((type) => <option key={type} value={type}>{POLYESTER_TYPE_LABELS[type]}</option>)}
+                      <div className="orders-rule-material">
+                        <select
+                          className="orders-select small"
+                          value={known ? rule.material : ''}
+                          disabled={busyId === rule.id}
+                          aria-label={`${rule.title || rule.productSku || rule.productId || '商品'}的材质`}
+                          onChange={(event) => void changeMaterial(rule, event.target.value as ExportMaterial)}
+                        >
+                          {!known && <option value="" disabled>{materialLabel(rule.material)}</option>}
+                          {MATERIAL_OPTIONS.map((option) => <option key={option.id} value={option.id}>{option.label}</option>)}
                         </select>
-                      </label>}
+                        {rule.material === 'polyester' && (
+                          <select className="orders-select small" value={rule.polyesterType ?? ''} disabled={busyId === rule.id} aria-label={`${rule.title || rule.productSku || rule.productId || '商品'}的聚酯类型`} onChange={(event) => void changeMaterial(rule, 'polyester', event.target.value as PolyesterType || null)}>
+                            <option value="">选平板 / 针眼</option>
+                            {POLYESTER_TYPES.map((type) => <option key={type} value={type}>{POLYESTER_TYPE_LABELS[type]}</option>)}
+                          </select>
+                        )}
+                      </div>
                     </td>
                     <td className="nowrap">{formatChinaDateTime(rule.updatedAt)}</td>
                     <td className="orders-cell-action">

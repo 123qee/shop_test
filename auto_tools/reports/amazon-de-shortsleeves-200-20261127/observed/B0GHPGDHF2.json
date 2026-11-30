@@ -1,0 +1,88 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0GHPGDHF2",
+  "sourceProductId": "B0GHPGDHF2",
+  "title": "TOM TAILOR Girls Oversize T-Shirt with Snoopy Print, 10315-Whisper White",
+  "description": "Tom Tailor Kids The Kids line from Tom Tailor stands for children's fashion for teens (size 128-176) and kids (size 92-134). The collections embody sporty and casual styles with loving details and relaxed fits, in which young children are free to move and explore the world.",
+  "images": [
+    "https://m.media-amazon.com/images/I/518+p2U8kdL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/712vlIoPT1L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51ExypZ6jML._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21jtcClWN9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31Zp+YW9DML._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/115kNe1AOpL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 8.76,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0GHPSGJVP",
+      "options": {
+        "Color": "10315-Whisper White",
+        "Size": "164"
+      },
+      "price": 8.76
+    },
+    {
+      "sourceSkuId": "B0GHPGDHF2",
+      "options": {
+        "Color": "10315-Whisper White",
+        "Size": "176"
+      },
+      "price": 8.76,
+      "image": "https://m.media-amazon.com/images/I/518+p2U8kdL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0GHPKZ246",
+      "options": {
+        "Color": "10315-Whisper White",
+        "Size": "140"
+      },
+      "price": 8.76
+    },
+    {
+      "sourceSkuId": "B0GHPYCGCN",
+      "options": {
+        "Color": "10315-Whisper White",
+        "Size": "152"
+      },
+      "price": 8.76
+    },
+    {
+      "sourceSkuId": "B0GHPQQF19",
+      "options": {
+        "Color": "10315-Whisper White",
+        "Size": "128"
+      },
+      "price": 8.76
+    }
+  ],
+  "attributes": {
+    "Department": "Girl's",
+    "Manufacturer": "Tom Tailor GmbH",
+    "Item model number": "1052566",
+    "Product Dimensions": "45 x 30 x 10 cm; 200 g",
+    "ASIN": "B0GHPGDHF2",
+    "Best Sellers Rank": "71,204 in Fashion (See Top 100 in Fashion) 78 in Girls' T-Shirts"
+  },
+  "store": {
+    "name": "TOM TAILOR",
+    "url": "https://www.amazon.de/-/en/stores/TOMTAILOR/page/B57185DC-C261-4402-9912-2B075F17D5F7?lp_asin=B0GHPGDHF2&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 5,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedAt": "2026-11-27T06:00:50.441Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 5,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0GHPGDHF2?th=1&psc=1",
+    "candidateCategory": "kids-short"
+  }
+}

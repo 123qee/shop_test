@@ -1,0 +1,114 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B09RN9QHPS",
+  "sourceProductId": "B09RN9QHPS",
+  "title": "adidas Girls T-Shirt",
+  "description": "Fresh look. Fresh feeling. Tackle strenuous days or challenging training sessions in this adidas t-shirt for juniors. The moisture-absorbing Aeroready helps you stay cool and dry when it gets hot. The raglan sleeves and gussets under the arms provide extra comfort during any activity. This product is made from 100% recycled materials and is just one of our solutions to avoid plastic waste.",
+  "images": [
+    "https://m.media-amazon.com/images/I/71fPh46lv6L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71w-aMRRRML._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91Av5k+Rv+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81MNBDVirdL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81WUy-6bMcL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31l+vNT99oL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31U9nr1kyOL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41hswa1PFCL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41mEIXrygSL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41ZrgOfOdGL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 44.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B09PHC2FW2",
+      "options": {
+        "Size": "16 Jahre",
+        "Color": "Black / White"
+      },
+      "price": 44.99
+    },
+    {
+      "sourceSkuId": "B09RN9QHPS",
+      "options": {
+        "Size": "2-152",
+        "Color": "Shanav/Blurus"
+      },
+      "price": 44.99,
+      "image": "https://m.media-amazon.com/images/I/71fPh46lv6L._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B09MWJ62FC",
+      "options": {
+        "Size": "14-15 Jahre",
+        "Color": "Black"
+      },
+      "price": 44.99
+    },
+    {
+      "sourceSkuId": "B09MWJNFBY",
+      "options": {
+        "Size": "128",
+        "Color": "Acired/White"
+      },
+      "price": 44.99
+    },
+    {
+      "sourceSkuId": "B09MWL5TL4",
+      "options": {
+        "Size": "9-10 Jahre",
+        "Color": "Black"
+      },
+      "price": 44.99
+    },
+    {
+      "sourceSkuId": "B09MWGT624",
+      "options": {
+        "Size": "13-14 Jahre",
+        "Color": "Black"
+      },
+      "price": 44.99
+    },
+    {
+      "sourceSkuId": "B09PHD42T5",
+      "options": {
+        "Size": "128",
+        "Color": "Black / White"
+      },
+      "price": 44.99
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "25 x 20 x 8 cm; 800 g",
+    "Date First Available ": "17 Jun 2021",
+    "Manufacturer ": "Adidas",
+    "Amazon.de Return Policy": ": Regardless of your statutory right of withdrawal, you enjoy a 30-day right of return for many products. For exceptions and conditions, see Return details.",
+    "ASIN ": "B09MX22XLM",
+    "Item model number ": "80050774.003",
+    "Department ": "Girl's",
+    "Best Sellers Rank": "1,720,624 in Fashion (See Top 100 in Fashion)",
+    "Customer reviews": "3.9 3.9 out of 5 stars (10) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 7,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n100% Polyester\nCare instructions\nMachine Wash\nNeck style\nHooded Neck\nSleeve type\nLong Sleeve\nAbout this item\nExtras: hood\nLining: default\nType: sweatshirt\nTeam: default\nMaterial 1: Polyester",
+    "observedAt": "2026-11-27T08:11:21.882Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B09RN9QHPS",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/71fPh46lv6L._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B09RN9QHPS?th=1&psc=1",
+    "observedExtraDescription": "Fresh look. Fresh feeling. Tackle strenuous days or challenging training sessions in this adidas t-shirt for juniors. The moisture-absorbing Aeroready helps you stay cool and dry when it gets hot. The raglan sleeves and gussets under the arms provide extra comfort during any activity. This product is made from 100% recycled materials and is just one of our solutions to avoid plastic waste.",
+    "observedSelectedColor": "Shanav/Blurus",
+    "observedSelectedSize": "2-152",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 7,
+    "normalPageObserved": true
+  }
+}

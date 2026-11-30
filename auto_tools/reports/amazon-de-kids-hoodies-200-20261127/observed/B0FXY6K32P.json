@@ -1,0 +1,105 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0FXY6K32P",
+  "sourceProductId": "B0FXY6K32P",
+  "title": "Disney Stitch Girls Hooded Pullover Zip Up Hoodie Gift for Girls Sizes 3 to 8 Years",
+  "description": "Disney Stitch Girls Hooded Pullover Zip Up Sweater Gift for Girls Sizes 3 to 8 Years",
+  "images": [
+    "https://m.media-amazon.com/images/I/711WPF7zwtL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71-QovsRz9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71ZaG1CUAXL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71EgFg90BBL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71SbGG5CH+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81XnzyW64CL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71gvCcXsPsL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/711BWy9UlCL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71gxF9ckqnL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/414iOvxLGGL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41APbGYbntL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41di2zzbr8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31RgL1xFx+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41yLWFnlpdL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51PcV95LVKL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41KnsVp1DWL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 15,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0FXY6K32P",
+      "options": {
+        "Size": "6 years",
+        "Color": "Navy"
+      },
+      "price": 15,
+      "image": "https://m.media-amazon.com/images/I/711WPF7zwtL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0FXY6YSKY",
+      "options": {
+        "Size": "3 Jahre",
+        "Color": "Blue"
+      },
+      "price": 15
+    },
+    {
+      "sourceSkuId": "B0FXY6WZR3",
+      "options": {
+        "Size": "4 years",
+        "Color": "Blue"
+      },
+      "price": 15
+    },
+    {
+      "sourceSkuId": "B0FXY657J1",
+      "options": {
+        "Size": "6 years",
+        "Color": "Blue"
+      },
+      "price": 15
+    },
+    {
+      "sourceSkuId": "B0FXY9XT74",
+      "options": {
+        "Size": "4 years",
+        "Color": "Navy"
+      },
+      "price": 15
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "2 Nov 2025",
+    "Manufacturer ": "The Fashion Group",
+    "ASIN ": "B0FZ6RQSJ3",
+    "Department ": "Girl's",
+    "Best Sellers Rank": "409,521 in Fashion (See Top 100 in Fashion) 398 in Girls' Hoodies",
+    "Customer reviews": "4.6 4.6 out of 5 stars (18) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "store": {
+    "name": "Disney",
+    "url": "https://www.amazon.de/-/en/stores/Disney/page/82BB687F-C1A6-4C94-BC08-AE4A83B73BE4?lp_asin=B0FXY6K32P&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 5,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n60% cotton, 40% polyester\nCare instructions\nMachine Wash\nWeave type\nPlain\nNeck style\nHooded Neck\nCountry of origin\nIndia\nAbout this item\nDisney Stitch Girls' Hoodie",
+    "observedAt": "2026-11-27T07:53:24.573Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0FXY6K32P",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/711WPF7zwtL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0FXY6K32P?th=1&psc=1",
+    "observedExtraDescription": "Disney Stitch Girls Hooded Pullover Zip Up Sweater Gift for Girls Sizes 3 to 8 Years",
+    "observedSelectedColor": "Navy",
+    "observedSelectedSize": "6 years",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 5,
+    "normalPageObserved": true
+  }
+}

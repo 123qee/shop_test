@@ -1,0 +1,57 @@
+{
+  "id": "0a190df9-0851-4cff-9594-e18ff2cc287c",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0FH9W7YR9",
+    "sourceProductId": "B0FH9W7YR9",
+    "title": "Men's Long-Sleeved Crew Neck Basic Shirt with Colour Gradient Casual Sports Shirt Leisure Tops T-Shirt Long Sleeve Outdoor Fashionable T-Shirt Men's Pullover Top",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61YRF9nCqeL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/61oij0kxoCL._AC_SL1500_.jpg",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61lNwH-r3mL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61CVCJcArRL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/71H0BblG-4L._AC_SL1500_.jpg",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41CLt4ecTsL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41I80OY1UcL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31IHQUhSG5L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31xOwWNupCL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F517K0Zxtg-L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "variants": [
+      {
+        "sourceSkuId": "B0FH9W7YR9",
+        "options": {},
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61YRF9nCqeL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      }
+    ],
+    "attributes": {},
+    "store": {
+      "name": "Brand: Generisch",
+      "url": "https://www.amazon.de/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Generisch"
+    },
+    "raw": {
+      "observedAt": "2026-11-26T09:49:23.487Z",
+      "parser": "dom+inline-json",
+      "platform": "amazon",
+      "variantCount": 0,
+      "collectionTask": "amazon-de-adults-200-20261126",
+      "candidateCategory": "adult-long-sleeve",
+      "candidateGroup": "men-long-2"
+    },
+    "generatedSku": "1456977726047587"
+  },
+  "grouping": {
+    "groupId": "men-top",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1790736344023_0",
+  "createdAt": "2026-11-26T09:49:30.704Z",
+  "updatedAt": "2026-11-26T09:49:30.704Z",
+  "joomListings": []
+}

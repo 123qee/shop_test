@@ -1,0 +1,191 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0F8KT288N",
+  "sourceProductId": "B0F8KT288N",
+  "title": "JACK & JONES Boys Jjhonolulu Shape Tee SS Crew Neck Mni",
+  "description": "Discover the jjhonolulu Shape Tee SS Crew Neck by Jack & Jones, the perfect t-shirt for those cheerful spring days. Combining comfort and a modern design, this stylish t-shirt is ideal for active mini explorers. Made from high-quality materials, it ensures a comfortable feel and a perfect fit all day long. With its classic crew neck and cheeky print, this t-shirt will quickly become a favourite in the wardrobe. Perfect for outdoor play and fun!",
+  "images": [
+    "https://m.media-amazon.com/images/I/71NPa39KJrL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61M-1NSkhWL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31bUIwovAWL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21q0Ymb2h6L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 5.37,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0F8KT288N",
+      "options": {
+        "Size": "116",
+        "Color": "Blazer Navy"
+      },
+      "price": 5.37,
+      "image": "https://m.media-amazon.com/images/I/71NPa39KJrL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0F8KSLGTQ",
+      "options": {
+        "Size": "98",
+        "Color": "Blazer Navy"
+      },
+      "price": 5.37
+    },
+    {
+      "sourceSkuId": "B0F8K54LSG",
+      "options": {
+        "Size": "116",
+        "Color": "Moonbeam"
+      },
+      "price": 5.37
+    },
+    {
+      "sourceSkuId": "B0F8JYQ5DT",
+      "options": {
+        "Size": "98",
+        "Color": "Celestial Blue"
+      },
+      "price": 5.37
+    },
+    {
+      "sourceSkuId": "B0F8KGX5DQ",
+      "options": {
+        "Size": "128",
+        "Color": "Celestial Blue"
+      },
+      "price": 5.37
+    },
+    {
+      "sourceSkuId": "B0F8KQS4GC",
+      "options": {
+        "Size": "110",
+        "Color": "Moonbeam"
+      },
+      "price": 5.37
+    },
+    {
+      "sourceSkuId": "B0F8JYRS21",
+      "options": {
+        "Size": "104",
+        "Color": "Celestial Blue"
+      },
+      "price": 5.37
+    },
+    {
+      "sourceSkuId": "B0F8KNRRCJ",
+      "options": {
+        "Size": "110",
+        "Color": "Celestial Blue"
+      },
+      "price": 5.37
+    },
+    {
+      "sourceSkuId": "B0F8KQ1MVK",
+      "options": {
+        "Size": "122",
+        "Color": "Moonbeam"
+      },
+      "price": 5.37
+    },
+    {
+      "sourceSkuId": "B0F8K7K7D4",
+      "options": {
+        "Size": "98",
+        "Color": "Moonbeam"
+      },
+      "price": 5.37
+    },
+    {
+      "sourceSkuId": "B0F8L28Y18",
+      "options": {
+        "Size": "122",
+        "Color": "Celestial Blue"
+      },
+      "price": 5.37
+    },
+    {
+      "sourceSkuId": "B0F8K5KH2X",
+      "options": {
+        "Size": "104",
+        "Color": "Blazer Navy"
+      },
+      "price": 5.37
+    },
+    {
+      "sourceSkuId": "B0F8KL9DJJ",
+      "options": {
+        "Size": "116",
+        "Color": "Celestial Blue"
+      },
+      "price": 5.37
+    },
+    {
+      "sourceSkuId": "B0F8KTXQR1",
+      "options": {
+        "Size": "104",
+        "Color": "Moonbeam"
+      },
+      "price": 5.37
+    },
+    {
+      "sourceSkuId": "B0F8KPTTKL",
+      "options": {
+        "Size": "122",
+        "Color": "Blazer Navy"
+      },
+      "price": 5.37
+    },
+    {
+      "sourceSkuId": "B0F8KT5HJJ",
+      "options": {
+        "Size": "128",
+        "Color": "Blazer Navy"
+      },
+      "price": 5.37
+    },
+    {
+      "sourceSkuId": "B0F8JZH16Q",
+      "options": {
+        "Size": "128",
+        "Color": "Moonbeam"
+      },
+      "price": 5.37
+    },
+    {
+      "sourceSkuId": "B0F8KG7T9J",
+      "options": {
+        "Size": "110",
+        "Color": "Blazer Navy"
+      },
+      "price": 5.37
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "13 May 2025",
+    "Manufacturer ": "Bestseller A/S",
+    "ASIN ": "B0F8L4BMTP",
+    "Item model number ": "12289894",
+    "Department ": "Boy's",
+    "Best Sellers Rank": "146,646 in Fashion (See Top 100 in Fashion) 339 in Boys' T-Shirts"
+  },
+  "store": {
+    "name": "JACK & JONES",
+    "url": "https://www.amazon.de/-/en/stores/JACKJONES/page/6CDBA65E-E89A-4E0D-931B-7801AA96457E?lp_asin=B0F8KT288N&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 18,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 100% Cotton Care instructions Machine Wash Closure type Pull On Neck style Crew Neck Country of origin Bangladesh About this item Jack&Jones Mini Toddler Regular Fit Crew Neck Short Sleeve T-Shirt See more About this item",
+    "observedAt": "2026-11-27T06:02:07.747Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 18,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0F8KT288N?th=1&psc=1",
+    "candidateCategory": "kids-short"
+  }
+}

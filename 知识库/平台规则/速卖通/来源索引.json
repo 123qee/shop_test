@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "platform": "AliExpress（速卖通）",
+  "scope": "POP 全球站中文规则频道；商品标题、类目、属性、SKU 与搜索作弊",
+  "verified_on": "2026-11-26",
+  "report_timezone": "Asia/Shanghai",
+  "help_entry": "https://rule.aliexpress.com/",
+  "access_method": "规则中心为动态页面；未登录，用页面自带的公开只读 MTOP 接口 mtop.ae.merchant.rule.portal.book.doc.detail.get（appKey 30267743，bookId 36963666）读取正文，按 mtop.ae.merchant.rule.portal.book.doc.search 检索标题",
+  "official_source_count": 4,
+  "project_review_policy": "超过30天、出现新公示或资料冲突时，行动前重新核实原文；30天是项目复核约定，不是平台时限",
+  "sources": [
+    {
+      "source_id": "AE01",
+      "title": "全球速卖通商品发布规范",
+      "doc_id": 122523152,
+      "url": "https://rule.aliexpress.com/rule-channels/36963666/122523152",
+      "publisher": "AliExpress",
+      "language": "zh-CN",
+      "topic": "标题、类目、属性、图片",
+      "verified_on": "2026-11-26",
+      "published_at": null,
+      "updated_at": "2026-11-01",
+      "status": "read",
+      "summary": "标题可设1—3个与商品相符的关键词及使用场景词；无授权不得用品牌词；禁止无商品名、商品名或描述堆砌（含修饰词）、名图不符、与商品名称无关的字眼、标题混淆。属性须如实填写成分、材料、尺码、年龄等，必填属性缺失可被限流。"
+    },
+    {
+      "source_id": "AE02",
+      "title": "全球速卖通搜索作弊通用规则",
+      "doc_id": 122523676,
+      "url": "https://rule.aliexpress.com/rule-channels/36963666/122523676",
+      "publisher": "AliExpress",
+      "language": "zh-CN",
+      "topic": "搜索作弊：类目错放、标题描述违规、属性错选、重复铺货",
+      "verified_on": "2026-11-26",
+      "published_at": null,
+      "updated_at": "2026-10-22",
+      "status": "read",
+      "summary": "标题描述违规含无明确产品名、关键词重复堆砌、产品名或品牌词与实际不符、标题与类目不符、标题件数与可买件数不一致；处罚从调整排名、删除下架到屏蔽全店。主要信息雷同即重复铺货，同一主体的多家店铺也算。"
+    },
+    {
+      "source_id": "AE03",
+      "title": "全球速卖通母婴行业搜索作弊处罚规则",
+      "doc_id": 122523680,
+      "url": "https://rule.aliexpress.com/rule-channels/36963666/122523680",
+      "publisher": "AliExpress",
+      "language": "zh-CN",
+      "topic": "母婴/童装：SKU作弊、类目错放",
+      "verified_on": "2026-11-26",
+      "published_at": "2023-09-06",
+      "updated_at": null,
+      "status": "read",
+      "summary": "上衣和裤子、套装和单品等不同类目商品放在同一商品SKU里属SKU作弊；不同款套装单独发布；无实物SKU（运费、None等）属作弊。published_at 取规则中心列表的发布时间，正文未写修订日。"
+    },
+    {
+      "source_id": "AE04",
+      "title": "全球速卖通平台搜索排名规则解析",
+      "doc_id": 122523019,
+      "url": "https://rule.aliexpress.com/rule-channels/36963666/122523019",
+      "publisher": "AliExpress",
+      "language": "zh-CN",
+      "topic": "搜索排序因素与标题写法",
+      "verified_on": "2026-11-26",
+      "published_at": null,
+      "updated_at": "2025-12-04",
+      "status": "read",
+      "summary": "排序看信息质量、相关性、转化、服务和作弊；相关性主要看标题，其次类目、属性、描述。标题要写清名称、型号和关键特征，符合海外买家语法，避免堆砌和虚假描述，不设与商品无关的品牌名。"
+    }
+  ],
+  "access_gaps": [
+    "4篇正文均未写标题字符上限；项目ERP插件默认按128字符检查（auto_tools/extension/src/erp/aliexpress-form.ts 的 titleMaxChars），以发布页实际限制为准",
+    "未取得搜索词热度：卖家后台生意参谋搜索词分析未打开；旧联想接口 connectkeyword.aliexpress.com 无法连接",
+    "未读取类目专属发布规范及《全球速卖通联名IP品牌商品发布规范》（doc 264617225）"
+  ],
+  "completeness": "仅覆盖标题、类目、属性、SKU与搜索作弊；物流、营销、知识产权规则未系统学习",
+  "notes": "品牌/IP风险另见 知识库/速卖通侵权品牌.md；不得沿用Joom的标题上限、证书、广告机制或佣金"
+}

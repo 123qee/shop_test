@@ -1,0 +1,120 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B099Y44BNZ",
+  "sourceProductId": "B099Y44BNZ",
+  "title": "TOM TAILOR Boys Children's Sweat Jacket with Logo Print",
+  "description": "Tom Tailor Kids The Kids line from Tom Tailor stands for children's fashion for teens (size 128-176) and kids (size 92-134). The collections embody sporty and casual styles with loving details for young children. With BE PART, Tom Tailor pursues the vision of a more sustainable present. All styles made from sustainable fabric or material can be recognised by the BE PART hangtag",
+  "images": [
+    "https://m.media-amazon.com/images/I/71ehG+PY+yL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61dfaNECI7L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81iSxm-kBtL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31AG3qu56YL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21hkuo7+bGL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/319Jea-gFSL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 19.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B099XHYQTB",
+      "options": {
+        "Size": "92-98",
+        "Color": "10668 - Sky Captain Blue"
+      },
+      "price": 19.99
+    },
+    {
+      "sourceSkuId": "B099XCQ2NL",
+      "options": {
+        "Size": "104-110",
+        "Color": "10668 - Sky Captain Blue"
+      },
+      "price": 19.99
+    },
+    {
+      "sourceSkuId": "B099Y4VW69",
+      "options": {
+        "Size": "92-98",
+        "Color": "15398 Light Stone Grey Melange"
+      },
+      "price": 19.99
+    },
+    {
+      "sourceSkuId": "B099Y286VS",
+      "options": {
+        "Size": "104-110",
+        "Color": "15398 Light Stone Grey Melange"
+      },
+      "price": 19.99
+    },
+    {
+      "sourceSkuId": "B099XD6D5Q",
+      "options": {
+        "Size": "116-122",
+        "Color": "15398 Light Stone Grey Melange"
+      },
+      "price": 19.99
+    },
+    {
+      "sourceSkuId": "B099Y2C5L8",
+      "options": {
+        "Size": "128-134",
+        "Color": "15398 Light Stone Grey Melange"
+      },
+      "price": 19.99
+    },
+    {
+      "sourceSkuId": "B099Y44BNZ",
+      "options": {
+        "Size": "128-134",
+        "Color": "10668 - Sky Captain Blue"
+      },
+      "price": 19.99,
+      "image": "https://m.media-amazon.com/images/I/71ehG+PY+yL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B099XBR8TG",
+      "options": {
+        "Size": "116-122",
+        "Color": "10668 - Sky Captain Blue"
+      },
+      "price": 19.99
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "20 July 2021",
+    "Manufacturer ": "TOM TAILOR GmbH",
+    "ASIN ": "B099XTPZS6",
+    "Item model number ": "1029979",
+    "Department ": "Boy's",
+    "Best Sellers Rank": "99,975 in Fashion (See Top 100 in Fashion) 142 in Boys' Jackets",
+    "Customer reviews": "4.5 4.5 out of 5 stars (113) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function "
+  },
+  "store": {
+    "name": "TOM TAILOR",
+    "url": "https://www.amazon.de/-/en/stores/TOMTAILOR/page/B57185DC-C261-4402-9912-2B075F17D5F7?lp_asin=B099Y44BNZ&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 8,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n100% Cotton\nCare instructions\nMachine Wash\nClosure type\nZipper\nWeave type\nWoven\nCountry of origin\nBangladesh\nAbout this item\nBasic T-shirt with small logo embroidery on the chest\nFit: Regular Fit\nWith ribbed cuffs on the hem\nWith hood on the collar\nWashing Instructions: Do not dry clean, do not tumble dry, do not bleach, iron at high temperature (200 °C), normal wash cycle at maximum. 40 °C",
+    "observedAt": "2026-11-27T07:52:59.329Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B099Y44BNZ",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/71ehG+PY+yL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B099Y44BNZ?th=1&psc=1",
+    "observedExtraDescription": "Tom Tailor Kids\n\nThe Kids line from Tom Tailor stands for children's fashion for teens (size 128-176) and kids (size 92-134). The collections embody sporty and casual styles with loving details for young children.\n\nWith BE PART, Tom Tailor pursues the vision of a more sustainable present. All styles made from sustainable fabric or material can be recognised by the BE PART hangtag",
+    "observedSelectedColor": "10668 - Sky Captain Blue",
+    "observedSelectedSize": "128-134",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 8,
+    "normalPageObserved": true
+  }
+}

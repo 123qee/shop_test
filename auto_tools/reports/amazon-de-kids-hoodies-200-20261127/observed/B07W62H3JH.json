@@ -1,0 +1,53 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B07W62H3JH",
+  "sourceProductId": "B07W62H3JH",
+  "title": "hummel Men's Hmlgo Cotton Logo T-Shirts, Asphalt",
+  "description": "Hummel Children's hoodie Go Kids cotton logo hoodie. Cosy, warm and stylish is a pretty good combination for any children's clothing, and the hummel hoodie meets all three of these criteria. And if that's not enough, it also has a bold front print and a high drawstring with breathable mesh lining. Basic hoodie for sports and leisure. Comfortable, soft cotton material. Hood with mesh lining. Ribbed cuffs and hem. Water-based logo print. Regular fit. Lining: 100% polyester. Material: 80% cotton, 20% polyester.",
+  "images": [
+    "https://m.media-amazon.com/images/I/71uByLE97oL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71XiF9ZeBoL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41UMzE0U0RL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31AGOVb-3sL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 19.44,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B07W62H3JH",
+      "options": {},
+      "price": 19.44,
+      "image": "https://m.media-amazon.com/images/I/71uByLE97oL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "9 Aug 2019",
+    "ASIN ": "B07W62H3JH",
+    "Item model number ": "part_B07W62H3JH",
+    "Department ": "Girl's"
+  },
+  "store": {
+    "name": "hummel",
+    "url": "https://www.amazon.de/-/en/stores/Hummel/page/3002DB9B-2074-4CA3-BA64-935CE2E5A270?lp_asin=B07W62H3JH&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n80% Cotton, 20% Polyester\nCare instructions\nHand Wash Only\nNeck style\nHooded Neck\nSleeve type\nLong Sleeve\nAbout this item\n80% Cotton, 20% Polyester - Colour 2006: 70% Cotton, 30% Polyester",
+    "observedAt": "2026-11-27T08:12:28.857Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B07W62H3JH",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/71uByLE97oL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B07W62H3JH?th=1&psc=1",
+    "observedExtraDescription": "Hummel Children's hoodie Go Kids cotton logo hoodie. Cosy, warm and stylish is a pretty good combination for any children's clothing, and the hummel hoodie meets all three of these criteria. And if that's not enough, it also has a bold front print and a high drawstring with breathable mesh lining. Basic hoodie for sports and leisure. Comfortable, soft cotton material. Hood with mesh lining. Ribbed cuffs and hem. Water-based logo print. Regular fit. Lining: 100% polyester. Material: 80% cotton, 20% polyester.",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 1,
+    "normalPageObserved": true
+  }
+}

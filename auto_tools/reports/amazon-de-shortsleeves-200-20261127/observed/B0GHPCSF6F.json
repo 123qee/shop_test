@@ -1,0 +1,129 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0GHPCSF6F",
+  "sourceProductId": "B0GHPCSF6F",
+  "title": "Tom Tailor Boys' 1052405 T-Shirt (Pack of 1)",
+  "description": "Tom Tailor Kids The Kids line from Tom Tailor stands for children's fashion for teens (size 128-176) and kids (size 92-134). The collections embody sporty and casual styles with loving details and relaxed fits, in which young children are free to move and explore the world.",
+  "images": [
+    "https://m.media-amazon.com/images/I/610CFAD6lAL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61zvDWFlSfL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91TjKUC-onL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31Q45c5QTfL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31lRSqjBQ4L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/316uYp7ul-L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 12.23,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0GHPLXDK7",
+      "options": {
+        "Size": "152",
+        "Color": "35930 - Deep Red"
+      },
+      "price": 12.23
+    },
+    {
+      "sourceSkuId": "B0GHPPYRNS",
+      "options": {
+        "Size": "152",
+        "Color": "41084 - Seed Brown"
+      },
+      "price": 12.23
+    },
+    {
+      "sourceSkuId": "B0GHPHFB9F",
+      "options": {
+        "Size": "140",
+        "Color": "41084 - Seed Brown"
+      },
+      "price": 12.23
+    },
+    {
+      "sourceSkuId": "B0GHPLMZ34",
+      "options": {
+        "Size": "176",
+        "Color": "41084 - Seed Brown"
+      },
+      "price": 12.23
+    },
+    {
+      "sourceSkuId": "B0GHPCSF6F",
+      "options": {
+        "Size": "176",
+        "Color": "35930 - Deep Red"
+      },
+      "price": 12.23,
+      "image": "https://m.media-amazon.com/images/I/610CFAD6lAL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0GHPLQ5K4",
+      "options": {
+        "Size": "164",
+        "Color": "35930 - Deep Red"
+      },
+      "price": 12.23
+    },
+    {
+      "sourceSkuId": "B0GHP6C4S6",
+      "options": {
+        "Size": "128",
+        "Color": "35930 - Deep Red"
+      },
+      "price": 12.23
+    },
+    {
+      "sourceSkuId": "B0GHPQLXM9",
+      "options": {
+        "Size": "164",
+        "Color": "41084 - Seed Brown"
+      },
+      "price": 12.23
+    },
+    {
+      "sourceSkuId": "B0GHPPZKW7",
+      "options": {
+        "Size": "128",
+        "Color": "41084 - Seed Brown"
+      },
+      "price": 12.23
+    },
+    {
+      "sourceSkuId": "B0GHP69776",
+      "options": {
+        "Size": "140",
+        "Color": "35930 - Deep Red"
+      },
+      "price": 12.23
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "21 July 2026",
+    "Manufacturer ": "Tom Tailor GmbH",
+    "ASIN ": "B0H9T1VNWF",
+    "Item model number ": "1052405",
+    "Department ": "Boy's",
+    "Best Sellers Rank": "254,398 in Fashion (See Top 100 in Fashion) 48 in Boys' Activewear Button-Down Shirts"
+  },
+  "store": {
+    "name": "TOM TAILOR",
+    "url": "https://www.amazon.de/-/en/stores/TOMTAILOR/page/B57185DC-C261-4402-9912-2B075F17D5F7?lp_asin=B0GHPCSF6F&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 10,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 100% Baumwolle Care instructions Maschinenwäsche Closure type Pull-On Neck style Rundhals-Ausschnitt Country of origin Bangladesh About this item Longsleeve mit kleinem Print auf der Brust. Aus einem Single-Jersey-Stoff aus Baumwolle. Waschhinwes: 40°C Buntwäsche | Nicht chemisch reinigen | Nicht auf Verzierung bügeln | Nicht im Trockner trocknen | Nicht bleichen | Bügeln bei mäßiger Temperatur | Mit ähnlichen Farben waschen | Von links waschen und bügeln | Nass in Form ziehen See more About this item",
+    "observedAt": "2026-11-27T06:02:19.580Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 10,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0GHPCSF6F?th=1&psc=1",
+    "candidateCategory": "kids-short"
+  }
+}

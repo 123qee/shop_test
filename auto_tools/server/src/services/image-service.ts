@@ -1,4 +1,5 @@
 import type { CollectedProduct, EditableProduct, ImageCheckResult } from '@shared/types';
+import { amazonImageAliasesFromRaw, dedupeAmazonImageUrls } from '@shared/amazon-images';
 
 // 与发布校验保持一致，避免图片代理首次生成时被误判为损坏。
 const TIMEOUT_MS = 30000;
@@ -164,8 +165,11 @@ export function imagesForCollectedSource(images: string[], source: CollectedProd
 }
 
 /** 采集时规范化图片。Allegro 保留可直连原图，速卖通等不稳定图链再走代理。 */
-export async function normalizeCollectedImages<T extends { images: string[]; variants: Array<{ image?: string }> }>(product: T): Promise<T> {
-  const urls = [...product.images, ...product.variants.map((v) => v.image).filter((x): x is string => Boolean(x))];
+export async function normalizeCollectedImages<T extends { images: string[]; variants: Array<{ image?: string }>; source?: string; raw?: unknown }>(product: T): Promise<T> {
+  const images = product.source === 'amazon'
+    ? dedupeAmazonImageUrls(product.images, amazonImageAliasesFromRaw(product.raw))
+    : product.images;
+  const urls = [...new Set([...images, ...product.variants.map((v) => v.image).filter((x): x is string => Boolean(x))])];
   const replacements = new Map<string, string>();
   await Promise.all(urls.map(async (url) => {
     const original = wsrvSourceUrl(url);
@@ -193,7 +197,7 @@ export async function normalizeCollectedImages<T extends { images: string[]; var
   }));
   return {
     ...product,
-    images: product.images.map((url) => replacements.get(url) ?? url),
+    images: images.map((url) => replacements.get(url) ?? url),
     variants: product.variants.map((variant) => ({ ...variant, image: variant.image ? replacements.get(variant.image) ?? variant.image : undefined })),
   };
 }

@@ -1,0 +1,96 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0HQFM4XFB",
+  "sourceProductId": "B0HQFM4XFB",
+  "title": "Funny Bear Outfit with German Text \"Beruhigt euch alle Ich Bin da German Language\" Long Sleeve",
+  "description": "Funny bear outfit with saying \"Als Beruhigt euch alle. I'm here. Design illustration. Ideal for men, women, boys, girls, teens and children. Bear with sunglasses as sarcasm graphic outfit for men and women. The perfect idea for birthdays, Easter, Valentine's Day and Christmas.",
+  "images": [
+    "https://m.media-amazon.com/images/I/A18Zbr2L5LL._CLa%7C2140%2C2000%7CB1yiR0PaNKL.png%7C0%2C0%2C2140%2C2000%2B0.0%2C0.0%2C2140.0%2C2000.0_AC_SL1500_.png",
+    "https://m.media-amazon.com/images/I/A18Zbr2L5LL._CLa%7C2140%2C2000%7CB1yiR0PaNKL.png%7C0%2C0%2C2140%2C2000%2B0.0%2C0.0%2C2140.0%2C2000.0_AC_SX342_SY445_QL70_ML2_.png",
+    "https://m.media-amazon.com/images/I/81ue6qlIVLL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51c+qJCOWzL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 29.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "MC_Assembly_1#B078RYQ516",
+      "options": {
+        "Fit Type": "Adult Unisex",
+        "Color": "Black",
+        "Size": "XL"
+      },
+      "price": 29.99
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B078RZR8ZR",
+      "options": {
+        "Fit Type": "Adult Unisex",
+        "Color": "Black",
+        "Size": "M"
+      },
+      "price": 29.99
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B078RZNR9S",
+      "options": {
+        "Fit Type": "Adult Unisex",
+        "Color": "Black",
+        "Size": "L"
+      },
+      "price": 29.99
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B078RV2JNW",
+      "options": {
+        "Fit Type": "Adult Unisex",
+        "Color": "Black",
+        "Size": "XXL"
+      },
+      "price": 29.99
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B078RWLY49",
+      "options": {
+        "Fit Type": "Adult Unisex",
+        "Color": "Black",
+        "Size": "S"
+      },
+      "price": 29.99
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "25.4 x 25.4 x 5.08 cm; 226.8 g",
+    "Date First Available ": "4 Nov 2026",
+    "Manufacturer ": "Bär mit Sonnenbrille Design Sarkasmus Herren Damen",
+    "ASIN ": "B0HQFM4XFB",
+    "Manufacturer reference ": "M14C34CKK05",
+    "Department ": "Unisex",
+    "Best Sellers Rank": "612,492 in Fashion (See Top 100 in Fashion) 1,235 in Novelty Tank Tops"
+  },
+  "store": {
+    "name": "Brand: Bär mit Sonnenbrille Design Sarkasmus Herren Damen",
+    "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=B%C3%A4r+mit+Sonnenbrille+Design+Sarkasmus+Herren+Damen"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 5,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "sourceImagesPreserved": true,
+    "observedCompositeImages": [
+      "https://m.media-amazon.com/images/I/A18Zbr2L5LL._CLa%7C2140%2C2000%7CB1yiR0PaNKL.png%7C0%2C0%2C2140%2C2000%2B0.0%2C0.0%2C2140.0%2C2000.0_AC_SL1500_.png",
+      "https://m.media-amazon.com/images/I/A18Zbr2L5LL._CLa%7C2140%2C2000%7CB1yiR0PaNKL.png%7C0%2C0%2C2140%2C2000%2B0.0%2C0.0%2C2140.0%2C2000.0_AC_SX342_SY445_QL70_ML2_.png"
+    ],
+    "observedProductFacts": "Material composition Plain colours: 100% cotton; mottled grey: 90% cotton, 10% polyester; all other mottled colours: 50% cotton, 50% polyester Care instructions Care instructions: machine wash cold with like colors, tumble dry low Sleeve type Long Sleeve About this item Funny bear outfit with saying \"Als Beruhigt euch alle. I'm here. Design illustration. Ideal for men, women, boys, girls, teens and children. Bear with sunglasses as sarcasm graphic outfit for men and women. The perfect idea for birthdays, Easter, Valentine's Day and Christmas. Classic cut, double stitched hem See more About this item",
+    "observedAt": "2026-11-27T03:34:29.741Z",
+    "collectionTask": "amazon-de-adults-200-20261126",
+    "browserFetchObserved": true,
+    "candidateCategory": "adult-long-sleeve",
+    "candidateGroup": "men-long-3"
+  }
+}

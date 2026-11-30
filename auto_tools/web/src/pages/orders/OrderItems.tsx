@@ -2,7 +2,9 @@ import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { formatChinaDateTime, POLYESTER_TYPES, POLYESTER_TYPE_LABELS, type OrderPreviewBucket, type OrderPreviewLine, type OrderSortOrder, type PolyesterType } from '@shared/orders';
 import type { ProductMaterial } from '@shared/types';
-import { MATERIAL_OPTIONS } from './order-ui';
+import { MATERIAL_OPTIONS, shortChinaDateTime } from './order-ui';
+
+const SIZE_RULE = '平台尺码 → 拿货尺码。聚酯纤维拿货尺码保留原值；其他童装拿货尺码增大一码，160 不变；成人棉质尺码按原规则换算。';
 
 export interface OrderItem {
   line: OrderPreviewLine;
@@ -50,13 +52,10 @@ export function OrderItems({ items, view, onlyNew, sortOrder, excludedLineUids, 
         {MATERIAL_OPTIONS.map((option) => <option key={option.id} value={option.id}>{option.label}</option>)}
       </select>
       {line.material === 'polyester' && <>
-        <label className="orders-polyester-type">
-          <span>聚酯类型</span>
-          <select className="orders-select" aria-label={`订单 ${line.orderId} ${line.variantSku || line.title || '商品'}的聚酯类型`} value={line.polyesterType ?? ''} disabled={locked} required={needsType} onChange={(event) => onChangePolyesterType([line], event.target.value as PolyesterType || null)}>
-            <option value="">请选择平板 / 针眼</option>
-            {POLYESTER_TYPES.map((type) => <option key={type} value={type}>{POLYESTER_TYPE_LABELS[type]}</option>)}
-          </select>
-        </label>
+        <select className="orders-select" aria-label={`订单 ${line.orderId} ${line.variantSku || line.title || '商品'}的聚酯类型`} value={line.polyesterType ?? ''} disabled={locked} required={needsType} onChange={(event) => onChangePolyesterType([line], event.target.value as PolyesterType || null)}>
+          <option value="">选平板 / 针眼</option>
+          {POLYESTER_TYPES.map((type) => <option key={type} value={type}>{POLYESTER_TYPE_LABELS[type]}</option>)}
+        </select>
         {needsType && !line.polyesterType && <small className="orders-pending-note">请选择类型后再导出</small>}
       </>}
       {bucket.excluded && <small className="orders-pending-note">{known ? '请在高级设置中启用此材质' : '确认材质后才能导出'}</small>}
@@ -65,10 +64,12 @@ export function OrderItems({ items, view, onlyNew, sortOrder, excludedLineUids, 
 
   function images(line: OrderPreviewLine, expanded: boolean) {
     const selected = selectedImages[line.uid] ?? line.selectedImages;
+    if (!line.imageUrls.length) return expanded ? <span className="orders-sub">暂无图片，请重新同步</span> : null;
+    // 列表里只有一张图时没有可选的，不显示选图入口
+    if (!expanded && line.imageUrls.length < 2) return null;
     const choices = <ImageChoices line={line} selected={selected} disabled={disabled} onZoom={setZoom} onChange={(urls) => onChangeImages([line], urls)} />;
-    if (!line.imageUrls.length) return <span className="orders-sub">暂无图片，请重新同步</span>;
     return expanded ? choices : <details className="orders-row-images">
-      <summary>已选 {selected.length} 张 · 选图片</summary>
+      <summary title="默认只导出订单图；可多选，点图放大">选图 {selected.length}/{line.imageUrls.length}</summary>
       {choices}
     </details>;
   }
@@ -77,7 +78,15 @@ export function OrderItems({ items, view, onlyNew, sortOrder, excludedLineUids, 
     const url = (selectedImages[line.uid] ?? line.selectedImages)[0] || line.imageUrl;
     return url ? <button type="button" className="orders-image-button orders-list-thumbnail" aria-label={`放大订单 ${line.orderId} 的商品图片`} onClick={() => setZoom(url)}>
       <img src={url} alt={line.title || '商品图片'} loading="lazy" referrerPolicy="no-referrer" />
-    </button> : <span className="orders-noimg">无图</span>;
+    </button> : <span className="orders-noimg" title="暂无图片，请重新同步">无图</span>;
+  }
+
+  function sizes(line: OrderPreviewLine) {
+    return <div className="orders-item-size" title={SIZE_RULE}>
+      <span className="sr-only">平台尺码</span>{line.size || '未标'}
+      <span aria-hidden="true"> → </span>
+      <span className="sr-only">，拿货尺码</span><strong>{line.purchaseSize || '未标'}</strong>
+    </div>;
   }
 
   function product(line: OrderPreviewLine) {
@@ -88,43 +97,50 @@ export function OrderItems({ items, view, onlyNew, sortOrder, excludedLineUids, 
     </div>;
   }
 
+  // 未导出是默认状态，只给已导出的行加标记
   function exportStatus(line: OrderPreviewLine) {
+    if (!line.exportedAt) return null;
     return <div className="orders-line-export-status">
-      <span className={`orders-export-badge ${line.exportedAt ? 'exported' : 'new'}`}>{line.exportedAt ? '已导出' : '未导出'}</span>
-      {line.exportedAt && <>
-        <small>{formatChinaDateTime(line.exportedAt)}</small>
-        {line.exportRecordLocal === false ? <small>其他设备已导出 · 文件在原电脑</small>
-          : <Link to={line.exportId ? `/orders?tab=history&exportId=${encodeURIComponent(line.exportId)}` : '/orders?tab=history'}>查看导出记录</Link>}
-      </>}
+      <span className="orders-export-badge exported" title={`导出时间 ${formatChinaDateTime(line.exportedAt)}`}>已导出</span>
+      {line.exportRecordLocal === false ? <small title="文件在导出时使用的电脑上">其他设备导出</small>
+        : <Link to={line.exportId ? `/orders?tab=history&exportId=${encodeURIComponent(line.exportId)}` : '/orders?tab=history'}>导出记录</Link>}
     </div>;
   }
 
   function orderTime(line: OrderPreviewLine) {
     const approved = sortOrder === 'platform' && line.platform === 'joom' && line.approvedAt;
-    return <time dateTime={approved || line.orderedAt} title={`下单时间：${formatChinaDateTime(line.orderedAt)}`}>
-      {formatChinaDateTime(approved || line.orderedAt)}<small className="orders-time-kind">{approved ? '批准时间' : '下单时间'}</small>
-    </time>;
+    const shown = approved || line.orderedAt;
+    const title = approved
+      ? `批准时间 ${formatChinaDateTime(approved)}\n下单时间 ${formatChinaDateTime(line.orderedAt)}`
+      : `下单时间 ${formatChinaDateTime(line.orderedAt)}`;
+    return <time dateTime={shown} title={title}>{shortChinaDateTime(shown)}</time>;
   }
 
   const visible = items.slice(0, limit);
   return <>
     {view === 'list' ? <div className="orders-items-scroll">
       <table className="orders-items-table">
-        <thead><tr><th>导出</th><th>图片</th><th>{sortOrder === 'platform' ? '平台时间' : '下单时间'}</th><th>店铺 / 订单号</th><th>商品 / SKU</th><th>颜色 / 尺码</th><th>数量</th><th>材质 / 聚酯类型</th><th>图片选择</th></tr></thead>
+        <thead><tr>
+          <th scope="col" title="取消勾选只跳过本次导出，以后仍可导出">导出</th>
+          <th scope="col">图片</th>
+          <th scope="col">店铺 / 订单号</th>
+          <th scope="col" title={SIZE_RULE}>颜色 / 尺码<small>平台 → 拿货</small></th>
+          <th scope="col">数量</th>
+          <th scope="col">材质</th>
+          <th scope="col" title={sortOrder === 'platform' ? 'Joom 显示批准时间，其他平台显示下单时间；悬停时间可看完整日期' : '悬停时间可看完整日期'}>{sortOrder === 'platform' ? '平台时间' : '下单时间'}</th>
+        </tr></thead>
         <tbody>{visible.map((item) => {
           const { line, bucket } = item;
           const exported = onlyNew && Boolean(line.exportedAt);
           const skipped = !exported && !bucket.excluded && excludedLineUids.has(line.uid);
           return <tr key={line.uid} className={exported ? 'exported' : bucket.excluded ? 'pending' : skipped ? 'skipped' : ''}>
             <td>{selection(item)}{exportStatus(line)}{skipped && <small className="orders-skip-note">本次跳过</small>}</td>
-            <td>{thumbnail(line)}</td>
-            <td className="orders-item-date">{orderTime(line)}</td>
+            <td><div className="orders-item-thumb">{thumbnail(line)}{images(line, false)}</div></td>
             <td><div className="orders-item-shop">{line.shopName}</div><small className="orders-item-order">{line.orderId}</small></td>
-            <td>{product(line)}</td>
-            <td><div>{line.color || '未标颜色'}</div><div>平台本身尺码：<strong>{line.size || '未标尺码'}</strong></div><div>拿货尺码：<strong>{line.purchaseSize || '未标尺码'}</strong></div></td>
+            <td><div className="orders-item-color">{line.color || '未标颜色'}</div>{sizes(line)}</td>
             <td className="orders-item-quantity">{line.quantity}</td>
             <td>{material(item)}</td>
-            <td>{images(line, false)}</td>
+            <td className="orders-item-date">{orderTime(line)}</td>
           </tr>;
         })}</tbody>
       </table>
@@ -142,7 +158,7 @@ export function OrderItems({ items, view, onlyNew, sortOrder, excludedLineUids, 
             {product(line)}
             {material(item)}
             {images(line, true)}
-            <div className="orders-garment-sizes"><span className="orders-size-chip">{line.color || '未标颜色'}</span><span className="orders-size-chip">平台本身尺码：{line.size || '未标尺码'}</span><span className="orders-size-chip">拿货尺码：{line.purchaseSize || '未标尺码'}</span></div>
+            <div className="orders-garment-sizes" title={SIZE_RULE}><span className="orders-size-chip">{line.color || '未标颜色'}</span><span className="orders-size-chip">平台 {line.size || '未标'}</span><span className="orders-size-chip">拿货 <strong>{line.purchaseSize || '未标'}</strong></span></div>
             <div className="orders-garment-footer"><span>{exported ? '已导出，自动跳过' : skipped ? '本次跳过' : `已选 ${selected.length} 张图片`}</span><strong>共 {line.quantity} 件</strong></div>
           </div>
         </article>;

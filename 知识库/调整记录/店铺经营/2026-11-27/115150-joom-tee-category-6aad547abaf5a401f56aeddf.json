@@ -1,0 +1,20 @@
+{
+  "recommendation_id": "joom-tee-category-6aad547abaf5a401f56aeddf",
+  "recorded_at": "2026-11-27T11:51:50.831690+08:00",
+  "event_type": "readonly_followup",
+  "status": "部分修复已生效/类目未解决",
+  "previous_event": null,
+  "previous_status": null,
+  "observation": {
+    "id": "joom-tee-category-6aad547abaf5a401f56aeddf",
+    "priority": "P1",
+    "status": "部分修复已生效/类目未解决",
+    "scope": "短袖尾号eddf",
+    "reason": "在售版本11/26发布，短袖标题描述正确，类目仍是卫衣。",
+    "action": "申请或通过后台允许流程修正至童装T恤类目；不再修改已正确的短袖信息。",
+    "review": "类目修正后重开在售版本核验；本轮未提交或联系客服。"
+  },
+  "business_changes": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/店铺经营/2026-11-27/115150.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+}

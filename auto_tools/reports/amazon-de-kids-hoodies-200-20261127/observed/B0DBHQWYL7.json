@@ -1,0 +1,776 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0DBHQWYL7",
+  "sourceProductId": "B0DBHQWYL7",
+  "title": "kids4ever Unisex Children's Hoodie, 3D Funny Print, Long Sleeve Pullover, Hoodies, Sweatshirt for Boys, Girls with Pocket, Age 6-16",
+  "images": [
+    "https://m.media-amazon.com/images/I/710RUOl4iCL._AC_SL1201_.jpg",
+    "https://m.media-amazon.com/images/I/710RUOl4iCL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71uwVvh9-RL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71TujYEIQ-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81jSzKu+g5L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41400dzr8+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41fZyC1gHpL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51qQlWLnAXL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51oMeoEhbuL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61MsNuWcIxL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/518ykHMd6NL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91MpR5WaqUL._AC_SL1500_.jpg"
+  ],
+  "videos": [
+    {
+      "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-eu-west-1-prod/3e226a8c-c38e-43f0-addb-7a8dc8090332/default.jobtemplate.mp4.480.mp4",
+      "poster": "https://m.media-amazon.com/images/I/61MsNuWcIxL.SX522_.jpg"
+    }
+  ],
+  "price": {
+    "value": 24.21,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0CF1W8CBH",
+      "options": {
+        "Size": "12-13 Jahre",
+        "Color": "Inkjet"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0HJG9D6V2",
+      "options": {
+        "Size": "12-13 Jahre",
+        "Color": "Neon Cat 2"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0FHHD4WXR",
+      "options": {
+        "Size": "12-13 Jahre",
+        "Color": "Game Console"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0HJG9L3H5",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "Neon Game"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B09DKG9BVG",
+      "options": {
+        "Size": "12-13 Jahre",
+        "Color": "Galaxy Wolf 2"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0FXQNRMYG",
+      "options": {
+        "Size": "12-13 Jahre",
+        "Color": "Game Console 1"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B09MN68XVB",
+      "options": {
+        "Size": "12-13 Jahre",
+        "Color": "A Geometry3"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0HJG5GRB2",
+      "options": {
+        "Size": "14-16 Jahre",
+        "Color": "Neon Cat 2"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0FHHGFT62",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "Game Console"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0DBHS3ZXL",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "Colorful Phoenix"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0H8NZ5FW5",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "3a Skeleton"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B08HQBC4KQ",
+      "options": {
+        "Size": "8-11 Jahre",
+        "Color": "A Smoke 1"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0CF1XD3D1",
+      "options": {
+        "Size": "8-11 Jahre",
+        "Color": "Flame Wolf"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0HJG66VDN",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "Neon Cat 1"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0HJG4VV95",
+      "options": {
+        "Size": "8-11 Jahre",
+        "Color": "Neon Cat 1"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0HJG4JV41",
+      "options": {
+        "Size": "8-11 Jahre",
+        "Color": "Flame"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0CF1XH53D",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "Purple Planet"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0FHH63DM3",
+      "options": {
+        "Size": "8-11 Jahre",
+        "Color": "Water Fire Dragon"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0HJG6Q5Y4",
+      "options": {
+        "Size": "8-11 Jahre",
+        "Color": "Neon Cat 2"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0CF1VKK61",
+      "options": {
+        "Size": "12-13 Jahre",
+        "Color": "Flame Wolf"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B08HQY29PR",
+      "options": {
+        "Size": "12-13 Jahre",
+        "Color": "A Geometry1"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0H8P9731P",
+      "options": {
+        "Size": "8-11 Jahre",
+        "Color": "3a Skeleton"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B08HPRL2VV",
+      "options": {
+        "Size": "14-16 Jahre",
+        "Color": "Swirl Colourful 2"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B09LHGWTLB",
+      "options": {
+        "Size": "12-13 Jahre",
+        "Color": "A Geometry2"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0HJG9VQQ8",
+      "options": {
+        "Size": "14-16 Jahre",
+        "Color": "Neon Game"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0HJG1PS3N",
+      "options": {
+        "Size": "12-13 Jahre",
+        "Color": "Flame"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B08HQN8YNL",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "Swirl Colourful 2"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0HJG1PS3Q",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "Lion"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B08HQMJBCP",
+      "options": {
+        "Size": "8-11 Jahre",
+        "Color": "A Geometry1"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0FHHF5SQH",
+      "options": {
+        "Size": "14-16 Jahre",
+        "Color": "Game Console"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0HJG3JTBW",
+      "options": {
+        "Size": "14-16 Jahre",
+        "Color": "Flame"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0B6WBNHSG",
+      "options": {
+        "Size": "14-16 Jahre",
+        "Color": "1a-green Skull"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0CF1XQD7P",
+      "options": {
+        "Size": "12-13 Jahre",
+        "Color": "Purple Planet"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0HJG8R881",
+      "options": {
+        "Size": "14-16 Jahre",
+        "Color": "Neon Cat 1"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0CF1WNVW2",
+      "options": {
+        "Size": "8-11 Jahre",
+        "Color": "Purple Planet"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0B6WC81QV",
+      "options": {
+        "Size": "8-11 Jahre",
+        "Color": "1a Skeleton"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B09LHG1DQM",
+      "options": {
+        "Size": "14-16 Jahre",
+        "Color": "A Geometry2"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0FHHBN5JB",
+      "options": {
+        "Size": "12-13 Jahre",
+        "Color": "Blood Wolf"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0CF1X3MD2",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "Inkjet"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0HJG39ZM2",
+      "options": {
+        "Size": "14-16 Jahre",
+        "Color": "Lion"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B09MN724MJ",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "A Geometry3"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0DBHRYL27",
+      "options": {
+        "Size": "8-11 Jahre",
+        "Color": "Tiger Black"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0HJG6GG3D",
+      "options": {
+        "Size": "12-13 Jahre",
+        "Color": "Neon Cat 1"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0CF1WVR9P",
+      "options": {
+        "Size": "8-11 Jahre",
+        "Color": "Inkjet"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0B6WFY5RK",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "1a Skeleton"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0DBHQ3JLG",
+      "options": {
+        "Size": "8-11 Jahre",
+        "Color": "Colorful Phoenix"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B09MN5YY7C",
+      "options": {
+        "Size": "8-11 Jahre",
+        "Color": "A Geometry3"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0H8NT981Y",
+      "options": {
+        "Size": "12-13 Jahre",
+        "Color": "3a Skeleton"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0HJG7HRMV",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "Neon Cat 2"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0FXQQM1CH",
+      "options": {
+        "Size": "14-16 Jahre",
+        "Color": "Game Console 1"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0DBHS5DLV",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "Tiger Black"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B08HQMGB16",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "A Geometry1"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0H8NVL34M",
+      "options": {
+        "Size": "14-16 Jahre",
+        "Color": "3a Skeleton"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0B6WDC81H",
+      "options": {
+        "Size": "12-13 Jahre",
+        "Color": "1a Skeleton"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0CF1XM8VF",
+      "options": {
+        "Size": "14-16 Jahre",
+        "Color": "Flame Wolf"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B09DKB2L28",
+      "options": {
+        "Size": "8-11 Jahre",
+        "Color": "Galaxy Wolf 2"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0FXQP3CBZ",
+      "options": {
+        "Size": "8-11 Jahre",
+        "Color": "Game Console 1"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0HJG86YDK",
+      "options": {
+        "Size": "12-13 Jahre",
+        "Color": "Neon Game"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0FHHHB37T",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "Water Fire Dragon"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B08HP8SQWQ",
+      "options": {
+        "Size": "8-11 Jahre",
+        "Color": "Swirl Colourful 2"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0CF1S3HD2",
+      "options": {
+        "Size": "14-16 Jahre",
+        "Color": "Inkjet"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B09LHFMRBC",
+      "options": {
+        "Size": "8-11 Jahre",
+        "Color": "A Geometry2"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B08HPH753B",
+      "options": {
+        "Size": "12-13 Jahre",
+        "Color": "Swirl Colourful 2"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0H8P2M784",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "2a Skeleton"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B09DKFP1JG",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "Galaxy Wolf 2"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0CF1XYJB1",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "Flame Wolf"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0FHHH5MNF",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "Blood Wolf"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B08HPYCYXN",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "A Smoke 1"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0HJG3X1M9",
+      "options": {
+        "Size": "8-11 Jahre",
+        "Color": "Neon Game"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0DBHRGL62",
+      "options": {
+        "Size": "14-16 Jahre",
+        "Color": "Colorful Phoenix"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0DBHQWYL7",
+      "options": {
+        "Size": "12-13 Jahre",
+        "Color": "Tiger Black"
+      },
+      "price": 24.21,
+      "image": "https://m.media-amazon.com/images/I/710RUOl4iCL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0B6WBWQBD",
+      "options": {
+        "Size": "12-13 Jahre",
+        "Color": "1a-green Skull"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B09MN6V54X",
+      "options": {
+        "Size": "14-16 Jahre",
+        "Color": "A Geometry3"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0FHHGS5RP",
+      "options": {
+        "Size": "12-13 Jahre",
+        "Color": "Water Fire Dragon"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0HJG5ZYHZ",
+      "options": {
+        "Size": "8-11 Jahre",
+        "Color": "Lion"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0FHHH89ZR",
+      "options": {
+        "Size": "14-16 Jahre",
+        "Color": "Blood Wolf"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B09LHJBDRM",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "A Geometry2"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0FHHFCTSV",
+      "options": {
+        "Size": "8-11 Jahre",
+        "Color": "Blood Wolf"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0DBHQP6XS",
+      "options": {
+        "Size": "14-16 Jahre",
+        "Color": "Tiger Black"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0FHHDNCBG",
+      "options": {
+        "Size": "14-16 Jahre",
+        "Color": "Water Fire Dragon"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B08HQ9P24C",
+      "options": {
+        "Size": "14-16 Jahre",
+        "Color": "A Smoke 1"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0FXQVJXXH",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "Game Console 1"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B08HQLXTWF",
+      "options": {
+        "Size": "12-13 Jahre",
+        "Color": "A Smoke 1"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B08HQMNMW3",
+      "options": {
+        "Size": "14-16 Jahre",
+        "Color": "A Geometry1"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0FHHJ3P5N",
+      "options": {
+        "Size": "8-11 Jahre",
+        "Color": "Game Console"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0HJG9RFJC",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "Flame"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0CF1YBWQ3",
+      "options": {
+        "Size": "14-16 Jahre",
+        "Color": "Purple Planet"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B09DK79J88",
+      "options": {
+        "Size": "14-16 Jahre",
+        "Color": "Galaxy Wolf 2"
+      },
+      "price": 24.21
+    },
+    {
+      "sourceSkuId": "B0DBHRQR7J",
+      "options": {
+        "Size": "12-13 Jahre",
+        "Color": "Colorful Phoenix"
+      },
+      "price": 24.21
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "22 Mar 2021",
+    "ASIN ": "B08HRZMJD1",
+    "Department ": "Unisex",
+    "Best Sellers Rank": "12,969 in Fashion (See Top 100 in Fashion) 55 in Boys' Hoodies",
+    "Customer reviews": "4.0 4.0 out of 5 stars (1,630) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, functio"
+  },
+  "store": {
+    "name": "kids4ever",
+    "url": "https://www.amazon.de/-/en/stores/Kidsever/page/0E10DC43-F901-4415-A32C-0685E2375EEF?lp_asin=B0DBHQWYL7&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 89,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n88% polyester, 12% elastane\nCare instructions\nMachine Wash\nClosure type\nPull On\nWeave type\n3D print\nCountry of origin\nChina\nAbout this item\nSoft Material: The children's 3D hoodies are made from 88% polyester and 12% elastane. They are comfortable, breathable and elastic. You can wear it without restrictions.\nGraphics print: The 3D hoodies have a consistently clear and bright print that does not fade, crack, peel or flake. These hoodies can be washed by hand and machine.\nPractical Pocket: The hoodies for boys and girls have a kangaroo LARGE POCKET on the front and a long sleeve that keeps your hands warm and stores your belongings (phone, money, keys).\n3D Print Patterns: Kids' jumpers feature various galaxies, unusual, animal, cool designs that you can choose. Like wolf, lion, flame, cat, unicorn, skull, rainbow, smoke, horse, dragon. Galaxy, colourful ink, etc.\nOccasion: 3D printed sweatshirt is ideal for everyday wear, party, holiday, school, sports or other outdoor activities and it is also the best Halloween, Christmas and Children's Day gift for children/boys/girls.\nSee more\nAbout this item",
+    "observedAt": "2026-11-27T08:00:05.345Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0DBHQWYL7",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/710RUOl4iCL._AC_SL1201_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0DBHQWYL7?th=1&psc=1",
+    "observedExtraDescription": "",
+    "observedSelectedColor": "Tiger Black",
+    "observedSelectedSize": "12-13 Jahre",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 89,
+    "normalPageObserved": true
+  }
+}

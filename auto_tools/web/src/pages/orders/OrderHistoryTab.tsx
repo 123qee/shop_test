@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { formatChinaDateTime, type OrderExportRecord } from '@shared/orders';
 import { api } from '../../api';
 import { errorMessage, fileSize, rangeText, statusText } from './order-ui';
@@ -29,16 +30,20 @@ export function OrderHistoryTab({ version, selectedId }: { version?: string; sel
   if (error) return <div className="error">{error}</div>;
   if (!records) return <div className="orders-loading">正在加载…</div>;
   if (!records.length) return <section className="orders-card orders-empty">这台电脑还没有导出记录。其他设备的已导出标记会显示在订单列表中，文件需在原电脑下载。</section>;
+  // 只有一个导出方案时，「方案」列每行都一样，不再单独显示
+  const showProfile = new Set(records.map((record) => record.profileName)).size > 1;
 
   return (
     <section className="orders-card">
-      <p className="orders-hint orders-history-note">{selectedId ? '当前显示此订单对应的导出记录。' : ''}这里显示本机生成的文件，保留 30 天；已导出标记通过云端共享，文件过期、重新同步或切换方案不会清除标记。</p>
+      <p className="orders-hint orders-history-note" title="已导出标记通过云端共享，文件过期、重新同步或切换方案都不会清除标记">
+        {selectedId ? <>只显示这条订单对应的导出记录，<Link to="/orders?tab=history">查看全部</Link>。</> : '本机导出的文件保留 30 天，过期后已导出标记仍会保留。'}
+      </p>
       <div className="orders-table-wrap">
         <table className="orders-table orders-history">
           <thead>
             <tr>
               <th>导出时间</th>
-              <th>方案</th>
+              {showProfile && <th>方案</th>}
               <th>店铺与条件</th>
               <th>各材质</th>
               <th>文件</th>
@@ -48,7 +53,7 @@ export function OrderHistoryTab({ version, selectedId }: { version?: string; sel
             {records.map((record) => (
               <tr key={record.id}>
                 <td className="nowrap">{formatChinaDateTime(record.createdAt)}</td>
-                <td>{record.profileName}</td>
+                {showProfile && <td>{record.profileName}</td>}
                 <td>
                   <div>{record.query.shops.map((shop) => shop.shopName).join('、')}</div>
                   <div className="orders-sub">
@@ -58,8 +63,9 @@ export function OrderHistoryTab({ version, selectedId }: { version?: string; sel
                 </td>
                 <td>
                   <div className="orders-summary-chips">
-                    {record.summary.map((item) => (
-                      <span key={item.key} className={`orders-summary-chip${item.exported ? '' : ' skipped'}`} title={item.exported ? undefined : '本次没有导出'}>
+                    {/* 只列实际导出的材质，本次没导出的不再显示成划线标签 */}
+                    {record.summary.filter((item) => item.exported).map((item) => (
+                      <span key={item.key} className="orders-summary-chip">
                         {item.label} {item.orderCount} 单
                       </span>
                     ))}

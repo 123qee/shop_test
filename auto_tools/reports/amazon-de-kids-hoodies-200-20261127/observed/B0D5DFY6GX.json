@@ -1,0 +1,114 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0D5DFY6GX",
+  "sourceProductId": "B0D5DFY6GX",
+  "title": "adidas G FI 3S FZ,SANPIN/White FTWWHT/Green/GreTWO",
+  "description": "Die 3-Streifen sind ein absolutes Must-have. Mit dieser adidas Kapuzenjacke für Kinder und Teens kannst du sie perfekt zur Schau stellen. Seit Jahrzehnten stehen sie für Performance. Aber bei diesem Piece dreht sich alles ums Chillen. Nach dem Training oder am Wochenende sorgt der weiche Baumwollmix für ultimativen Komfort. Dieses Produkt besteht zu mindestens 70 % aus einem Mix aus recycelten und erneuerbaren Materialien.",
+  "images": [
+    "https://m.media-amazon.com/images/I/719QR57zpTL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71FOrnl-+PL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71+x+RncOLL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71u6mH4-hXL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81VcEbAvE2L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71Z7HB+RHiL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31LV5x7SRBL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31Lq19sRBZL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31LHpgUOzdL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31hVClTjV5L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31FhWsxPWGL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31D8WLPcG0L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 39,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0BQWQV5TM",
+      "options": {
+        "Size": "152",
+        "Color": "Black / White"
+      },
+      "price": 39
+    },
+    {
+      "sourceSkuId": "B0D5DFY6GX",
+      "options": {
+        "Size": "152",
+        "Color": "2-Ftwwht/Green/Gretwo"
+      },
+      "price": 39,
+      "image": "https://m.media-amazon.com/images/I/719QR57zpTL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0D5DHYXJJ",
+      "options": {
+        "Size": "13-14 Jahre",
+        "Color": "Sanpin/White"
+      },
+      "price": 39
+    },
+    {
+      "sourceSkuId": "B0D5DJGTLJ",
+      "options": {
+        "Size": "128",
+        "Color": "Ftwwht/Green/Gretwo"
+      },
+      "price": 39
+    },
+    {
+      "sourceSkuId": "B0BQWRS5DN",
+      "options": {
+        "Size": "140",
+        "Color": "Black / White"
+      },
+      "price": 39
+    },
+    {
+      "sourceSkuId": "B0D5DHLY4P",
+      "options": {
+        "Size": "140",
+        "Color": "Ftwwht/Green/Gretwo"
+      },
+      "price": 39
+    },
+    {
+      "sourceSkuId": "B0BQWRNVSY",
+      "options": {
+        "Size": "128",
+        "Color": "Black / White"
+      },
+      "price": 39
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "30 Nov 2023",
+    "Manufacturer ": "adidas",
+    "ASIN ": "B0D689M5GK",
+    "Item model number ": "IX3623",
+    "Department ": "Mädchen",
+    "Best Sellers Rank": "1,062,772 in Fashion (See Top 100 in Fashion) 2,380 in Boys' Hoodies",
+    "Customer reviews": "4.5 4.5 out of 5 stars (19) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 7,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Neck style\nHooded Neck\nSleeve type\nLong Sleeve\nPattern\nSolid\nAbout this item\nSandy pink / white",
+    "observedAt": "2026-11-27T08:11:15.086Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0D5DFY6GX",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/719QR57zpTL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0D5DFY6GX?th=1&psc=1",
+    "observedExtraDescription": "Die 3-Streifen sind ein absolutes Must-have. Mit dieser adidas Kapuzenjacke für Kinder und Teens kannst du sie perfekt zur Schau stellen. Seit Jahrzehnten stehen sie für Performance. Aber bei diesem Piece dreht sich alles ums Chillen. Nach dem Training oder am Wochenende sorgt der weiche Baumwollmix für ultimativen Komfort. Dieses Produkt besteht zu mindestens 70 % aus einem Mix aus recycelten und erneuerbaren Materialien.",
+    "observedSelectedColor": "2-Ftwwht/Green/Gretwo",
+    "observedSelectedSize": "152",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 7,
+    "normalPageObserved": true
+  }
+}

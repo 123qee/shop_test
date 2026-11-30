@@ -1,0 +1,72 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0CH3R16ND",
+  "sourceProductId": "B0CH3R16ND",
+  "title": "s.Oliver Jungen Sweatshirt-Jacke mit Reliefprint Sweatjacke mit Kapuze",
+  "description": "Sweatjacke mit Kapuze.",
+  "images": [
+    "https://m.media-amazon.com/images/I/71xrFWqZJsL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71OMjg5vlVL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71TGgu+S+dL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71VdYJDQGVL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31OHZjYArmL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/2155IZ2jO3L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31ECLrI7YTL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21Ttzx2dlZL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 29,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0CH3PR1BS",
+      "options": {
+        "Size": "116-122",
+        "Color": "Petrol 6714"
+      },
+      "price": 29
+    },
+    {
+      "sourceSkuId": "B0CH3R16ND",
+      "options": {
+        "Size": "92-98",
+        "Color": "Petrol 6714"
+      },
+      "price": 29,
+      "image": "https://m.media-amazon.com/images/I/71xrFWqZJsL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "10 Dec 2025",
+    "Manufacturer ": "s.Oliver",
+    "ASIN ": "B0G6628G84",
+    "Department ": "Jungen",
+    "Best Sellers Rank": "2,916,758 in Fashion (See Top 100 in Fashion) 5,039 in Boys' Hoodies"
+  },
+  "store": {
+    "name": "s.Oliver",
+    "url": "https://www.amazon.de/-/en/stores/EntdeckedieWeltvonsOliver/page/3CC2D299-1AED-42E5-BE08-C32A70D74586?lp_asin=B0CH3R16ND&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 2,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n90% Cotton, 10% Polyester\nCare instructions\nHand Wash Only\nWeave type\n1\nNeck style\nHooded Neck\nAbout this item\nSweat jacket with hood",
+    "observedAt": "2026-11-27T08:08:41.536Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0CH3R16ND",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/71xrFWqZJsL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0CH3R16ND?th=1&psc=1",
+    "observedExtraDescription": "Sweatjacke mit Kapuze.",
+    "observedSelectedColor": "Petrol 6714",
+    "observedSelectedSize": "92-98",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 2,
+    "normalPageObserved": true
+  }
+}

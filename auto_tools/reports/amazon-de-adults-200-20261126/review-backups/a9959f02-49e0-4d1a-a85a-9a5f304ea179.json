@@ -1,0 +1,70 @@
+{
+  "id": "a9959f02-49e0-4d1a-a85a-9a5f304ea179",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0H3Q2ND7Q",
+    "sourceProductId": "B0H3Q2ND7Q",
+    "title": "Herren Sweatshirt Langarm Bedruckt Pullover Slim Fit Rundhals Trainingsshirt Streetwear Atmungsaktiv Freizeit Herbst S-3XL",
+    "description": "Yowablo Herren Sweatshirt Langarm Bedruckt – Casual Streetwear trifft Komfort Das Yowablo Herren Langarm-Sweatshirt mit modernem Print-Design verbindet trendigen Streetwear-Stil mit alltagstauglichem Tragekomfort. Als vielseitiger Pullover mit klassischem Rundhalsausschnitt ist es die perfekte Wahl für Freizeit, Sport und urbanen Alltag in Herbst und Frühling. Das weiche, atmungsaktive Material sorgt für angenehmes Tragegefühl den ganzen Tag. Der Slim-Fit-Schnitt betont die Silhouette und bietet gleichzeitig volle Bewegungsfreiheit für Training, Gym und Freizeit. Highlights: Langarm Sweatshirt mit modernem Bedruckt-Design Klassischer Rundhals – zeitlos vielseitig kombinierbar Weich atmungsaktiv – bequem hautfreundlich Slim Fit Schnitt – modern körpernah Perfekt als Pullover, Trainingsshirt Freizeitshirt Ideal für Streetwear, Gym, Sport Alltag Perfekt für Herbst Frühling Größen S bis 3XL – für jeden Körpertyp Pflegeleicht maschinenwaschbar Perfektes Geschenk für Männer zu Weihnachten, Geburtstag Vatertag.",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F613aYMTNNvL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71S1NibQYFL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41DCeekZVFL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41x8PxYkFjL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 24.49,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0H3Q2ND7Q",
+        "options": {
+          "Color": "Schwarz",
+          "Size": "XL"
+        },
+        "price": 24.49,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F613aYMTNNvL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "2 Jun 2026",
+      "Manufacturer ": "Yowablo",
+      "ASIN ": "B0H3PW1MYD",
+      "Item model number ": "ypLVIarxo",
+      "Department ": "Herren"
+    },
+    "store": {
+      "name": "Brand: Yowablo",
+      "url": "https://www.amazon.de/-/en/Yowablo/b/ref=bl_sl_s_ap_web_20480313031?ie=UTF8&node=20480313031&field-lbr_brands_browse-bin=Yowablo"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "variantCount": 1,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR",
+      "observedProductFacts": "Material composition 100% Polyester Closure type Magnetisch Weave type Jacquard Neck style U-Boot-Ausschnitt Country of origin China About this item YOWABLO HERREN SWEATSHIRT LANGARM BEDRUCKT – Modisches Langarm-Sweatshirt mit trendigem Print-Design klassischem Rundhals. Perfekt als Pullover für Streetwear, Freizeit Sport – ideal für Herbst Frühling. WEICHES MATERIAL – ATMUNGSAKTIV BEQUEM – Hochwertiger weicher atmungsaktiver Stoff für maximalen Tragekomfort. Hautfreundlich angenehm – ideal für ganztägigen Einsatz in Freizeit, Sport, Gym Alltag. SLIM FIT RUNDHALS – MODERN VIELSEITIG – Körpernaher Slim-Fit-Schnitt mit klassischem Rundhalsausschnitt für maximale Bewegungsfreiheit. Ideal als Trainingsshirt, Pullover Streetwear für Sport Alltag. VIELSEITIG – FREIZEIT, SPORT, GYM ALLTAG – Herren Sweatshirt perfekt für Joggen, Fitness, Training, Outdoor urbanen Streetwear-Style. Kombinierbar mit Jogginghose, Jeans oder Chino für jeden Anlass. GROSSE GRÖSSENAUSWAHL IDEALES GESCHENK – Erhältlich in Größen S bis 3XL. Pflegeleicht maschinenwaschbar. Perfektes Geschenk für Männer zu Weihnachten, Geburtstag Vatertag – jetzt bestellen! See more About this item",
+      "observedAt": "2026-11-27T03:35:33.487Z",
+      "collectionTask": "amazon-de-adults-200-20261126",
+      "browserFetchObserved": true,
+      "candidateCategory": "adult-crew-sweatshirt",
+      "candidateGroup": "men-sweat-3"
+    },
+    "generatedSku": "8993406476175297"
+  },
+  "grouping": {
+    "groupId": "sweat",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1790736344023_0",
+  "createdAt": "2026-11-27T03:35:51.258Z",
+  "updatedAt": "2026-11-27T03:35:51.258Z",
+  "joomListings": []
+}

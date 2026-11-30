@@ -1,0 +1,112 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0FHBGZS3J",
+  "sourceProductId": "B0FHBGZS3J",
+  "title": "Girls' 2175936 T-Shirt",
+  "description": "Longsleeve with stripes",
+  "images": [
+    "https://m.media-amazon.com/images/I/81OG-A72UjL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81zywEMNOlL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51MOAnhoN5L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41y1RcxagKL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 9.46,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0FHBDGTL2",
+      "options": {
+        "Size": "134-140",
+        "Color": "59g1"
+      },
+      "price": 9.46
+    },
+    {
+      "sourceSkuId": "B0FHBGWBWX",
+      "options": {
+        "Size": "134-140",
+        "Color": "46a1"
+      },
+      "price": 9.46
+    },
+    {
+      "sourceSkuId": "B0FHBFXRXM",
+      "options": {
+        "Size": "158-164",
+        "Color": "59g1"
+      },
+      "price": 9.46
+    },
+    {
+      "sourceSkuId": "B0FHBHCVLZ",
+      "options": {
+        "Size": "170-176",
+        "Color": "46a1"
+      },
+      "price": 9.46
+    },
+    {
+      "sourceSkuId": "B0FHBGFX48",
+      "options": {
+        "Size": "146-152",
+        "Color": "46a1"
+      },
+      "price": 9.46
+    },
+    {
+      "sourceSkuId": "B0FHBGZS3J",
+      "options": {
+        "Size": "170-176",
+        "Color": "59g1"
+      },
+      "price": 9.46,
+      "image": "https://m.media-amazon.com/images/I/81OG-A72UjL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0FHBHH346",
+      "options": {
+        "Size": "158-164",
+        "Color": "46a1"
+      },
+      "price": 9.46
+    },
+    {
+      "sourceSkuId": "B0FHBGZ77L",
+      "options": {
+        "Size": "146-152",
+        "Color": "59g1"
+      },
+      "price": 9.46
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "11 July 2025",
+    "Manufacturer ": "s.Oliver Junior",
+    "ASIN ": "B0FHBNH98F",
+    "Item model number ": "2175936",
+    "Department ": "Girl's",
+    "Best Sellers Rank": "104,836 in Fashion (See Top 100 in Fashion) 109 in Girls' T-Shirts",
+    "Customer reviews": "5.0 5.0 out of 5 stars (1) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+  },
+  "store": {
+    "name": "Brand: s.Oliver Junior",
+    "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=s.Oliver+Junior"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 8,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 95% Cotton, 5% Elastane Care instructions Machine Wash Closure type Pull On Neck style Crew Neck Country of origin Singapore About this item Piped neckline, crew neck Long sleeve Pull-over Fit: slim fit Details: all-over print See more About this item",
+    "observedAt": "2026-11-27T06:03:44.428Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 8,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0FHBGZS3J?th=1&psc=1",
+    "candidateCategory": "kids-short"
+  }
+}

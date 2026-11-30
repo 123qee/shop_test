@@ -1,0 +1,81 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0FG7PSCRY",
+  "sourceProductId": "B0FG7PSCRY",
+  "title": "Loud + Proud Mädchen Sweat mit Kapuze, GOTS Zertifiziert Sweatjacke (1er Pack)",
+  "description": "Weiche Kapuzenjacke aus Sweat-Material, innen gerauht. Alloverdruck mit kleinen Dackeln. Die Bündchen am Saum und an den Ärmeln sind aus elastischer Rippe. Reißverschluss mit Kinnschutz am Halsloch. Fähnchen an der Seitennaht. Made in Hungary. Waschbar bei 30°C",
+  "images": [
+    "https://m.media-amazon.com/images/I/81+4Vb+4obL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81E6dCbGqkL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81Ejn66si3L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61AUda+zhaL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41ZgkoS9gzL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41OmR2+4xLL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41KTCjkMv8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41YQRIqd3CL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 35.71,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0FG7S56ZR",
+      "options": {
+        "Size": "146-152",
+        "Color": "Grape"
+      },
+      "price": 35.71
+    },
+    {
+      "sourceSkuId": "B0FG7PSCRY",
+      "options": {
+        "Size": "158-164",
+        "Color": "Grape"
+      },
+      "price": 35.71,
+      "image": "https://m.media-amazon.com/images/I/81+4Vb+4obL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0FG7LMTTR",
+      "options": {
+        "Size": "134-140",
+        "Color": "Grape"
+      },
+      "price": 35.71
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "21 Sep 2026",
+    "Manufacturer ": "loud + proud",
+    "ASIN ": "B0HKLKB6NV",
+    "Item model number ": "3162K",
+    "Department ": "Mädchen",
+    "Best Sellers Rank": "2,983,716 in Fashion (See Top 100 in Fashion)"
+  },
+  "store": {
+    "name": "loud + proud",
+    "url": "https://www.amazon.de/-/en/stores/loudproudGmbH/page/295132A2-2845-4E87-9A1B-0C280B1EF3C7?lp_asin=B0FG7PSCRY&ref_=ast_bln"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 3,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n100% Cotton\nCare instructions\nMachine Wash\nClosure type\nZipper\nWeave type\nPlain\nCountry of origin\nHungary\nAbout this item\nAll loud + proud products are sustainable, ecologically and fairly produced in Europe.\n100% cotton from controlled organic cultivation.\nGOTS certified in all production stages.\nSkin-friendly and pollutant-free organic baby clothing and children's clothing.",
+    "observedAt": "2026-11-27T08:08:35.242Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0FG7PSCRY",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/81+4Vb+4obL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0FG7PSCRY?th=1&psc=1",
+    "observedExtraDescription": "Weiche Kapuzenjacke aus Sweat-Material, innen gerauht. Alloverdruck mit kleinen Dackeln. Die Bündchen am Saum und an den Ärmeln sind aus elastischer Rippe. Reißverschluss mit Kinnschutz am Halsloch. Fähnchen an der Seitennaht. Made in Hungary. Waschbar bei 30°C",
+    "observedSelectedColor": "Grape",
+    "observedSelectedSize": "158-164",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 3,
+    "normalPageObserved": true
+  }
+}

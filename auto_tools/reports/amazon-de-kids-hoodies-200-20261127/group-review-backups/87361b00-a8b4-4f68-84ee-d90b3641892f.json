@@ -1,0 +1,131 @@
+{
+  "id": "87361b00-a8b4-4f68-84ee-d90b3641892f",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B08YDB47TB",
+    "sourceProductId": "B08YDB47TB",
+    "title": "JAKO Challenge Children's Hooded Jacket",
+    "description": "The Challenge training jacket with hood impresses with numerous details: the zip garage and the concealed side pockets with zip make the hooded jacket a visual highlight. The contrast tape on the shoulder, the side contrast tape, the Teamline label as well as the elastic contrast insert on the cuffs and hem are typical of the Challenge collection and perfect the design. For the first time, the line combines performance styles with a wide range of matching casual styles.",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61%2B9mQTMMxL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71%2BAXtyfgWL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61capMcPxPL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41gBV5nofjL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31%2Bg-kMkdVL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31vc8oNd7-L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 33.89,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B08YD77B4B",
+        "options": {
+          "Size": "140",
+          "Color": "Black/White"
+        },
+        "price": 33.89
+      },
+      {
+        "sourceSkuId": "B08YDB47TB",
+        "options": {
+          "Size": "152",
+          "Color": "Black/White"
+        },
+        "price": 33.89,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61%2B9mQTMMxL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B08YD7J9TP",
+        "options": {
+          "Size": "128",
+          "Color": "Black/White"
+        },
+        "price": 33.89
+      },
+      {
+        "sourceSkuId": "B08YD1L1RC",
+        "options": {
+          "Size": "164",
+          "Color": "Black/White"
+        },
+        "price": 33.89
+      }
+    ],
+    "attributes": {
+      "Package Dimensions ": "25 x 20 x 8 cm; 800 g",
+      "Date First Available ": "9 Mar 2021",
+      "Manufacturer ": "JAKO",
+      "ASIN ": "B0944F4JH7",
+      "Item model number ": "6821",
+      "Department ": "Unisex Kids",
+      "Best Sellers Rank": "633,952 in Fashion (See Top 100 in Fashion) 226 in Boys' Activewear Jackets",
+      "Customer reviews": "4.9 4.9 out of 5 stars (10) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+    },
+    "store": {
+      "name": "JAKO",
+      "url": "https://www.amazon.de/-/en/stores/JAKO/page/3FD4D31C-1D86-4691-9671-C6446B7178DF?lp_asin=B08YDB47TB&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "variantCount": 40,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR",
+      "observedProductFacts": "Material composition\n95% Polyester, 5% Elastane\nCare instructions\nMachine Wash\nClosure type\nZipper\nNeck style\nHooded Neck\nAbout this item\nDouble stretch knit\nHood, zip garage\nExtended back\nSide pockets with concealed zip\nContrast inserts",
+      "observedAt": "2026-11-27T07:57:59.106Z",
+      "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+      "observedPrimaryAsin": "B08YDB47TB",
+      "observedHeroImage": "https://m.media-amazon.com/images/I/61+9mQTMMxL._AC_SL1500_.jpg",
+      "candidateCategory": "kids-zip-hoodie-with-pockets",
+      "observedDetailUrl": "https://www.amazon.de/dp/B08YDB47TB?th=1&psc=1",
+      "observedExtraDescription": "The Challenge training jacket with hood impresses with numerous details: the zip garage and the concealed side pockets with zip make the hooded jacket a visual highlight. The contrast tape on the shoulder, the side contrast tape, the Teamline label as well as the elastic contrast insert on the cuffs and hem are typical of the Challenge collection and perfect the design. For the first time, the line combines performance styles with a wide range of matching casual styles.",
+      "observedSelectedColor": "Black/White",
+      "observedSelectedSize": "152",
+      "capturedAllFitTypes": [],
+      "capturedAllVariantCount": 40,
+      "normalPageObserved": true,
+      "selectedStyleScope": {
+        "color": "Black/White",
+        "style": null
+      },
+      "retainedVariantCount": 4,
+      "familyFingerprint": "851ec70e6803ae8da1149f4576b98eb1080d24432f3845d8224b7752b24e0baa",
+      "ageEvidence": {
+        "fitTypes": [],
+        "sizes": [
+          "128",
+          "140",
+          "152",
+          "164"
+        ]
+      },
+      "collectionReview": {
+        "task": "amazon-de-kids-hoodies-200-20261127",
+        "status": "qualified",
+        "category": "kids-zip-hoodie-with-pockets",
+        "hood": true,
+        "zipper": true,
+        "pockets": true,
+        "evidence": "Normal Amazon.de detail and child size options recorded. Main image/source description confirms hood, full front zip and front or side pockets; visual review 52",
+        "reviewedAt": "2026-11-27T08:03:05.721317+00:00"
+      }
+    },
+    "generatedSku": "7331695543038382"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "原商品信息不足，请手动确认分组"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1787322369866_0",
+  "createdAt": "2026-11-27T08:03:09.226Z",
+  "updatedAt": "2026-11-27T08:03:09.226Z",
+  "joomListings": []
+}

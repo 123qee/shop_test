@@ -1,0 +1,30 @@
+{
+  "recommendation_id": "product-live-followup-6a842f66e32015012461bc44",
+  "recorded_at": "2026-11-27T11:51:50.831690+08:00",
+  "event_type": "readonly_product_check",
+  "status": "具体修改在售生效已核验",
+  "observation": {
+    "id": "6a842f66e32015012461bc44",
+    "historical_sources": [
+      "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+    ],
+    "has_active_version": true,
+    "list_status": "待优化",
+    "current_edit_published": true,
+    "published_date": "2026-11-26",
+    "post_change_effect": null,
+    "metrics_d7": null,
+    "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+    "current_run_changes": false,
+    "verification": "描述Material: Polyester；属性Material: polyester，原棉/涤纶冲突已修正。",
+    "active_url": "https://merchant.joom.com/panel/products/6a842f66e32015012461bc44/active",
+    "followup_due_dates": [
+      "2026-11-29",
+      "2026-12-03",
+      "2026-12-10"
+    ]
+  },
+  "business_changes": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/店铺经营/2026-11-27/115150.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+}

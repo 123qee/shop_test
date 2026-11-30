@@ -1,8 +1,9 @@
-import { aliasesMatch, cellAt, marketingCrop, shippingTemplateMatches, skuInputs, specAliases, truncateTitle } from './field-utils.js';
+import { aliasesMatch, cellAt, classifyDraftSaveNotice, marketingImageLayout, marketingImageSources, shippingTemplateMatches, skuInputs, specAliases, truncateTitle, uniqueAliasMatch } from './field-utils.js';
 import { mountBatchList } from './batch-list.js';
 import { isErpEditorUrl, isErpListUrl } from './batch-types.js';
 import type { ErpBatchMessage, ErpRunReport } from './batch-types.js';
 import { cloneAliExpressAutoFillDefaults, type AliExpressAutoFillConfig } from '@shared/aliexpress-auto-fill';
+import { isLibraryNewUrl } from '../library/protocol.js';
 
 /** ERP 速卖通编辑页的安全填表助手。只在用户点击按钮后操作当前页面。 */
 type Rule = { label: string; aliases: string[]; requireAll?: boolean };
@@ -48,12 +49,15 @@ const BUILD = typeof __BUILD_ID__ === 'string' ? __BUILD_ID__ : 'dev';
 const LEGACY_MSH_PANEL_STYLE_ID = 'auto-tools-disable-legacy-msh-panel';
 
 let disposeList: (() => void) | undefined;
-let detailRunner: (() => Promise<ErpRunReport>) | undefined;
+let detailRunner: ((config?: AliExpressAutoFillConfig) => Promise<ErpRunReport>) | undefined;
+let libraryFieldMode = false;
+let libraryConfigSnapshot: AliExpressAutoFillConfig | null = null;
 let route = '';
 let activeRunUrl: string | undefined;
 let runCancelled = false;
 let lastCompletedReport: ErpRunReport | undefined;
 const executions = new Map<string, Promise<ErpRunReport>>();
+const completedDialogs = new WeakSet<HTMLElement>();
 
 function field(id: string) {
   return activeConfig.fields.find(item => item.id === id);
@@ -76,6 +80,27 @@ async function loadAutoFillConfig(): Promise<void> {
   } catch { /* 工作台服务暂不可用时，保留扩展内置配置。 */ }
   const configuredSizes = splitValue('sizeList', ['XXS', 'XS', 'S', 'M', 'L', 'XL', 'XXL', 'XXXL']);
   SIZES = configuredSizes.length ? configuredSizes : ['XXS', 'XS', 'S', 'M', 'L', 'XL', 'XXL', 'XXXL'];
+}
+
+/** Reuse the existing verified field engine only on this job's fresh, unsaved editor. */
+export async function fillLibraryFields(config: AliExpressAutoFillConfig, prefix: string): Promise<ErpRunReport> {
+  if (!isLibraryNewUrl(location.href) || activeRunUrl || detailRunner) throw new Error('素材任务仅可填写独立空白新建页');
+  libraryFieldMode = true;
+  libraryConfigSnapshot = structuredClone(config);
+  mount(config);
+  const input = document.getElementById(ROOT_ID)?.shadowRoot?.querySelector<HTMLInputElement>('.prefix');
+  if (input) setInput(input, prefix);
+  try { return await detailRunner!(config); }
+  finally { libraryFieldMode = false; }
+}
+
+export function cancelLibraryFields(): void { runCancelled = true; }
+
+export function verifyLibraryFieldState(): string[] {
+  if (!isLibraryNewUrl(location.href) || !libraryConfigSnapshot || activeRunUrl) throw new Error('素材字段未完成或页面已切换');
+  activeConfig = structuredClone(libraryConfigSnapshot);
+  SIZES = splitValue('sizeList', ['XXS', 'XS', 'S', 'M', 'L', 'XL', 'XXL', 'XXXL']);
+  return configuredFieldIssues();
 }
 
 function syncRoute(): void {
@@ -158,18 +183,36 @@ async function saveDraft(productId: string, expectedTitle: string): Promise<void
   const saveButton = [...document.querySelectorAll<HTMLButtonElement>('button')]
     .find(button => button.innerText.trim() === '保存' && isVisible(button) && !button.disabled);
   if (!saveButton) throw new Error('未找到可用的 ERP「保存」按钮');
-  const existingNotices = new Set([...document.querySelectorAll<HTMLElement>('.el-message,.el-notification')]);
+  const noticeSelector = '.el-message,.el-notification,.el-dialog.message-dialog';
+  const noticeText = (notice: HTMLElement) => (notice.querySelector<HTMLElement>('.message-body,.el-message__content,.el-notification__content')?.textContent || notice.textContent || '').trim();
+  const noticeOpen = (notice: HTMLElement): boolean => {
+    const wrapper = notice.matches('.el-dialog.message-dialog') ? notice.closest<HTMLElement>('.el-dialog__wrapper') : null;
+    if (!wrapper) return isVisible(notice);
+    // Vue 的 v-show 直接写入 wrapper.display；后台动画未绘制不影响这次真实的打开状态。
+    return notice.isConnected && !notice.hidden && !wrapper.hidden && wrapper.style.display !== 'none'
+      && !/(?:^|\s)\S+-leave-(?:active|to)(?:\s|$)/.test(wrapper.className);
+  };
+  const existingNotices = new Map([...document.querySelectorAll<HTMLElement>(noticeSelector)]
+    .map(notice => [notice, { text: noticeText(notice), open: noticeOpen(notice) }]));
   saveButton.click();
   const outcome = await waitFor(() => {
-    const notices = [...document.querySelectorAll<HTMLElement>('.el-message,.el-notification')]
-      .filter(notice => isVisible(notice) && !existingNotices.has(notice));
-    const success = notices.find(notice => /保存|成功/.test(notice.innerText) && /成功/.test(notice.innerText));
-    if (success) return { ok: true, text: success.innerText.trim() };
-    const failure = notices.find(notice => /error|warning/i.test(notice.className) || /失败|错误|必填|不能为空/.test(notice.innerText));
-    return failure ? { ok: false, text: failure.innerText.trim() } : null;
-  }, 15000);
+    const notices = [...document.querySelectorAll<HTMLElement>(noticeSelector)]
+      .filter(notice => {
+        const previous = existingNotices.get(notice);
+        return noticeOpen(notice) && (!previous?.open || previous.text !== noticeText(notice));
+      });
+    const failure = notices.find(notice => classifyDraftSaveNotice(noticeText(notice), notice.className) === 'failure');
+    if (failure) return { ok: false, text: noticeText(failure), notice: failure };
+    const success = notices.find(notice => classifyDraftSaveNotice(noticeText(notice), notice.className) === 'success');
+    return success ? { ok: true, text: noticeText(success), notice: success } : null;
+  }, 45000);
   if (!outcome) throw new Error('已点击保存，但 ERP 没有返回成功提示，保存状态无法确认');
   if (!outcome.ok) throw new Error(`ERP 未保存草稿：${outcome.text || '请检查表单校验'}`);
+  if (outcome.notice.matches('.el-dialog.message-dialog')) {
+    const keepEditing = [...outcome.notice.querySelectorAll<HTMLElement>('button,.button')]
+      .find(button => button.innerText.trim() === '继续编辑' && isVisible(button));
+    keepEditing?.click();
+  }
 }
 
 function assertSameProduct(): void {
@@ -177,7 +220,11 @@ function assertSameProduct(): void {
   if (activeRunUrl && location.href !== activeRunUrl) throw new Error('商品页已切换，填写已停止');
 }
 
-function mount(): void {
+function mount(snapshotConfig?: AliExpressAutoFillConfig): void {
+  if (snapshotConfig) {
+    activeConfig = structuredClone(snapshotConfig);
+    SIZES = splitValue('sizeList', ['XXS', 'XS', 'S', 'M', 'L', 'XL', 'XXL', 'XXXL']);
+  }
   const host = document.createElement('div');
   host.id = ROOT_ID;
   document.documentElement.append(host);
@@ -209,14 +256,15 @@ function mount(): void {
   $<HTMLInputElement>('.prefix').value = new URLSearchParams(location.hash.split('?')[1] || '').get('id') || '';
   $('.launcher').addEventListener('click', () => {
     panel.classList.toggle('open');
-    void loadAutoFillConfig().then(refresh);
+    if (!libraryFieldMode && !activeRunUrl) void loadAutoFillConfig().then(refresh);
   });
   $('.x').addEventListener('click', () => panel.classList.remove('open'));
   $('.apply').addEventListener('click', () => { void applyRules().catch(error => setStatus((error as Error).message)); });
   $('.image').addEventListener('click', () => { void runMarketingOnly().catch(error => setStatus((error as Error).message)); });
   let running = false;
   detailRunner = applyRules;
-  void loadAutoFillConfig().then(refresh);
+  if (snapshotConfig) refresh();
+  else void loadAutoFillConfig().then(refresh);
 
   function refresh(): void {
     const rules = configuredRules();
@@ -247,7 +295,7 @@ function mount(): void {
     ].join('');
   }
 
-  async function applyRules(): Promise<ErpRunReport> {
+  async function applyRules(config?: AliExpressAutoFillConfig): Promise<ErpRunReport> {
     if (running || activeRunUrl) throw new Error('当前商品正在处理，请等待结束');
     running = true;
     runCancelled = false;
@@ -259,7 +307,11 @@ function mount(): void {
     button.disabled = true;
     const results: string[] = [];
     try {
-      await loadAutoFillConfig();
+      setStatus('正在读取工作台填充配置…');
+      if (config) {
+        activeConfig = structuredClone(config);
+        SIZES = splitValue('sizeList', ['XXS', 'XS', 'S', 'M', 'L', 'XL', 'XXL', 'XXXL']);
+      } else await loadAutoFillConfig();
       const titleMaxChars = Number(value('titleMaxChars', '128')) || 128;
       const titleInput = findItem('产品标题')?.querySelector<HTMLInputElement>('input');
       if (titleInput) {
@@ -279,13 +331,20 @@ function mount(): void {
       results.push(await applyCategoryPath());
       for (const rule of configuredRules()) {
         assertSameProduct();
+        setStatus(`正在核对商品字段：${rule.label}…`);
         const item = await waitFor(() => findItem(rule.label), 4000);
         if (!item) {
           results.push(`${rule.label}：页面未找到`);
           continue;
         }
         // 材质必须和棉标一起处理，单独修改属性容易把成分与比例拆开。
-        if (rule.label === '材质' && enabled('materialRatio')) continue;
+        if (rule.label === '材质' && enabled('materialRatio')) {
+          // New products have no collected material; use the explicitly configured material first.
+          if (libraryFieldMode && !ruleMatches(currentText(item), rule)) {
+            if (!await chooseOption(item, rule)) results.push('材质：新建商品未能按工作台配置选择，请检查');
+          }
+          continue;
+        }
         // 如果采集商品已有有效特殊功能，但平台没有工作台配置的选项，沿用源值，不猜属性。
         if (rule.label === '特殊功能' && currentText(item).trim() && !ruleMatches(currentText(item), rule)) {
           results.push('特殊功能：平台没有全部目标选项，保留采集商品已有值');
@@ -298,6 +357,7 @@ function mount(): void {
         const changed = await chooseOption(item, rule);
         results.push(`${rule.label}：${changed ? '已按目标选中' : '未自动更改，请手动检查'}`);
       }
+      setStatus('正在填写材质比例与实物标签…');
       const compositionResult = await fillMaterialComposition();
       results.push(compositionResult);
       results.push(await uploadPhysicalLabel(compositionResult));
@@ -321,6 +381,7 @@ function mount(): void {
         const radio = [...document.querySelectorAll<HTMLElement>('#packingForm .el-radio')].find(e => e.innerText.trim() === target);
         if (radio && !radio.classList.contains('is-checked')) radio.click();
       }
+      setStatus('正在填写尺码、价格、库存与包装…');
       const sizesChanged = await syncSizes();
       results.push(await fillSkuAndPacking());
       const prefix = ($<HTMLInputElement>('.prefix')).value.trim();
@@ -330,7 +391,9 @@ function mount(): void {
       results.push(`尺码：${sizesChanged === null ? '控件未识别' : sizesChanged ? '已调整为 XXS–XXXL' : '已符合，未修改'}`);
       results.push(`商品编码：${skuStatus().count ? '已有编码，保留 ERP 当前结果' : '编码为空；请在助手中填写自己的编码前缀后重试'}`);
       results.push('PC 端描述：未触碰');
-      results.push(await selectFirstSizeChart());
+      // 当前账号的新版尺码模板为空，用户确认该字段不影响草稿保存，暂不填写。
+      results.push('尺码表：按用户要求跳过，保留原值');
+      setStatus('正在导入无线详情并核对物流信息…');
       results.push(await importPcToWireless());
       results.push(await configureCustoms());
       setStatus('字段填写完成，正在处理两种营销图…');
@@ -350,28 +413,7 @@ function mount(): void {
     if (location.href !== runUrl) throw new Error('商品页已切换，填写已停止');
     const title = productTitle();
     const issues = results.filter(text => /未找到|未识别|未自动|未导入|未确认|未加载|未生成|为空|控件未|中断|不足|不符|请检查|请手动|尚有|等待人工/.test(text));
-    for (const rule of configuredRules()) {
-      const item = findItem(rule.label);
-      if (rule.label === '材质' && enabled('materialRatio')) continue;
-      if (!item) { issues.push(`${rule.label}：结果仍不符合方案`); continue; }
-      if (rule.label === '特殊功能' && currentText(item).trim()) continue;
-      if (!ruleMatches(currentText(item), rule)) issues.push(`${rule.label}：结果仍不符合方案`);
-    }
-    if (enabled('categoryPath') && !categoryPathMatches()) issues.push(`产品分类未匹配工作台路径：${categoryPath().join(' > ')}`);
-    const material = findItem('材质');
-    const ratio = Number(value('materialRatio', '100'));
-    if (enabled('materialRatio') && (!material || !material.innerText.replace(/\s/g, '').includes(`COTTON${ratio}%`) || material.classList.contains('is-error'))) {
-      issues.push(`材质比例未通过，需确认 COTTON ${ratio}%`);
-    }
-    if (enabled('physicalLabel') && !physicalLabelUploaded(findItem('纺织品实物标签'))) issues.push('纺织品实物标签未确认上传');
-    if (!sizesMatch()) issues.push('尺码未全部符合 XXS–XXXL');
-    const rowCount = document.querySelectorAll('#priceForm table.light-table tbody tr').length;
-    if (!rowCount || skuStatus().count !== rowCount) issues.push('部分 SKU 商品编码为空');
-    for (const portrait of [false, true]) if (!validMarketingImage(portrait)) issues.push(`${portrait ? '3:4' : '1:1'} 营销图未确认填入`);
-    if (!findItem('海关监管属性')?.innerText.includes('已配置')) issues.push('海关监管属性尚未配置');
-    issues.push(...skuAndPackingIssues());
-    const titleMaxChars = Number(value('titleMaxChars', '128')) || 128;
-    if (enabled('titleMaxChars') && Array.from(title).length > titleMaxChars) issues.push(`标题 ${Array.from(title).length} 字符，仍超过 ${titleMaxChars}；请检查`);
+    issues.push(...configuredFieldIssues());
     const complete = issues.length === 0;
     return { productId, title, skuCount: skuStatus().count, complete, issues: [...new Set(issues)], log: results };
   }
@@ -400,53 +442,29 @@ function mount(): void {
     for (const portrait of [false, true]) {
       const name = portrait ? '3:4 场景图' : '1:1 白底图';
       try {
+        await waitForExistingImage(marketingSlot(portrait));
         if (validMarketingImage(portrait)) {
           results.push(`${name}：已有合格尺寸图片`);
           continue;
         }
         const photo = firstProductPhoto();
         if (!photo) throw new Error('未识别首张产品图');
-        const crop = marketingCrop(photo.width, photo.height, portrait);
-        if (!crop) throw new Error('首图裁剪后像素不足，需要更高分辨率图片');
-        const { width, height } = crop;
+        const generated = await makeMarketingImageFile(photo, portrait);
+        const { width, height } = generated;
         const slot = marketingSlot(portrait);
-        const ref = slot?.querySelector<HTMLElement>('.icon-text.canUpload');
+        if (!slot) throw new Error(`未找到 ${name} 图片字段`);
         panel.classList.remove('open');
-        let editor: HTMLElement | null = null;
-        if (portrait) {
-          const uploadInput = slot?.querySelector<HTMLInputElement>('input[type="file"]');
-          if (uploadInput) {
-            // ERP 的裁剪框不会把 800×800 方图放大到 750×1000；先等比缩放并留白成 3:4，再走原生上传。
-            const file = await makePortraitMarketingFile(photo.src);
-            const transfer = new DataTransfer();
-            transfer.items.add(file);
-            uploadInput.files = transfer.files;
-            uploadInput.dispatchEvent(new Event('input', { bubbles: true }));
-            uploadInput.dispatchEvent(new Event('change', { bubbles: true }));
-            editor = await waitFor(() => visibleMarketingEditor(), 12000);
-            if (!editor && !await waitFor(() => {
-              const image = marketingImage(portrait);
-              return image?.naturalWidth === width && image.naturalHeight === height && !visibleDialog() ? image : null;
-            }, 3000)) throw new Error('3:4 图片文件已提交，但 ERP 没有打开裁剪器或确认回显');
-          }
-        }
-        if (!editor && !validMarketingImage(portrait)) {
-          if (!ref) throw new Error('已有图片尺寸不符或入口未识别，请检查');
-          ref.click();
-          // 两个位置各有独立上传组件；只操作当前可见弹窗，避免命中上一张的隐藏控件。
-          const tab = await waitFor(() => [...document.querySelectorAll<HTMLElement>('#tab-citations')].find(isVisible));
-          if (!tab) throw new Error('图片引用窗口未出现');
-          tab.click();
-          const choice = await waitFor(() => [...(visibleDialog()?.querySelectorAll<HTMLImageElement>('.table-item-citations img') || [])]
-            .find(e => isVisible(e) && (e.dataset.src || e.src) === photo.src));
-          if (!choice) throw new Error('引用列表未找到首图');
-          const checkbox = choice.closest<HTMLElement>('.el-checkbox');
-          if (!checkbox?.querySelector<HTMLInputElement>('input')?.checked) checkbox?.click();
-          await delay(150);
-          clickText(visibleDialog(), '确认上传');
-          editor = await waitFor(() => visibleMarketingEditor(), 12000);
-        }
-        if (editor) {
+        // 通过原生替换回调绑定首项；不能向外层隐藏 input 追加一个仅可预览的第二项。
+        await uploadReplacementImage(slot, generated.file);
+        const ready = await waitFor(() => {
+          const editor = visibleMarketingEditor();
+          if (editor) return { editor };
+          const image = marketingImage(portrait);
+          return image?.naturalWidth === width && image.naturalHeight === height && !visibleDialog() ? { editor: null } : null;
+        }, 20000);
+        if (!ready) throw new Error(`${name} 上传后未确认替换首项，请检查`);
+        if (ready.editor) {
+          const editor = ready.editor;
           clickText(editor, portrait ? '3:4' : '1:1');
           await delay(500);
           const inputs = [...editor.querySelectorAll<HTMLInputElement>('input.el-input__inner')];
@@ -455,21 +473,19 @@ function mount(): void {
           await delay(150);
           setInput(inputs[1], String(height));
           await delay(400);
-          if (inputs[0].value !== String(width) || inputs[1].value !== String(height)) {
-            throw new Error('裁剪器尚未接受目标尺寸，请检查弹窗');
-          }
+          if (inputs[0].value !== String(width) || inputs[1].value !== String(height)) throw new Error('裁剪器尚未接受目标尺寸，请检查弹窗');
           clickText(editor, '确定');
         }
         const accepted = await waitFor(() => {
           const image = marketingImage(portrait);
-          return image?.naturalWidth === width && image.naturalHeight === height && !visibleDialog() ? image : null;
-        }, 15000);
+          return image?.naturalWidth === width && image.naturalHeight === height && validMarketingImage(portrait) && !visibleDialog() ? image : null;
+        }, 20000);
         if (!accepted) throw new Error('未确认图片进入表单，请检查 ERP 弹窗');
-        results.push(`${name}：已填入 ${width}×${height}`);
+        const source = new URL(generated.source);
+        results.push(`${name}：已填入 ${width}×${height}；同一首图 ${generated.sourceWidth}×${generated.sourceHeight}，缩放 ${generated.scale.toFixed(3)} 倍，来源 ${source.origin}${source.pathname}`);
         refresh();
       } catch (error) {
         results.push(`${name}：${(error as Error).message}`);
-        // 留着出错的窗口供检查，不在旧弹窗未结束时继续启动下一个上传。
         if (visibleDialog()) break;
       }
     }
@@ -482,13 +498,93 @@ function mount(): void {
   }
 }
 
+/** Read actual field values again immediately before a library save. */
+function configuredFieldIssues(): string[] {
+  const issues: string[] = [];
+  for (const rule of configuredRules()) {
+    const item = findItem(rule.label);
+    if (rule.label === '材质' && enabled('materialRatio')) continue;
+    if (!item) { issues.push(`${rule.label}：结果仍不符合方案`); continue; }
+    if (rule.label === '特殊功能' && currentText(item).trim()) continue;
+    if (!ruleMatches(currentText(item), rule)) issues.push(`${rule.label}：结果仍不符合方案`);
+  }
+  if (enabled('categoryPath') && !categoryPathMatches()) issues.push(`产品分类未匹配工作台路径：${categoryPath().join(' > ')}`);
+  const material = findItem('材质');
+  const ratio = Number(value('materialRatio', '100'));
+  if (enabled('materialRatio') && (!material || !material.innerText.replace(/\s/g, '').includes(`COTTON${ratio}%`) || material.classList.contains('is-error'))) {
+    issues.push(`材质比例未通过，需确认 COTTON ${ratio}%`);
+  }
+  if (enabled('physicalLabel') && !physicalLabelUploaded(findItem('纺织品实物标签'))) issues.push('纺织品实物标签未确认上传');
+  if (!sizesMatch()) issues.push('尺码未全部符合 XXS–XXXL');
+  const rowCount = document.querySelectorAll('#priceForm table.light-table tbody tr').length;
+  if (!rowCount || skuStatus().count !== rowCount) issues.push('部分 SKU 商品编码为空');
+  for (const portrait of [false, true]) if (!validMarketingImage(portrait)) issues.push(`${portrait ? '3:4' : '1:1'} 营销图未确认填入`);
+  if (!findItem('海关监管属性')?.innerText.includes('已配置')) issues.push('海关监管属性尚未配置');
+  issues.push(...skuAndPackingIssues());
+  const title = productTitle();
+  const titleMaxChars = Number(value('titleMaxChars', '128')) || 128;
+  if (enabled('titleMaxChars') && Array.from(title).length > titleMaxChars) issues.push(`标题 ${Array.from(title).length} 字符，仍超过 ${titleMaxChars}；请检查`);
+  return issues;
+}
+
 function marketingSlot(portrait: boolean): HTMLElement | null {
   return [...document.querySelectorAll<HTMLElement>('#baseInfoForm .AcqHandel')]
     .find(e => e.innerText.includes(portrait ? '3:4场景图' : '1:1白底图')) ?? null;
 }
 
 function marketingImage(portrait: boolean): HTMLImageElement | null {
-  return marketingSlot(portrait)?.querySelector<HTMLImageElement>('.hasImg-upload > img') ?? null;
+  return firstUploadedImage(marketingSlot(portrait));
+}
+
+/** ERP 保存图片数组的第一项；不能把空占位项后面的预览当作已填写。 */
+function firstUploadedImage(scope: HTMLElement | null): HTMLImageElement | null {
+  return scope?.querySelector<HTMLElement>('.imgUpload')?.querySelector<HTMLImageElement>('.hasImg-upload > img') ?? null;
+}
+
+/** 已绑定的图片可能还在下载；等待它加载后再判断，避免误进空占位项的上传入口。 */
+async function waitForExistingImage(scope: HTMLElement | null): Promise<void> {
+  const image = firstUploadedImage(scope);
+  if (!image || image.complete && image.naturalWidth > 0) return;
+  if (!await waitFor(() => {
+    const current = firstUploadedImage(scope);
+    return current?.complete && current.naturalWidth > 0 ? current : null;
+  }, 20000)) throw new Error('已有字段图片未加载完成，请检查网络后重试');
+}
+
+async function uploadReplacementImage(scope: HTMLElement, file: File): Promise<void> {
+  const first = scope.querySelector<HTMLElement>('.imgUpload');
+  const trigger = first?.querySelector<HTMLElement>('.upload-contain .canUpload');
+  if (trigger) trigger.click();
+  else {
+    const dropdown = first?.querySelector<HTMLElement>('.hasImg-upload .el-dropdown');
+    if (!dropdown) throw new Error('未找到图片字段的原生替换入口');
+    const opener = dropdown.querySelector<HTMLElement>('.el-dropdown-selfdefine') || dropdown.querySelector<HTMLElement>('img') || dropdown;
+    opener.dispatchEvent(new MouseEvent('mouseenter', { bubbles: true }));
+    const replace = await waitFor(() => {
+      const controlled = opener.getAttribute('aria-controls') || dropdown.getAttribute('aria-controls');
+      const menu = controlled ? document.getElementById(controlled) : dropdown.querySelector<HTMLElement>('.el-dropdown-menu');
+      const candidates = menu ? [...menu.querySelectorAll<HTMLElement>('.el-dropdown-menu__item')]
+        : [...document.querySelectorAll<HTMLElement>('.el-dropdown-menu__item')];
+      const matches = candidates.filter(item => isVisible(item) && ['更换图片', '替换图片'].includes(item.innerText.trim()));
+      return matches.length === 1 ? matches[0] : null;
+    }, 4000);
+    if (!replace) throw new Error('已有图片的原生替换入口未确认，请检查');
+    replace.click();
+  }
+  const dialog = await waitFor(() => visibleDialog(candidate => candidate.classList.contains('imgUploadIng-dialog')), 10000);
+  if (!dialog) throw new Error('图片上传窗口未出现');
+  const localTab = dialog.querySelector<HTMLElement>('#tab-local');
+  if (!localTab) throw new Error('图片上传窗口未找到本地上传');
+  if (!localTab.classList.contains('is-active')) localTab.click();
+  const input = await waitFor(() => dialog.querySelector<HTMLInputElement>('input[type="file"][multiple]'));
+  if (!input) throw new Error('未找到上传窗口中的图片文件控件');
+  const transfer = new DataTransfer();
+  transfer.items.add(file);
+  input.files = transfer.files;
+  input.dispatchEvent(new Event('change', { bubbles: true }));
+  if (!await waitFor(() => [...dialog.querySelectorAll<HTMLImageElement>('.upload-img-list-content img')]
+    .find(image => isVisible(image) && image.naturalWidth > 0), 10000)) throw new Error('上传窗口未加载待上传图片');
+  clickText(dialog, '确认上传');
 }
 
 function visibleMarketingEditor(): HTMLElement | null {
@@ -498,24 +594,39 @@ function visibleMarketingEditor(): HTMLElement | null {
   }) ?? null;
 }
 
-async function makePortraitMarketingFile(source: string): Promise<File> {
-  const response = await fetch(source, { mode: 'cors', credentials: 'omit' });
-  if (!response.ok) throw new Error(`读取产品图失败（${response.status}）`);
-  const bitmap = await createImageBitmap(await response.blob());
-  const canvas = document.createElement('canvas');
-  canvas.width = 750;
-  canvas.height = 1000;
-  const context = canvas.getContext('2d');
-  if (!context) throw new Error('无法生成 3:4 图片画布');
-  context.fillStyle = '#fff';
-  context.fillRect(0, 0, canvas.width, canvas.height);
-  const scale = Math.min(canvas.width / bitmap.width, canvas.height / bitmap.height);
-  const width = Math.round(bitmap.width * scale);
-  const height = Math.round(bitmap.height * scale);
-  context.drawImage(bitmap, (canvas.width - width) / 2, (canvas.height - height) / 2, width, height);
-  bitmap.close();
-  const blob = await new Promise<Blob>((resolve, reject) => canvas.toBlob(result => result ? resolve(result) : reject(new Error('3:4 图片生成失败')), 'image/png'));
-  return new File([blob], 'marketing-3-4.png', { type: 'image/png' });
+async function makeMarketingImageFile(photo: { src: string; sources?: string[] }, portrait: boolean): Promise<{
+  file: File; width: number; height: number; source: string; sourceWidth: number; sourceHeight: number; scale: number;
+}> {
+  let lastError = '同一首图像素不足；需要更高分辨率图片（最多放大 1.25 倍，短边至少 600px）';
+  for (const source of marketingImageSources(photo.src, photo.sources || [])) {
+    let bitmap: ImageBitmap | undefined;
+    try {
+      assertSameProduct();
+      const response = await fetch(source, { mode: 'cors', credentials: 'omit' });
+      if (!response.ok) throw new Error(`读取产品图失败（${response.status}）`);
+      bitmap = await createImageBitmap(await response.blob());
+      const layout = marketingImageLayout(bitmap.width, bitmap.height, portrait);
+      if (!layout) continue;
+      const canvas = document.createElement('canvas');
+      canvas.width = layout.width;
+      canvas.height = layout.height;
+      const context = canvas.getContext('2d');
+      if (!context) throw new Error('无法生成营销图片画布');
+      context.fillStyle = '#fff';
+      context.fillRect(0, 0, canvas.width, canvas.height);
+      context.imageSmoothingEnabled = true;
+      context.imageSmoothingQuality = 'high';
+      context.drawImage(bitmap, layout.left, layout.top, layout.drawWidth, layout.drawHeight);
+      const blob = await new Promise<Blob>((resolve, reject) => canvas.toBlob(result => result ? resolve(result) : reject(new Error('营销图片生成失败')), 'image/png'));
+      if (blob.size > 5 * 1024 * 1024) throw new Error('营销图片超过 ERP 的 5MB 上传限制');
+      assertSameProduct();
+      return { file: new File([blob], portrait ? 'marketing-3-4.png' : 'marketing-1-1.png', { type: 'image/png' }),
+        width: layout.width, height: layout.height, source, sourceWidth: bitmap.width, sourceHeight: bitmap.height, scale: layout.scale };
+    } catch (error) {
+      lastError = (error as Error).message;
+    } finally { bitmap?.close(); }
+  }
+  throw new Error(lastError);
 }
 
 function validMarketingImage(portrait: boolean): boolean {
@@ -718,54 +829,64 @@ async function fillMaterialComposition(): Promise<string> {
   const trigger = item?.querySelector<HTMLElement>('.other-plate');
   if (!item || !trigger) return '材质比例：未识别材质设置入口，请检查';
   trigger.click();
-  const dialog = await waitFor(() => {
-    const visible = visibleDialog();
-    return visible?.innerText.includes('材质比例') ? visible : null;
-  }, 4000);
-  if (!dialog) return '材质比例：设置窗口未出现，请检查';
+  const dialog = await waitFor(() => visibleDialog(candidate => candidate.classList.contains('selectArea-dialog')
+    && candidate.innerText.includes('材质比例') && !!candidate.querySelector('.checked-tr input[type="checkbox"]')), 12000);
+  if (!dialog) {
+    const pending = visibleDialog(candidate => candidate.classList.contains('selectArea-dialog'));
+    if (pending) {
+      clickText(pending, '取消');
+      if (!await waitFor(() => !isVisible(pending), 4000)) throw new Error('材质设置窗口未关闭，已停止后续填写');
+    }
+    return '材质比例：设置窗口内容未就绪，请检查';
+  }
+  const cancel = async (reason: string): Promise<string> => {
+    clickText(dialog, '取消');
+    if (!await waitFor(() => !isVisible(dialog), 4000)) throw new Error('材质设置窗口未关闭，已停止后续填写');
+    return reason;
+  };
 
   const selected = [...dialog.querySelectorAll<HTMLInputElement>('.checked-tr input[type="checkbox"]')]
     .filter(input => input.checked);
   const cotton = selected.filter(input => input.value.split('|').some(value => aliasesMatch(value, ['COTTON'])));
   if (cotton.length !== 1) {
-    clickText(dialog, '取消');
-    return '材质比例：未找到唯一 COTTON 选项，未改动成分';
+    return cancel('材质比例：未找到唯一 COTTON 选项，未改动成分');
   }
   for (const input of selected.filter(candidate => !cotton.includes(candidate))) {
     if (!await setCheckboxChecked(input, false)) {
-      clickText(dialog, '取消');
-      return '材质比例：其他材质未能移除，未确认修改';
+      return cancel('材质比例：其他材质未能移除，未确认修改');
     }
   }
   const remaining = [...dialog.querySelectorAll<HTMLInputElement>('.checked-tr input[type="checkbox"]')]
     .filter(input => input.checked);
   if (remaining.length !== 1 || !remaining[0].value.split('|').some(value => aliasesMatch(value, ['COTTON']))) {
-    clickText(dialog, '取消');
-    return '材质比例：清理后未能确认仅保留 COTTON，未确认修改';
+    return cancel('材质比例：清理后未能确认仅保留 COTTON，未确认修改');
   }
 
   const row = cotton[0].closest<HTMLElement>('.checked-tr');
   const ratio = row?.querySelector<HTMLInputElement>('input[type="number"]');
   if (!ratio) {
-    clickText(dialog, '取消');
-    return '材质比例：未找到 COTTON 比例输入框，请检查';
+    return cancel('材质比例：未找到 COTTON 比例输入框，请检查');
   }
   setInput(ratio, String(targetRatio));
   await delay(120);
   if (Number(ratio.value) !== targetRatio) throw new Error(`材质比例：ERP 未接受${targetRatio}%，请检查`);
   clickText(dialog, '确定');
-  if (!await waitFor(() => !isVisible(dialog), 4000)) throw new Error('材质比例：确认后窗口未关闭，请检查');
-  await delay(180);
-  const compositionText = item.innerText.replace(/\s/g, '');
-  if (!compositionText.includes(`COTTON${targetRatio}%`) || item.classList.contains('is-error')) {
+  const accepted = await waitFor(() => {
+    const current = findItem('材质');
+    return current?.innerText.replace(/\s/g, '').includes(`COTTON${targetRatio}%`)
+      && !current.classList.contains('is-error') ? current : null;
+  }, 6000);
+  if (!accepted) {
     return `材质比例：已设置 COTTON ${targetRatio}%，但 ERP 仍报错，请检查`;
   }
+  // 材质组件提交后用 v-if 销毁弹窗；后台停帧可能延迟旧 DOM 移除，实际字段回写才是提交依据。
+  completedDialogs.add(dialog);
   return `材质比例：已确认 COTTON ${targetRatio}%`;
 }
 
 function physicalLabelUploaded(item: HTMLElement | null): boolean {
-  return [...(item?.querySelectorAll<HTMLImageElement>('.hasImg-upload img') || [])]
-    .some(image => isVisible(image) && !image.src.includes('upload-add-active.png') && image.naturalWidth > 0);
+  const image = firstUploadedImage(item);
+  return !!image && isVisible(image) && !image.src.includes('upload-add-active.png') && image.naturalWidth > 0;
 }
 
 /** 用 ERP 原生 checkbox 事件更新受控组件，并等待界面确认状态。 */
@@ -789,24 +910,20 @@ async function uploadPhysicalLabel(compositionResult: string): Promise<string> {
   if (!enabled('physicalLabel')) return '纺织品实物标签：已在工作台停用，未上传';
   const item = findItem('纺织品实物标签');
   if (!item) return '纺织品实物标签：未找到上传字段';
+  await waitForExistingImage(item);
   if (physicalLabelUploaded(item)) return '纺织品实物标签：已有图片，未重复上传';
   // 只有 ERP 已确认材质和比例后，才上传对应的 100% COTTON 标签。
   if (!/^材质比例：已确认 COTTON 100%$/.test(compositionResult)) {
     return '纺织品实物标签：标签为 100% 棉，当前商品材质或比例不符，未上传';
   }
-  const input = item.querySelector<HTMLInputElement>('input[type="file"][accept*="image/png"]');
-  if (!input) return '纺织品实物标签：未找到图片上传控件';
   const assetPath = value('physicalLabel', 'assets/physical-label.png');
   if (!/^assets\/[a-zA-Z0-9._-]+$/.test(assetPath)) return '纺织品实物标签：工作台资源路径无效，请使用 assets/ 文件名';
   const response = await fetch(chrome.runtime.getURL(assetPath));
   if (!response.ok) throw new Error(`实物标签图片读取失败（${response.status}）`);
   const blob = await response.blob();
   if (blob.type !== 'image/png' || blob.size < 1000) throw new Error('实物标签图片格式或内容无效');
-  const transfer = new DataTransfer();
-  transfer.items.add(new File([blob], 'physical-label.png', { type: 'image/png' }));
-  input.files = transfer.files;
-  input.dispatchEvent(new Event('change', { bubbles: true }));
-  if (!await waitFor(() => physicalLabelUploaded(item) ? true : null, 15000)) {
+  await uploadReplacementImage(item, new File([blob], 'physical-label.png', { type: 'image/png' }));
+  if (!await waitFor(() => physicalLabelUploaded(item) && !visibleDialog() ? true : null, 20000)) {
     throw new Error('实物标签上传未确认，请检查 ERP 字段');
   }
   return '纺织品实物标签：已上传指定图片';
@@ -861,19 +978,27 @@ async function chooseOption(item: HTMLElement, rule: Rule): Promise<boolean> {
   // Element UI 会把下拉选项弹到 body 下，不能只在字段容器里查找。
   document.body.click();
   await delay(250);
+  const previouslyVisible = new Set([...document.querySelectorAll<HTMLElement>('.el-select-dropdown')].filter(isVisible));
+  // 空白字段需要先触发 focus，ERP 才会准备对应的可选值。
+  input.focus();
   input.click();
   const option = await waitFor(() => {
-    const matches = [...document.querySelectorAll<HTMLElement>('.el-select-dropdown__item')]
+    const opened = [...document.querySelectorAll<HTMLElement>('.el-select-dropdown')]
+      .filter(dropdown => isVisible(dropdown) && !previouslyVisible.has(dropdown));
+    if (opened.length !== 1) return null;
+    const candidates = [...opened[0].querySelectorAll<HTMLElement>('.el-select-dropdown__item')]
       .filter(candidate => isVisible(candidate)
-        && (rule.label === '运费模板'
-          ? shippingTemplateMatches(candidate.innerText, rule.aliases)
-          : aliasesMatch(candidate.innerText, rule.aliases)));
+        && !candidate.classList.contains('is-disabled') && candidate.getAttribute('aria-disabled') !== 'true');
+    if (rule.label !== '运费模板') return uniqueAliasMatch(candidates, rule.aliases, candidate => candidate.innerText);
+    const matches = candidates.filter(candidate => shippingTemplateMatches(candidate.innerText, rule.aliases));
     return matches.length === 1 ? matches[0] : null;
-  });
+  }, 8000);
   if (!option) { input.blur(); document.body.click(); return false; }
   option.click();
-  await delay(400);
-  return ruleMatches(currentText(item), rule);
+  return !!await waitFor(() => {
+    const current = item.matches('td,th') ? item.isConnected ? item : null : findItem(rule.label);
+    return current && ruleMatches(currentText(current), rule) ? true : null;
+  }, 3000);
 }
 
 async function syncSizes(): Promise<boolean | null> {
@@ -915,19 +1040,30 @@ function skuStatus(): { count: number } {
   return { count: rows.filter((row) => Boolean(cellAt(row, skuIndex)?.querySelector('input')?.value.trim())).length };
 }
 
-function firstProductPhoto(): { width: number; height: number; src: string } | null {
-  const imgs = [...document.querySelectorAll<HTMLImageElement>('.productClass img')]
-    .filter((img) => /aliexpress-media\.com/i.test(img.currentSrc || img.src) && img.naturalWidth > 0);
-  const first = imgs[0];
-  return first ? { width: first.naturalWidth, height: first.naturalHeight, src: first.currentSrc || first.src } : null;
+function firstProductPhoto(): { width: number; height: number; src: string; sources: string[] } | null {
+  const image = libraryFieldMode
+    ? document.querySelector<HTMLImageElement>('#shopForm .img-contain .hasImg-upload > img')
+    : [...document.querySelectorAll<HTMLImageElement>('.productClass img')]
+      .find(img => /aliexpress-media\.com/i.test(img.currentSrc || img.src) && img.naturalWidth > 0);
+  if (!image?.naturalWidth) return null;
+  const src = image.currentSrc || image.src;
+  const srcset = (image.getAttribute('srcset') || '').split(',').map(entry => {
+    const [url, descriptor = '0'] = entry.trim().split(/\s+/);
+    return { url, size: parseFloat(descriptor) || 0 };
+  }).sort((a, b) => b.size - a.size).map(entry => entry.url);
+  const sources = marketingImageSources(src, [...srcset, image.dataset.original || '', image.dataset.src || '',
+    image.getAttribute('data-original') || '', image.getAttribute('data-src') || '', image.src].filter(Boolean));
+  return { width: image.naturalWidth, height: image.naturalHeight, src, sources };
 }
 
 function isVisible(element: HTMLElement): boolean {
-  const rect = element.getBoundingClientRect();
-  if (rect.width <= 0 || rect.height <= 0) return false;
+  if (!element.isConnected) return false;
+  // 后台标签页的 Vue 进入动画可能停在 opacity:0 / scale(0)，退出动画也可能未到 display:none。
+  // 自动填写按组件的打开/关闭状态操作，避免把停帧误判成下拉框或弹窗不存在。
   for (let current: HTMLElement | null = element; current; current = current.parentElement) {
     const style = getComputedStyle(current);
-    if (current.hidden || current.getAttribute('aria-hidden') === 'true' || style.display === 'none' || style.visibility === 'hidden' || Number(style.opacity) === 0) return false;
+    if (completedDialogs.has(current) || current.hidden || current.getAttribute('aria-hidden') === 'true' || style.display === 'none' || style.visibility === 'hidden'
+      || /(?:^|\s)\S+-leave-(?:active|to)(?:\s|$)/.test(current.className)) return false;
   }
   return true;
 }
@@ -950,8 +1086,14 @@ function escapeHtml(value: string): string {
 
 async function waitFor<T>(read: () => T | null | undefined, timeout = 3000): Promise<T | null> {
   const until = Date.now() + timeout;
-  do { assertSameProduct(); const value = read(); if (value) return value; await delay(100); } while (Date.now() < until);
-  return null;
+  while (true) {
+    assertSameProduct();
+    const value = read();
+    if (value) return value;
+    // 后台标签页的计时器可能被节流；醒来后先读取更新结果，再决定是否超时。
+    if (Date.now() >= until) return null;
+    await delay(100);
+  }
 }
 
 function setInput(input: HTMLInputElement, value: string): void {
@@ -963,8 +1105,10 @@ function setInput(input: HTMLInputElement, value: string): void {
   input.dispatchEvent(new Event('blur', { bubbles: true }));
 }
 
-function visibleDialog(): HTMLElement | null {
-  return [...document.querySelectorAll<HTMLElement>('.el-dialog')].find(isVisible) ?? null;
+function visibleDialog(matches: (dialog: HTMLElement) => boolean = () => true): HTMLElement | null {
+  return [...document.querySelectorAll<HTMLElement>('.el-dialog')].filter(dialog => isVisible(dialog) && matches(dialog))
+    .reverse().sort((a, b) => Number(getComputedStyle(b.closest('.el-dialog__wrapper') || b).zIndex || 0)
+      - Number(getComputedStyle(a.closest('.el-dialog__wrapper') || a).zIndex || 0))[0] ?? null;
 }
 
 function clickText(scope: HTMLElement | null, text: string): void {

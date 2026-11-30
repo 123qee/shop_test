@@ -1,0 +1,133 @@
+{
+  "id": "25767d34-9e68-4cdb-8d10-5e491933e0c8",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B09XJFSJS9",
+    "sourceProductId": "B09XJFSJS9",
+    "title": "NAME IT Girls' Organic Cotton Hooded Sweater",
+    "description": "Sweatshirt in grey from the Danish brand name it",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41ITyLoTHOL._AC_SL1000_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41ITyLoTHOL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51V1331e77L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61dX0t9-dcL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71eEXTvw80L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31YeTKkSdxL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31xymLR9%2B3L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F410ZQU5vbQL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31eeTTExWpL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 12.29,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B09XJHPDT1",
+        "options": {
+          "Size": "110",
+          "Color": "Burnished Lilac"
+        },
+        "price": 12.29
+      },
+      {
+        "sourceSkuId": "B09XJFHQGQ",
+        "options": {
+          "Size": "98",
+          "Color": "Burnished Lilac"
+        },
+        "price": 12.29
+      },
+      {
+        "sourceSkuId": "B09XJFSJS9",
+        "options": {
+          "Size": "116",
+          "Color": "Burnished Lilac"
+        },
+        "price": 12.29,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41ITyLoTHOL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B09XJHYL2J",
+        "options": {
+          "Size": "104",
+          "Color": "Burnished Lilac"
+        },
+        "price": 12.29
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "6 Jun 2021",
+      "Manufacturer ": "Bestseller A/S",
+      "ASIN ": "B096R12XD6",
+      "Item model number ": "13202110",
+      "Department ": "Girl's",
+      "Best Sellers Rank": "685,903 in Fashion (See Top 100 in Fashion) 671 in Girls' Hoodies",
+      "Customer reviews": "4.5 4.5 out of 5 stars (290) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function "
+    },
+    "store": {
+      "name": "NAME IT",
+      "url": "https://www.amazon.de/-/en/stores/Nameit/page/591D8109-F55E-46B4-BFD6-4609B8ADFB3F?lp_asin=B09XJFSJS9&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "variantCount": 34,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR",
+      "observedProductFacts": "Material composition\n80% cotton, 20% polyester\nCare instructions\nMachine Wash\nClosure type\nZipper\nWeave type\nPlain\nCountry of origin\nBangladesh\nAbout this item\nSweatshirt jacket from the Danish brand NAME IT for girls\n80% organic cotton, 20% polyester\nMade with organic cotton. This product is made with organic cotton. Organic cotton is grown without the use of harmful chemicals. When farming organic cotton, natural resources and farmers are protected.",
+      "observedAt": "2026-11-27T08:11:41.114Z",
+      "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+      "observedPrimaryAsin": "B09XJFSJS9",
+      "observedHeroImage": "https://m.media-amazon.com/images/I/41ITyLoTHOL._AC_SL1000_.jpg",
+      "candidateCategory": "kids-pullover-hoodie-without-pockets",
+      "observedDetailUrl": "https://www.amazon.de/dp/B09XJFSJS9?th=1&psc=1",
+      "observedExtraDescription": "Sweatshirt in grey from the Danish brand name it",
+      "observedSelectedColor": "Burnished Lilac",
+      "observedSelectedSize": "116",
+      "capturedAllFitTypes": [],
+      "capturedAllVariantCount": 34,
+      "normalPageObserved": true,
+      "selectedStyleScope": {
+        "color": "Burnished Lilac",
+        "style": null
+      },
+      "retainedVariantCount": 4,
+      "familyFingerprint": "1cbaf5c8108154562fb38c21e9c5e747543a66a5ab12acf4d9c5c979b7cf05dc",
+      "ageEvidence": {
+        "fitTypes": [],
+        "sizes": [
+          "104",
+          "110",
+          "116",
+          "98"
+        ]
+      },
+      "collectionReview": {
+        "task": "amazon-de-kids-hoodies-200-20261127",
+        "status": "qualified",
+        "category": "kids-pullover-hoodie-without-pockets",
+        "hood": true,
+        "zipper": false,
+        "pockets": false,
+        "evidence": "Child source sizes confirmed. Full-resolution front image shows ordinary hooded pullover, no zip, no front pocket or side pocket opening; source description does not list pockets. Category review 55",
+        "reviewedAt": "2026-11-27T08:15:51.202429+00:00"
+      }
+    },
+    "generatedSku": "5920453615348314"
+  },
+  "grouping": {
+    "groupId": "kids-top",
+    "material": "cotton",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1787322369866_0",
+  "createdAt": "2026-11-27T08:15:54.785Z",
+  "updatedAt": "2026-11-27T08:15:54.785Z",
+  "joomListings": []
+}

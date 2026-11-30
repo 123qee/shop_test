@@ -1,0 +1,36 @@
+{
+  "recommendation_id": "joom-new-original1-4373-observe-20261129",
+  "recorded_at": "2026-11-29T11:05:58.602019+08:00",
+  "event_type": "scheduled_readonly_followup",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/广告/2026-11-29/092846-joom-new-original1-4373-observe-20261129.json",
+  "previous_status": "观察中/降价未执行",
+  "status": "属性修复后观察；降价未执行",
+  "observation": {
+    "id": "joom-new-original1-4373-observe-20261129",
+    "scope": "商品",
+    "product_id": "6a868a318809ae01f99f4373",
+    "campaign_id": "6b08f6bd0c1d570007035c4c",
+    "current": {
+      "bid_cpm_usd": 0.65,
+      "daily_budget_usd": 5
+    },
+    "suggested": {
+      "bid_cpm_usd": 0.65,
+      "daily_budget_usd": 5
+    },
+    "conditional": {
+      "bid_cpm_usd": 0.6,
+      "relative_change": -0.0769230769
+    },
+    "status": "属性修复后观察；降价未执行",
+    "reason": "新原活动1当前明细2487曝光16点击0加购0购买$0.93；11/29已补Label和洗护、解除对应缺失，不能把修复前数据当修复后效果",
+    "review": "12/1复查修复后的新增量；再增加20点击仍无加购/购买并考虑14天归因，再讨论0.65→0.60",
+    "stop": "不重复从cpm2移出，该活动49条当前成员无此款",
+    "confidence": "中低"
+  },
+  "review_condition": "12/1复查修复后的新增量；再增加20点击仍无加购/购买并考虑14天归因，再讨论0.65→0.60",
+  "no_new_evidence_reason": null,
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-29/110558.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/广告/2026-11-29/110558.json"
+}

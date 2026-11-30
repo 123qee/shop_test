@@ -1,0 +1,130 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0GSGQR69N",
+  "sourceProductId": "B0GSGQR69N",
+  "title": "Name IT Girls Nkfmara Kpop SS Nreg Top Box Lnoos Sky Nkfmara Kpop SS Nreg Top Box Lnoos Sky (Pack of 1)",
+  "description": "The nkfmara K-Pop SS NREG Top Box LNOOS Sky is the perfect t-shirt for all little fashionistas. With its trendy design that embodies the K-pop style, it is ideal for any season. The comfortable fit and high-quality fabric ensure that children feel comfortable all day long. Whether in everyday life or on special occasions, this t-shirt can be combined in many ways and brings a touch of modernity to any wardrobe. An absolute must-have for fashion-conscious kids. Update your child's wardrobe with cool and fun tops that are perfect for everyday wear and special occasions. Jersey is a lightweight, stretchy fabric with a soft surface and interior for a comfortable feel and freedom of movement. Test. - Product type: top. - Neck: round neck. - Sleeves: short-sleeved. - Print: photo print for a realistic, detailed print, rubber print for softness - Fit: normal cut.",
+  "images": [
+    "https://m.media-amazon.com/images/I/7131oMmwV0L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61elba2LEkL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71ovlGwkXuL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31DNjCwH22L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21UPdBveW3L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31oWwV1jaeL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 14.15,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0GSGGRDTY",
+      "options": {
+        "Size": "122-128",
+        "Color": "bright white"
+      },
+      "price": 14.15
+    },
+    {
+      "sourceSkuId": "B0GSGW66KK",
+      "options": {
+        "Size": "158-164",
+        "Color": "bright white"
+      },
+      "price": 14.15
+    },
+    {
+      "sourceSkuId": "B0GSGNV6RF",
+      "options": {
+        "Size": "158-164",
+        "Color": "black"
+      },
+      "price": 14.15
+    },
+    {
+      "sourceSkuId": "B0GSGMVKMF",
+      "options": {
+        "Size": "146-152",
+        "Color": "black"
+      },
+      "price": 14.15
+    },
+    {
+      "sourceSkuId": "B0GSGWXTRM",
+      "options": {
+        "Size": "116",
+        "Color": "black"
+      },
+      "price": 14.15
+    },
+    {
+      "sourceSkuId": "B0GSGPT42T",
+      "options": {
+        "Size": "116",
+        "Color": "bright white"
+      },
+      "price": 14.15
+    },
+    {
+      "sourceSkuId": "B0GSGKLVSL",
+      "options": {
+        "Size": "146-152",
+        "Color": "bright white"
+      },
+      "price": 14.15
+    },
+    {
+      "sourceSkuId": "B0GSGKW8QX",
+      "options": {
+        "Size": "134-140",
+        "Color": "black"
+      },
+      "price": 14.15
+    },
+    {
+      "sourceSkuId": "B0GSGQR69N",
+      "options": {
+        "Size": "122-128",
+        "Color": "black"
+      },
+      "price": 14.15,
+      "image": "https://m.media-amazon.com/images/I/7131oMmwV0L._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0GSGBC7CB",
+      "options": {
+        "Size": "134-140",
+        "Color": "bright white"
+      },
+      "price": 14.15
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "13 Mar 2026",
+    "Manufacturer ": "Bestseller A/S",
+    "ASIN ": "B0GSGXSGSH",
+    "Item model number ": "13264031",
+    "Department ": "Girl's",
+    "Best Sellers Rank": "121,905 in Fashion (See Top 100 in Fashion) 138 in Girls' T-Shirts",
+    "Customer reviews": "5.0 5.0 out of 5 stars (1) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+  },
+  "store": {
+    "name": "NAME IT",
+    "url": "https://www.amazon.de/-/en/stores/Nameit/page/591D8109-F55E-46B4-BFD6-4609B8ADFB3F?lp_asin=B0GSGQR69N&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 10,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Product details Material composition 100% Cotton Care instructions Machine Wash Closure type Pull-on Neck style Crew neck Country of origin Bangladesh About this item Product type: top Print: Realistic and detailed photo print Print: soft rubber print Material composition: 100% cotton See more About this item",
+    "observedAt": "2026-11-27T06:03:44.559Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 10,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0GSGQR69N?th=1&psc=1",
+    "candidateCategory": "kids-short"
+  }
+}

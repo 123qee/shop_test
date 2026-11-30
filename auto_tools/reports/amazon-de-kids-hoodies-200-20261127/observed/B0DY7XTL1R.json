@@ -1,0 +1,69 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0DY7XTL1R",
+  "sourceProductId": "B0DY7XTL1R",
+  "title": "s.Oliver Hoodie with Back Print and Cuddly Inside",
+  "images": [
+    "https://m.media-amazon.com/images/I/51scNhc14FL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71HAJXPtGYL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61BL5u7CGOL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71R5oH5ghpL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51oljQ1UxyL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/6199uNFzoML._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21qSBJrnwiL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31NgF4lqqFL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31v50Pe1Q2L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21+I24JDAKL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21H5ZpYd0+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31DFSCxshJL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 27.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0DY7XTL1R",
+      "options": {
+        "Size": "170-176 Große Größen",
+        "Color": "9999_black"
+      },
+      "price": 27.99,
+      "image": "https://m.media-amazon.com/images/I/51scNhc14FL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0DY7XPY7S",
+      "options": {
+        "Size": "158-164 Große Größen",
+        "Color": "0406_creme"
+      },
+      "price": 27.99
+    }
+  ],
+  "attributes": {},
+  "store": {
+    "name": "s.Oliver",
+    "url": "https://www.amazon.de/-/en/stores/EntdeckedieWeltvonsOliver/page/3CC2D299-1AED-42E5-BE08-C32A70D74586?lp_asin=B0DY7XTL1R&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 2,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\nOuter Material: 90% Cotton, 10% Polyester; Cuff/Waistband: 95% Cotton, 5% Elastane\nCare instructions\nMachine Wash\nClosure type\nPull On\nWeave type\nPlain\nCountry of origin\nBangladesh\nAbout this item\nSweatshirt with hood",
+    "observedAt": "2026-11-27T08:12:57.353Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0DY7XTL1R",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/51scNhc14FL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0DY7XTL1R?th=1&psc=1",
+    "observedExtraDescription": "",
+    "observedSelectedColor": "9999_black",
+    "observedSelectedSize": "170-176 Große Größen",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 2,
+    "normalPageObserved": true
+  }
+}

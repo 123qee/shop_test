@@ -1,0 +1,376 @@
+{
+  "id": "bf698ecb-8a3a-4470-89c5-687398ca1438",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B07K733WTX",
+    "sourceProductId": "B07K733WTX",
+    "title": "Levi's Men's Long-Sleeved Original Housemark Tee T-Shirt",
+    "description": "The perfect basic for any outfit. This t-shirt has it all: soft jersey, a timeless silhouette and a legendary logo.",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41L3scPTdoL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61NXjP-PnjL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41YHukjYgXL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51o8OOPmVVL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81eDO9IlK7L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31I9HH7HW8L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31b92XfyYJL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F21iUh0WcuyL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F21dKXPEWqkL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F21DTCuCzPGL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61DVCt1brQL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 26.43,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0DPR4R8VK",
+        "options": {
+          "Size": "L",
+          "Color": "Tawny Port"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B07K75L6SK",
+        "options": {
+          "Size": "L",
+          "Color": "Cotton + Patch White"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B07LF5T7JV",
+        "options": {
+          "Size": "XL",
+          "Color": "Mineral Black"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B0CBNGJ984",
+        "options": {
+          "Size": "S",
+          "Color": "Sun-dried Tomato"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B07LF8RGSQ",
+        "options": {
+          "Size": "M",
+          "Color": "Mineral Black"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B07K7NZRBT",
+        "options": {
+          "Size": "XL",
+          "Color": "Cotton + Patch White"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B0CBNFGJZX",
+        "options": {
+          "Size": "XL",
+          "Color": "Sun-dried Tomato"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B07LF8NCZ2",
+        "options": {
+          "Size": "XXL",
+          "Color": "Mineral Black"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B07K7191P2",
+        "options": {
+          "Size": "M",
+          "Color": "Cotton + Patch White"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B0D5HQFSQ7",
+        "options": {
+          "Size": "XXL",
+          "Color": "Bluish Olive"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B07K6XSGZ2",
+        "options": {
+          "Size": "S",
+          "Color": "Cotton + Patch White"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B09MJ42TDD",
+        "options": {
+          "Size": "L",
+          "Color": "Bluish Olive"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B07LFG4NJJ",
+        "options": {
+          "Size": "M",
+          "Color": "Medium Grey Heather"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B09MJ5HJJ2",
+        "options": {
+          "Size": "XS",
+          "Color": "Bluish Olive"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B0DPR6GK9Z",
+        "options": {
+          "Size": "XL",
+          "Color": "Sunset Blue"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B0CBNFWQMG",
+        "options": {
+          "Size": "M",
+          "Color": "Sun-dried Tomato"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B07K71GJTJ",
+        "options": {
+          "Size": "XXL",
+          "Color": "Cotton + Patch Dress Blues"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B0BWFS4XJN",
+        "options": {
+          "Size": "M",
+          "Color": "Bluish Olive"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B0DPR6FZZB",
+        "options": {
+          "Size": "S",
+          "Color": "Sunset Blue"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B0CBNGM498",
+        "options": {
+          "Size": "L",
+          "Color": "Sun-dried Tomato"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B09MJ59FD4",
+        "options": {
+          "Size": "XL",
+          "Color": "Bluish Olive"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B0DPR3T6XK",
+        "options": {
+          "Size": "S",
+          "Color": "Tawny Port"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B07TV6Z217",
+        "options": {
+          "Size": "XS",
+          "Color": "Cotton + Patch Dress Blues"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B09MK5V973",
+        "options": {
+          "Size": "S",
+          "Color": "Bluish Olive"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B07K733WTX",
+        "options": {
+          "Size": "L",
+          "Color": "Cotton + Patch Dress Blues"
+        },
+        "price": 26.43,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41L3scPTdoL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B0DPR6JX9Z",
+        "options": {
+          "Size": "M",
+          "Color": "Tawny Port"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B0DPR62YKF",
+        "options": {
+          "Size": "XL",
+          "Color": "Tawny Port"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B07K711W4K",
+        "options": {
+          "Size": "XXL",
+          "Color": "Cotton + Patch White"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B07LFGFSZG",
+        "options": {
+          "Size": "S",
+          "Color": "Mineral Black"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B07K6XSGVX",
+        "options": {
+          "Size": "S",
+          "Color": "Cotton + Patch Dress Blues"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B0DPR4NWRJ",
+        "options": {
+          "Size": "M",
+          "Color": "Sunset Blue"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B07LF8RRH6",
+        "options": {
+          "Size": "L",
+          "Color": "Mineral Black"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B07TRM5LBB",
+        "options": {
+          "Size": "XS",
+          "Color": "Cotton + Patch White"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B07K72XMS4",
+        "options": {
+          "Size": "XL",
+          "Color": "Cotton + Patch Dress Blues"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B0CBNF3S58",
+        "options": {
+          "Size": "XS",
+          "Color": "Sun-dried Tomato"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B07TYH6D15",
+        "options": {
+          "Size": "XS",
+          "Color": "Mineral Black"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B07K75RX5J",
+        "options": {
+          "Size": "M",
+          "Color": "Cotton + Patch Dress Blues"
+        },
+        "price": 26.43
+      },
+      {
+        "sourceSkuId": "B0DPR6FNSC",
+        "options": {
+          "Size": "L",
+          "Color": "Sunset Blue"
+        },
+        "price": 26.43
+      }
+    ],
+    "attributes": {
+      "Product Dimensions ": "40.64 x 40.64 x 2.54 cm",
+      "Date First Available ": "11 Aug 2020",
+      "Manufacturer ": "Levi's",
+      "ASIN ": "B0CSBLCMSH",
+      "Item model number ": "72848-0010",
+      "Department ": "Men's",
+      "Best Sellers Rank": "4,604 in Fashion (See Top 100 in Fashion) 156 in Men's Tops, T-Shirts & Shirts",
+      "Customer reviews": "4.4 4.4 out of 5 stars (10,045) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, functi"
+    },
+    "store": {
+      "name": "Levi's",
+      "url": "https://www.amazon.de/-/en/stores/Levis%C2%AE/page/1921F995-0584-4711-ADE3-4BA6435E0CA7?lp_asin=B07K733WTX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "variantCount": 38,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR",
+      "observedProductFacts": "Material composition 100% Cotton Care instructions Machine Wash Closure type Pull On Neck style Crew Neck Country of origin Turkey About this item LEVI'S CLASSIC DESIGN: Soft jersey feel. Small embroidered Levi's Housemark logo. We work with the Better Cotton Initiative. Small embroidered Levi's hoverwendenmark logo We partner with the Better Cotton Initiative to improve cotton farming globally The essential T-shirt, perfected Finished with a subtle logo Matches all our jeans See more About this item",
+      "observedAt": "2026-11-27T03:34:01.196Z",
+      "collectionTask": "amazon-de-adults-200-20261126",
+      "browserFetchObserved": true,
+      "candidateCategory": "adult-long-sleeve",
+      "candidateGroup": "men-long-3"
+    },
+    "generatedSku": "4933152168644040"
+  },
+  "grouping": {
+    "groupId": "men-top",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-27T03:34:16.708Z",
+  "updatedAt": "2026-11-27T03:34:16.708Z",
+  "joomListings": []
+}

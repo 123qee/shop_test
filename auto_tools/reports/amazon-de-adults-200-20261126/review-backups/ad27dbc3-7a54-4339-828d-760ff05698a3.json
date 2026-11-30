@@ -1,0 +1,803 @@
+{
+  "id": "ad27dbc3-7a54-4339-828d-760ff05698a3",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B00EZ5IY9U",
+    "sourceProductId": "B00EZ5IY9U",
+    "title": "Pepe Jeans Men's Eggo Long N T-Shirt",
+    "description": "Our iconic Eggo Long N long sleeve ribbed crew neck T-shirt is made from pure cotton for everyday comfort. This T-shirt with the Pepe Jeans signature logo on the front pairs perfectly with our jeans for casual style.",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F511Y1FDitPL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51IP5c%2BnLYL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51YM2Nb34LL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41VrFjcyYJL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51ppdOWgGUL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F613qR9kzElL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F616YnH77IsL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31zwRKjpJuL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31aMAJbsESL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31MOGUT-lgL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31b4Af5854L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31KE-YQK2-L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31ZcrLyZgIL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71IH93KZUSL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 19.16,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B06XTHXG9D",
+        "options": {
+          "Size": "XS",
+          "Color": "Blue"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2J8JXTC",
+        "options": {
+          "Size": "M",
+          "Color": "Halk White"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS58W9DD",
+        "options": {
+          "Size": "XS",
+          "Color": "Beige (Ivory)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2J95799",
+        "options": {
+          "Size": "S",
+          "Color": "Brown (Khaki Beige)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0B64FY9F4",
+        "options": {
+          "Size": "S",
+          "Color": "Grey (Light Grey Marl)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2J8S2NL",
+        "options": {
+          "Size": "XS",
+          "Color": "Umber Green"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2J8V3CF",
+        "options": {
+          "Size": "XS",
+          "Color": "Halk White"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS5CWXW2",
+        "options": {
+          "Size": "M",
+          "Color": "Beige (Ivory)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2J99433",
+        "options": {
+          "Size": "XXL",
+          "Color": "Umber Green"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS4Y7T8P",
+        "options": {
+          "Size": "M",
+          "Color": "Black (Washed Black)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B09X1C86V2",
+        "options": {
+          "Size": "XXL",
+          "Color": "Bleach Pink"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0B64GBMMV",
+        "options": {
+          "Size": "XS",
+          "Color": "Grey (Light Grey Marl)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS529KBB",
+        "options": {
+          "Size": "XL",
+          "Color": "Green (Olive)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2J8KQBW",
+        "options": {
+          "Size": "XS",
+          "Color": "Brown (Light Beige)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS58X2XL",
+        "options": {
+          "Size": "XL",
+          "Color": "Brown (Sculpture)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0B64F3B2V",
+        "options": {
+          "Size": "XXL",
+          "Color": "Green (Casting)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2J9HCDJ",
+        "options": {
+          "Size": "M",
+          "Color": "Green (Military Green)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2J8RYS7",
+        "options": {
+          "Size": "XXL",
+          "Color": "Halk White"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2J96YLK",
+        "options": {
+          "Size": "S",
+          "Color": "Umber Green"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B00EZ5IY9U",
+        "options": {
+          "Size": "XL",
+          "Color": "Blue (Navy)"
+        },
+        "price": 19.16,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F511Y1FDitPL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B0C2J8MH27",
+        "options": {
+          "Size": "S",
+          "Color": "Green (Military Green)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0B64BQ5FV",
+        "options": {
+          "Size": "S",
+          "Color": "Green (Casting)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0B64BWR1S",
+        "options": {
+          "Size": "M",
+          "Color": "Green (Casting)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B06XTNKQQL",
+        "options": {
+          "Size": "XXL",
+          "Color": "Blue (Navy)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B00DJ815EA",
+        "options": {
+          "Size": "XL",
+          "Color": "White (White)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS4YNQ5H",
+        "options": {
+          "Size": "XL",
+          "Color": "Beige (Ivory)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B009R85JGG",
+        "options": {
+          "Size": "S",
+          "Color": "Black (Black)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0B64BN3XR",
+        "options": {
+          "Size": "XL",
+          "Color": "Grey (Light Grey Marl)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS4ZTCC1",
+        "options": {
+          "Size": "L",
+          "Color": "Beige (Ivory)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2J85FWK",
+        "options": {
+          "Size": "XXL",
+          "Color": "Green (Military Green)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0125UKDFE",
+        "options": {
+          "Size": "XS",
+          "Color": "Grey (Grey Marl)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS5933FV",
+        "options": {
+          "Size": "L",
+          "Color": "Brown (Sculpture)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS5BLZ59",
+        "options": {
+          "Size": "S",
+          "Color": "Beige (Ivory)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0B64FXB9P",
+        "options": {
+          "Size": "M",
+          "Color": "Grey (Light Grey Marl)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B009R85HX6",
+        "options": {
+          "Size": "XL",
+          "Color": "Grey (Grey Marl)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B09X1B76WK",
+        "options": {
+          "Size": "XL",
+          "Color": "Bleach Pink"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B00E8IDXCC",
+        "options": {
+          "Size": "M",
+          "Color": "Black/Sheer Joy"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2JBFPNR",
+        "options": {
+          "Size": "XXL",
+          "Color": "Brown (Khaki Beige)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS5BVNKS",
+        "options": {
+          "Size": "XS",
+          "Color": "Green (Olive)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0B64GHZHV",
+        "options": {
+          "Size": "XXL",
+          "Color": "Grey (Light Grey Marl)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0096FG5K4",
+        "options": {
+          "Size": "XL",
+          "Color": "Black (Black)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2JB5GGR",
+        "options": {
+          "Size": "L",
+          "Color": "Brown (Light Beige)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0096FG68A",
+        "options": {
+          "Size": "L",
+          "Color": "Blue (Navy)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS528V47",
+        "options": {
+          "Size": "XXL",
+          "Color": "Black (Washed Black)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2J8QZNM",
+        "options": {
+          "Size": "M",
+          "Color": "Brown (Light Beige)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS5SL89S",
+        "options": {
+          "Size": "S",
+          "Color": "Green (Olive)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2JB5Q1L",
+        "options": {
+          "Size": "XS",
+          "Color": "Green (Military Green)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B009FVOZSS",
+        "options": {
+          "Size": "M",
+          "Color": "Blue (Navy)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0125ULDE4",
+        "options": {
+          "Size": "XS",
+          "Color": "White (White)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B09X19NGWZ",
+        "options": {
+          "Size": "L",
+          "Color": "Bleach Pink"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2J71KMV",
+        "options": {
+          "Size": "L",
+          "Color": "Halk White"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2J9XCWY",
+        "options": {
+          "Size": "M",
+          "Color": "Umber Green"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2J7F9TT",
+        "options": {
+          "Size": "M",
+          "Color": "Brown (Khaki Beige)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2JCFXJF",
+        "options": {
+          "Size": "XL",
+          "Color": "Brown (Light Beige)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0B64S2VMH",
+        "options": {
+          "Size": "XS",
+          "Color": "Green (Casting)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS59QS81",
+        "options": {
+          "Size": "M",
+          "Color": "Green (Olive)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS57ZB6C",
+        "options": {
+          "Size": "L",
+          "Color": "Green (Olive)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B008YZBTWQ",
+        "options": {
+          "Size": "XXL",
+          "Color": "White (White)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B00FBO4DIU",
+        "options": {
+          "Size": "XXL",
+          "Color": "Grey (Grey Marl)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2J91YNS",
+        "options": {
+          "Size": "L",
+          "Color": "Green (Military Green)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2JCGC9W",
+        "options": {
+          "Size": "S",
+          "Color": "Halk White"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS4YY5VG",
+        "options": {
+          "Size": "XXL",
+          "Color": "Beige (Ivory)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2J8V2PD",
+        "options": {
+          "Size": "XL",
+          "Color": "Halk White"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS5P2NWR",
+        "options": {
+          "Size": "L",
+          "Color": "Black (Washed Black)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B00EZ5IYUY",
+        "options": {
+          "Size": "S",
+          "Color": "Blue (Navy)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2JB289Q",
+        "options": {
+          "Size": "XL",
+          "Color": "Brown (Khaki Beige)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B00DJ81IR4",
+        "options": {
+          "Size": "XXL",
+          "Color": "Black (Black)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B00E8IDS86",
+        "options": {
+          "Size": "M",
+          "Color": "White (White)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B00F395OQ8",
+        "options": {
+          "Size": "XS",
+          "Color": "Black (Black)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0B64DZNVV",
+        "options": {
+          "Size": "XL",
+          "Color": "Green (Casting)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2J8WSM4",
+        "options": {
+          "Size": "XXL",
+          "Color": "Brown (Light Beige)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2JBB92X",
+        "options": {
+          "Size": "S",
+          "Color": "Brown (Light Beige)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS5PYNG4",
+        "options": {
+          "Size": "XXL",
+          "Color": "Brown (Sculpture)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B008YES8DK",
+        "options": {
+          "Size": "S",
+          "Color": "White (White)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0B64F532W",
+        "options": {
+          "Size": "L",
+          "Color": "Grey (Light Grey Marl)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B00CKXRAQ2",
+        "options": {
+          "Size": "L",
+          "Color": "White (White)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS584375",
+        "options": {
+          "Size": "XL",
+          "Color": "Black (Washed Black)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2J7ZS2W",
+        "options": {
+          "Size": "XL",
+          "Color": "Umber Green"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2J7YQRZ",
+        "options": {
+          "Size": "XS",
+          "Color": "Brown (Khaki Beige)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS5G6B1Y",
+        "options": {
+          "Size": "XS",
+          "Color": "Black (Washed Black)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS5CY7VZ",
+        "options": {
+          "Size": "XXL",
+          "Color": "Green (Olive)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B009R85FAG",
+        "options": {
+          "Size": "S",
+          "Color": "Grey (Grey Marl)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS5PBN61",
+        "options": {
+          "Size": "S",
+          "Color": "Black (Washed Black)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B09X19RDLF",
+        "options": {
+          "Size": "M",
+          "Color": "Bleach Pink"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS5KXDKN",
+        "options": {
+          "Size": "XS",
+          "Color": "Brown (Sculpture)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2J8T3SD",
+        "options": {
+          "Size": "XL",
+          "Color": "Green (Military Green)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2J7ZGHG",
+        "options": {
+          "Size": "L",
+          "Color": "Brown (Khaki Beige)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B009FVOZ7O",
+        "options": {
+          "Size": "L",
+          "Color": "Black (Black)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0C2J9ZGH4",
+        "options": {
+          "Size": "L",
+          "Color": "Umber Green"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS4ZKB9S",
+        "options": {
+          "Size": "S",
+          "Color": "Brown (Sculpture)"
+        },
+        "price": 19.16
+      },
+      {
+        "sourceSkuId": "B0BS56TNQQ",
+        "options": {
+          "Size": "M",
+          "Color": "Brown (Sculpture)"
+        },
+        "price": 19.16
+      }
+    ],
+    "attributes": {
+      "Package Dimensions ": "1 x 1 x 1 cm; 1 g",
+      "Date First Available ": "29 April 2013",
+      "Manufacturer ": "Pepe Jeans",
+      "ASIN ": "B00JIKZYX6",
+      "Item model number ": "PM501217",
+      "Department ": "Men's",
+      "Best Sellers Rank": "19,643 in Fashion (See Top 100 in Fashion) 315 in Men's T-Shirts",
+      "Customer reviews": "4.5 4.5 out of 5 stars (6,039) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, functio"
+    },
+    "store": {
+      "name": "Pepe Jeans",
+      "url": "https://www.amazon.de/-/en/stores/PepeJeans/page/9BF7AEF7-53DB-457C-8DBB-E316067A0FEB?lp_asin=B00EZ5IY9U&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "variantCount": 91,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR",
+      "observedProductFacts": "Material composition 100% Cotton Care instructions Do not bleach, machine wash at 30 °C, tumble dry at low temperature, do not dry clean, cool iron, maximum 110 °C Closure type Not available Neck style Crew Neck Country of origin Portugal About this item Made from 100% sustainable cotton Long sleeve crew neck tee Regular fit Printed logo on chest See more About this item",
+      "observedAt": "2026-11-27T03:45:26.609Z",
+      "collectionTask": "amazon-de-adults-200-20261126",
+      "browserFetchObserved": true,
+      "candidateCategory": "adult-long-sleeve",
+      "candidateGroup": "men-long-4"
+    },
+    "generatedSku": "3898668307078971"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "原商品标题包含多种商品类型，请确认"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-27T03:45:40.090Z",
+  "updatedAt": "2026-11-27T03:45:40.090Z",
+  "joomListings": []
+}

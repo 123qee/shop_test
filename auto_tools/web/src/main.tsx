@@ -20,6 +20,9 @@ const MiaoshouQueuePage = React.lazy(() => import('./pages/miaoshou/MiaoshouQueu
 const MiaoshouSettingsPage = React.lazy(() => import('./pages/miaoshou/MiaoshouSettingsPage').then(m => ({ default: m.MiaoshouSettingsPage })));
 const MiaoshouDraftPage = React.lazy(() => import('./pages/miaoshou/MiaoshouDraftPage').then(m => ({ default: m.MiaoshouDraftPage })));
 const miaoshouPage = (element: React.ReactNode) => <React.Suspense fallback={<div className="empty-state">正在加载美客多工作区…</div>}>{element}</React.Suspense>;
+const LibraryPage = React.lazy(() => import('./pages/aliexpress/LibraryPage').then(module => ({ default: module.LibraryPage })));
+const InfringementPage = React.lazy(() => import('./pages/aliexpress/InfringementPage').then(module => ({ default: module.InfringementPage })));
+const aliExpressPage = (element: React.ReactNode) => <React.Suspense fallback={<div className="empty-state">正在加载速卖通素材工具…</div>}>{element}</React.Suspense>;
 
 const router = createBrowserRouter([
   {
@@ -32,6 +35,8 @@ const router = createBrowserRouter([
       { path: 'tasks', element: <PlannerPage mode="tasks" /> },
       { path: 'sources', element: <SourceProductLibrary /> },
       { path: 'aliexpress/auto-fill', element: <AliExpressAutoFillPage /> },
+      { path: 'aliexpress/library', element: aliExpressPage(<LibraryPage />) },
+      { path: 'aliexpress/infringement', element: aliExpressPage(<InfringementPage />) },
       { path: 'joom', element: <ProductList mode="browse" /> },
       { path: 'joom/publish-list', element: <ProductList mode="publish" /> },
       { path: 'joom/delete-list', element: <ProductList mode="remove" /> },

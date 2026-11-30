@@ -1,0 +1,87 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0FHWMYG9N",
+  "sourceProductId": "B0FHWMYG9N",
+  "title": "SALT AND PEPPER Boys' Sweat Jacket with Vehicles All Over Print T-Shirt",
+  "description": "Discover the sweat jacket for boys from Salt and Pepper. With its all-over print vehicles, this jacket is a real eye-catcher and makes little adventurer hearts beat faster. The tonal colours of the fire brigade print give the outfit a playful yet stylish touch. Practical details such as two front pockets and ribbed cuffs with contrasting stripes complete the design. The hood with contrasting lining and the zip provide extra comfort and protection. Made of soft sweat material, the jacket offers a comfortable feel and keeps your child warm and cosy. The fluffy inside provides additional cuddle factor. Ideal for everyday use or for exciting outdoor adventures. With this sweat jacket, your child is always well dressed.",
+  "images": [
+    "https://m.media-amazon.com/images/I/81MYYQ-EoXL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/812kjBrOUtL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81Gihbu57SL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41TFNRkBtwL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/4109H3ErpeL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/412d+ZVCBQL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 29.95,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0FHWNBW72",
+      "options": {
+        "Size": "128-134",
+        "Color": "True Navy"
+      },
+      "price": 29.95
+    },
+    {
+      "sourceSkuId": "B0FHWQ9JLJ",
+      "options": {
+        "Size": "92-98",
+        "Color": "True Navy"
+      },
+      "price": 29.95
+    },
+    {
+      "sourceSkuId": "B0FHWMYG9N",
+      "options": {
+        "Size": "104-110",
+        "Color": "True Navy"
+      },
+      "price": 29.95,
+      "image": "https://m.media-amazon.com/images/I/81MYYQ-EoXL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0FHWHHFC2",
+      "options": {
+        "Size": "116-122",
+        "Color": "True Navy"
+      },
+      "price": 29.95
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "17 July 2025",
+    "Manufacturer ": "Müller und Partner Textilgroßhandel GmbH",
+    "ASIN ": "B0FHWBYCVQ",
+    "Item model number ": "55520187410",
+    "Department ": "Boy's",
+    "Best Sellers Rank": "315,182 in Fashion (See Top 100 in Fashion) 630 in Boys' Hoodies"
+  },
+  "store": {
+    "name": "SALT AND PEPPER",
+    "url": "https://www.amazon.de/-/en/stores/SALTANDPEPPERbyKidsPark/page/ACD52CCB-EEAE-4E1A-8294-80AF4E8DBFED?lp_asin=B0FHWMYG9N&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 4,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n70% Cotton, 30% Polyester\nCare instructions\nMachine Wash\nWeave type\nPlain\nNeck style\nHooded Neck\nCountry of origin\nBangladesh\nAbout this item\nBoys' sweatshirt from SALT AND PEPPER\nVehicles All Over Print\nTony colours with fire brigade design\nPractical pockets and ribbed cuffs\nHood with contrasting lining",
+    "observedAt": "2026-11-27T07:50:38.454Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0FHWMYG9N",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/81MYYQ-EoXL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0FHWMYG9N?th=1&psc=1",
+    "observedExtraDescription": "Discover the sweat jacket for boys from Salt and Pepper. With its all-over print vehicles, this jacket is a real eye-catcher and makes little adventurer hearts beat faster. The tonal colours of the fire brigade print give the outfit a playful yet stylish touch. Practical details such as two front pockets and ribbed cuffs with contrasting stripes complete the design. The hood with contrasting lining and the zip provide extra comfort and protection. Made of soft sweat material, the jacket offers a comfortable feel and keeps your child warm and cosy. The fluffy inside provides additional cuddle factor. Ideal for everyday use or for exciting outdoor adventures. With this sweat jacket, your child is always well dressed.",
+    "observedSelectedColor": "True Navy",
+    "observedSelectedSize": "104-110",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 4,
+    "normalPageObserved": true
+  }
+}

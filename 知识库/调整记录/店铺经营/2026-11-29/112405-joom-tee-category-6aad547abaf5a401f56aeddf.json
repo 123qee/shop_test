@@ -1,0 +1,23 @@
+{
+  "recommendation_id": "joom-tee-category-6aad547abaf5a401f56aeddf",
+  "product_id": "6aad547abaf5a401f56aeddf",
+  "status": "待确认",
+  "event_type": "missing_real_images_rechecked",
+  "before": "等待真实短袖图片；类目未修复",
+  "after": "仍6图，编辑版照片无效/所有国家、丹麦限制；旧在售11/26版本保留至12/28，类目仍卫衣",
+  "captured_at": "2026-11-29T03:16:31.263Z",
+  "review_condition": "收到可验证短袖原图或供应链接后再修图片和提交正确类目；未实际修改",
+  "rules": [
+    "S02",
+    "S03",
+    "S04",
+    "S06",
+    "S10",
+    "S12"
+  ],
+  "recorded_at": "2026-11-29T11:24:05.194501+08:00",
+  "business_changes_this_run": false,
+  "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-29/112405.json",
+  "rule_verified_on": "2026-11-26",
+  "rule_scope": "中国卖家服装类目；逐目的国及商品适用，项目建议不等于平台效果保证"
+}

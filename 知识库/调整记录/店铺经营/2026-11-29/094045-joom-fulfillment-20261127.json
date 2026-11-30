@@ -1,0 +1,24 @@
+{
+  "recommendation_id": "joom-fulfillment-20261127",
+  "recorded_at": "2026-11-29T09:40:45.857289+08:00",
+  "event_type": "user_requested_joom_readonly_followup",
+  "status": "当前状态已复核/未代操作",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/店铺经营/2026-11-29/093151-joom-fulfillment-20261127.json",
+  "observation": {
+    "id": "joom-fulfillment-20261127",
+    "priority": "P1",
+    "scope": "33待处理及33已建面单",
+    "status": "当前状态已复核/未代操作",
+    "evidence": "待上网共66，明细33待处理+33已创建面单；即将取消0",
+    "action": "按剩余倒计时排处理顺序；已建面单确认真实交运和扫描，不把打印面单当完成上网。",
+    "review": "今天；剩余数字79至182单位未核，不自行推算具体日期",
+    "rules": [
+      "S33",
+      "S34"
+    ],
+    "confidence": "数量高、时效单位待确认"
+  },
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/店铺经营/2026-11-29/094045.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-29/094045.json"
+}

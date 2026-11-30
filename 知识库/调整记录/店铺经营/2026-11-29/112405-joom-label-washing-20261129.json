@@ -1,0 +1,20 @@
+{
+  "recommendation_id": "joom-label-washing-20261129",
+  "status": "观察中",
+  "event_type": "same_day_execution_evidence_review",
+  "before": "Label缺5款，洗护缺3款",
+  "after": "已修复：Label Yes×5，机洗说明×3；缺失诊断均0，在售核验通过",
+  "captured_at": null,
+  "evidence": "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-29/缺失标签与洗护补齐/执行核验.json",
+  "review_condition": "12/2、12/6查生效后表现；后续简化文案必须保留真实Label和洗护；不从修复前数据判效果",
+  "rules": [
+    "S03",
+    "S09",
+    "S10"
+  ],
+  "recorded_at": "2026-11-29T11:24:05.194501+08:00",
+  "business_changes_this_run": false,
+  "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-29/112405.json",
+  "rule_verified_on": "2026-11-26",
+  "rule_scope": "中国卖家服装类目；逐目的国及商品适用，项目建议不等于平台效果保证"
+}

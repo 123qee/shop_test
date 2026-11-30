@@ -1,0 +1,89 @@
+{
+  "platform": "Joom",
+  "batch": 6,
+  "checkedAt": "2026-11-26T09:10:39.967Z",
+  "products": [
+    {
+      "order": 27,
+      "id": "6ab0de7e3da82a014a5b5217",
+      "submitted": true,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantInvariant": true,
+      "imagesExpected": true,
+      "attributesExpected": true,
+      "beforeState": "warning",
+      "afterState": "pending",
+      "hasActiveVersion": true,
+      "afterUpdated": "2026-11-26T09:10:40Z",
+      "reviewCodes": [
+        "J1172",
+        "J1103"
+      ],
+      "imageCountBefore": 6,
+      "imageCountAfter": 5
+    },
+    {
+      "order": 28,
+      "id": "6aad47c3c423af01296b808d",
+      "submitted": true,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantInvariant": true,
+      "imagesExpected": true,
+      "attributesExpected": true,
+      "beforeState": "warning",
+      "afterState": "pending",
+      "hasActiveVersion": true,
+      "afterUpdated": "2026-11-26T09:10:41Z",
+      "reviewCodes": [
+        "J1140",
+        "J1172",
+        "J1055"
+      ],
+      "imageCountBefore": 4,
+      "imageCountAfter": 4
+    },
+    {
+      "order": 29,
+      "id": "6aad3c73fb803b01aabdbf08",
+      "submitted": true,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantInvariant": true,
+      "imagesExpected": true,
+      "attributesExpected": true,
+      "beforeState": "warning",
+      "afterState": "pending",
+      "hasActiveVersion": true,
+      "afterUpdated": "2026-11-26T09:10:40Z",
+      "reviewCodes": [
+        "J1140",
+        "J1172",
+        "J1103"
+      ],
+      "imageCountBefore": 6,
+      "imageCountAfter": 5
+    },
+    {
+      "order": 30,
+      "id": "6aba58eb5ef7d90176397e63",
+      "submitted": true,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantInvariant": true,
+      "imagesExpected": true,
+      "attributesExpected": true,
+      "beforeState": "warning",
+      "afterState": "pending",
+      "hasActiveVersion": true,
+      "afterUpdated": "2026-11-26T09:10:41Z",
+      "reviewCodes": [
+        "J1172",
+        "J1055"
+      ],
+      "imageCountBefore": 6,
+      "imageCountAfter": 6
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0HRCPMDMG",
+  "sourceProductId": "B0HRCPMDMG",
+  "title": "Pokémon Pikachu Boys' Sweat Jacket Hoodie Size 98-128 Pullover Warm Winter Hooded Jacket with Zip Children's Gift",
+  "description": "With this cool Pokémon hooded sweatshirt in a sporty college look, little trainers are well equipped for any adventure. The two-tone sweat jacket in dove blue and dark blue impresses on the front with a large \"P\" patch with Pikachu motif, a Pokéball print and a yellow flash on the sleeve. A real eye-catcher is the back with the large \"0025\" Pokédex print in Pikachu design and the Pokémon lettering. Thanks to the full-length zip, cosy hood, practical side pockets and elastic striped cuffs, the jacket offers high wearing comfort for nursery, school and leisure.",
+  "images": [
+    "https://m.media-amazon.com/images/I/611qiubjF8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/611hCq7pVDL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61wy2tCZGBL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31ZzjAuXvWL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41V9EQ7Q0AL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51KWkmxdtTL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/3198HfZXIDL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/415fGX9W-ML._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51mbSFdZXQL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 27,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0HRCPMDMG",
+      "options": {
+        "Size": "128",
+        "Color": "Blue"
+      },
+      "price": 27,
+      "image": "https://m.media-amazon.com/images/I/611qiubjF8L._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0HRCHLBPT",
+      "options": {
+        "Size": "98",
+        "Color": "Blue"
+      },
+      "price": 27
+    },
+    {
+      "sourceSkuId": "B0HRCQQQPN",
+      "options": {
+        "Size": "116",
+        "Color": "Blue"
+      },
+      "price": 27
+    },
+    {
+      "sourceSkuId": "B0HRCFNXX7",
+      "options": {
+        "Size": "104",
+        "Color": "Blue"
+      },
+      "price": 27
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "9 Nov 2026",
+    "Manufacturer ": "E plus M",
+    "ASIN ": "B0HRBYCVP4",
+    "Item model number ": "0025",
+    "Department ": "Girl's",
+    "Best Sellers Rank": "413,696 in Fashion (See Top 100 in Fashion) 824 in Boys' Hoodies"
+  },
+  "store": {
+    "name": "Brand: E PLUS M",
+    "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=E+PLUS+M"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 4,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n60% cotton, brushed fleece 260 g/m²\nCare instructions\nMachine Wash\nWeave type\nOxford\nNeck style\nHooded Neck\nCountry of origin\nChina\nAbout this item\nOfficial Pokémon Design: Detailed prints on front and back with Pikachu, Pokéball, Lightning motif\nSPORTY COLLEGE STYLE: Modern pigeon blue and dark blue color combination with striped rib knit cuffs at hem and sleeves.\nComfortable to wear: Pleasantly soft and easy-care material made of 100% polyester for a comfortable feel all day long.\nPractical features: full-length front zip for easy on and off, warm hood and two side pockets.\nPerfect fit for children: available in children's sizes 98 to 128 (approx. 3 to 8 years) - ideal as a transitional jacket or to put on.\nSee more\nAbout this item",
+    "observedAt": "2026-11-27T07:58:43.538Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0HRCPMDMG",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/611qiubjF8L._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0HRCPMDMG?th=1&psc=1",
+    "observedExtraDescription": "With this cool Pokémon hooded sweatshirt in a sporty college look, little trainers are well equipped for any adventure. The two-tone sweat jacket in dove blue and dark blue impresses on the front with a large \"P\" patch with Pikachu motif, a Pokéball print and a yellow flash on the sleeve. A real eye-catcher is the back with the large \"0025\" Pokédex print in Pikachu design and the Pokémon lettering. Thanks to the full-length zip, cosy hood, practical side pockets and elastic striped cuffs, the jacket offers high wearing comfort for nursery, school and leisure.",
+    "observedSelectedColor": "Blue",
+    "observedSelectedSize": "128",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 4,
+    "normalPageObserved": true
+  }
+}

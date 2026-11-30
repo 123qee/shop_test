@@ -1,0 +1,102 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B09LLPL5DB",
+  "sourceProductId": "B09LLPL5DB",
+  "title": "LEGO Unisex Children's Hoodie",
+  "description": "Soft LEGO® City sweat jacket made of cotton with hood and ribbed cuffs. Cool all-over print.",
+  "images": [
+    "https://m.media-amazon.com/images/I/81OhM5OyjWL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/8153QkMlV6L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91sgsxujvzL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/816wxhqqkeL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41k3ug+xENL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51HNl59NniL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51SI1dP19uL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41x3YZsAmAL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 47.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B09LLX8CKC",
+      "options": {
+        "Size": "122",
+        "Color": "912"
+      },
+      "price": 47.99
+    },
+    {
+      "sourceSkuId": "B09LLPL5DB",
+      "options": {
+        "Size": "116",
+        "Color": "912"
+      },
+      "price": 47.99,
+      "image": "https://m.media-amazon.com/images/I/81OhM5OyjWL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B09LLF75XQ",
+      "options": {
+        "Size": "140",
+        "Color": "577"
+      },
+      "price": 47.99
+    },
+    {
+      "sourceSkuId": "B09LLQLFTD",
+      "options": {
+        "Size": "116",
+        "Color": "577"
+      },
+      "price": 47.99
+    },
+    {
+      "sourceSkuId": "B09LLTB816",
+      "options": {
+        "Size": "134",
+        "Color": "577"
+      },
+      "price": 47.99
+    },
+    {
+      "sourceSkuId": "B09LLSHBTQ",
+      "options": {
+        "Size": "152",
+        "Color": "577"
+      },
+      "price": 47.99
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "11 Nov 2021",
+    "Manufacturer ": "KABOOKI A/S",
+    "ASIN ": "B09LMKY349",
+    "Item model number ": "12010640",
+    "Department ": "Unisex Kids",
+    "Best Sellers Rank": "1,566,519 in Fashion (See Top 100 in Fashion) 2,854 in Boys' Hoodies",
+    "Customer reviews": "4.2 4.2 out of 5 stars (27) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 6,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n100% Cotton\nCare instructions\nMachine Wash\nClosure type\nZipper\nWeave type\nBraided\nAbout this item\n100% cotton knitted.\nSweatshirt fabric, 240 g/m², unroughened inside.\nYKK main zip.",
+    "observedAt": "2026-11-27T08:10:37.446Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B09LLPL5DB",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/81OhM5OyjWL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B09LLPL5DB?th=1&psc=1",
+    "observedExtraDescription": "Soft LEGO® City sweat jacket made of cotton with hood and ribbed cuffs. Cool all-over print.",
+    "observedSelectedColor": "912",
+    "observedSelectedSize": "116",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 6,
+    "normalPageObserved": true
+  }
+}

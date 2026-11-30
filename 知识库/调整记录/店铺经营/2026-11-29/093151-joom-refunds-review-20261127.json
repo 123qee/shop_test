@@ -1,0 +1,24 @@
+{
+  "recommendation_id": "joom-refunds-review-20261127",
+  "recorded_at": "2026-11-29T09:31:51.161905+08:00",
+  "event_type": "followup_blocked_manual_browser_takeover",
+  "status": "建议未执行/待退款明细",
+  "last_known_status": "观察中/建议未执行",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/店铺经营/2026-11-27/115150-joom-refunds-review-20261127.json",
+  "business_changes_this_run": false,
+  "current_live_verification": null,
+  "observation": {
+    "id": "joom-refunds-review-20261127",
+    "priority": "P1",
+    "scope": "Joom / jwh second",
+    "status": "建议未执行/待退款明细",
+    "evidence": "同日广告任务已读10/3–11/27滚动退款5/145=3.45%、退款GMV39.98美元；11/27经营快照为3/127=2.36%，窗口不同。",
+    "action": "浏览器归还后优先按退款原因和商品核对，确认错货、尺码、物流或其他原因，再提出商品或履约修复。",
+    "expected": "减少售后损失",
+    "review": "恢复浏览器后当天；不能将滚动差值当新增2单，不能直接扣本期广告销售额",
+    "confidence": "汇总中高、原因低"
+  },
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/店铺经营/2026-11-29/093151.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-29/093151.json",
+  "review_condition": "用户完成登录并返回浏览器控制后复核；未执行建议不叠加，历史已生效事实不撤销"
+}

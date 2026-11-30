@@ -1,0 +1,96 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0F8J7MTVN",
+  "sourceProductId": "B0F8J7MTVN",
+  "title": "Marvel Spiderman Boys Girls Kids Cotton Zip Up Hoodie",
+  "description": "SPIDERMAN HOODIE FOR BOYS AND GIRLS - This cool kids hoodie features a stunning Spiderman print and is made from 100% soft cotton. This would be an ideal gift for any young Marvel fan",
+  "images": [
+    "https://m.media-amazon.com/images/I/71SxjYXNEUL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/911npbM+gZL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81m2tdzulBL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41gH9y4UjNL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51tSSU3VvSL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41M-4Yb7aTL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 34.63,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0F8JBCSJP",
+      "options": {
+        "Size": "7-8 Jahre"
+      },
+      "price": 34.63
+    },
+    {
+      "sourceSkuId": "B0F8JCMCZC",
+      "options": {
+        "Size": "3-4 Jahre"
+      },
+      "price": 34.63
+    },
+    {
+      "sourceSkuId": "B0F8JB3FGN",
+      "options": {
+        "Size": "5-6 Jahre"
+      },
+      "price": 34.63
+    },
+    {
+      "sourceSkuId": "B0F8J7MTVN",
+      "options": {
+        "Size": "6-7 Jahre"
+      },
+      "price": 34.63,
+      "image": "https://m.media-amazon.com/images/I/71SxjYXNEUL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0F8JDB7DT",
+      "options": {
+        "Size": "2-3 Jahre"
+      },
+      "price": 34.63
+    },
+    {
+      "sourceSkuId": "B0F8JCZK1V",
+      "options": {
+        "Size": "4-5 Jahre"
+      },
+      "price": 34.63
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "30 May 2025",
+    "Manufacturer ": "TDP Textiles",
+    "ASIN ": "B0FBHXMKK2",
+    "Department ": "Boy's",
+    "Best Sellers Rank": "999,187 in Fashion (See Top 100 in Fashion) 1,855 in Boys' Hoodies",
+    "Customer reviews": "4.7 4.7 out of 5 stars (49) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "store": {
+    "name": "Marvel",
+    "url": "https://www.amazon.de/-/en/stores/MARVEL/page/A2F20140-D263-4640-8AE2-CE07B4536B2D?lp_asin=B0F8J7MTVN&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 6,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n100% Cotton\nCare instructions\nMachine Wash\nClosure type\nZipper\nWeave type\nPlain\nAbout this item\nSPIDERMAN HOODIE FOR BOYS AND GIRLS - This cool kids hoodie features a stunning Spiderman print and is made from 100% soft cotton. This would be an ideal gift for any young Marvel fan\nAvailable in a variety of sizes 2-3 Years, 3-4 Years, 4-5 Years, 5-6 Years, 6-7 Years, 7-8 Years\nOfficially licensed product exclusively for Marvel pyjama factory",
+    "observedAt": "2026-11-27T07:51:06.219Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0F8J7MTVN",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/71SxjYXNEUL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0F8J7MTVN?th=1&psc=1",
+    "observedExtraDescription": "SPIDERMAN HOODIE FOR BOYS AND GIRLS - This cool kids hoodie features a stunning Spiderman print and is made from 100% soft cotton. This would be an ideal gift for any young Marvel fan",
+    "observedSelectedSize": "6-7 Jahre",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 6,
+    "normalPageObserved": true
+  }
+}

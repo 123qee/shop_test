@@ -1,0 +1,104 @@
+{
+  "requested_at": "2026-11-27T10:52:45.188073+08:00",
+  "status": "completed",
+  "platform": "Joom",
+  "requested_action": "停用当前运行的CPA活动，按原商品和预算建立CPM替代活动",
+  "confirmed_cpm_bid_usd_per_1000": 0.65,
+  "preserve_daily_budget": true,
+  "keep_previously_paused_campaigns_off": true,
+  "business_changes": [],
+  "execution_checks": [
+    "刷新筛选CPA活动，核对活性状态与全部分页",
+    "逐活动保存原设置、预算、商品ID与竞价",
+    "创建等预算同商品CPM替代活动，逐商品初始竞价0.65",
+    "关闭原CPA并确认新CPM开启，避免同时运行",
+    "读回核对商品集合、预算、竞价、活动状态；保存截图与旧新ID映射"
+  ],
+  "notes": "仅本次明确授权；不改变今后定时监控的只读权限",
+  "archive_dir": "/Users/didi/Desktop/s_test/shop_test/知识库/执行记录/广告/2026-11-27/CPA转CPM-110041",
+  "mappings": [
+    {
+      "old_id": "6a9a9db5a7e89c0007872164",
+      "new_id": "6b08f2327e92ec00074ee71c",
+      "name": "热销产品",
+      "products": 1,
+      "daily_budget": 5,
+      "cpm_bid": 0.65,
+      "old_disabled": true,
+      "new_active": true
+    },
+    {
+      "old_id": "6abdada863e0d400072905cf",
+      "new_id": "6b08f4c2822a8100076cb377",
+      "name": "童装卫衣竞价15%",
+      "source_products": 209,
+      "products": 148,
+      "excluded_inactive": 61,
+      "daily_budget": 5,
+      "cpm_bid": 0.65,
+      "old_disabled": true,
+      "new_active": true
+    },
+    {
+      "old_id": "6aac7aa210e2ac00077587fd",
+      "new_id": "6b08f574822a8100076cb37a",
+      "name": "CPM替代_蒋卫华二店_1127",
+      "source_products": 500,
+      "products": 455,
+      "excluded_inactive": 45,
+      "daily_budget": 5,
+      "cpm_bid": 0.65,
+      "old_disabled": true,
+      "new_active": true
+    },
+    {
+      "old_id": "6a9d3599b5cfff0007d9fca1",
+      "new_id": "6b08f5d090b25a0007fdbda6",
+      "name": "CPM替代_童装卫衣_1127",
+      "source_products": 192,
+      "products": 137,
+      "excluded_inactive": 55,
+      "daily_budget": 5,
+      "cpm_bid": 0.65,
+      "old_disabled": true,
+      "new_active": true
+    },
+    {
+      "old_id": "6a8cd24de84d9f0007cae4cb",
+      "new_id": "6b08f6bd0c1d570007035c4c",
+      "name": "CPM替代_原活动1_1127",
+      "source_products": 440,
+      "products": 378,
+      "excluded_inactive": 62,
+      "daily_budget": 5,
+      "cpm_bid": 0.65,
+      "old_disabled": true,
+      "new_active": true
+    },
+    {
+      "old_id": "6a88653b1c9ca4000752a6cf",
+      "new_id": "6b08f77290b25a0007fdbda8",
+      "name": "CPM替代_折扣活动_1127",
+      "source_products": 182,
+      "products": 156,
+      "excluded_inactive": 26,
+      "daily_budget": 5,
+      "cpm_bid": 0.65,
+      "old_disabled": true,
+      "new_active": true
+    }
+  ],
+  "completed_at": "2026-11-27T11:24:27.461595+08:00",
+  "retained_product_memberships": 1275,
+  "retained_unique_products": 1013,
+  "excluded_product_memberships": 249,
+  "verification": {
+    "fresh_cpa_all_off": true,
+    "fresh_new_cpm_all_on": true,
+    "other_58_campaign_statuses_unchanged": true,
+    "all_saved_product_bids_usd": 0.65,
+    "replacement_daily_budget_total_usd": 30,
+    "source_daily_budget_total_usd": 30,
+    "source_original_start_dates_inherited": true
+  }
+}

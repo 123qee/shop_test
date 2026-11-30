@@ -1,0 +1,114 @@
+{
+  "verified_at": "2026-11-26T15:40:26+08:00",
+  "tested_extension": "0.4.0+20261126-153209",
+  "source": "https://erp2.cnfth.com/#/product/aliexpress/acquisition/box?Platform=AliExpress",
+  "result": {
+    "selected": 2,
+    "saved_drafts": 2,
+    "published": 0,
+    "queue": "completed",
+    "refreshed_and_verified": true
+  },
+  "user_decisions": {
+    "size_chart": "跳过并保留原值；用户确认该字段不影响草稿保存"
+  },
+  "products": [
+    {
+      "product_id": "28574325",
+      "title": "Men's Summer 100% Pure Cotton Fashionable Casual Loose Deer and Forest Print Sports Round Neck Short Sleeved T-Shirt Top",
+      "original_title_length": 120,
+      "saved_title_length": 120,
+      "sku_count": 16,
+      "sku_codes_filled": 16,
+      "brand": "NONE",
+      "origin": "Mainland China",
+      "province": "Jiangxi",
+      "material": "COTTON 100%",
+      "retail_cny": 85,
+      "cargo_cny": 45,
+      "inventory_per_sku": 999,
+      "sku_weight_kg": 0.22,
+      "sku_dimensions_cm": [
+        20,
+        20,
+        2
+      ],
+      "package_weight_kg": 0.22,
+      "package_dimensions_cm": [
+        15,
+        15,
+        2
+      ],
+      "physical_label_persisted": true,
+      "marketing_images": [
+        {
+          "ratio": "1:1",
+          "width": 1340,
+          "height": 1340,
+          "first_item_filled": true
+        },
+        {
+          "ratio": "3:4",
+          "width": 750,
+          "height": 1000,
+          "first_item_filled": true
+        }
+      ],
+      "mobile_detail_blocks": 11,
+      "size_chart": ""
+    },
+    {
+      "product_id": "28574332",
+      "title": "2026 Summer Men's T Shirts Fashion T Shirt Graphic Basic Vintage Couple Short Sleeve T Shirt Breathable Hip-Hop Unisex Big Size",
+      "original_title_length": 184,
+      "saved_title_length": 127,
+      "sku_count": 8,
+      "sku_codes_filled": 8,
+      "brand": "NONE",
+      "origin": "Mainland China",
+      "province": "Jiangxi",
+      "material": "COTTON 100%",
+      "retail_cny": 85,
+      "cargo_cny": 45,
+      "inventory_per_sku": 999,
+      "sku_weight_kg": 0.22,
+      "sku_dimensions_cm": [
+        20,
+        20,
+        2
+      ],
+      "package_weight_kg": 0.22,
+      "package_dimensions_cm": [
+        15,
+        15,
+        2
+      ],
+      "physical_label_persisted": true,
+      "marketing_images": [
+        {
+          "ratio": "1:1",
+          "width": 1000,
+          "height": 1000,
+          "first_item_filled": true
+        },
+        {
+          "ratio": "3:4",
+          "width": 750,
+          "height": 1000,
+          "first_item_filled": true
+        }
+      ],
+      "mobile_detail_blocks": 11,
+      "size_chart": ""
+    }
+  ],
+  "checks": {
+    "typecheck": "passed",
+    "regression_tests": 49,
+    "regression_passed": 49,
+    "build": "passed",
+    "git_diff_check": "passed"
+  },
+  "screenshot": "erp-batch-fill-20261126-verified.png",
+  "data_hygiene": "仅记录商品字段及核验状态；不保存登录令牌、Cookie、客户资料或带凭据的图片地址"
+}

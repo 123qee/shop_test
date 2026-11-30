@@ -1,0 +1,130 @@
+{
+  "completedAt": "2026-11-27T11:52:01.578797+08:00",
+  "source": "amazon.de",
+  "target": 200,
+  "qualifiedCount": 200,
+  "rawNewRecords": 216,
+  "excludedCount": 16,
+  "categories": {
+    "adult-long-sleeve": 120,
+    "adult-crew-sweatshirt": 80
+  },
+  "baselineExcluded": 207,
+  "checks": {
+    "databaseRoundTrip": true,
+    "uniqueAsins": true,
+    "uniqueMainImages": true,
+    "uniqueCompositePrintAssetsPerCategory": true,
+    "nonMerchVariantFamiliesDistinct": true,
+    "primaryImagesDownloadedAndVisuallyReviewed": true,
+    "adultSizesPresent": true,
+    "adultLongSleeveOrCrewneckVisualReview": true,
+    "published": false,
+    "templatesConfirmed": false
+  },
+  "imageRepairs": 41,
+  "sizeRepairs": 6,
+  "excluded": [
+    {
+      "id": "2d94dc03-ddcf-4a83-b71a-1f4fdd768faa",
+      "asin": "B0HKJ9R5M5",
+      "title": "Personalisierte Sweatshirt Herren - Casual Pullover Selbst Gestalten mit Foto Text Vorder/Rückseite, Custom Arbeitspullover Herbst Outfit Sport Oberteile Langarmshirt Pulli Sweater Longsleeve",
+      "reason": "定制占位图，未展示确定的成品印花设计"
+    },
+    {
+      "id": "b990985d-f17f-427f-a4e1-614e59e43a64",
+      "asin": "B0GSQ2T1K8",
+      "title": "Long Sleeve Men's Printed T-Shirts T-Shirt Long Sleeve T-Shirt with Crew Neck Breathable Long Shirt Leisure Tops Fashionable Tops Lightweight Sports Shirt Plain Clothing Leisure Suit",
+      "reason": "与B0FR95KD7D的非Merch变体ASIN重叠，同商品族，仅保留一款"
+    },
+    {
+      "id": "0d40089f-3b59-43d9-b360-b766055d97a0",
+      "asin": "B0G359VL32",
+      "title": "Cimpress Personalised Men's Long Sleeve T-Shirt",
+      "reason": "定制占位图，未展示确定的成品印花设计"
+    },
+    {
+      "id": "0adf682f-be75-4f39-892b-9a6e203512be",
+      "asin": "B0CL55NXRV",
+      "title": "AC/DC Rock Music Band Back In Black Logo Long Sleeve Shirt, blue",
+      "reason": "主图请求返回404，未通过图片可用性复核"
+    },
+    {
+      "id": "694fd1c4-a1f6-4d04-b08a-c435537f0243",
+      "asin": "B076PJ8RLK",
+      "title": "behype. Great-AV 30-0663 Men's Long-Sleeved T-Shirt",
+      "reason": "实图为纽扣半开襟款，超出本次圆领长袖范围"
+    },
+    {
+      "id": "07c0a74b-81b8-4ad1-bba4-02463c13da5b",
+      "asin": "B0FLDF45V2",
+      "title": "Holure Men's 1/3/5 Pack Cotton Shirts for Men, Long Sleeve Crew Neck Casual T-Shirts, Classic Regular Fit Shirts, Winter Basics",
+      "reason": "多件组合装，不计为单款参考"
+    },
+    {
+      "id": "7e1bd1a7-e872-44c6-9888-ab849ce5b584",
+      "asin": "B0G4WRT798",
+      "title": "Valentine's Day Shirt for Men Long Sleeve Valentine Shirts Men's Shirts with Hearts Heart Printed Men's Shirt Lightweight Fashion Casual Shirt Leisure Tops Breathable Shirts Regular Fit",
+      "reason": "实图为翻领全纽扣衬衫，超出本次圆领长袖范围"
+    },
+    {
+      "id": "3e1e9598-706b-4d53-a060-46f6d072c4a0",
+      "asin": "B09KS5XKYL",
+      "title": "NORDGARD Viking Sweatshirt Nordic Routes I Jumper Made of 80% Cotton and 20% Polyester I Viking Sweater with Chest Print I Ideal for Leisure and Sports I Oeko-Tex Certified, gray, L",
+      "reason": "主图仅为印花素材而非服装成品，尺码选项未完整采到"
+    },
+    {
+      "id": "9e81bcac-b8fb-4f9a-bd32-795abe2c4298",
+      "asin": "B0GZ35KVXP",
+      "title": "Le COQ Sportif Unisex 2610122 Sweatshirt (Pack of 1)",
+      "reason": "实图为立领全拉链外套，非圆领卫衣"
+    },
+    {
+      "id": "15150842-04b5-4610-88a4-56c3efaf386c",
+      "asin": "B09WYXTLVT",
+      "title": "JRC 3 Pack Men's Long Sleeve Crew Neck Shirts Casual Crew Neck Tops",
+      "reason": "三件组合装，不计为单款参考"
+    },
+    {
+      "id": "fce1d3ac-7060-4004-99b3-47a9f59af773",
+      "asin": "B09DTP6KMP",
+      "title": "ROADSIGN australia Men's Long-Sleeved Shirt with Branded Print",
+      "reason": "与B0FMHFVTK6的非Merch变体ASIN重叠，同商品族，仅保留一款"
+    },
+    {
+      "id": "ec5acb03-b49a-47cc-a757-975b186fe315",
+      "asin": "B0H3TF7CDP",
+      "title": "Jan Vanderstorm Ivor Men's Long-Sleeved Shirt",
+      "reason": "实图为纽扣半开襟款，超出本次圆领长袖范围"
+    },
+    {
+      "id": "a9959f02-49e0-4d1a-a85a-9a5f304ea179",
+      "asin": "B0H3Q2ND7Q",
+      "title": "Herren Sweatshirt Langarm Bedruckt Pullover Slim Fit Rundhals Trainingsshirt Streetwear Atmungsaktiv Freizeit Herbst S-3XL",
+      "reason": "实图为有袋无拉链连帽款，不计入本次圆领卫衣"
+    },
+    {
+      "id": "1d1ebfaf-1e85-4e43-8767-805156497149",
+      "asin": "B0FJF8C51L",
+      "title": "Generisch Men's Printed Loose Sweatshirt Printed Sweatshirt Without Hood Men's Crew Neck T-Shirt Comfort Casual Tops Everyday Shirt Long Sleeve Shirt Breathable T-Shirt Casual Shirts",
+      "reason": "主图存在开襟/纽扣结构歧义，未通过圆领套头结构复核"
+    },
+    {
+      "id": "9d38b406-105e-427a-838c-324582b0b751",
+      "asin": "B0FJFB4V62",
+      "title": "Generisch Herren Langarm Bedrucktes Lockeres Sweatshirt Bedrucktes Sweatshirt Ohne Kapuze Herren Rundhals T-Shirt Komfort Tops Alltags Hemd Langarmshirt Casual Atmungsaktiv T-Shirt Freizeitshirts",
+      "reason": "主图存在开襟/纽扣结构歧义，未通过圆领套头结构复核"
+    },
+    {
+      "id": "bbeab991-18df-438d-abfe-d5c747408242",
+      "asin": "B0FJFBJZ7N",
+      "title": "Generisch Herren Langarm Bedrucktes Lockeres Sweatshirt Bedrucktes Sweatshirt Ohne Kapuze Herren Rundhals T-Shirt Komfort Casual Tops Alltags Hemd Langarmshirt Atmungsaktiv T-Shirt Freizeitshirts",
+      "reason": "主图存在开襟/纽扣结构歧义，未通过圆领套头结构复核"
+    }
+  ],
+  "limits": [
+    "按来源款式和服装结构采集，不代表已验证销量；来源材质及个别属性仍以生产确认结果为准。",
+    "16条未通过复核的候选记录保留在原始库并标记excluded，不计入200款。",
+    "仅核验主图可用性和成品外观，未逐一核验每张附图及每个尺码的库存。"
+  ]
+}

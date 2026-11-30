@@ -1,0 +1,49 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0DPB5T94H",
+  "sourceProductId": "B0DPB5T94H",
+  "title": "Toddler Kids Boys Long Sleeve Hooded Coat Printed Zipper Hooded Jacket Toddler Long Coat for Boys White 3-4 Years",
+  "description": "Toddler Kids Boys Long Sleeve Hooded Coat Printed Zipper Hooded Jacket Toddler Long Coat for Boys 1 inch = 2.54 cm",
+  "images": [
+    "https://m.media-amazon.com/images/I/61PDsWIyoFL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61els2Kl-1S._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51x-a5wkB9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/412nztezXJS._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 9.98,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0DPB5T94H",
+      "options": {},
+      "price": 9.98,
+      "image": "https://m.media-amazon.com/images/I/61PDsWIyoFL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "29 Nov 2024",
+    "ASIN ": "B0DPB5T94H",
+    "Item model number ": "QKy0wqHJD",
+    "Department ": "Boy's"
+  },
+  "store": {
+    "name": "Brand: Generisch",
+    "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Generisch"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 100% Cotton About this item Main color: as picture show Package include:1PC Coat Stylish and fashionable design makes your baby more attractive Material: Cotton Blend Pattern:Print See more About this item",
+    "observedAt": "2026-11-27T06:27:41.745Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "capturedAllVariantCount": 1,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0DPB5T94H?th=1&psc=1",
+    "candidateCategory": "kids-hoodie"
+  }
+}

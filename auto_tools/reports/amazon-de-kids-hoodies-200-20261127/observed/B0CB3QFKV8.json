@@ -1,0 +1,61 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0CB3QFKV8",
+  "sourceProductId": "B0CB3QFKV8",
+  "title": "Replay Jungen Sb2723 Kapuzenpullover (1er Pack)",
+  "description": "Replay Jungen Sweatjacke mit Kapuze loose fit",
+  "images": [
+    "https://m.media-amazon.com/images/I/41xSmBoczyL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/41xSmBoczyL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51NqGT6gJKL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61EuIjUxUML._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21CRiOuzgJL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31CHWCzPKwL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31hW5bJuWcL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "sourceSkuId": "B0CB3QFKV8",
+      "options": {
+        "Size": "8 Jahre",
+        "Color": "088 Deep Blue"
+      },
+      "image": "https://m.media-amazon.com/images/I/41xSmBoczyL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0CB33R1SW",
+      "options": {
+        "Size": "14 Jahre",
+        "Color": "088 Deep Blue"
+      }
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "2 Oct 2026",
+    "Manufacturer ": "Replay",
+    "ASIN ": "B0HLTD462D",
+    "Item model number ": "SB2723.053.22739",
+    "Department ": "Jungen",
+    "Best Sellers Rank": "3,012,400 in Fashion (See Top 100 in Fashion) 5,163 in Boys' Hoodies"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 2,
+    "variantPriceSource": "landing-asin",
+    "observedProductFacts": "Material composition\n80% cotton, 20% polyester\nCare instructions\nMachine Wash\nClosure type\nZipper\nWeave type\nDobby\nAbout this item\nSweat jacket from Replay for boys\nEmbroidered logo on the front\nHigh wearing comfort thanks to cotton content\nWith hood and zip",
+    "observedAt": "2026-11-27T08:10:48.669Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0CB3QFKV8",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/41xSmBoczyL._AC_SL1000_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0CB3QFKV8?th=1&psc=1",
+    "observedExtraDescription": "Replay Jungen Sweatjacke mit Kapuze loose fit",
+    "observedSelectedColor": "088 Deep Blue",
+    "observedSelectedSize": "8 Jahre",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 2,
+    "normalPageObserved": true
+  }
+}

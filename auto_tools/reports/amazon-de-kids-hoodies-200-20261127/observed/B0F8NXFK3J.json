@@ -1,0 +1,161 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0F8NXFK3J",
+  "sourceProductId": "B0F8NXFK3J",
+  "title": "hummel Unisex Children's Hmlmove 2.0 Zip Hoodie Kids Hooded Sweatshirt",
+  "images": [
+    "https://m.media-amazon.com/images/I/713+MutyabL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91JFWsmC0pL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71CEe0UxToL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91RxGGtGd+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31Ym1mWvDxL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41PsBnWlkyL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31fk-qNqKLL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41MH10WVO+L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 38.97,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0F8NXFK3J",
+      "options": {
+        "Size": "128",
+        "Color": "Black"
+      },
+      "price": 38.97,
+      "image": "https://m.media-amazon.com/images/I/713+MutyabL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0F8NYTTJZ",
+      "options": {
+        "Size": "140",
+        "Color": "Grey Melange"
+      },
+      "price": 38.97
+    },
+    {
+      "sourceSkuId": "B0F8NZHHSN",
+      "options": {
+        "Size": "116",
+        "Color": "Navy"
+      },
+      "price": 38.97
+    },
+    {
+      "sourceSkuId": "B0F8NWBLMY",
+      "options": {
+        "Size": "140",
+        "Color": "Navy"
+      },
+      "price": 38.97
+    },
+    {
+      "sourceSkuId": "B0F8NW6F67",
+      "options": {
+        "Size": "140",
+        "Color": "Black"
+      },
+      "price": 38.97
+    },
+    {
+      "sourceSkuId": "B0F8NVD7JR",
+      "options": {
+        "Size": "164",
+        "Color": "Navy"
+      },
+      "price": 38.97
+    },
+    {
+      "sourceSkuId": "B0F8NZ5HRJ",
+      "options": {
+        "Size": "116",
+        "Color": "Grey Melange"
+      },
+      "price": 38.97
+    },
+    {
+      "sourceSkuId": "B0F8P25BYK",
+      "options": {
+        "Size": "128",
+        "Color": "Navy"
+      },
+      "price": 38.97
+    },
+    {
+      "sourceSkuId": "B0F8NYWWCF",
+      "options": {
+        "Size": "128",
+        "Color": "Grey Melange"
+      },
+      "price": 38.97
+    },
+    {
+      "sourceSkuId": "B0F8NVWLTY",
+      "options": {
+        "Size": "164",
+        "Color": "Black"
+      },
+      "price": 38.97
+    },
+    {
+      "sourceSkuId": "B0F8NYKCTR",
+      "options": {
+        "Size": "152",
+        "Color": "Navy"
+      },
+      "price": 38.97
+    },
+    {
+      "sourceSkuId": "B0F8NWZPPJ",
+      "options": {
+        "Size": "116",
+        "Color": "Black"
+      },
+      "price": 38.97
+    },
+    {
+      "sourceSkuId": "B0F8NW94KP",
+      "options": {
+        "Size": "152",
+        "Color": "Grey Melange"
+      },
+      "price": 38.97
+    },
+    {
+      "sourceSkuId": "B0F8NYS4PF",
+      "options": {
+        "Size": "164",
+        "Color": "Grey Melange"
+      },
+      "price": 38.97
+    }
+  ],
+  "attributes": {},
+  "store": {
+    "name": "hummel",
+    "url": "https://www.amazon.de/-/en/stores/Hummel/page/3002DB9B-2074-4CA3-BA64-935CE2E5A270?lp_asin=B0F8NXFK3J&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 14,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n77% Polyester, 23% Cotton\nCare instructions\nMachine Wash\nClosure type\nZipper\nWeave type\nPlain\nAbout this item\nRegular fit\nPique fabric\nNatural fibre\nSee more\nAbout this item",
+    "observedAt": "2026-11-27T08:10:25.144Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0F8NXFK3J",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/713+MutyabL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0F8NXFK3J?th=1&psc=1",
+    "observedExtraDescription": "",
+    "observedSelectedColor": "Black",
+    "observedSelectedSize": "128",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 14,
+    "normalPageObserved": true
+  }
+}

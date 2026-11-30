@@ -1,0 +1,53 @@
+{
+  "id": "b990985d-f17f-427f-a4e1-614e59e43a64",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0GSQ2T1K8",
+    "sourceProductId": "B0GSQ2T1K8",
+    "title": "Long Sleeve Men's Printed T-Shirts T-Shirt Long Sleeve T-Shirt with Crew Neck Breathable Long Shirt Leisure Tops Fashionable Tops Lightweight Sports Shirt Plain Clothing Leisure Suit",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61Wr0V3IYLL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71vL0ELqX-L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81WJgw-x5EL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41WQumC0x7L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51bcqqbSdcL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51gYspr5X2L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "variants": [
+      {
+        "sourceSkuId": "B0GSQ2T1K8",
+        "options": {},
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61Wr0V3IYLL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      }
+    ],
+    "attributes": {},
+    "store": {
+      "name": "Brand: Generic",
+      "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Generic"
+    },
+    "raw": {
+      "observedAt": "2026-11-26T09:29:08.528Z",
+      "parser": "dom+inline-json",
+      "platform": "amazon",
+      "variantCount": 0,
+      "collectionTask": "amazon-de-adults-200-20261126",
+      "candidateCategory": "adult-long-sleeve",
+      "candidateGroup": "men-long-1"
+    },
+    "generatedSku": "3637001501942473"
+  },
+  "grouping": {
+    "groupId": "men-top",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-26T09:29:21.501Z",
+  "updatedAt": "2026-11-26T09:29:21.501Z",
+  "joomListings": []
+}

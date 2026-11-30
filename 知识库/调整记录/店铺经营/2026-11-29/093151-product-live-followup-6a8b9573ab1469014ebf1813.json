@@ -1,0 +1,14 @@
+{
+  "recommendation_id": "product-live-followup-6a8b9573ab1469014ebf1813",
+  "recorded_at": "2026-11-29T09:31:51.161905+08:00",
+  "event_type": "followup_blocked_manual_browser_takeover",
+  "status": "本轮无法重核，保留此前已执行/观察/待处理状态",
+  "last_known_status": "已有在售版本/本次修改生效未逐项核验",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/店铺经营/2026-11-27/115150-product-live-followup-6a8b9573ab1469014ebf1813.json",
+  "business_changes_this_run": false,
+  "current_live_verification": null,
+  "observation": null,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/店铺经营/2026-11-29/093151.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-29/093151.json",
+  "review_condition": "用户完成登录并返回浏览器控制后复核；未执行建议不叠加，历史已生效事实不撤销"
+}

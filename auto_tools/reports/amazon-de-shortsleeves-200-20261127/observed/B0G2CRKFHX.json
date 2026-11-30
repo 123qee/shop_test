@@ -1,0 +1,113 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0G2CRKFHX",
+  "sourceProductId": "B0G2CRKFHX",
+  "title": "MoonWorks Men's T-Shirt Christmas Saying Funny Bevor du Fragst Nein Xmas Outfit",
+  "images": [
+    "https://m.media-amazon.com/images/I/71z7xTBQWsL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/8107J+7zCCL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81VQ-mzaDSL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41J82BuiabL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41EnYF9ooTL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41bfyNR0hNL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 17.9,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0G2CS3HXW",
+      "options": {
+        "Color": "No Grinch Black",
+        "Size": "XS"
+      },
+      "price": 17.9
+    },
+    {
+      "sourceSkuId": "B0G2CVV84L",
+      "options": {
+        "Color": "No Grinch Black",
+        "Size": "5XL"
+      },
+      "price": 17.9
+    },
+    {
+      "sourceSkuId": "B0G2CQX6HX",
+      "options": {
+        "Color": "No Grinch Black",
+        "Size": "M"
+      },
+      "price": 17.9
+    },
+    {
+      "sourceSkuId": "B0G2CTFDM5",
+      "options": {
+        "Color": "No Grinch Black",
+        "Size": "S"
+      },
+      "price": 17.9
+    },
+    {
+      "sourceSkuId": "B0G2CQS41S",
+      "options": {
+        "Color": "No Grinch Black",
+        "Size": "XXL"
+      },
+      "price": 17.9
+    },
+    {
+      "sourceSkuId": "B0G2CNJZ4W",
+      "options": {
+        "Color": "No Grinch Black",
+        "Size": "3XL"
+      },
+      "price": 17.9
+    },
+    {
+      "sourceSkuId": "B0G2CRKFHX",
+      "options": {
+        "Color": "No Grinch Black",
+        "Size": "XL"
+      },
+      "price": 17.9,
+      "image": "https://m.media-amazon.com/images/I/71z7xTBQWsL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0G2CVT117",
+      "options": {
+        "Color": "No Grinch Black",
+        "Size": "4XL"
+      },
+      "price": 17.9
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "14 Nov 2025",
+    "Manufacturer ": "MoonWorks",
+    "ASIN ": "B0G2CW91JC",
+    "Item model number ": "m39316",
+    "Department ": "Men's",
+    "Best Sellers Rank": "29,393 in Fashion (See Top 100 in Fashion) 116 in Novelty T-Shirts",
+    "Customer reviews": "4.4 4.4 out of 5 stars (8) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+  },
+  "store": {
+    "name": "MoonWorks",
+    "url": "https://www.amazon.de/-/en/stores/MoonWorks%C2%AE/page/E3B8DC54-3D3B-4195-A663-6B3B6A782278?lp_asin=B0G2CRKFHX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 8,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 100% Cotton Care instructions Machine Wash Closure type Pull On Neck style Round Neck About this item Before you ask - NO! - This cheeky MoonWorks shirt is perfect for those who need clear boundaries in the morning – a funny gift for real Christmas grumps. Ideal Christmas Gift: An original gift for men who like to enjoy Christmas with a wink. Also perfect as a Christmas outfit - an eye-catcher at any Christmas party, at Secret Santa, at the Christmas market or on Christmas Eve under the Christmas tree The men's T-shirt is made from 100% cotton and offers a comfortable fit thanks to the soft feel and modern cut. The motif shirt is short-sleeved and has a timeless crew neck The printed shirt has a timeless, straight cut and comfortable fit without waist and is available in some colours up to plus size 5XL. Please refer to the size chart in the picture for exact sizes Find more shirts with cool prints by searching for MoonWorks in the \"Search\" bar See more About this item",
+    "observedAt": "2026-11-27T05:57:20.002Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 8,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0G2CRKFHX?th=1&psc=1",
+    "candidateCategory": "adult-short"
+  }
+}

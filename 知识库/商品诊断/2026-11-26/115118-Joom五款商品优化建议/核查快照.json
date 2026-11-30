@@ -1,0 +1,66 @@
+{
+  "platform": "Joom",
+  "recorded_at": "2026-11-26T11:51:18+08:00",
+  "capture_precision": "同轮浏览器观察，逐行采集时刻未单独记录",
+  "source": "https://merchant.joom.com/panel/analytics/products",
+  "platform_timezone": null,
+  "data_updated_at": null,
+  "scope": "所有店铺和目的国，各窗口列表首500行，另读取候选商品详情与其中三款的编辑表单",
+  "completeness": "首500行，仍有下一页。只保存五款证据。未取得逐国家、逐尺码购物车和买家到手价。",
+  "windows": {
+    "d7": ["2026-11-19", "2026-11-25"],
+    "d28": ["2026-10-29", "2026-11-25"]
+  },
+  "metrics_note": "点开、加购数量和购买次数分别采用报表列。购买率为购买次数除以点开次数。",
+  "business_changes": [],
+  "products": [
+    {
+      "id": "6ac4e7d566bc81018cd91fa2",
+      "store": "jh",
+      "metrics_7": {"impressions": 2143, "clicks": 144, "cart_additions": 18, "purchases": 5},
+      "metrics_28": {"impressions": 4696, "clicks": 537, "cart_additions": 76, "purchases": 8},
+      "active_published_on": "2026-10-29",
+      "verified": "名称声明 3–13 岁，描述 3–14 岁。名称为连帽衫与裤子套装，描述属性为 Round neck。丹麦限售。",
+      "unverified": "实际帽型、年龄范围及标签"
+    },
+    {
+      "id": "6a85abb71fe9fe0103bd458d",
+      "store": "Nineteen Wear",
+      "metrics_7": {"impressions": 1009, "clicks": 37, "cart_additions": 7, "purchases": 3},
+      "metrics_28": {"impressions": 2976, "clicks": 103, "cart_additions": 17, "purchases": 5},
+      "active_published_on": "2026-10-28",
+      "verified": "后台变型尺寸不在尺码表中。活跃描述最大3XL，编辑页面有六色4XL。",
+      "unverified": "4XL的真实供应与实测成衣数据",
+      "existing_suggestion_id": "cart-20261118-chem-4xl"
+    },
+    {
+      "id": "6aad547abaf5a401f56aeddf",
+      "store": "jwh second",
+      "metrics_7": {"impressions": 304, "clicks": 29, "cart_additions": 9, "purchases": 2},
+      "metrics_28": {"impressions": 582, "clicks": 58, "cart_additions": 19, "purchases": 7},
+      "active_published_on": "2026-11-25",
+      "verified": "用户已确认短袖。现售名称和最终类目为卫衣，推荐类目为童装T恤。尺码100–160现填袖长39–51厘米。丹麦限售。",
+      "unverified": "真实袖长、具体主图实物核对、类目修正生效",
+      "existing_suggestion_id": "joom-product-6aad547abaf5a401f56aeddf"
+    },
+    {
+      "id": "6aae091df2db5501fef4ce19",
+      "store": "jwh second",
+      "metrics_7": {"impressions": 199, "clicks": 8, "cart_additions": 3, "purchases": 1},
+      "metrics_28": {"impressions": 623, "clicks": 37, "cart_additions": 15, "purchases": 2},
+      "active_published_on": "2026-11-19",
+      "verified": "当前编辑表单21个变型，multicolor各码配置价10美元，其余两色9.99美元。缺失内容提示，丹麦限售。",
+      "unverified": "各国实际到手价、历史成交展示价差原因及是否仍存在",
+      "existing_suggestion_id": "joom-price-6aae091df2db5501fef4ce19"
+    },
+    {
+      "id": "6ad07ab3303ef201d397e7ce",
+      "store": "jwh second",
+      "metrics_7": {"impressions": 43, "clicks": 7, "cart_additions": 2, "purchases": 0},
+      "metrics_28": {"impressions": 104, "clicks": 22, "cart_additions": 15, "purchases": 1},
+      "active_published_on": "2026-11-19",
+      "verified": "编辑表单仅白色8个变型，2XS至3XL，各配置价5美元。现售描述同时用XXS/2XS。缺失内容提示。",
+      "unverified": "目的国前台到手价及图片优化效果"
+    }
+  ]
+}

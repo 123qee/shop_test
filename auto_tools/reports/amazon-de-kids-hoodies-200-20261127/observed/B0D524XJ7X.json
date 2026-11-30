@@ -1,0 +1,59 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0D524XJ7X",
+  "sourceProductId": "B0D524XJ7X",
+  "title": "Adidas Girls' Essentials 3-Stripes Full-Zip Hoodie Hooded Track Top, Sanpin/White",
+  "description": "This hooded jacket for children and teens does everything with you. Whether school, cinema evening or weekend trip, comfort and style are certain. The cotton mix feels pleasantly soft on the skin, while the 3 stripes ensure authentic adidas style. This product consists of at least 70% a mix of recycled and renewable materials.",
+  "images": [
+    "https://m.media-amazon.com/images/I/610oMaFsfTL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/616ZJFvXJcL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91mrLKNeE8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81E1NUPstLL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71uUxw0IJwL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71kQpiR3h5L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31e8rSZshbL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31iZgvnZw8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31ET0x35jkL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41xYqTCQ71L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31PxrZbjw+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31KgUUxjFEL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 40.4,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0D524XJ7X",
+      "options": {},
+      "price": 40.4,
+      "image": "https://m.media-amazon.com/images/I/610oMaFsfTL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Product Dimensions ": "50 x 20 x 30 cm; 400 g",
+    "Date First Available ": "21 Dec 2022",
+    "ASIN ": "B0D524XJ7X",
+    "Item model number ": "IZ3464",
+    "Department ": "Unisex Kids",
+    "Best Sellers Rank": "1,695,363 in Fashion (See Top 100 in Fashion) 3,050 in Boys' Hoodies"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n77% Cotton, 23% Recycled Polyester\nCare instructions\nMachine Wash\nClosure type\nZipper\nWeave type\nPlain\nAbout this item\nSlim fit\nFull zip hood\nMain material: 77% cotton, 23% polyester (100% recycled)\nSide pockets",
+    "observedAt": "2026-11-27T08:09:42.745Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0D524XJ7X",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/610oMaFsfTL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0D524XJ7X?th=1&psc=1",
+    "observedExtraDescription": "This hooded jacket for children and teens does everything with you. Whether school, cinema evening or weekend trip, comfort and style are certain. The cotton mix feels pleasantly soft on the skin, while the 3 stripes ensure authentic adidas style. This product consists of at least 70% a mix of recycled and renewable materials.",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 1,
+    "normalPageObserved": true
+  }
+}

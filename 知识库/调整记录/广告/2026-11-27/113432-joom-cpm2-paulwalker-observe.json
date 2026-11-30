@@ -1,0 +1,32 @@
+{
+  "recommendation_id": "joom-cpm2-paulwalker-observe",
+  "recorded_at": "2026-11-27T11:34:32.683688+08:00",
+  "event_type": "scheduled_readonly_followup",
+  "status": "观察中/本轮建议未执行",
+  "previous_status": "观察中/建议未执行",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/广告/2026-11-27/104100-joom-cpm2-paulwalker-observe.json",
+  "observation": {
+    "id": "joom-cpm2-paulwalker-observe",
+    "scope": "商品6a87c6a7237ea601558dc594",
+    "current": {
+      "cpm_bid": 0.6,
+      "campaign_budget": 10
+    },
+    "proposed": {
+      "cpm_bid": 0.6,
+      "campaign_budget": 10
+    },
+    "reason": "28天31点击6加购0购买，花费1.58美元；仍有加购但样本小",
+    "budget_delta_usd_per_day": 0,
+    "conditional_next_bid": 0.55,
+    "conditional_change_pct": -0.08333333333333334,
+    "review": "3天；若再增20次点击仍无购买，结合归因延迟和真实订单再讨论0.60→0.55",
+    "stop_condition": "不是立即暂停或自动调价指令",
+    "evidence_strength": "中"
+  },
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-27/113432.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/广告/2026-11-27/113432.json",
+  "execution_evidence": null,
+  "review_condition": "3天；若再增20次点击仍无购买，结合归因延迟和真实订单再讨论0.60→0.55"
+}

@@ -1,0 +1,189 @@
+{
+  "id": "cebdd898-14c1-414d-99c7-af07989f7b0d",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B09L57B6L6",
+    "sourceProductId": "B09L57B6L6",
+    "title": "LEGO Unisex Cardigan",
+    "description": "Cuddly LEGO® Wear pullover with hood. With two hand pockets and zip on the front.",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51kHS8yRcoL._AC_SL1200_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51kHS8yRcoL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51TjCNZ5EhL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/814EBrvvq0L._AC_SL1500_.jpg",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31BnsH5jTNL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F21Mo4rJL5OL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41yHkv8W6kL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 30,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B09L59PBGM",
+        "options": {
+          "Size": "140",
+          "Color": "590"
+        },
+        "price": 30
+      },
+      {
+        "sourceSkuId": "B09L57WM9F",
+        "options": {
+          "Size": "146",
+          "Color": "590"
+        },
+        "price": 30
+      },
+      {
+        "sourceSkuId": "B09L57HHQD",
+        "options": {
+          "Size": "122",
+          "Color": "590"
+        },
+        "price": 30
+      },
+      {
+        "sourceSkuId": "B09L57V6LW",
+        "options": {
+          "Size": "134",
+          "Color": "590"
+        },
+        "price": 30
+      },
+      {
+        "sourceSkuId": "B09L57B6L6",
+        "options": {
+          "Size": "104",
+          "Color": "590"
+        },
+        "price": 30,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51kHS8yRcoL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B09L57X12M",
+        "options": {
+          "Size": "116",
+          "Color": "590"
+        },
+        "price": 30
+      },
+      {
+        "sourceSkuId": "B09L584FB3",
+        "options": {
+          "Size": "110",
+          "Color": "590"
+        },
+        "price": 30
+      },
+      {
+        "sourceSkuId": "B09L58PC6P",
+        "options": {
+          "Size": "128",
+          "Color": "590"
+        },
+        "price": 30
+      },
+      {
+        "sourceSkuId": "B09L57KD9C",
+        "options": {
+          "Size": "98",
+          "Color": "590"
+        },
+        "price": 30
+      },
+      {
+        "sourceSkuId": "B09L58YRZK",
+        "options": {
+          "Size": "92",
+          "Color": "590"
+        },
+        "price": 30
+      },
+      {
+        "sourceSkuId": "B09L584S8V",
+        "options": {
+          "Size": "152",
+          "Color": "590"
+        },
+        "price": 30
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "5 Nov 2021",
+      "Manufacturer ": "KABOOKI A/S",
+      "ASIN ": "B09L5MFZXS",
+      "Item model number ": "11010577",
+      "Department ": "Unisex",
+      "Customer reviews": "4.6 4.6 out of 5 stars (7) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "variantCount": 22,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR",
+      "observedProductFacts": "Material composition\n96% Cotton, 4% Elastane\nCare instructions\nMachine Wash\nClosure type\nZipper\nWeave type\nBraided\nAbout this item\n96% cotton, 4% elastane, knitted sweat material.\nSingle jersey hood lining.\nFront pocket(s).",
+      "observedAt": "2026-11-27T08:10:53.838Z",
+      "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+      "observedPrimaryAsin": "B09L57B6L6",
+      "observedHeroImage": "https://m.media-amazon.com/images/I/51kHS8yRcoL._AC_SL1200_.jpg",
+      "candidateCategory": "kids-zip-hoodie-with-pockets",
+      "observedDetailUrl": "https://www.amazon.de/dp/B09L57B6L6?th=1&psc=1",
+      "observedExtraDescription": "Cuddly LEGO® Wear pullover with hood. With two hand pockets and zip on the front.",
+      "observedSelectedColor": "590",
+      "observedSelectedSize": "104",
+      "capturedAllFitTypes": [],
+      "capturedAllVariantCount": 22,
+      "normalPageObserved": true,
+      "selectedStyleScope": {
+        "color": "590",
+        "style": null
+      },
+      "retainedVariantCount": 11,
+      "familyFingerprint": "9fbd4600cc55f115ca069b69dd92876bff1288823134dd8d1b77744633ae274c",
+      "ageEvidence": {
+        "fitTypes": [],
+        "sizes": [
+          "104",
+          "110",
+          "116",
+          "122",
+          "128",
+          "134",
+          "140",
+          "146",
+          "152",
+          "92",
+          "98"
+        ]
+      },
+      "collectionReview": {
+        "task": "amazon-de-kids-hoodies-200-20261127",
+        "status": "qualified",
+        "category": "kids-zip-hoodie-with-pockets",
+        "hood": true,
+        "zipper": true,
+        "pockets": true,
+        "evidence": "Child source sizes and normal Amazon.de detail saved. Image/source description shows hood, full front zip and front or side pockets. Category review 46",
+        "reviewedAt": "2026-11-27T08:15:47.360054+00:00"
+      }
+    },
+    "generatedSku": "6430099369411948"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "原商品信息不足，请手动确认分组"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1787322369866_0",
+  "createdAt": "2026-11-27T08:15:49.814Z",
+  "updatedAt": "2026-11-27T08:15:49.814Z",
+  "joomListings": []
+}

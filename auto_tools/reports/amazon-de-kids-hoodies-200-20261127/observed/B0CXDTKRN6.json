@@ -1,0 +1,95 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0CXDTKRN6",
+  "sourceProductId": "B0CXDTKRN6",
+  "title": "Children's Cartoon Game Hoodie Boys Sweatshirt YouTube Merch Zip Jacket Coat Long Sleeves Tracksuit for Girls Age 4-12Y",
+  "description": "Superior quality: our jacket is made with 95% high quality polymer and 5% spandex. This not only ensures a perfect fit, but also a soft feel",
+  "images": [
+    "https://m.media-amazon.com/images/I/71l0nL3hb-L._AC_SL1300_.jpg",
+    "https://m.media-amazon.com/images/I/71l0nL3hb-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81hTCZQgUDL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51H5ILg784L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/413iz7UbPNL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 22.88,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0CXDTKRN6",
+      "options": {
+        "Size": "9-10 Jahre",
+        "Color": "Blue"
+      },
+      "price": 22.88,
+      "image": "https://m.media-amazon.com/images/I/71l0nL3hb-L._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0CXDQT2RR",
+      "options": {
+        "Size": "7-8 Jahre",
+        "Color": "Blue"
+      },
+      "price": 22.88
+    },
+    {
+      "sourceSkuId": "B0CXDPDDW9",
+      "options": {
+        "Size": "4-5 Jahre",
+        "Color": "Blue"
+      },
+      "price": 22.88
+    },
+    {
+      "sourceSkuId": "B0CXDH265B",
+      "options": {
+        "Size": "11-12 Jahre",
+        "Color": "Blue"
+      },
+      "price": 22.88
+    },
+    {
+      "sourceSkuId": "B0CXDDSX1S",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "Blue"
+      },
+      "price": 22.88
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "18 April 2024",
+    "Manufacturer ": "Temolie",
+    "ASIN ": "B0D22MN11K",
+    "Item model number ": "Karikatur Hoodie",
+    "Department ": "Unisex",
+    "Best Sellers Rank": "433,038 in Fashion (See Top 100 in Fashion) 859 in Boys' Hoodies",
+    "Customer reviews": "4.4 4.4 out of 5 stars (37) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "store": {
+    "name": "Brand: Temolie",
+    "url": "https://www.amazon.de/-/en/Temolie/b/ref=bl_sl_s_ap_web_52060206031?ie=UTF8&node=52060206031&field-lbr_brands_browse-bin=Temolie"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 5,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n100% polyester\nCare instructions\nMachine Wash\nClosure type\nZipper\nWeave type\nOxford\nAbout this item\nSuperior quality: our jacket is made with 95% high quality polymer and 5% spandex. This not only ensures a perfect fit, but also a soft feel\nUnique design: with a stylish 3D digital print house, all over scaled print, full zip front with pull, long sleeping places and front pockets, your child will feel satisfied with the popular game every day\nVersatile use: our super gamer hoodie pullover design is perfect for any occasion, such as beach, park, pool, gy, parks, family reunions, bars, parts, sporting events, gardens and even just hanging at home\nEasy to clean: our cut cardboard printing house is easy to clean. You can either wash it by hand or machine with cold water and hang to dry\nAge appropriate: our casual coat is suitable for boys and girls aged 4-12 years. In the picture you can see the recommended height and weight for each size. Let your child stand out from the crown with our hoodie\nSee more\nAbout this item",
+    "observedAt": "2026-11-27T06:59:30.380Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0CXDTKRN6",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/71l0nL3hb-L._AC_SL1300_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0CXDTKRN6?th=1&psc=1",
+    "observedExtraDescription": "Superior quality: our jacket is made with 95% high quality polymer and 5% spandex. This not only ensures a perfect fit, but also a soft feel",
+    "observedSelectedColor": "Blue",
+    "observedSelectedSize": "9-10 Jahre",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 5,
+    "normalPageObserved": true
+  }
+}

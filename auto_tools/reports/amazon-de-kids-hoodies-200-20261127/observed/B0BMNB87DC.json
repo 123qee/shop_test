@@ -1,0 +1,153 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0BMNB87DC",
+  "sourceProductId": "B0BMNB87DC",
+  "title": "NAME IT Girls Nkfrida LS Boxy SWE Hood Bru Pb Hoodie",
+  "description": "Hoodie for girls from the Danish brand NAME IT.",
+  "images": [
+    "https://m.media-amazon.com/images/I/81CRokY4Q+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91oj+yaVRmL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71E7bgZSEgL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/917foAzyW9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41f8A5hh-yL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51TT2WZN2bL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31VJ7AliNxL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51umkE1M-9L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 30.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0BMNMG8RF",
+      "options": {
+        "Size": "122-128",
+        "Color": "Dark Sapphire"
+      },
+      "price": 30.99
+    },
+    {
+      "sourceSkuId": "B0BMNPGW3Y",
+      "options": {
+        "Size": "116",
+        "Color": "Dark Sapphire"
+      },
+      "price": 30.99
+    },
+    {
+      "sourceSkuId": "B0BMP3GZHY",
+      "options": {
+        "Size": "122-128",
+        "Color": "Hyacinth Violet"
+      },
+      "price": 30.99
+    },
+    {
+      "sourceSkuId": "B0BMNVKQ3N",
+      "options": {
+        "Size": "122-128",
+        "Color": "Purple Opulence"
+      },
+      "price": 30.99
+    },
+    {
+      "sourceSkuId": "B0BMN697TL",
+      "options": {
+        "Size": "146-152",
+        "Color": "Hyacinth Violet"
+      },
+      "price": 30.99
+    },
+    {
+      "sourceSkuId": "B0BMMZQKY3",
+      "options": {
+        "Size": "116",
+        "Color": "Purple Opulence"
+      },
+      "price": 30.99
+    },
+    {
+      "sourceSkuId": "B0BMNQQXXR",
+      "options": {
+        "Size": "134-140",
+        "Color": "Purple Opulence"
+      },
+      "price": 30.99
+    },
+    {
+      "sourceSkuId": "B0BMNB87DC",
+      "options": {
+        "Size": "116",
+        "Color": "Hyacinth Violet"
+      },
+      "price": 30.99,
+      "image": "https://m.media-amazon.com/images/I/81CRokY4Q+L._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0BMNC3Q14",
+      "options": {
+        "Size": "134-140",
+        "Color": "Dark Sapphire"
+      },
+      "price": 30.99
+    },
+    {
+      "sourceSkuId": "B0BMNR8ZD9",
+      "options": {
+        "Size": "134-140",
+        "Color": "Hyacinth Violet"
+      },
+      "price": 30.99
+    },
+    {
+      "sourceSkuId": "B0BMP1767M",
+      "options": {
+        "Size": "146-152",
+        "Color": "Dark Sapphire"
+      },
+      "price": 30.99
+    },
+    {
+      "sourceSkuId": "B0BMNMNPNF",
+      "options": {
+        "Size": "146-152",
+        "Color": "Purple Opulence"
+      },
+      "price": 30.99
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "16 Nov 2022",
+    "Manufacturer ": "Bestseller A/S",
+    "ASIN ": "B0BMNMVF32",
+    "Item model number ": "13219959",
+    "Department ": "Girl's",
+    "Customer reviews": "3.8 3.8 out of 5 stars (5) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+  },
+  "store": {
+    "name": "NAME IT",
+    "url": "https://www.amazon.de/-/en/stores/Nameit/page/591D8109-F55E-46B4-BFD6-4609B8ADFB3F?lp_asin=B0BMNB87DC&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 12,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n60% Cotton, 40% Polyester\nCare instructions\nNot specified\nClosure type\nPull On\nWeave type\nKnitted\nCountry of origin\nBangladesh\nAbout this item\nRibbed cuffs and hem\nWith hood\nComfortable to wear",
+    "observedAt": "2026-11-27T08:11:52.063Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0BMNB87DC",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/81CRokY4Q+L._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0BMNB87DC?th=1&psc=1",
+    "observedExtraDescription": "Hoodie for girls from the Danish brand NAME IT.",
+    "observedSelectedColor": "Hyacinth Violet",
+    "observedSelectedSize": "116",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 12,
+    "normalPageObserved": true
+  }
+}

@@ -1,0 +1,481 @@
+[
+  {
+    "asin": "B0FN4Q1LWR",
+    "collected": {
+      "source": "amazon",
+      "sourceUrl": "https://www.amazon.de/dp/B0FN4Q1LWR",
+      "sourceProductId": "B0FN4Q1LWR",
+      "title": "Get Trend Sonic The Hedgehog Children's Hoodie 116-152 cm",
+      "images": [
+        "https://m.media-amazon.com/images/I/71qk-J7scSL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/81fhEW7h7VL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/81hIvBaZj0L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/81JRwEcpHYL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/818rnJzDXjL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/81Op-MwUE4L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/814srZ-Ir9L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41zX771YZGL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41P8XBb-JqL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51kLgJgEjqL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51KVSypizSL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51bcXbAOpoL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51PMUIRfudL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/511b2r21OGL._AC_SL1500_.jpg"
+      ],
+      "videos": [],
+      "price": {
+        "value": 21.24,
+        "currency": "EUR"
+      },
+      "variants": [
+        {
+          "sourceSkuId": "B0FN4QDQ8F",
+          "options": {
+            "Size": "152",
+            "Color": "Black Shadow"
+          },
+          "price": 21.24
+        },
+        {
+          "sourceSkuId": "B0FN4NPGSZ",
+          "options": {
+            "Size": "140",
+            "Color": "Black Shadow"
+          },
+          "price": 21.24
+        },
+        {
+          "sourceSkuId": "B0FN4N9N43",
+          "options": {
+            "Size": "116",
+            "Color": "Black Shadow"
+          },
+          "price": 21.24
+        },
+        {
+          "sourceSkuId": "B0FN4Q1LWR",
+          "options": {
+            "Size": "128",
+            "Color": "Black Shadow"
+          },
+          "price": 21.24,
+          "image": "https://m.media-amazon.com/images/I/71qk-J7scSL._AC_SL1500_.jpg"
+        }
+      ],
+      "attributes": {},
+      "store": {
+        "name": "Brand: Get Trend",
+        "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Get+Trend"
+      },
+      "raw": {
+        "platform": "amazon",
+        "parser": "dom+inline-json",
+        "variantCount": 12,
+        "variantPriceSource": "landing-asin",
+        "displayedCurrency": "EUR",
+        "observedProductFacts": "Material composition\n60% Cotton, 40% Polyester\nCare instructions\nMachine wash at 30°C with similar colours. Wash inside out. Do not iron. Do not tumble dry. Do not dry clean. Do not bleach. Pull into shape when wet.\nClosure type\nPull On\nWeave type\nPlain\nCountry of origin\nIndia\nAbout this item\nShadow in a striking ring design: This boys' hoodie features Shadow the Hedgehog printed in a yellow checkered ring with floating rings. One sleeve features \"SHADOW\", the other has icons of Amy, Sonic, Knuckles and Tails, real boys' stuff in black\nComfortably Soft and Durable: This boys' children's hoodie is made of 100% medium-weight polyester with a slight stretch for comfortable freedom of movement, just like a classic sweatshirt. The material ensures effective colorfastness and comfortable wear in everyday life\nFour sizes for all ages: these children's clothes are available from 116 cm to 152 cm for children aged 5 to 12 years, with regular fit for comfortable everyday wear. So the hoodie grows with you and accompanies young Sonic fans for several years\nSafety Comes First: This children's clothing is deliberately designed without drawstrings and without pockets to avoid the risk of getting caught or tripping during active play. This considered construction makes the hoodie ideal for children who like to frolic and climb\nSonic gift for any little fan: whether for a birthday, Christmas or as a start to the new school year, this children's clothing boys hoodie is a great gift for any Sonic the Hedgehog fan. Perfect for gaming evenings, movie nights or relaxing weekends with friends\nSee more\nAbout this item",
+        "observedAt": "2026-11-27T08:25:09.264Z",
+        "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+        "observedPrimaryAsin": "B0FN4Q1LWR",
+        "observedHeroImage": "https://m.media-amazon.com/images/I/71qk-J7scSL._AC_SL1500_.jpg",
+        "candidateCategory": "kids-hoodie",
+        "observedDetailUrl": "https://www.amazon.de/dp/B0FN4Q1LWR?th=1&psc=1",
+        "observedExtraDescription": "",
+        "observedSelectedColor": "Black Shadow",
+        "observedSelectedSize": "128",
+        "capturedAllFitTypes": [],
+        "capturedAllVariantCount": 12,
+        "normalPageObserved": true,
+        "selectedStyleScope": {
+          "color": "Black Shadow",
+          "style": null
+        },
+        "retainedVariantCount": 4,
+        "familyFingerprint": "1b46ee092efc77863e32b2227958f09afb02114a2f3271ae1cd748f76a34a2ba",
+        "ageEvidence": {
+          "fitTypes": [],
+          "sizes": [
+            "116",
+            "128",
+            "140",
+            "152"
+          ]
+        }
+      }
+    },
+    "sizes": [
+      "116",
+      "128",
+      "140",
+      "152"
+    ],
+    "color": "Black Shadow",
+    "family": "1b46ee092efc77863e32b2227958f09afb02114a2f3271ae1cd748f76a34a2ba",
+    "title": "Get Trend Sonic The Hedgehog Children's Hoodie 116-152 cm"
+  },
+  {
+    "asin": "B0FN4LZQMQ",
+    "collected": {
+      "source": "amazon",
+      "sourceUrl": "https://www.amazon.de/dp/B0FN4LZQMQ",
+      "sourceProductId": "B0FN4LZQMQ",
+      "title": "Get Trend Sonic The Hedgehog Children's Hoodie 116-152 cm",
+      "images": [
+        "https://m.media-amazon.com/images/I/81F2HBkhQcL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/81mEjYGeXeL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/919Korh900L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/81y3B2pY4YL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/91wVtwnyr-L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/91BVodRk27L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/91GRQDZtzYL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51hak1Ywz2L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/510VmiKWcJL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51ddoiNP4NL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/511pmmFwt7L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51852g3yaAL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51p2kFjrqKL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51OUvz8scWL._AC_SL1500_.jpg"
+      ],
+      "videos": [],
+      "price": {
+        "value": 24.99,
+        "currency": "EUR"
+      },
+      "variants": [
+        {
+          "sourceSkuId": "B0FN4LZQMQ",
+          "options": {
+            "Size": "128",
+            "Color": "Multi Sonic"
+          },
+          "price": 24.99,
+          "image": "https://m.media-amazon.com/images/I/81F2HBkhQcL._AC_SL1500_.jpg"
+        },
+        {
+          "sourceSkuId": "B0FN4P8K83",
+          "options": {
+            "Size": "152",
+            "Color": "Multi Sonic"
+          },
+          "price": 24.99
+        },
+        {
+          "sourceSkuId": "B0FN4M8SQ4",
+          "options": {
+            "Size": "116",
+            "Color": "Multi Sonic"
+          },
+          "price": 24.99
+        },
+        {
+          "sourceSkuId": "B0FN4RYY5L",
+          "options": {
+            "Size": "140",
+            "Color": "Multi Sonic"
+          },
+          "price": 24.99
+        }
+      ],
+      "attributes": {},
+      "store": {
+        "name": "Brand: Get Trend",
+        "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Get+Trend"
+      },
+      "raw": {
+        "platform": "amazon",
+        "parser": "dom+inline-json",
+        "variantCount": 12,
+        "variantPriceSource": "landing-asin",
+        "displayedCurrency": "EUR",
+        "observedProductFacts": "Material composition\nPolyester\nCare instructions\nMachine wash at 30°C with similar colours. Wash inside out. Do not iron. Do not tumble dry. Do not dry clean. Do not bleach. Pull into shape when wet.\nClosure type\nPull-on\nWeave type\nPlain\nCountry of origin\nIndia\nAbout this item\nVibrant Sonic Characters Large Collage Print: This boys' hoodie features a colorful all-over print with familiar Sonic characters on the front, sleeves, and hood, true boys' stuff with a large 'Sonic the Hedgehog' logo and black ribbed cuffs\nPleasantly soft with a cotton blend: This boys' hoodie is made from a blend of 60% cotton and 40% polyester with a slight stretch for comfortable freedom of movement, just like a classic sweatshirt, with effective colorfastness in everyday wear\nFour sizes for all ages: these children's clothes are available from 116 cm to 152 cm for children aged 5 to 12 years, with regular fit for comfortable everyday wear. So the hoodie grows with you and accompanies young Sonic fans for several years\nSafety Comes First: This children's clothing is deliberately designed without drawstrings and without pockets to avoid the risk of getting caught or tripping during active play. This considered construction makes the hoodie ideal for children who like to frolic and climb\nSonic gift for any little fan: whether for a birthday, Christmas or as a start to the new school year, this children's clothing boys hoodie is a great gift for any Sonic the Hedgehog fan. Perfect for gaming evenings, movie nights or relaxing weekends with friends\nSee more\nAbout this item",
+        "observedAt": "2026-11-27T08:25:06.933Z",
+        "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+        "observedPrimaryAsin": "B0FN4LZQMQ",
+        "observedHeroImage": "https://m.media-amazon.com/images/I/81F2HBkhQcL._AC_SL1500_.jpg",
+        "candidateCategory": "kids-hoodie",
+        "observedDetailUrl": "https://www.amazon.de/dp/B0FN4LZQMQ?th=1&psc=1",
+        "observedExtraDescription": "",
+        "observedSelectedColor": "Multi Sonic",
+        "observedSelectedSize": "128",
+        "capturedAllFitTypes": [],
+        "capturedAllVariantCount": 12,
+        "normalPageObserved": true,
+        "selectedStyleScope": {
+          "color": "Multi Sonic",
+          "style": null
+        },
+        "retainedVariantCount": 4,
+        "familyFingerprint": "1b46ee092efc77863e32b2227958f09afb02114a2f3271ae1cd748f76a34a2ba",
+        "ageEvidence": {
+          "fitTypes": [],
+          "sizes": [
+            "116",
+            "128",
+            "140",
+            "152"
+          ]
+        }
+      }
+    },
+    "sizes": [
+      "116",
+      "128",
+      "140",
+      "152"
+    ],
+    "color": "Multi Sonic",
+    "family": "1b46ee092efc77863e32b2227958f09afb02114a2f3271ae1cd748f76a34a2ba",
+    "title": "Get Trend Sonic The Hedgehog Children's Hoodie 116-152 cm"
+  },
+  {
+    "asin": "B0FN4K5Q8X",
+    "collected": {
+      "source": "amazon",
+      "sourceUrl": "https://www.amazon.de/dp/B0FN4K5Q8X",
+      "sourceProductId": "B0FN4K5Q8X",
+      "title": "Get Trend Sonic The Hedgehog Children's Hoodie 116-152 cm",
+      "description": "At Get Trend the family is at the heart of all our actions. We are convinced that everyday things become something very special when they wear the designs your kids love. We design products that delight children and parents trust: fashion, shoes, bags, accessories and popular gift ideas for school, holidays and every day in between. When you choose Get Trend you get designs that will be loved, shared and remembered... one happy moment at a time. This boys' hoodie impresses with a vibrant, colourful design and a pleasantly soft feel in everyday life, just like a comfortable jumper or a classic hoodie boys' choice. The hoodie has a regular fit with medium stretch and is finished with long sleeves as well as black ribbed cuffs and hem for a comfortable and secure fit. The drawstring and pockets have been deliberately omitted to avoid possible snagging or tripping hazards during active play. So children can romp, climb and enjoy school breaks carefree without parents having to worry. As part of practical children's clothing, this hoodie is ideal as a layering piece for cooler days, for gaming sessions with friends, cosy movie nights or as a versatile everyday outfit for school and leisure, suitable for any collection of clothes boys. Available in four sizes from 116 cm to 152 cm for children aged 5 to 12 years, this hoodie grows with you over several years. An ideal gift for a birthday, Christmas or as a start to the new school year. Please note that this product is not a toy and should be kept away from open fire. Wash similar colours together, wash the hoodie inside out, iron it on the back and never directly over the print, and machine wash at 30°C.",
+      "images": [
+        "https://m.media-amazon.com/images/I/81EOdCgTRVL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/81gYea3r+hL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/91AxQ-OOqDL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/81Il5aYn4wL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/91bBEoYuwhL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/81VWgy26-dL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/81EIw0COXEL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41Vx0jM1XXL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51yKJpXQgWL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51ZbVxXasQL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51IGxiEPOiL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51RxbxuVlCL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/5150YLq0NHL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51z7DarkI0L._AC_SL1500_.jpg"
+      ],
+      "videos": [],
+      "price": {
+        "value": 20.59,
+        "currency": "EUR"
+      },
+      "variants": [
+        {
+          "sourceSkuId": "B0FN4MS8TN",
+          "options": {
+            "Size": "116",
+            "Color": "Gray Sonic"
+          },
+          "price": 20.59
+        },
+        {
+          "sourceSkuId": "B0FN4NBPJF",
+          "options": {
+            "Size": "140",
+            "Color": "Gray Sonic"
+          },
+          "price": 20.59
+        },
+        {
+          "sourceSkuId": "B0FN4K5Q8X",
+          "options": {
+            "Size": "128",
+            "Color": "Gray Sonic"
+          },
+          "price": 20.59,
+          "image": "https://m.media-amazon.com/images/I/81EOdCgTRVL._AC_SL1500_.jpg"
+        },
+        {
+          "sourceSkuId": "B0FN4MP2B5",
+          "options": {
+            "Size": "152",
+            "Color": "Gray Sonic"
+          },
+          "price": 20.59
+        }
+      ],
+      "attributes": {
+        "Date First Available ": "17 Sep 2026",
+        "Manufacturer ": "Comic Studio S.L.U.",
+        "ASIN ": "B0HK416QKG",
+        "Department ": "Boy's",
+        "Best Sellers Rank": "44,694 in Fashion (See Top 100 in Fashion) 109 in Boys' Hoodies",
+        "Customer reviews": "4.2 4.2 out of 5 stars (21) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+      },
+      "store": {
+        "name": "Brand: Get Trend",
+        "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Get+Trend"
+      },
+      "raw": {
+        "platform": "amazon",
+        "parser": "dom+inline-json",
+        "variantCount": 12,
+        "variantPriceSource": "landing-asin",
+        "displayedCurrency": "EUR",
+        "observedProductFacts": "Material composition\n60% Cotton, 40% Polyester\nCare instructions\nMachine wash at 30°C with similar colours. Wash inside out. Do not iron. Do not tumble dry. Do not dry clean. Do not bleach. Pull into shape when wet.\nClosure type\nPull-on\nWeave type\nPlain\nCountry of origin\nIndia\nAbout this item\nSonic characters in dynamic racing print: This boys' hoodie features Sonic the Hedgehog in an action-packed running pose under a large blue \"S\" logo with red chevron accents and the lettering \"GET SOME RINGS\". The contrasting blue inner hood fabric perfectly rounds off this piece of boys' apparel\nComfortably Soft and Durable: This boys' children's hoodie is made of 100% medium-weight polyester with a slight stretch for comfortable freedom of movement, just like a classic sweatshirt. The material ensures effective colorfastness and comfortable wear in everyday life\nFour sizes for all ages: these children's clothes are available from 116 cm to 152 cm for children aged 5 to 12 years, with regular fit for comfortable everyday wear. So the hoodie grows with you and accompanies young Sonic fans for several years\nSafety Comes First: This children's clothing is deliberately designed without drawstrings and without pockets to avoid the risk of getting caught or tripping during active play. This considered construction makes the hoodie ideal for children who like to frolic and climb\nSonic gift for any little fan: whether for a birthday, Christmas or as a start to the new school year, this children's clothing boys hoodie is a great gift for any Sonic the Hedgehog fan. Perfect for gaming evenings, movie nights or relaxing weekends with friends\nSee more\nAbout this item",
+        "observedAt": "2026-11-27T08:25:15.175Z",
+        "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+        "observedPrimaryAsin": "B0FN4K5Q8X",
+        "observedHeroImage": "https://m.media-amazon.com/images/I/81EOdCgTRVL._AC_SL1500_.jpg",
+        "candidateCategory": "kids-hoodie",
+        "observedDetailUrl": "https://www.amazon.de/dp/B0FN4K5Q8X?th=1&psc=1",
+        "observedExtraDescription": "At Get Trend the family is at the heart of all our actions. We are convinced that everyday things become something very special when they wear the designs your kids love. We design products that delight children and parents trust: fashion, shoes, bags, accessories and popular gift ideas for school, holidays and every day in between. When you choose Get Trend you get designs that will be loved, shared and remembered... one happy moment at a time. This boys' hoodie impresses with a vibrant, colourful design and a pleasantly soft feel in everyday life, just like a comfortable jumper or a classic hoodie boys' choice. The hoodie has a regular fit with medium stretch and is finished with long sleeves as well as black ribbed cuffs and hem for a comfortable and secure fit. The drawstring and pockets have been deliberately omitted to avoid possible snagging or tripping hazards during active play. So children can romp, climb and enjoy school breaks carefree without parents having to worry. As part of practical children's clothing, this hoodie is ideal as a layering piece for cooler days, for gaming sessions with friends, cosy movie nights or as a versatile everyday outfit for school and leisure, suitable for any collection of clothes boys. Available in four sizes from 116 cm to 152 cm for children aged 5 to 12 years, this hoodie grows with you over several years. An ideal gift for a birthday, Christmas or as a start to the new school year. Please note that this product is not a toy and should be kept away from open fire. Wash similar colours together, wash the hoodie inside out, iron it on the back and never directly over the print, and machine wash at 30°C.",
+        "observedSelectedColor": "Gray Sonic",
+        "observedSelectedSize": "128",
+        "capturedAllFitTypes": [],
+        "capturedAllVariantCount": 12,
+        "normalPageObserved": true,
+        "selectedStyleScope": {
+          "color": "Gray Sonic",
+          "style": null
+        },
+        "retainedVariantCount": 4,
+        "familyFingerprint": "1b46ee092efc77863e32b2227958f09afb02114a2f3271ae1cd748f76a34a2ba",
+        "ageEvidence": {
+          "fitTypes": [],
+          "sizes": [
+            "116",
+            "128",
+            "140",
+            "152"
+          ]
+        }
+      }
+    },
+    "sizes": [
+      "116",
+      "128",
+      "140",
+      "152"
+    ],
+    "color": "Gray Sonic",
+    "family": "1b46ee092efc77863e32b2227958f09afb02114a2f3271ae1cd748f76a34a2ba",
+    "title": "Get Trend Sonic The Hedgehog Children's Hoodie 116-152 cm"
+  },
+  {
+    "asin": "B0DH4T8NTL",
+    "collected": {
+      "source": "amazon",
+      "sourceUrl": "https://www.amazon.de/dp/B0DH4T8NTL",
+      "sourceProductId": "B0DH4T8NTL",
+      "title": "Get Trend Sonic The Hedgehog Shadow Boys' Jumper, Hooded Pullover, Cuddly & Stylish, Shadow Knuckles Tails Boys",
+      "description": "Pamper your gaming fan with this eye-catching Sonic jumper. Perfect for everyday wear or relaxing at home while gambling or watching movies. The breathable material ensures comfort all year round. See drop down menu for available sizes and images for details and other models.",
+      "images": [
+        "https://m.media-amazon.com/images/I/71-ua3C23nL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/81nSbG64LuL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/81DTaZvxh+L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/81dd-2ZNgvL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/81fuZ1xU5gL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41FJyPYAASL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51mRVPBOLIL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51pIKm3vgAL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51EUsEHGhuL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51rxwP3F4-L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/515G0rEOP9L._AC_SL1500_.jpg"
+      ],
+      "videos": [],
+      "price": {
+        "value": 28.69,
+        "currency": "EUR"
+      },
+      "variants": [
+        {
+          "sourceSkuId": "B0DH4TVZQ7",
+          "options": {
+            "Color": "Blue/Multicoloured",
+            "Size": "9-10 Jahre"
+          },
+          "price": 28.69
+        },
+        {
+          "sourceSkuId": "B0DH4VYKMZ",
+          "options": {
+            "Color": "Blue/Multicoloured",
+            "Size": "4-5 Jahre"
+          },
+          "price": 28.69
+        },
+        {
+          "sourceSkuId": "B0DH4T8NTL",
+          "options": {
+            "Color": "Blue/Multicoloured",
+            "Size": "7-8 Jahre"
+          },
+          "price": 28.69,
+          "image": "https://m.media-amazon.com/images/I/71-ua3C23nL._AC_SL1500_.jpg"
+        },
+        {
+          "sourceSkuId": "B0DH4S23YT",
+          "options": {
+            "Color": "Blue/Multicoloured",
+            "Size": "5-6 Jahre"
+          },
+          "price": 28.69
+        },
+        {
+          "sourceSkuId": "B0DH4TNBBK",
+          "options": {
+            "Color": "Blue/Multicoloured",
+            "Size": "6-7 Jahre"
+          },
+          "price": 28.69
+        }
+      ],
+      "attributes": {
+        "Date First Available ": "4 Nov 2024",
+        "Manufacturer ": "Comic Studio",
+        "ASIN ": "B0DLX1M2FB",
+        "Department ": "Boy's",
+        "Best Sellers Rank": "107,366 in Fashion (See Top 100 in Fashion) 253 in Boys' Hoodies",
+        "Customer reviews": "4.4 4.4 out of 5 stars (440) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function "
+      },
+      "store": {
+        "name": "Brand: Get Trend",
+        "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Get+Trend"
+      },
+      "raw": {
+        "platform": "amazon",
+        "parser": "dom+inline-json",
+        "variantCount": 21,
+        "variantPriceSource": "landing-asin",
+        "displayedCurrency": "EUR",
+        "observedProductFacts": "Material composition\nFront: 100% Polyester, Back/Sleeve: 65% Cotton, 35% Polyester\nCare instructions\nMachine Wash\nClosure type\nPull On\nWeave type\nPlain\nCountry of origin\nIndia\nAbout this item\nSonic the Hedgehog Boys' Hoodies – Equip your Sonic fan with these stylish and comfortable hoodies for boys, ideal for everyday use, relaxing at home, or outdoor adventures\nAvailable sizes - These boys' hoodie sweatshirts are available in various sizes. See the dropdown menu for available sizes and the pictures for details and more models\nCosy and stylish - This children's hoodie combines soft, breathable material with a range of cool designs to choose from and offers both comfort and style. See images for available options\nOfficial Sonic Fan Merchandise – Show your love for Sonic with this officially licensed Sonic pullover boys' hoodie, which combines maximum wearing comfort with a cool style for every fan of the speedy hero\nSonic the Hedgehog gifts for boys - The ideal children's jumper for birthdays, Christmas or special occasions\nSee more\nAbout this item",
+        "observedAt": "2026-11-27T08:25:15.439Z",
+        "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+        "observedPrimaryAsin": "B0DH4T8NTL",
+        "observedHeroImage": "https://m.media-amazon.com/images/I/71-ua3C23nL._AC_SL1500_.jpg",
+        "candidateCategory": "kids-hoodie",
+        "observedDetailUrl": "https://www.amazon.de/dp/B0DH4T8NTL?th=1&psc=1",
+        "observedExtraDescription": "Pamper your gaming fan with this eye-catching Sonic jumper. Perfect for everyday wear or relaxing at home while gambling or watching movies. The breathable material ensures comfort all year round. See drop down menu for available sizes and images for details and other models.",
+        "observedSelectedColor": "Blue/Multicoloured",
+        "observedSelectedSize": "7-8 Jahre",
+        "capturedAllFitTypes": [],
+        "capturedAllVariantCount": 21,
+        "normalPageObserved": true,
+        "selectedStyleScope": {
+          "color": "Blue/Multicoloured",
+          "style": null
+        },
+        "retainedVariantCount": 5,
+        "familyFingerprint": "6bd65e8cd322db43d90ae3b274388ca5a91bb254236a343e92850c13d2d05f4a",
+        "ageEvidence": {
+          "fitTypes": [],
+          "sizes": [
+            "4-5 Jahre",
+            "5-6 Jahre",
+            "6-7 Jahre",
+            "7-8 Jahre",
+            "9-10 Jahre"
+          ]
+        }
+      }
+    },
+    "sizes": [
+      "4-5 Jahre",
+      "5-6 Jahre",
+      "6-7 Jahre",
+      "7-8 Jahre",
+      "9-10 Jahre"
+    ],
+    "color": "Blue/Multicoloured",
+    "family": "6bd65e8cd322db43d90ae3b274388ca5a91bb254236a343e92850c13d2d05f4a",
+    "title": "Get Trend Sonic The Hedgehog Shadow Boys' Jumper, Hooded Pullover, Cuddly & Stylish, Shadow Knuckles Tails Boys"
+  }
+]

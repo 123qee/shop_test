@@ -1,0 +1,50 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B007II67JU",
+  "sourceProductId": "B007II67JU",
+  "title": "Shirtinstyle Children's Basic T-Shirt Fruit of The Loom, White, Size 140",
+  "description": "Style: High-quality children's shirt in brand quality. Made with Belcoro yarn. Machine washable at 40 °C. Rib-knit collar with neck band for increased comfort. Double needle stitching on collar Sleeves and waistband. 100% Cotton Grammage: 185 g/m². Sizes: 104 - width approx. 38 cm, height approx. 45 cm. 116 - width approx. 40.5 cm, height approx. 50 cm 128 - width approx. 43 cm, height approx. 55 cm 140 - width approx. 46 cm, height approx. 60 cm 152 - width approx. 48.5 cm, height approx. 65 cm 164 - Width approx. 53.5 cm, height approx. 72 cm",
+  "images": [
+    "https://m.media-amazon.com/images/I/416mgf3atNS._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21lMmOEGcAS._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 6.17,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B007II67JU",
+      "options": {},
+      "price": 6.17,
+      "image": "https://m.media-amazon.com/images/I/416mgf3atNS._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "19.8 x 17.7 x 2.8 cm; 110 g",
+    "Date First Available ": "2 Sep 2011",
+    "ASIN ": "B007II67JU",
+    "Item model number ": "KIDSba004weis140",
+    "Department ": "Boy's",
+    "Best Sellers Rank": "165,258 in Fashion (See Top 100 in Fashion) 4,975 in Novelty T-Shirts 28,220 in Sport Specific Clothing",
+    "Customer reviews": "4.5 4.5 out of 5 stars (275) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function "
+  },
+  "store": {
+    "name": "Brand: Shirtinstyle",
+    "url": "https://www.amazon.de/-/en/Shirtinstyle/b/ref=bl_sl_s_ap_web_7090116031?ie=UTF8&node=7090116031&field-lbr_brands_browse-bin=Shirtinstyle"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 100% Cotton Care instructions Machine Wash Closure type Pull On Neck style Round Neck About this item Trendy Children's T-Shirt, an absolute must-have for carnival, fancy dress, Halloween, and any themed party. High-quality children's shirt in brand quality | made with Belcoro yarn Rib-knit collar with neck band for increased wearing comfort. Double stitching on the collar Material: 100% cotton, 185 g/m² Available in 10 colours from size 104-164 See more About this item",
+    "observedAt": "2026-11-27T06:00:42.373Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 1,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B007II67JU?th=1&psc=1",
+    "candidateCategory": "kids-short"
+  }
+}

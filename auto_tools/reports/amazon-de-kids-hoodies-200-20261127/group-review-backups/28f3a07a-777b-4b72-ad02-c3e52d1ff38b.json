@@ -1,0 +1,139 @@
+{
+  "id": "28f3a07a-777b-4b72-ad02-c3e52d1ff38b",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B092DDBDVR",
+    "sourceProductId": "B092DDBDVR",
+    "title": "Hummel Unisex Children's Hmlgo 2.0 Chevron Zip Hoodie Kids Hooded Sweatshirt",
+    "description": "Made from soft loopback sweat fabric to provide maximum comfort. Made from soft, natural cotton fibres for a comfortable fit. Side pockets for extra storage and comfort",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71H1fqvYeAL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91ox5v6oD2L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71nH19fq1jL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31mqUw7rGZL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F417mcqv6X9L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31GiL6nLhPL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 30.94,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B092DDBDVR",
+        "options": {
+          "Size": "152",
+          "Color": "Blue (True Blue)"
+        },
+        "price": 30.94,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71H1fqvYeAL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B092DFW2XR",
+        "options": {
+          "Size": "164",
+          "Color": "Blue (True Blue)"
+        },
+        "price": 30.94
+      },
+      {
+        "sourceSkuId": "B092DDP1XM",
+        "options": {
+          "Size": "128",
+          "Color": "Blue (True Blue)"
+        },
+        "price": 30.94
+      },
+      {
+        "sourceSkuId": "B092DD4LQ9",
+        "options": {
+          "Size": "140",
+          "Color": "Blue (True Blue)"
+        },
+        "price": 30.94
+      },
+      {
+        "sourceSkuId": "B092DFWK85",
+        "options": {
+          "Size": "116",
+          "Color": "Blue (True Blue)"
+        },
+        "price": 30.94
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "6 Nov 2025",
+      "Manufacturer ": "hummel",
+      "ASIN ": "B0G15QW96Y",
+      "Item model number ": "235116",
+      "Department ": "Unisex Kids",
+      "Best Sellers Rank": "53,697 in Fashion (See Top 100 in Fashion) 129 in Boys' Hoodies",
+      "Customer reviews": "5.0 5.0 out of 5 stars (1) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+    },
+    "store": {
+      "name": "hummel",
+      "url": "https://www.amazon.de/-/en/stores/Hummel/page/3002DB9B-2074-4CA3-BA64-935CE2E5A270?lp_asin=B092DDBDVR&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "variantCount": 29,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR",
+      "observedProductFacts": "Material composition\n80% Cotton, 20% Polyester\nCare instructions\nWash at 40 °C\nClosure type\nZipper\nWeave type\nPlain\nAbout this item\nSweat fabric\nNatural fibre\nSide pockets",
+      "observedAt": "2026-11-27T08:10:19.360Z",
+      "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+      "observedPrimaryAsin": "B092DDBDVR",
+      "observedHeroImage": "https://m.media-amazon.com/images/I/71H1fqvYeAL._AC_SL1500_.jpg",
+      "candidateCategory": "kids-zip-hoodie-with-pockets",
+      "observedDetailUrl": "https://www.amazon.de/dp/B092DDBDVR?th=1&psc=1",
+      "observedExtraDescription": "Made from soft loopback sweat fabric to provide maximum comfort. Made from soft, natural cotton fibres for a comfortable fit. Side pockets for extra storage and comfort",
+      "observedSelectedColor": "Blue (True Blue)",
+      "observedSelectedSize": "152",
+      "capturedAllFitTypes": [],
+      "capturedAllVariantCount": 29,
+      "normalPageObserved": true,
+      "selectedStyleScope": {
+        "color": "Blue (True Blue)",
+        "style": null
+      },
+      "retainedVariantCount": 5,
+      "familyFingerprint": "9425e125235636038b9c303c1891f43008b29f757e7040009be496f2be26ca25",
+      "ageEvidence": {
+        "fitTypes": [],
+        "sizes": [
+          "116",
+          "128",
+          "140",
+          "152",
+          "164"
+        ]
+      },
+      "collectionReview": {
+        "task": "amazon-de-kids-hoodies-200-20261127",
+        "status": "qualified",
+        "category": "kids-zip-hoodie-with-pockets",
+        "hood": true,
+        "zipper": true,
+        "pockets": true,
+        "evidence": "Child source sizes and normal Amazon.de detail saved. Image/source description shows hood, full front zip and front or side pockets. Category review 36",
+        "reviewedAt": "2026-11-27T08:15:43.160379+00:00"
+      }
+    },
+    "generatedSku": "9082457812156660"
+  },
+  "grouping": {
+    "groupId": "kids-sweat",
+    "material": "cotton",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1788938884901_0",
+  "createdAt": "2026-11-27T08:15:46.333Z",
+  "updatedAt": "2026-11-27T08:15:46.333Z",
+  "joomListings": []
+}

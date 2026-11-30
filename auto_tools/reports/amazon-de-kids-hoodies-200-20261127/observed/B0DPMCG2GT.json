@@ -1,0 +1,108 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0DPMCG2GT",
+  "sourceProductId": "B0DPMCG2GT",
+  "title": "Stray-K ATE Y2K E-Girl Zip Hoodie Casual Streetwear Sweater Long Sleeve Top Harajuku Jacket Sweatshirt Neutral Hooded Zip Sweatshirt",
+  "images": [
+    "https://m.media-amazon.com/images/I/618dyrnkBdL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/618dyrnkBdL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61ikJeZxRYL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51oyMsEAPPL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41jiblQrVOL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 22.79,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0DPMBWGY1",
+      "options": {
+        "Size": "XXL",
+        "Color": "Black 10"
+      },
+      "price": 22.79
+    },
+    {
+      "sourceSkuId": "B0DPMCG2GT",
+      "options": {
+        "Size": "3 XL",
+        "Color": "Black 12"
+      },
+      "price": 22.79,
+      "image": "https://m.media-amazon.com/images/I/618dyrnkBdL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0DPMGB2PB",
+      "options": {
+        "Size": "M",
+        "Color": "Black 12"
+      },
+      "price": 22.79
+    },
+    {
+      "sourceSkuId": "B0DPMD3V68",
+      "options": {
+        "Size": "4XL",
+        "Color": "Black 10"
+      },
+      "price": 22.79
+    },
+    {
+      "sourceSkuId": "B0DPMDDBQ2",
+      "options": {
+        "Size": "3 XL",
+        "Color": "Black 10"
+      },
+      "price": 22.79
+    },
+    {
+      "sourceSkuId": "B0DPMCL25T",
+      "options": {
+        "Size": "L",
+        "Color": "Black 10"
+      },
+      "price": 22.79
+    },
+    {
+      "sourceSkuId": "B0DPMC7KZ1",
+      "options": {
+        "Size": "XL",
+        "Color": "Black 10"
+      },
+      "price": 22.79
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "5 Dec 2024",
+    "Manufacturer ": "KASENFASHION",
+    "ASIN ": "B0DPMB72XH",
+    "Best Sellers Rank": "113,477 in Fashion (See Top 100 in Fashion) 111 in Girls' Hoodies",
+    "Customer reviews": "4.2 4.2 out of 5 stars (19) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "store": {
+    "name": "Brand: KASENFASHION",
+    "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=KASENFASHION"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 7,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\nSynthetic\nCare instructions\nMachine Wash\nClosure type\nZipper\nNeck style\nHooded Neck\nCountry of origin\nChina\nAbout this item\nMaterial: soft and comfortable for sports. Ideal gift for Stray Kids fans to show your support for Stray Kids ATZ singers.\nFeatures: Pockets are convenient for keys, music player, wallet and other items. Fashion design, classic fit, eye-catching street wear\nOccasions: Fits perfectly with any outfit, suitable for daily wear, vacation, leisure, hiking, concerts, celebrity meetings, parties, sports, leisure, dating, excursion, work, picnic, etc.\nPerfect gift: Birthday, Thanksgiving, Christmas, New Year, Mother's Day, Valentine's Day, Anniversary and other holidays, the perfect gift for your family or friends, expressing your love and strengthening the bond with the recipient.\nCare instructions: do not bleach, do not dry clean, please wash clothes of the same colour together, support hand wash or machine wash\nSee more\nAbout this item",
+    "observedAt": "2026-11-27T07:55:42.087Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0DPMCG2GT",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/618dyrnkBdL._AC_SL1200_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0DPMCG2GT?th=1&psc=1",
+    "observedExtraDescription": "",
+    "observedSelectedColor": "Black 12",
+    "observedSelectedSize": "3 XL",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 7,
+    "normalPageObserved": true
+  }
+}

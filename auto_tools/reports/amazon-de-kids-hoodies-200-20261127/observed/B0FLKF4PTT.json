@@ -1,0 +1,153 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0FLKF4PTT",
+  "sourceProductId": "B0FLKF4PTT",
+  "title": "Y2k Hoodie for Women and Teenage Girls, Sweat Jacket with Cat Ears, Hood, Zip, Casual Plain Sweatshirt, Transition Jacket, Short Cardigan, Autumn Winter Hooded Jacket",
+  "description": "Please consult the size chart before purchasing.",
+  "images": [
+    "https://m.media-amazon.com/images/I/51kUhEiqboL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51s0W6gHdGL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51VHv5+NFdL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51tLURUOtyL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51tAlT6CrGL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31NGxeKyN-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31MOLBVS1KL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31GBCHTLJmL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31l8HAkLzvL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/315Vp0QHQHL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 11.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0FLKF4PTT",
+      "options": {
+        "Color": "Black",
+        "Size": "S"
+      },
+      "price": 11.99,
+      "image": "https://m.media-amazon.com/images/I/51kUhEiqboL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0FLKD6SN9",
+      "options": {
+        "Color": "Black",
+        "Size": "L"
+      },
+      "price": 11.99
+    },
+    {
+      "sourceSkuId": "B0FLKH2BNL",
+      "options": {
+        "Color": "White",
+        "Size": "M"
+      },
+      "price": 11.99
+    },
+    {
+      "sourceSkuId": "B0FLKD9CMC",
+      "options": {
+        "Color": "Gray",
+        "Size": "M"
+      },
+      "price": 11.99
+    },
+    {
+      "sourceSkuId": "B0FLKDDJKJ",
+      "options": {
+        "Color": "Gray",
+        "Size": "S"
+      },
+      "price": 11.99
+    },
+    {
+      "sourceSkuId": "B0FLKBDFKT",
+      "options": {
+        "Color": "Gray",
+        "Size": "L"
+      },
+      "price": 11.99
+    },
+    {
+      "sourceSkuId": "B0FLKJTNQB",
+      "options": {
+        "Color": "Gray",
+        "Size": "XL"
+      },
+      "price": 11.99
+    },
+    {
+      "sourceSkuId": "B0FLKBKHGL",
+      "options": {
+        "Color": "Black",
+        "Size": "XL"
+      },
+      "price": 11.99
+    },
+    {
+      "sourceSkuId": "B0FLKDFFJ4",
+      "options": {
+        "Color": "White",
+        "Size": "XL"
+      },
+      "price": 11.99
+    },
+    {
+      "sourceSkuId": "B0FLKFM14W",
+      "options": {
+        "Color": "White",
+        "Size": "S"
+      },
+      "price": 11.99
+    },
+    {
+      "sourceSkuId": "B0FLKFJ3JY",
+      "options": {
+        "Color": "Black",
+        "Size": "M"
+      },
+      "price": 11.99
+    },
+    {
+      "sourceSkuId": "B0FLKB3PXJ",
+      "options": {
+        "Color": "White",
+        "Size": "L"
+      },
+      "price": 11.99
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "7 Aug 2025",
+    "Manufacturer ": "Generisch",
+    "ASIN ": "B0FLKGSBXT",
+    "Item model number ": "Generisch",
+    "Department ": "Women's",
+    "Best Sellers Rank": "817,653 in Fashion (See Top 100 in Fashion) 4,684 in Women's Hoodies"
+  },
+  "store": {
+    "name": "Brand: Generisch",
+    "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Generisch"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 12,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\nPolyester\nCare instructions\nMachine Wash\nClosure type\nPull On\nNeck style\nHooded Neck\nCountry of origin\nChina\nAbout this item\nComfortable hoodie: This high-quality hoodie made from a soft fabric blend provides optimal comfort - perfect for casual everyday outfits.",
+    "observedAt": "2026-11-27T06:42:14.353Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0FLKF4PTT?th=1&psc=1",
+    "observedExtraDescription": "Please consult the size chart before purchasing.",
+    "observedSelectedColor": "Black",
+    "observedSelectedSize": "S",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 12,
+    "normalPageObserved": true
+  }
+}

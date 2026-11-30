@@ -1,0 +1,92 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0HC1SGD4D",
+  "sourceProductId": "B0HC1SGD4D",
+  "title": "Mädchen Zip Hoodie Katze Hund Print Tasche vorne Langarm Fleece kuschelig Basic",
+  "description": "Mädchen-Hoodie mit Aufdruck, Tasche vorne, langen Ärmeln und Reißverschluss, kuschelweiches Fleece-Sweatshirt mit niedlichem Welpen- und KatzenmotivMädchen-Hoodie mit aufgedruckter Tasche, langen Ärmeln und Reißverschluss. Kuschelweiches Fleece-Sweatshirt mit niedlichem Welpen- und Katzenmotiv. Material: Polyester. Farbe: siehe Abbildung (Aufgrund unterschiedlicher Monitoreinstellungen kann es zu leichten Farbabweichungen kommen. Bitte beachten Sie dies vor der Bestellung. Vielen Dank!). Paketgewicht: 400 g. Paketgröße: 35 x 30 x 2 cm (Bitte erlauben Sie 1–3 mm Abweichung aufgrund manueller Messung. Bitte beachten Sie dies vor der Bestellung.).",
+  "images": [
+    "https://m.media-amazon.com/images/I/71sS4nCT8aL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41hFYQ3gJzL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 27.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0HC1LQF36",
+      "options": {
+        "Color": "Schwarz",
+        "Size": "5-6 Jahre"
+      },
+      "price": 27.99
+    },
+    {
+      "sourceSkuId": "B0HC1SGD4D",
+      "options": {
+        "Color": "Schwarz",
+        "Size": "13-14 Jahre"
+      },
+      "price": 27.99,
+      "image": "https://m.media-amazon.com/images/I/71sS4nCT8aL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0HC148K8F",
+      "options": {
+        "Color": "Schwarz",
+        "Size": "3-4 Jahre"
+      },
+      "price": 27.99
+    },
+    {
+      "sourceSkuId": "B0HC1G6GDP",
+      "options": {
+        "Color": "Schwarz",
+        "Size": "7-8 Jahre"
+      },
+      "price": 27.99
+    },
+    {
+      "sourceSkuId": "B0HC1NPPBR",
+      "options": {
+        "Color": "Schwarz",
+        "Size": "9-10 Jahre"
+      },
+      "price": 27.99
+    },
+    {
+      "sourceSkuId": "B0HC1L3C62",
+      "options": {
+        "Color": "Schwarz",
+        "Size": "11-12 Jahre"
+      },
+      "price": 27.99
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "29 July 2026",
+    "Manufacturer ": "Generic",
+    "ASIN ": "B0HC1G6GDD",
+    "Item model number ": "Sweatjacke Mädchen Kinder",
+    "Department ": "Mädchen"
+  },
+  "store": {
+    "name": "Brand: Generic",
+    "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Generic"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 6,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 100% Polyester Care instructions Maschinenwäsche Neck style Mit Kapuze Fit type Stretch Country of origin China About this item Weiches Fleece Sorgt Für Wärme Und Komfort Im Alltag Und Ist Ideal Für Herbst Und Winter. Vordertasche Mit Niedlichem Motiv, Verspieltem Charme Und Praktischem Stauraum Die Konstruktion Hält Spielen Und Häufigem Waschen Stand. Bequeme Passform, Ideal Zum Tragen Über T-Shirts Oder Hosen, Geeignet Für Kinder Von 4 Bis 15 Jahren Maschinenwaschbar Für Mühelose Pflege Und Farbbeständigkeit Auch Nach Vielen Wäschen. See more About this item",
+    "observedAt": "2026-11-27T06:28:44.189Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "capturedAllVariantCount": 6,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0HC1SGD4D?th=1&psc=1",
+    "candidateCategory": "kids-hoodie"
+  }
+}

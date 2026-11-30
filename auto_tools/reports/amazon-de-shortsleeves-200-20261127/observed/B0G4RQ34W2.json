@@ -1,0 +1,194 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0G4RQ34W2",
+  "sourceProductId": "B0G4RQ34W2",
+  "title": "Miss Tee Women's Miss Tee Men's T-Shirt (Pack of 1)",
+  "description": "The classic for every occasion! T-shirts always go – whether worn solo or under a jacket. Made from soft, breathable cotton, it ensures maximum comfort and is a real basic that you can always count on. This t-shirt is more than just a garment - it's an essential part of your daily style.",
+  "images": [
+    "https://m.media-amazon.com/images/I/71n0yhQrl8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61eDA7UOlNL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71ZFn4a7yTL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/719iexchGyL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/216fj1I6WVL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31-Wo0hMQWL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31vrBoxnFwL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31m8gyeuQ9L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 8.44,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0G4RQ34W2",
+      "options": {
+        "Size": "L",
+        "Color": "Black"
+      },
+      "price": 8.44,
+      "image": "https://m.media-amazon.com/images/I/71n0yhQrl8L._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0G4RNPQX9",
+      "options": {
+        "Size": "XXL",
+        "Color": "Black"
+      },
+      "price": 8.44
+    },
+    {
+      "sourceSkuId": "B0G4RHHDLC",
+      "options": {
+        "Size": "S",
+        "Color": "Black"
+      },
+      "price": 8.44
+    },
+    {
+      "sourceSkuId": "B0G4RLQ8FD",
+      "options": {
+        "Size": "5XL",
+        "Color": "White"
+      },
+      "price": 8.44
+    },
+    {
+      "sourceSkuId": "B0G4RN884B",
+      "options": {
+        "Size": "3XL",
+        "Color": "Black"
+      },
+      "price": 8.44
+    },
+    {
+      "sourceSkuId": "B0G4RLGPCW",
+      "options": {
+        "Size": "3XL",
+        "Color": "White"
+      },
+      "price": 8.44
+    },
+    {
+      "sourceSkuId": "B0G4RNW1XZ",
+      "options": {
+        "Size": "M",
+        "Color": "White"
+      },
+      "price": 8.44
+    },
+    {
+      "sourceSkuId": "B0G4R3XFL1",
+      "options": {
+        "Size": "S",
+        "Color": "White"
+      },
+      "price": 8.44
+    },
+    {
+      "sourceSkuId": "B0G4RPN3GD",
+      "options": {
+        "Size": "XXL",
+        "Color": "White"
+      },
+      "price": 8.44
+    },
+    {
+      "sourceSkuId": "B0G4RJV6Y2",
+      "options": {
+        "Size": "4XL",
+        "Color": "Black"
+      },
+      "price": 8.44
+    },
+    {
+      "sourceSkuId": "B0G4RN27FD",
+      "options": {
+        "Size": "XS",
+        "Color": "White"
+      },
+      "price": 8.44
+    },
+    {
+      "sourceSkuId": "B0G4RLJBBD",
+      "options": {
+        "Size": "4XL",
+        "Color": "White"
+      },
+      "price": 8.44
+    },
+    {
+      "sourceSkuId": "B0G4RLXRJR",
+      "options": {
+        "Size": "M",
+        "Color": "Black"
+      },
+      "price": 8.44
+    },
+    {
+      "sourceSkuId": "B0G4RJ12H9",
+      "options": {
+        "Size": "5XL",
+        "Color": "Black"
+      },
+      "price": 8.44
+    },
+    {
+      "sourceSkuId": "B0G4RMF3RN",
+      "options": {
+        "Size": "XS",
+        "Color": "Black"
+      },
+      "price": 8.44
+    },
+    {
+      "sourceSkuId": "B0G4RPH6T8",
+      "options": {
+        "Size": "L",
+        "Color": "White"
+      },
+      "price": 8.44
+    },
+    {
+      "sourceSkuId": "B0G4RLNMQD",
+      "options": {
+        "Size": "XL large sizes",
+        "Color": "Black"
+      },
+      "price": 8.44
+    },
+    {
+      "sourceSkuId": "B0G4RPF647",
+      "options": {
+        "Size": "XL large sizes",
+        "Color": "White"
+      },
+      "price": 8.44
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "5 Dec 2025",
+    "Manufacturer ": "Other Brands Print",
+    "ASIN ": "B0G59MD6BP",
+    "Item model number ": "MST382",
+    "Department ": "Women's"
+  },
+  "store": {
+    "name": "Miss Tee",
+    "url": "https://www.amazon.de/-/en/stores/MISSTEE/page/E22E1F97-7C7D-4B73-A49A-0C6A6A3F77D7?lp_asin=B0G4RQ34W2&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 18,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 100% Cotton Care instructions 30 °C. Easy care, do not bleach, do not tumble dry, do not iron hot, do not dry clean Closure type Pull On Neck style Round Neck Country of origin Uzbekistan About this item Neckline: round neck Batteries: no Detail: solid colour Detail (old): plain EU-City: Ober-Ramstadt EU country: Germany See more About this item",
+    "observedAt": "2026-11-27T05:59:02.128Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 18,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0G4RQ34W2?th=1&psc=1",
+    "candidateCategory": "adult-short"
+  }
+}

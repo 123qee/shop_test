@@ -1,0 +1,53 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0DNTLFKVJ",
+  "sourceProductId": "B0DNTLFKVJ",
+  "title": "adidas Unisex Kids Seasonal Essentials Camo Kids Hooded Jacket",
+  "description": "Adidas Seasonal Essentials Kids Unisex Camouflage Hoodie, 13-14 Years, Black/Grefiv",
+  "images": [
+    "https://m.media-amazon.com/images/I/71WmiXY3NRL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81IB3zkwcML._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/919cgi2fU0L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41h6xOPfByL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41LQFgotFPL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/4197UsAz43L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 47.5,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0DNTLFKVJ",
+      "options": {},
+      "price": 47.5,
+      "image": "https://m.media-amazon.com/images/I/71WmiXY3NRL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "50 x 30 x 10 cm; 0.4 g",
+    "Date First Available ": "14 Nov 2024",
+    "ASIN ": "B0DNTLFKVJ",
+    "Item model number ": "JC8529",
+    "Department ": "Boy's",
+    "Best Sellers Rank": "4,847,772 in Fashion (See Top 100 in Fashion) 8,571 in Boys' Hoodies"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n55% Cotton, 36% Rec, 9% Viscose\nCare instructions\nMachine Wash\nClosure type\nZipper\nWeave type\nPlain\nAbout this item\nRegular cut\nFull zip, hood\n55% Cotton / 36% Polyester (Recycled) / 9% Viscose\nPockets on the front",
+    "observedAt": "2026-11-27T08:11:14.647Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0DNTLFKVJ",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/71WmiXY3NRL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0DNTLFKVJ?th=1&psc=1",
+    "observedExtraDescription": "Adidas Seasonal Essentials Kids Unisex Camouflage Hoodie, 13-14 Years, Black/Grefiv",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 1,
+    "normalPageObserved": true
+  }
+}

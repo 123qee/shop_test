@@ -1,0 +1,20 @@
+{
+  "recommendation_id": "joom-bellingham-care-conflict-6a8ea4c5f788ec01b9bdd504",
+  "product_id": "6a8ea4c5f788ec01b9bdd504",
+  "status": "观察中",
+  "event_type": "active_version_rechecked",
+  "before": "已执行且在售生效",
+  "after": "在售11/29；低于30°C机洗、不可烘干保留；本轮未再次编辑",
+  "captured_at": "2026-11-29T03:16:01.869Z",
+  "review_condition": "12/2、12/6分别复查3天点击和7天成交；旧窗口32点击9加购0成交不能评价新版本",
+  "rules": [
+    "S03",
+    "S06",
+    "S12"
+  ],
+  "recorded_at": "2026-11-29T11:24:05.194501+08:00",
+  "business_changes_this_run": false,
+  "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-29/112405.json",
+  "rule_verified_on": "2026-11-26",
+  "rule_scope": "中国卖家服装类目；逐目的国及商品适用，项目建议不等于平台效果保证"
+}

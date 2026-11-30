@@ -1,0 +1,96 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B07QX6PCB3",
+  "sourceProductId": "B07QX6PCB3",
+  "title": "Shirtracer - Girls' T-Shirt - Animal Print - Dolphin with Flowers",
+  "description": "Product description Kids' Shirts for Girls The short-sleeved T-shirt with fashionable crew neck is mainly made of combed cotton, has a pleasant thickness and is straight cut. This makes it comfortable to wear and durable enough for all adventures of everyday life. Due to the higher mesh density, the printed motifs on these children's shirts look great. All round simply a beautiful fun shirt for girls. Safety Warning No warning is applicable. P.when('A').execute(function(A) { A.on('a:expander:toggle_description:toggle:collapse', function(data) { window.scroll(0, data.expander.$expander[0].offsetTop-100); }); }); Legal Disclaimer We do our best to describe our products as accurately as possible and to present them visually. Nevertheless, colours of the product and print may vary slightly from the display on the screen. Depending on the screen setting and the nature of the item, colours cannot be displayed 100% realistically. As all designs are placed on the product by hand, there may also be slight variations in size and exact position of the motif. See more",
+  "images": [
+    "https://m.media-amazon.com/images/I/71fbfDtA4fL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71yGAvwSuvL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81ZecTxTRbL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71fWLRIK-OL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71IYPDdTSKL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81t6C-rQ+PL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41iZrWnNJuL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41eYxlivsmL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51Cbi+4o1oL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41758AOsHKL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41NoNkEPIHL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41jM1JZDtIL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 16.9,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B07QX757JH",
+      "options": {
+        "Size": "128",
+        "Color": "1 Dark Blue"
+      },
+      "price": 16.9
+    },
+    {
+      "sourceSkuId": "B07QV9DBG3",
+      "options": {
+        "Size": "104",
+        "Color": "1 Dark Blue"
+      },
+      "price": 16.9
+    },
+    {
+      "sourceSkuId": "B07QW9KKC8",
+      "options": {
+        "Size": "152",
+        "Color": "1 Dark Blue"
+      },
+      "price": 16.9
+    },
+    {
+      "sourceSkuId": "B07QX6PCB3",
+      "options": {
+        "Size": "140",
+        "Color": "1 Dark Blue"
+      },
+      "price": 16.9,
+      "image": "https://m.media-amazon.com/images/I/71fbfDtA4fL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B07QV9DHR2",
+      "options": {
+        "Size": "116",
+        "Color": "1 Dark Blue"
+      },
+      "price": 16.9
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "19 April 2019",
+    "Manufacturer ": "Shirtracer",
+    "ASIN ": "B09XXVLM81",
+    "Item model number ": "SP-939495",
+    "Department ": "Girl's",
+    "Best Sellers Rank": "355,199 in Fashion (See Top 100 in Fashion) 489 in Girls' T-Shirts",
+    "Customer reviews": "4.7 4.7 out of 5 stars (23) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "store": {
+    "name": "Shirtracer",
+    "url": "https://www.amazon.de/-/en/stores/Shirtracer/page/254D2FD8-4E97-4959-B471-1ADFA18BA402?lp_asin=B07QX6PCB3&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 5,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 100% Cotton Care instructions Machine Wash Closure type Pull On Neck style Round Neck Country of origin Morocco About this item The right design for everyone: the funny graphic is perfect for all dolphin lovers, women and girls and guarantees the right thing for you if you have been looking for \"t-shirt 9 years girl blue animal motif\". Girlfriends and parents like to make their girlfriend happy with this fun design and make her shine. So hit directly! Dolphin design: the theme of dolphins is very popular with many and you are looking for matching t-shirts. Are you looking for \"t-shirt children 140 girls\"? This fun motif is the perfect gift and is guaranteed to put a smile on dolphin fans and girls. The cute graphic is the highlight for any occasion Perfect for any occasion: Do you want to make a very special treat this time? Or are you looking for \"T-shirt girls 140\"? Surprise your little ones with the right gift for this day and prepare joy with our design. Material: T-shirt girl made from 100% cotton (colour mottled grey 97% cotton / 3% polyester) Style: short-sleeved children's T-shirt with crew neck See more About this item",
+    "observedAt": "2026-11-27T06:01:37.132Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 5,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B07QX6PCB3?th=1&psc=1",
+    "candidateCategory": "kids-short"
+  }
+}

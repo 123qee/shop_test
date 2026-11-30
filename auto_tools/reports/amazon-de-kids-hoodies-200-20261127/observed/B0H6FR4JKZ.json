@@ -1,0 +1,151 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0H6FR4JKZ",
+  "sourceProductId": "B0H6FR4JKZ",
+  "title": "Boys' Hoodie, Fleece Sports Jacket, Horus Alien Sci-Fi Anubis Sweatshirt, Dino Zip Hoodie, Tractor Sweat Jacket, Cotton Hooded Jacket, Digger Pullover Hoodie for Children 3-9",
+  "images": [
+    "https://m.media-amazon.com/images/I/716KZrjHJ4L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71Ra1-5UbDL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91SnDlhrG6L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61JClJY4thL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71whOqsfG1L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81dbrmrnk7L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81944zwxxHL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81+dBSXt65L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41NxTGPfMfL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41B3f2+8oUL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51uoKq7vz-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41ZcsXyGTvL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51sWuL7to-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41NU90+bL-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/412y9yslhHL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 14.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0FP5K8VHQ",
+      "options": {
+        "Size": "3-4 Jahre",
+        "Color": "Black Blue Dino"
+      },
+      "price": 14.99
+    },
+    {
+      "sourceSkuId": "B0FP5JZ4T2",
+      "options": {
+        "Size": "4-5 Jahre",
+        "Color": "Yellow Tractor"
+      },
+      "price": 14.99
+    },
+    {
+      "sourceSkuId": "B0FPQFRC3F",
+      "options": {
+        "Size": "3-4 Jahre",
+        "Color": "Black Horus Style"
+      },
+      "price": 14.99
+    },
+    {
+      "sourceSkuId": "B0FPQGV439",
+      "options": {
+        "Size": "4-5 Jahre",
+        "Color": "Black Horus Style"
+      },
+      "price": 14.99
+    },
+    {
+      "sourceSkuId": "B0FP5LDV6Q",
+      "options": {
+        "Size": "5-6 Jahre",
+        "Color": "Black Blue Dino"
+      },
+      "price": 14.99
+    },
+    {
+      "sourceSkuId": "B0H6FR4JKZ",
+      "options": {
+        "Size": "8-9 Jahre",
+        "Color": "Black Blue Dino"
+      },
+      "price": 14.99,
+      "image": "https://m.media-amazon.com/images/I/716KZrjHJ4L._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0FP5LFL71",
+      "options": {
+        "Size": "4-5 Jahre",
+        "Color": "Black Blue Dino"
+      },
+      "price": 14.99
+    },
+    {
+      "sourceSkuId": "B0FP5L154X",
+      "options": {
+        "Size": "2-3 Jahre",
+        "Color": "Black Blue Dino"
+      },
+      "price": 14.99
+    },
+    {
+      "sourceSkuId": "B0FPQDF1GZ",
+      "options": {
+        "Size": "2-3 Jahre",
+        "Color": "Black Horus Style"
+      },
+      "price": 14.99
+    },
+    {
+      "sourceSkuId": "B0FP5KKQFY",
+      "options": {
+        "Size": "5-6 Jahre",
+        "Color": "Yellow Tractor"
+      },
+      "price": 14.99
+    },
+    {
+      "sourceSkuId": "B0FPQGKZNG",
+      "options": {
+        "Size": "5-6 Jahre",
+        "Color": "Black Horus Style"
+      },
+      "price": 14.99
+    },
+    {
+      "sourceSkuId": "B0FP5LHDH2",
+      "options": {
+        "Size": "6-7 Jahre",
+        "Color": "Black Blue Dino"
+      },
+      "price": 14.99
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "29 Aug 2025",
+    "ASIN ": "B0FP5PY88M",
+    "Best Sellers Rank": "51,363 in Fashion (See Top 100 in Fashion) 126 in Boys' Hoodies",
+    "Customer reviews": "4.9 4.9 out of 5 stars (32) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "store": {
+    "name": "Brand: Dinopjs",
+    "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Dinopjs"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 12,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 95% Cotton, 5% Polyester Care instructions Machine Wash Closure type Zipper Weave type Twill Country of origin China About this item COMFORTABLE CLOTHING FABRICS: 95% cotton and 5% polyester - the ideal blend for soft comfort, wrinkle resistance and excellent washability. Ideal sweat jacket for outdoor activities and back to school: the optimal garment for movement on cooler days. Inner thin fleece, better heat retention than an ordinary hood. Versatile combination: Whether paired with sweatpants, casual trousers, or jeans – this garment is the ideal companion for various occasions. Classic design: With child-friendly, popular motifs that accompany him daily and ensure good mood. Easy Care: Machine Washable At Normal Temperature And Ironing At Low Temperature Recommended. See more About this item",
+    "observedAt": "2026-11-27T06:33:42.736Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "capturedAllVariantCount": 12,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0H6FR4JKZ?th=1&psc=1",
+    "candidateCategory": "kids-hoodie"
+  }
+}

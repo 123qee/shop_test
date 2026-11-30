@@ -1,0 +1,124 @@
+{
+  "verified_at": "2026-11-26 17:05 Asia/Shanghai",
+  "extension_version": "0.4.0+20261126-170054",
+  "result": "一次启动，队列结束，已保存 2/2；刷新两款核验通过",
+  "initial_attempts": [
+    {
+      "version": "0.4.0+20261126-160528",
+      "saved": 0,
+      "total": 2,
+      "reason": "领型两个中文圆领选项无法消歧，未保存"
+    },
+    {
+      "version": "0.4.0+20261126-165559",
+      "saved": 1,
+      "total": 2,
+      "reason": "后台计时器跨过等待期限后漏掉最终读取，第一款未保存"
+    }
+  ],
+  "manual_field_supplementation": false,
+  "published": false,
+  "size_chart_template": "按用户要求跳过并保留原值，本轮均为空",
+  "products": [
+    {
+      "product_id": "28574327",
+      "label": "Tung Sahur 印花款",
+      "title_characters_before": 102,
+      "title_characters_after_reload": 102,
+      "sku_count": 8,
+      "sku_codes_nonempty": 8,
+      "sku_codes_unique": 8,
+      "colors": [
+        "黑色"
+      ],
+      "marketing_square": [
+        800,
+        800
+      ],
+      "marketing_portrait": [
+        750,
+        1000
+      ],
+      "physical_label_saved": true,
+      "mobile_detail_blocks": 6,
+      "updated": "2026-11-26 17:02:27"
+    },
+    {
+      "product_id": "28574318",
+      "label": "长标题印花款",
+      "title_characters_before": 244,
+      "title_characters_after_reload": 127,
+      "sku_count": 8,
+      "sku_codes_nonempty": 8,
+      "sku_codes_unique": 8,
+      "colors": [
+        "黑色"
+      ],
+      "marketing_square": [
+        1476,
+        1476
+      ],
+      "marketing_portrait": [
+        750,
+        1000
+      ],
+      "physical_label_saved": true,
+      "mobile_detail_blocks": 7,
+      "updated": "2026-11-26 17:01:42"
+    }
+  ],
+  "common_reloaded_values": {
+    "brand": "NONE(NONE)",
+    "origin": "中国大陆(Origin)(Mainland China)",
+    "province": "江西(Jiangxi)",
+    "collar": "圆领(O-Neck)",
+    "material": "COTTON 100%",
+    "eu_textile_composition": "100% cotton",
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "price_cny": 85,
+    "cargo_value_cny": 45,
+    "inventory_per_sku": 999,
+    "sku_weight_kg": 0.22,
+    "sku_dimensions_cm": [
+      20,
+      20,
+      2
+    ],
+    "package_weight_kg": 0.22,
+    "package_dimensions_cm": [
+      15,
+      15,
+      2
+    ],
+    "shipping_template": "人民币20.9预算模板（ERP 自动增加 copy 前缀）",
+    "service_template": "Service Template for New Sellers",
+    "eu_responsible": "Jiang Weijia",
+    "manufacturer": "Lead shan county qixie century trading co., ltd",
+    "form_errors": [],
+    "customs_after_reload": "打开原生设置弹窗，两款均显示：商品属性已补充完整且包含海关监管属性内容，无需补充；检查后取消关闭"
+  },
+  "scope_check": {
+    "list_rows": 37,
+    "other_rows": 35,
+    "other_rows_price_inventory_updated_unchanged": 35,
+    "erp_tabs_remaining": 1
+  },
+  "validation": {
+    "typecheck": "passed",
+    "erp_tests": 62,
+    "erp_tests_passed": 62,
+    "build": "passed",
+    "extension_reload": "通过原生扩展管理页重载并核对版本",
+    "diff_check": "passed"
+  },
+  "screenshot": "/Users/didi/Desktop/s_test/shop_test/auto_tools/reports/erp-batch-new-two-20261126-verified.png"
+}

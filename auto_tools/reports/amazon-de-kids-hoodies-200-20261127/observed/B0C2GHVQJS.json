@@ -1,0 +1,55 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0C2GHVQJS",
+  "sourceProductId": "B0C2GHVQJS",
+  "title": "hummel Hmlcima Multisport Children's Hoodie Size 176",
+  "description": "Water based logo and chevron Water pressure on the back. Full coverage printed hood lining TPU band along side seams. Zip pockets Main Fabric: 100% Polyester / Hood Lining: 100% Polyester",
+  "images": [
+    "https://m.media-amazon.com/images/I/61EQtcPHgKL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71ZQH5avaKL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61N+a0DEcjL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31rzwy55KCL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41WyziI8faL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31eoY52vVcL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 35.81,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0C2GHVQJS",
+      "options": {},
+      "price": 35.81,
+      "image": "https://m.media-amazon.com/images/I/61EQtcPHgKL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "14 April 2023",
+    "Manufacturer ": "Hummel",
+    "ASIN ": "B0C2GHVQJS",
+    "Manufacturer reference ": "211577-2006"
+  },
+  "store": {
+    "name": "hummel",
+    "url": "https://www.amazon.de/-/en/stores/Hummel/page/3002DB9B-2074-4CA3-BA64-935CE2E5A270?lp_asin=B0C2GHVQJS&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Neck style\nHooded Neck\nSleeve type\nLong Sleeve\nFit type\nRegular\nPattern\nSolid\nAbout this item\nLong Sleeve\nHood",
+    "observedAt": "2026-11-27T08:12:35.410Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0C2GHVQJS",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/61EQtcPHgKL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0C2GHVQJS?th=1&psc=1",
+    "observedExtraDescription": "Water based logo and chevron Water pressure on the back. Full coverage printed hood lining TPU band along side seams. Zip pockets Main Fabric: 100% Polyester / Hood Lining: 100% Polyester",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 1,
+    "normalPageObserved": true
+  }
+}

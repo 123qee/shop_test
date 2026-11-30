@@ -1,0 +1,25 @@
+{
+  "recommendation_id": "joom-cart-new-candidates-20261129",
+  "recorded_at": "2026-11-29T09:40:45.857289+08:00",
+  "event_type": "user_requested_joom_readonly_followup",
+  "status": "建议未执行",
+  "previous_event": null,
+  "observation": {
+    "id": "joom-cart-new-candidates-20261129",
+    "priority": "P1",
+    "scope": "Bellingham dd504、Neymar13f08",
+    "status": "建议未执行",
+    "evidence": "32点击9加购0购买+内容不一致；30点击6加购0购买+相册尺码表提示",
+    "action": "先核实高亮属性与实物，核完整结构化尺码后处理相册尺码表图；再核重点国家到手价和配送，不先加广告预算。",
+    "review": "修复后7天对照新点击和购买；未满观察期不反复改文案",
+    "rules": [
+      "S03",
+      "S04",
+      "S06"
+    ],
+    "confidence": "具体诊断高、转化因果低"
+  },
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/店铺经营/2026-11-29/094045.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-29/094045.json"
+}

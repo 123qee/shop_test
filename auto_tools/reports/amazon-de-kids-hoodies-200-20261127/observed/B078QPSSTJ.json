@@ -1,0 +1,50 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B078QPSSTJ",
+  "sourceProductId": "B078QPSSTJ",
+  "title": "adidas Veste à capuche junior Essentials 3-Stripes",
+  "description": "Even in cold weather, nothing keeps you from training. With this hooded jacket for boys, you can adapt to the weather conditions thanks to the full-length zip and the insulating hood. With the 3 stripes on the sleeves and the adidas logo over the hem, you also show your love for adidas.",
+  "images": [
+    "https://m.media-amazon.com/images/I/91nNjCI11oL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61xjaXCaTBL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51MUGNqtUCL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/418IbRC49iL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 49,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B078QPSSTJ",
+      "options": {},
+      "price": 49,
+      "image": "https://m.media-amazon.com/images/I/91nNjCI11oL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "29 x 22 x 6 cm; 300 g",
+    "Date First Available ": "29 May 2020",
+    "ASIN ": "B078QPSSTJ",
+    "Item model number ": "CF6586",
+    "Department ": "Unisex Kids"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n70% Cotton, 30% Polyester\nClosure type\nZipper\nNeck style\nHooded Neck\nSleeve type\nLong Sleeve\nAbout this item\nKangaroo pockets\nFull zip\nRibbed cuffs and hem\nRubberised adidas logo over the hem\nBody wide and straight cut",
+    "observedAt": "2026-11-27T08:11:35.382Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B078QPSSTJ",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/91nNjCI11oL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B078QPSSTJ?th=1&psc=1",
+    "observedExtraDescription": "Even in cold weather, nothing keeps you from training. With this hooded jacket for boys, you can adapt to the weather conditions thanks to the full-length zip and the insulating hood. With the 3 stripes on the sleeves and the adidas logo over the hem, you also show your love for adidas.",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 1,
+    "normalPageObserved": true
+  }
+}

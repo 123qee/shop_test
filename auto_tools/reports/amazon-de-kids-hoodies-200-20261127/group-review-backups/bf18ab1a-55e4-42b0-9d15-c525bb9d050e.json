@@ -1,0 +1,135 @@
+{
+  "id": "bf18ab1a-55e4-42b0-9d15-c525bb9d050e",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0FQ3FMYBS",
+    "sourceProductId": "B0FQ3FMYBS",
+    "title": "hummel Indoor Textiles Lead 2.0 Hooded Jacket Kids",
+    "description": "With the hummel hooded jacket, you can feel really comfortable during handball training or in your leisure time. The hummel hooded jacket is ideal for your training, matches or simply for chilling in your free time. The jacket offers you a normal fit that gives you enough freedom of movement to concentrate fully on your game. The cool look and practical hood make it your new favourite piece, whether on the pitch or hanging out with friends. Grab the hummel hooded jacket and experience how it accompanies you on every adventure. You will feel and love the quality of hummel Product Details:Main Color: WhiteTechnology Features: Breathable, Comfortable, Lightweight, Sweat-WickingMaterial: 100% Polyester",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61jn7Phkl4L._AC_SL1000_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61jn7Phkl4L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71tPQVczNML._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51dOA6v3YdL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61wvyzv2tnL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71V3gli7izL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31D1lMjayLL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41Hi89cJ1FL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31eXHBufloL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F3162cUH6eaL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51YeO3GCiTL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 35.3,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0FQ3BYW3N",
+        "options": {
+          "Color": "Blue",
+          "Size": "164"
+        },
+        "price": 35.3
+      },
+      {
+        "sourceSkuId": "B0FQ3G4CJ3",
+        "options": {
+          "Color": "Blue",
+          "Size": "128"
+        },
+        "price": 35.3
+      },
+      {
+        "sourceSkuId": "B0FQ3FMYBS",
+        "options": {
+          "Color": "Blue",
+          "Size": "152"
+        },
+        "price": 35.3,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61jn7Phkl4L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B0FQ3CXW68",
+        "options": {
+          "Color": "Blue",
+          "Size": "140"
+        },
+        "price": 35.3
+      },
+      {
+        "sourceSkuId": "B0FQ3CVXDL",
+        "options": {
+          "Color": "Blue",
+          "Size": "116"
+        },
+        "price": 35.3
+      }
+    ],
+    "attributes": {},
+    "store": {
+      "name": "hummel",
+      "url": "https://www.amazon.de/-/en/stores/Hummel/page/3002DB9B-2074-4CA3-BA64-935CE2E5A270?lp_asin=B0FQ3FMYBS&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "variantCount": 25,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR",
+      "observedAt": "2026-11-27T08:12:29.253Z",
+      "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+      "observedPrimaryAsin": "B0FQ3FMYBS",
+      "observedHeroImage": "https://m.media-amazon.com/images/I/61jn7Phkl4L._AC_SL1000_.jpg",
+      "candidateCategory": "kids-zip-hoodie-with-pockets",
+      "observedDetailUrl": "https://www.amazon.de/dp/B0FQ3FMYBS?th=1&psc=1",
+      "observedExtraDescription": "Brand: Hummel\nExtras: default\nLining: default\nTeam: default\nMaterial 1: Polyester\nPattern: default\nFit: normal\nShow More\n› See more product details\nWith the hummel hooded jacket, you can feel really comfortable during handball training or in your leisure time. The hummel hooded jacket is ideal for your training, matches or simply for chilling in your free time. The jacket offers you a normal fit that gives you enough freedom of movement to concentrate fully on your game. The cool look and practical hood make it your new favourite piece, whether on the pitch or hanging out with friends. Grab the hummel hooded jacket and experience how it accompanies you on every adventure. You will feel and love the quality of hummel Product Details:Main Color: WhiteTechnology Features: Breathable, Comfortable, Lightweight, Sweat-WickingMaterial: 100% Polyester",
+      "observedSelectedColor": "Blue",
+      "observedSelectedSize": "152",
+      "capturedAllFitTypes": [],
+      "capturedAllVariantCount": 25,
+      "normalPageObserved": true,
+      "selectedStyleScope": {
+        "color": "Blue",
+        "style": null
+      },
+      "retainedVariantCount": 5,
+      "familyFingerprint": "76d727b49fea392eef96dec9d9a7ce8d0316f7df0e49aa1aeecc05c19438989a",
+      "ageEvidence": {
+        "fitTypes": [],
+        "sizes": [
+          "116",
+          "128",
+          "140",
+          "152",
+          "164"
+        ]
+      },
+      "collectionReview": {
+        "task": "amazon-de-kids-hoodies-200-20261127",
+        "status": "qualified",
+        "category": "kids-zip-hoodie-with-pockets",
+        "hood": true,
+        "zipper": true,
+        "pockets": true,
+        "evidence": "Child source sizes and normal Amazon.de detail saved. Image/source description shows hood, full front zip and front or side pockets. Category review 65",
+        "reviewedAt": "2026-11-27T08:15:54.700072+00:00"
+      }
+    },
+    "generatedSku": "3528820888127774"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "polyester",
+    "source": "auto",
+    "reason": "原商品信息不足，请手动确认分组"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1789973437530_0",
+  "createdAt": "2026-11-27T08:15:57.155Z",
+  "updatedAt": "2026-11-27T08:15:57.155Z",
+  "joomListings": []
+}

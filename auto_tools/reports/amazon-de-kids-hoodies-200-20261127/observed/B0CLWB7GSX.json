@@ -1,0 +1,70 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0CLWB7GSX",
+  "sourceProductId": "B0CLWB7GSX",
+  "title": "Marvel Venom Boys Hooded Sweatshirt with Zip for Little Kids to Big Kids",
+  "images": [
+    "https://m.media-amazon.com/images/I/61fcoWbweXL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/616R3xIUoIL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71PTXX7IbcL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71JaXZD55sL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61TPlqVbrOL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/518bzzwvIhL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61YhBcs4NQL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/411PauswUqL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41dzh2ogTqL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41YKCkZjrYL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41eNFEQq+sL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31JFEAfFXQL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31MP1LLI-oL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31QzzeGF3bL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 36.94,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0CLWB7GSX",
+      "options": {
+        "Size": "6",
+        "Color": "Black"
+      },
+      "price": 36.94,
+      "image": "https://m.media-amazon.com/images/I/61fcoWbweXL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "2 Dec 2024",
+    "Manufacturer ": "Children's Apparel Network, Ltd.",
+    "ASIN ": "B0DPFTY18F",
+    "Item model number ": "LMGF877",
+    "Department ": "Boy's",
+    "Best Sellers Rank": "1,783,556 in Fashion (See Top 100 in Fashion) 3,193 in Boys' Hoodies"
+  },
+  "store": {
+    "name": "Marvel",
+    "url": "https://www.amazon.de/-/en/stores/MARVEL/page/A2F20140-D263-4640-8AE2-CE07B4536B2D?lp_asin=B0CLWB7GSX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 1,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n60% Cotton, 40% Polyester\nCare instructions\nMachine Wash\nClosure type\nZipper\nNeck style\nHooded Neck\nAbout this item\nOfficially licensed Marvel boys clothing zip up hoodie\nDress your boy in this Marvel Venom hoodie for little boys and big boys. Coordinates with Marvel Venom boys clothing and boys' sweatshirts\nIncludes a black zip hoodie from Marvel Venom that gives the look of Venom's superhero outfit\nDress your little boy with this zip up hoodie and his favorite Marvel character, Venom. Fits boys size 4, size 5, boys clothes, size 6, boys clothes, size 8, boys clothes, size 12 and size 16 boys clothes\nThe outfit for the autumn and winter season. A hooded sweatshirt for your son or grandson or for Venom birthdays, dates and many other occasions. Pair your little boy's clothes with his favorite Venom socks, Venom shoes, Venom masks and Venom backpack\nSee more\nAbout this item",
+    "observedAt": "2026-11-27T07:59:24.847Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0CLWB7GSX",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/61fcoWbweXL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0CLWB7GSX?th=1&psc=1",
+    "observedExtraDescription": "",
+    "observedSelectedColor": "Black",
+    "observedSelectedSize": "6",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 1,
+    "normalPageObserved": true
+  }
+}

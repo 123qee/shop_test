@@ -1,0 +1,130 @@
+{
+  "id": "31514bdd-0ead-4ef2-a24f-85a24a558e35",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B09R4ZJMQG",
+    "sourceProductId": "B09R4ZJMQG",
+    "title": "Amazon Essentials Disney Marvel Star Wars Princess Girls Polar Fleece Full Zip Hooded Jacket",
+    "description": "An Amazon brand - A must-have jacket that is suitable for adventure, whatever the weather.",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91iMtrlydML._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91N3PqtbUxL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81J4cv-uJmL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41YV%2BFLi4pL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F417DCKrrFZL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F513EZ6duflL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 15.27,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B09R4ZJMQG",
+        "options": {
+          "Size": "3 Jahre",
+          "Color": "Marvel Logo"
+        },
+        "price": 15.27,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91iMtrlydML._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B09R52N89H",
+        "options": {
+          "Size": "10 Jahre",
+          "Color": "Marvel Logo"
+        },
+        "price": 15.27
+      },
+      {
+        "sourceSkuId": "B09R4XR6QL",
+        "options": {
+          "Size": "11-12 Jahre",
+          "Color": "Marvel Logo"
+        },
+        "price": 15.27
+      },
+      {
+        "sourceSkuId": "B09R4Z42DV",
+        "options": {
+          "Size": "5 Jahre",
+          "Color": "Marvel Logo"
+        },
+        "price": 15.27
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "31 Jan 2022",
+      "Manufacturer ": "Amazon Essentials",
+      "ASIN ": "B09RKJYK4H",
+      "Item model number ": "AE-G-FW20-OTW-118",
+      "Department ": "Girl's",
+      "Best Sellers Rank": "115,524 in Fashion (See Top 100 in Fashion) 86 in Girls' Jackets",
+      "Customer reviews": "4.6 4.6 out of 5 stars (322) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function "
+    },
+    "store": {
+      "name": "Amazon Essentials",
+      "url": "https://www.amazon.de/-/en/stores/AmazonEssentials/page/FFFAD58C-CFD5-4079-80F6-1CD2540EDF9E?lp_asin=B09R4ZJMQG&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "variantCount": 32,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR",
+      "observedProductFacts": "Product details\nMaterial composition\n100% polyester\nCare instructions\nMachine wash cold, tumble dry on low heat\nClosure type\nZip\nCountry of origin\nVietnam\nAbout this item\nCasual fit: casual, comfortable fit all over the body\nPolar fleece: The double-sided knitted material with brushed finish and subtle texture keeps you warm and insulated, while it is durable in everyday life.\nEVERYDAY ESSENTIAL: This long sleeve full zip hooded jacket is an essential piece for a casual look and an extra dose of warmth. Perfect for spring and fall or under a buffer for the colder winter months.\nDetails: The raised collar and hood cut under the chin provide a little more coverage and the full-length zip with drawstring makes it easy to put on. Elastic binding on cuffs and hem. Front seam pockets.\nOfficially licensed product: Amazon Essentials offers unique products with your favourite characters to enrich your wardrobe. All products are officially licensed and designed on site.\nSee more\nAbout this item",
+      "observedAt": "2026-11-27T08:35:48.338Z",
+      "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+      "observedPrimaryAsin": "B09R4ZJMQG",
+      "observedHeroImage": "https://m.media-amazon.com/images/I/91iMtrlydML._AC_SL1500_.jpg",
+      "candidateCategory": "kids-zip-hoodie-with-pockets",
+      "observedDetailUrl": "https://www.amazon.de/dp/B09R4ZJMQG?th=1&psc=1",
+      "observedExtraDescription": "An Amazon brand - A must-have jacket that is suitable for adventure, whatever the weather.",
+      "observedSelectedColor": "Marvel Logo",
+      "observedSelectedSize": "3 Jahre",
+      "capturedAllFitTypes": [],
+      "capturedAllVariantCount": 32,
+      "normalPageObserved": true,
+      "selectedStyleScope": {
+        "color": "Marvel Logo",
+        "style": null
+      },
+      "retainedVariantCount": 4,
+      "familyFingerprint": "19be04a6435534c62a184a4b03ebf3147466f44d4ced08af573c46b59fc56653",
+      "ageEvidence": {
+        "fitTypes": [],
+        "sizes": [
+          "10 Jahre",
+          "11-12 Jahre",
+          "3 Jahre",
+          "5 Jahre"
+        ]
+      },
+      "collectionReview": {
+        "task": "amazon-de-kids-hoodies-200-20261127",
+        "status": "qualified",
+        "category": "kids-zip-hoodie-with-pockets",
+        "hood": true,
+        "zipper": true,
+        "pockets": true,
+        "evidence": "Child size options observed. Hood/full front zip and pockets confirmed by full-resolution main image and source facts. Disney styles explicitly list front seam pockets.",
+        "reviewedAt": "2026-11-27T08:37:49.828012+00:00"
+      }
+    },
+    "generatedSku": "8260788211857461"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "原商品信息不足，请手动确认分组"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1788938884901_0",
+  "createdAt": "2026-11-27T08:37:55.244Z",
+  "updatedAt": "2026-11-27T08:37:55.244Z",
+  "joomListings": []
+}

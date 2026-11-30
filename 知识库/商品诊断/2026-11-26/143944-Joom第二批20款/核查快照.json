@@ -1,0 +1,466 @@
+{
+  "platform": "Joom",
+  "recorded_at": "2026-11-26T14:39:44+08:00",
+  "capture_precision": "同轮浏览器观察，逐行采集时刻未单独记录",
+  "source": "https://merchant.joom.com/panel/analytics/products",
+  "click_sorted_28_source": "https://merchant.joom.com/panel/analytics/products?metricsPeriod=4w&orderBy=openCount&order=desc",
+  "platform_timezone": null,
+  "data_updated_at": null,
+  "scope": "全部店铺及目的地；近 28 天按点开次数和购买次数各读前 500 行，合并去重 826 款。近 7 天按购买次数读前 500 行。保存所选 20 款的数据。",
+  "windows": {
+    "d7": [
+      "2026-11-19",
+      "2026-11-25"
+    ],
+    "d28": [
+      "2026-10-29",
+      "2026-11-25"
+    ]
+  },
+  "metrics_note": "近 7 天 null 表示未出现在本次读取的前 500 行。各指标直接来自报表列。未取得各国、各变型拆分和变型到手价。",
+  "business_changes": [],
+  "products": [
+    {
+      "order": 1,
+      "id": "6acacbe8c936e8010a00028b",
+      "name": "KPOP #97 短袖",
+      "store": "jwh second",
+      "priority": "prioritize_content",
+      "active_status": "published",
+      "active_description_checked": true,
+      "detail_url": "https://merchant.joom.com/panel/products/6acacbe8c936e8010a00028b/active",
+      "metrics_7": null,
+      "metrics_28": {
+        "impressions": 613,
+        "clicks": 102,
+        "cart_additions": 16,
+        "purchases": 0
+      },
+      "restrictions_observed": [
+        "丹麦当地法规限售"
+      ],
+      "verified": "标题为成人、V 领、可定制；已发布正文为童装圆领、袖长 39–51 cm。",
+      "unverified": "实物领型、袖长、图案权利、定制权限"
+    },
+    {
+      "order": 2,
+      "id": "6aaa9dc0df1875012fb9d7b4",
+      "name": "67 拉链童装两件套",
+      "store": "jwh second",
+      "priority": "prioritize_content",
+      "active_status": "published",
+      "active_description_checked": true,
+      "detail_url": "https://merchant.joom.com/panel/products/6aaa9dc0df1875012fb9d7b4/active",
+      "metrics_7": null,
+      "metrics_28": {
+        "impressions": 409,
+        "clicks": 25,
+        "cart_additions": 6,
+        "purchases": 0
+      },
+      "restrictions_observed": [
+        "丹麦当地法规限售"
+      ],
+      "verified": "标题为拉链两件套；已发布正文为套头上衣，尺码缺裤装且身高列被解析为 Junk。",
+      "unverified": "实物开合、件数、裤装实量"
+    },
+    {
+      "order": 3,
+      "id": "6aaa83d0fb5605019bbfbdb9",
+      "name": "女童长袖两件套",
+      "store": "jwh second",
+      "priority": "prioritize_content",
+      "active_status": "published",
+      "active_description_checked": true,
+      "detail_url": "https://merchant.joom.com/panel/products/6aaa83d0fb5605019bbfbdb9/active",
+      "metrics_7": null,
+      "metrics_28": {
+        "impressions": 667,
+        "clicks": 36,
+        "cart_additions": 2,
+        "purchases": 0
+      },
+      "restrictions_observed": [
+        "丹麦当地法规限售"
+      ],
+      "verified": "标题含长裤；在售正文仅写上衣，尺码未列裤装数据。",
+      "unverified": "套装构成、裤装实量、最终类目"
+    },
+    {
+      "order": 4,
+      "id": "6ac2453ee6eb45016fa3507f",
+      "name": "纯色童装连帽套装",
+      "store": "jh",
+      "priority": "prioritize_content",
+      "active_status": "published",
+      "active_description_checked": true,
+      "detail_url": "https://merchant.joom.com/panel/products/6ac2453ee6eb45016fa3507f/active",
+      "metrics_7": null,
+      "metrics_28": {
+        "impressions": 381,
+        "clicks": 26,
+        "cart_additions": 4,
+        "purchases": 0
+      },
+      "restrictions_observed": [
+        "丹麦当地法规限售"
+      ],
+      "verified": "标题为纯色连帽；在售正文写印花、圆领，现有上下装尺寸。",
+      "unverified": "各变型图案、帽型、尺寸"
+    },
+    {
+      "order": 5,
+      "id": "6a9670b0838e7601026c9c92",
+      "name": "女装印花短袖",
+      "store": "jh",
+      "priority": "prioritize_content",
+      "active_status": "published",
+      "active_description_checked": false,
+      "detail_url": "https://merchant.joom.com/panel/products/6a9670b0838e7601026c9c92",
+      "metrics_7": null,
+      "metrics_28": {
+        "impressions": 1644,
+        "clicks": 24,
+        "cart_additions": 0,
+        "purchases": 0
+      },
+      "restrictions_observed": [],
+      "verified": "当前女装类目，建议男装类目，描述写中性。",
+      "unverified": "实际版型和受众、图片与变型对应"
+    },
+    {
+      "order": 6,
+      "id": "6a8555fc22882d01e960880d",
+      "name": "Logo 印花短袖",
+      "store": "Nineteen Wear",
+      "priority": "prioritize_content",
+      "active_status": "published",
+      "active_description_checked": true,
+      "detail_url": "https://merchant.joom.com/panel/products/6a8555fc22882d01e960880d/active",
+      "metrics_7": {
+        "impressions": 700,
+        "clicks": 21,
+        "cart_additions": 3,
+        "purchases": 1
+      },
+      "metrics_28": {
+        "impressions": 911,
+        "clicks": 29,
+        "cart_additions": 7,
+        "purchases": 3
+      },
+      "restrictions_observed": [],
+      "verified": "内容不一致提示；已发布正文声称 100% 棉，后台有毛皮材质字段。",
+      "unverified": "纤维及比例、Logo 权利"
+    },
+    {
+      "order": 7,
+      "id": "6a8b9573ab1469014ebf1813",
+      "name": "粉色跑车童装短袖",
+      "store": "Nineteen Wear",
+      "priority": "targeted_content",
+      "active_status": "published",
+      "active_description_checked": false,
+      "detail_url": "https://merchant.joom.com/panel/products/6a8b9573ab1469014ebf1813",
+      "metrics_7": null,
+      "metrics_28": {
+        "impressions": 229,
+        "clicks": 11,
+        "cart_additions": 1,
+        "purchases": 0
+      },
+      "restrictions_observed": [
+        "丹麦当地法规限售"
+      ],
+      "verified": "童装短袖描述中 100 码袖长 39 cm。",
+      "unverified": "实测袖长、车标和印花权利"
+    },
+    {
+      "order": 8,
+      "id": "6ab9d78178409e01c28d548a",
+      "name": "素色连帽衫与运动裤",
+      "store": "jwh second",
+      "priority": "targeted_content",
+      "active_status": "published",
+      "active_description_checked": false,
+      "detail_url": "https://merchant.joom.com/panel/products/6ab9d78178409e01c28d548a",
+      "metrics_7": null,
+      "metrics_28": {
+        "impressions": 191,
+        "clicks": 16,
+        "cart_additions": 2,
+        "purchases": 0
+      },
+      "restrictions_observed": [
+        "丹麦当地法规限售"
+      ],
+      "verified": "标题素色连帽，描述印花圆领、Label: No。",
+      "unverified": "颜色、帽型、配套裤装、标签和成分"
+    },
+    {
+      "order": 9,
+      "id": "6a9d41b23f8ce801f4da5a56",
+      "name": "板球训练短袖",
+      "store": "Nineteen Wear",
+      "priority": "targeted_content",
+      "active_status": "published",
+      "active_description_checked": false,
+      "detail_url": "https://merchant.joom.com/panel/products/6a9d41b23f8ce801f4da5a56",
+      "metrics_7": null,
+      "metrics_28": {
+        "impressions": 118,
+        "clicks": 9,
+        "cart_additions": 5,
+        "purchases": 0
+      },
+      "restrictions_observed": [],
+      "verified": "内容不一致提示；描述为聚酯纤维，其他属性出现塑料。",
+      "unverified": "衣身、配件及各变型材质"
+    },
+    {
+      "order": 10,
+      "id": "6a9913389afb930121412339",
+      "name": "Paper Beats Rock 短袖",
+      "store": "jh",
+      "priority": "targeted_content",
+      "active_status": "published",
+      "active_description_checked": false,
+      "detail_url": "https://merchant.joom.com/panel/products/6a9913389afb930121412339",
+      "metrics_7": {
+        "impressions": 64,
+        "clicks": 3,
+        "cart_additions": 2,
+        "purchases": 1
+      },
+      "metrics_28": {
+        "impressions": 128,
+        "clicks": 21,
+        "cart_additions": 4,
+        "purchases": 2
+      },
+      "restrictions_observed": [],
+      "verified": "标题标 Hot Selling、重磅和宽松；另有同主题商品。",
+      "unverified": "是否同款、版型、克重和图案权利"
+    },
+    {
+      "order": 11,
+      "id": "6a8c5ad5535d350144b5e91a",
+      "name": "JDM 樱花汽车短袖",
+      "store": "Nineteen Wear",
+      "priority": "targeted_content",
+      "active_status": "published",
+      "active_description_checked": false,
+      "detail_url": "https://merchant.joom.com/panel/products/6a8c5ad5535d350144b5e91a",
+      "metrics_7": {
+        "impressions": 54,
+        "clicks": 8,
+        "cart_additions": 3,
+        "purchases": 2
+      },
+      "metrics_28": {
+        "impressions": 165,
+        "clicks": 11,
+        "cart_additions": 3,
+        "purchases": 2
+      },
+      "restrictions_observed": [],
+      "verified": "标题标 Oversized；正文为通用 T 恤模板。",
+      "unverified": "版型、印花位置和汽车图案权利"
+    },
+    {
+      "order": 12,
+      "id": "6aca2186545d2a013047ebfd",
+      "name": "纽约黄色出租车短袖",
+      "store": "jwh second",
+      "priority": "targeted_content",
+      "active_status": "published",
+      "active_description_checked": false,
+      "detail_url": "https://merchant.joom.com/panel/products/6aca2186545d2a013047ebfd",
+      "metrics_7": null,
+      "metrics_28": {
+        "impressions": 81,
+        "clicks": 10,
+        "cart_additions": 1,
+        "purchases": 1
+      },
+      "restrictions_observed": [],
+      "verified": "标题点明出租车图案；描述为通用模板。",
+      "unverified": "实物颜色、印花位置和细节"
+    },
+    {
+      "order": 13,
+      "id": "6aaa9d243f35da0146b4155a",
+      "name": "67 男童两件套",
+      "store": "jwh second",
+      "priority": "targeted_content",
+      "active_status": "published",
+      "active_description_checked": false,
+      "detail_url": "https://merchant.joom.com/panel/products/6aaa9d243f35da0146b4155a",
+      "metrics_7": null,
+      "metrics_28": {
+        "impressions": 193,
+        "clicks": 10,
+        "cart_additions": 0,
+        "purchases": 0
+      },
+      "restrictions_observed": [
+        "丹麦当地法规限售"
+      ],
+      "verified": "标题两件套，正文为卫衣单件模板。",
+      "unverified": "与第 2 款差异、实物件数和裤装尺寸"
+    },
+    {
+      "order": 14,
+      "id": "6a87c669fa1f4801e8bb31fe",
+      "name": "280 GSM 印花短袖",
+      "store": "Nineteen Wear",
+      "priority": "targeted_content",
+      "active_status": "published",
+      "active_description_checked": false,
+      "detail_url": "https://merchant.joom.com/panel/products/6a87c669fa1f4801e8bb31fe",
+      "metrics_7": null,
+      "metrics_28": {
+        "impressions": 159,
+        "clicks": 13,
+        "cart_additions": 3,
+        "purchases": 0
+      },
+      "restrictions_observed": [],
+      "verified": "标题标 280 GSM、100% 棉、可定制，正文为通用材质信息。",
+      "unverified": "克重、成分、是否获准定制"
+    },
+    {
+      "order": 15,
+      "id": "6a87c6eb35e86a010857c9b7",
+      "name": "325 GSM 水洗短袖",
+      "store": "Nineteen Wear",
+      "priority": "targeted_content",
+      "active_status": "published",
+      "active_description_checked": false,
+      "detail_url": "https://merchant.joom.com/panel/products/6a87c6eb35e86a010857c9b7",
+      "metrics_7": null,
+      "metrics_28": {
+        "impressions": 88,
+        "clicks": 10,
+        "cart_additions": 1,
+        "purchases": 0
+      },
+      "restrictions_observed": [],
+      "verified": "标题标水洗、325 GSM、100% 棉、可定制。",
+      "unverified": "水洗工艺、克重、成分、是否获准定制"
+    },
+    {
+      "order": 16,
+      "id": "6aca4f01c936e8010af90676",
+      "name": "巴黎铁塔童装卫衣",
+      "store": "jwh second",
+      "priority": "targeted_content",
+      "active_status": "published",
+      "active_description_checked": false,
+      "detail_url": "https://merchant.joom.com/panel/products/6aca4f01c936e8010af90676",
+      "metrics_7": null,
+      "metrics_28": {
+        "impressions": 64,
+        "clicks": 9,
+        "cart_additions": 0,
+        "purchases": 0
+      },
+      "restrictions_observed": [
+        "丹麦当地法规限售"
+      ],
+      "verified": "标题为连帽，详情写圆领，结构化尺寸需清理。",
+      "unverified": "帽型、实测尺码和印花权利"
+    },
+    {
+      "order": 17,
+      "id": "6abf6d2fe037ee011e75d4dc",
+      "name": "复古卡通童装连帽衫",
+      "store": "jh",
+      "priority": "targeted_content",
+      "active_status": "published",
+      "active_description_checked": false,
+      "detail_url": "https://merchant.joom.com/panel/products/6abf6d2fe037ee011e75d4dc",
+      "metrics_7": null,
+      "metrics_28": {
+        "impressions": 177,
+        "clicks": 11,
+        "cart_additions": 1,
+        "purchases": 0
+      },
+      "restrictions_observed": [
+        "丹麦当地法规限售"
+      ],
+      "verified": "标题有 Children'sCasual 连写且称连帽，详情写圆领。",
+      "unverified": "实物帽型、标签、卡通图案权利"
+    },
+    {
+      "order": 18,
+      "id": "6a842f66e32015012461bc44",
+      "name": "Senna 赛车印花短袖",
+      "store": "Nineteen Wear",
+      "priority": "verify_eligibility_or_quality",
+      "active_status": "published",
+      "active_description_checked": false,
+      "detail_url": "https://merchant.joom.com/panel/products/6a842f66e32015012461bc44",
+      "metrics_7": null,
+      "metrics_28": {
+        "impressions": 1052,
+        "clicks": 55,
+        "cart_additions": 24,
+        "purchases": 5
+      },
+      "restrictions_observed": [],
+      "verified": "后台提示内容不一致；用户已确认聚酯纤维，描述声称 100%，历史属性曾写棉。",
+      "unverified": "真实比例、可供尺码、人物与图案权利"
+    },
+    {
+      "order": 19,
+      "id": "6aad3c05572aa0016f88e8b4",
+      "name": "One Piece 角色连帽衫",
+      "store": "jwh second",
+      "priority": "verify_eligibility_or_quality",
+      "active_status": "published",
+      "active_description_checked": false,
+      "detail_url": "https://merchant.joom.com/panel/products/6aad3c05572aa0016f88e8b4",
+      "metrics_7": {
+        "impressions": 1178,
+        "clicks": 68,
+        "cart_additions": 10,
+        "purchases": 1
+      },
+      "metrics_28": {
+        "impressions": 2059,
+        "clicks": 161,
+        "cart_additions": 22,
+        "purchases": 6
+      },
+      "restrictions_observed": [
+        "丹麦当地法规限售"
+      ],
+      "verified": "标题同时写拉链、套头和男女成人，详情写童装套头。",
+      "unverified": "开合方式、尺码及角色授权范围"
+    },
+    {
+      "order": 20,
+      "id": "6a9d63aed2a23f016e4359ed",
+      "name": "Y2K 宽松短袖",
+      "store": "Nineteen Wear",
+      "priority": "verify_eligibility_or_quality",
+      "active_status": "published",
+      "active_description_checked": true,
+      "detail_url": "https://merchant.joom.com/panel/products/6a9d63aed2a23f016e4359ed/active",
+      "metrics_7": null,
+      "metrics_28": {
+        "impressions": 5257,
+        "clicks": 286,
+        "cart_additions": 19,
+        "purchases": 5
+      },
+      "restrictions_observed": [
+        "限流"
+      ],
+      "verified": "后台显示限流，评分 1，3 条评价。",
+      "unverified": "评价与售后具体问题、可核实的限流解除条件"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "recommendation_id": "joom-bellingham-care-conflict-6a8ea4c5f788ec01b9bdd504",
+  "recorded_at": "2026-11-29T09:48:36.067083+08:00",
+  "event_type": "user_authorized_product_fix",
+  "status": "已执行且在售生效，冲突提示消失",
+  "business_changes": true,
+  "product_id": "6a8ea4c5f788ec01b9bdd504",
+  "evidence": "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-29/三款问题修复-094632/执行核验.json",
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-29/三款问题修复-094632/执行报告.md",
+  "observation": {
+    "action": "AI洗护值冲突中选择保持当前，保留低于30C机洗及不可烘干",
+    "scope_note": "仅本轮三款，不扩大自动任务权限"
+  },
+  "review_condition": "Neymar等待图片处理并核在售；eddf等待真实素材；Bellingham按11/29生效日3/7/14天观察"
+}

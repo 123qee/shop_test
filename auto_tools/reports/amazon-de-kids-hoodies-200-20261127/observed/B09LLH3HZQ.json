@@ -1,0 +1,87 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B09LLH3HZQ",
+  "sourceProductId": "B09LLH3HZQ",
+  "title": "LEGO Unisex Children's Hoodie",
+  "description": "Soft LEGO® Ninjago® sweat jacket made from 100% organic cotton with hood and ribbed cuffs. Cool print on the chest and arm.",
+  "images": [
+    "https://m.media-amazon.com/images/I/51lRSfLPrdL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/51lRSfLPrdL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/A1isw0HJ88L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51LjEopMkwL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51AxxBwc-PL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41TpM9Zk8xL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51GJwSy9bwL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31ofOGi00AL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41bWV36x7hL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 29.79,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B09LM53MSY",
+      "options": {
+        "Size": "110",
+        "Color": "231"
+      },
+      "price": 29.79
+    },
+    {
+      "sourceSkuId": "B09LLX7RN6",
+      "options": {
+        "Size": "104",
+        "Color": "912"
+      },
+      "price": 29.79
+    },
+    {
+      "sourceSkuId": "B09LLH3HZQ",
+      "options": {
+        "Size": "104",
+        "Color": "231"
+      },
+      "price": 29.79,
+      "image": "https://m.media-amazon.com/images/I/51lRSfLPrdL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B09LM1DM77",
+      "options": {
+        "Size": "110",
+        "Color": "912"
+      },
+      "price": 29.79
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "11 Nov 2021",
+    "Manufacturer ": "KABOOKI A/S",
+    "ASIN ": "B09LMJGT1P",
+    "Item model number ": "12010655",
+    "Department ": "Unisex Kids",
+    "Best Sellers Rank": "3,233,801 in Fashion (See Top 100 in Fashion) 5,546 in Boys' Hoodies",
+    "Customer reviews": "4.7 4.7 out of 5 stars (28) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 4,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n100% Organic Cotton\nCare instructions\nMachine Wash\nClosure type\nZipper\nWeave type\nBraided\nAbout this item\n100% organic cotton, knitted\nSweatshirt fabric, 240 g/m², brushed inside.\nYKK main zip.",
+    "observedAt": "2026-11-27T08:10:31.278Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B09LLH3HZQ",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/51lRSfLPrdL._AC_SL1000_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B09LLH3HZQ?th=1&psc=1",
+    "observedExtraDescription": "Soft LEGO® Ninjago® sweat jacket made from 100% organic cotton with hood and ribbed cuffs. Cool print on the chest and arm.",
+    "observedSelectedColor": "231",
+    "observedSelectedSize": "104",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 4,
+    "normalPageObserved": true
+  }
+}

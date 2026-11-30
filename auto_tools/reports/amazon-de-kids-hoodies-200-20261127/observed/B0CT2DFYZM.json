@@ -1,0 +1,73 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0CT2DFYZM",
+  "sourceProductId": "B0CT2DFYZM",
+  "title": "vidaXL Children's Zip Hoodie Light Khaki Melange 116",
+  "description": "Our children's clothing line offers affordable clothing that is high quality and durable, suitable for daily use, 1.5 to 10 years old. Our range includes jackets, sweaters, shirts and much more, with a variety of styles, sizes and colours. According to the high quality standards of the market, we use fine materials and advanced production techniques. This children's hoodie has long sleeves, two front pockets, and is closed with a zip. This kids hoodie has ribbed edges at cuffs and hem. It is made of 80% combed cotton and 20% polyester which has been treated with a silicone wash and enzymes to give it a soft and comfortable feel. Good to know: The size chart in the picture provides measurements for children aged 1.5-10 years that indicate height, chest, waist and hips. You can easily find the right size for your baby.",
+  "images": [
+    "https://m.media-amazon.com/images/I/61tQ3OYlivL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/7118-qePf0L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/7114tDHGA-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/817f5jaGyTL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71s8i9UFLdL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71iQkQCz4NL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/516wbOfR7eL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41zQTvpHqDL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41NYRR8RkbL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61u6yHYGWgL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61uKKXnPe9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/515jDTZkUTL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51rlkKphabL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41pHS4FWBLL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 6.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0CT2DFYZM",
+      "options": {
+        "Color": "Blue",
+        "Size": "92 (geeignet für 1,5-2 Jahre)"
+      },
+      "price": 6.99,
+      "image": "https://m.media-amazon.com/images/I/61tQ3OYlivL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0CT2BQRLB",
+      "options": {
+        "Color": "Blue",
+        "Size": "104"
+      },
+      "price": 6.99
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "18 Jan 2024",
+    "Manufacturer ": "vidaXL",
+    "ASIN ": "B0FDJXKH9P",
+    "Department ": "Unisex Baby",
+    "Best Sellers Rank": "590,427 in Fashion (See Top 100 in Fashion) 1,108 in Boys' Hoodies",
+    "Customer reviews": "4.8 4.8 out of 5 stars (15) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "store": {
+    "name": "vidaXL",
+    "url": "https://www.amazon.de/-/en/stores/vidaXL/page/E19339BB-3151-4869-BF04-7EC7FA3433EB?lp_asin=B0CT2DFYZM&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 2,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Care instructions Machine Wash Closure type Zipper Neck style Hooded Neck Sleeve type Long Sleeve Country of origin China About this item Our clothing line includes affordable, high-quality and durable everyday wear for children aged 1.5 to 10 years Our range includes jackets, sweaters, shirts and much more, available in various styles, sizes and colors To meet the high quality standard on the market, we use high-quality materials and advanced manufacturing techniques This children's sweatshirt has a hood, long sleeves, 2 front pockets and closes with a zip The children's jumper has ribbed cuffs on the sleeves and bottom edge See more About this item",
+    "observedAt": "2026-11-27T06:30:01.708Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "capturedAllVariantCount": 2,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0CT2DFYZM?th=1&psc=1",
+    "candidateCategory": "kids-hoodie"
+  }
+}

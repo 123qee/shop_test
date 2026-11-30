@@ -1,0 +1,81 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0FXXTYV98",
+  "sourceProductId": "B0FXXTYV98",
+  "title": "Marvel Spiderman Boys Hooded Sweatshirt Zip Up Sweatshirt Gift for Kids Sizes 3 to 8 Years",
+  "description": "Marvel Spiderman Boys Hooded Sweatshirt with Zip Up Gift for Kids Sizes 3 to 8 Years",
+  "images": [
+    "https://m.media-amazon.com/images/I/81H1LskvPBL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71hbMe+vDJL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81eqzTgAKtL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71g7VqWwzvL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81AD6wXDp3L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/913IJqfIwmL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81sZ+gcaqKL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81Djl4fBbkL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/814SQ41bNyL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41LWFyxnxCL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41X9BAy34UL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41bdqC9F2pL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/313SKqum7EL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41OWXqp8Y9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/518ED630otL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41grExSKShL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 25,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0FXXTYV98",
+      "options": {
+        "Size": "3 Jahre",
+        "Color": "Red"
+      },
+      "price": 25,
+      "image": "https://m.media-amazon.com/images/I/81H1LskvPBL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0FXXVQZ35",
+      "options": {
+        "Size": "8 Jahre",
+        "Color": "Red"
+      },
+      "price": 25
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "30 Oct 2025",
+    "Manufacturer ": "The Fashion Group",
+    "ASIN ": "B0FYJKFPMB",
+    "Department ": "Boy's",
+    "Best Sellers Rank": "1,090,796 in Fashion (See Top 100 in Fashion) 3,774 in Boys' Hoodies & Sweatshirts",
+    "Customer reviews": "4.4 4.4 out of 5 stars (4) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+  },
+  "store": {
+    "name": "Brand: Marvel",
+    "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Marvel"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 2,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n60% Cotton, 40% Polyester\nCare instructions\nMachine Wash\nClosure type\nZipper\nWeave type\nPlain\nCountry of origin\nIndia\nAbout this item\nMarvel Spiderman Boys' Hoodie",
+    "observedAt": "2026-11-27T07:52:07.554Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0FXXTYV98",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/81H1LskvPBL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0FXXTYV98?th=1&psc=1",
+    "observedExtraDescription": "Marvel Spiderman Boys Hooded Sweatshirt with Zip Up Gift for Kids Sizes 3 to 8 Years",
+    "observedSelectedColor": "Red",
+    "observedSelectedSize": "3 Jahre",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 2,
+    "normalPageObserved": true
+  }
+}

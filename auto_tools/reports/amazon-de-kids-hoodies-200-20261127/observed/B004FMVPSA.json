@@ -1,0 +1,49 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B004FMVPSA",
+  "sourceProductId": "B004FMVPSA",
+  "title": "Predator FZ Boys' Hooded Jacket",
+  "description": "The lightweight and soft cr 365 Full Zip Hoodie it creates soon be your favourite piece. With it's casual Adidas three style, the hooded sweatshirt is great for your fitness training and leisure. Features: – Reflective printed logo – 3 appliqué stripes – Zip closure pockets",
+  "images": [
+    "https://m.media-amazon.com/images/I/71loTmSQd+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71uZ15ThwAL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51dGQ-z4x8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/410PTodyNsL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 27.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B004FMVPSA",
+      "options": {},
+      "price": 27.99,
+      "image": "https://m.media-amazon.com/images/I/71loTmSQd+L._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Is Discontinued By Manufacturer ": "No",
+    "Date First Available ": "4 Feb 2017",
+    "ASIN ": "B004FMVPSA",
+    "Item model number ": "P90718"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Care instructions\nHand Wash Only\nAbout this item\nP90718\nMaterial: 100% Polyester\nColour: Red\nWith hood\nPredator's full zip hoodie",
+    "observedAt": "2026-11-27T08:11:35.723Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B004FMVPSA",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/71loTmSQd+L._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B004FMVPSA?th=1&psc=1",
+    "observedExtraDescription": "The lightweight and soft cr 365 Full Zip Hoodie it creates soon be your favourite piece. With it's casual Adidas three style, the hooded sweatshirt is great for your fitness training and leisure.\nFeatures: – Reflective printed logo – 3 appliqué stripes – Zip closure pockets",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 1,
+    "normalPageObserved": true
+  }
+}

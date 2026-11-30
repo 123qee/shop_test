@@ -1,0 +1,54 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0GX2X7X4M",
+  "sourceProductId": "B0GX2X7X4M",
+  "title": "Tommy Hilfiger Kids Gender Inclusive LU Graphic Zip THRUKS0KS00842 Pullover Hoodie, Blue (Sky Blue), 24 Month",
+  "images": [
+    "https://m.media-amazon.com/images/I/71uOe89sFRL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81CWgWnXkbL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/618culLRpVL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81-f-pAid4L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81TTJv0osGL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61UgYPtW6bL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31aTMbqlV1L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31gn9zvM9rL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31CoNgL3GtL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/419HzpuMU2L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41QK6t6YM+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31YYatHCPSL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 58.02,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0GX2X7X4M",
+      "options": {},
+      "price": 58.02,
+      "image": "https://m.media-amazon.com/images/I/71uOe89sFRL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "45 x 33 x 26 cm; 2 kg",
+    "Date First Available ": "20 April 2026",
+    "Manufacturer ": "Tommy Hilfiger",
+    "ASIN ": "B0GX2X7X4M",
+    "Item model number ": "KS0KS00842",
+    "Country of origin ": "Bangladesh"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition REGENERATIVE COTTON (68%), RECYCLED POLYESTER (32%) Country of origin Bangladesh About this item REGENERATIVE COTTON (68%), RECYCLED POLYESTER (32%) Model: KS0KS00842 See more About this item",
+    "observedAt": "2026-11-27T06:28:53.914Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "capturedAllVariantCount": 1,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0GX2X7X4M?th=1&psc=1",
+    "candidateCategory": "kids-hoodie"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0GN1YTK68",
+  "sourceProductId": "B0GN1YTK68",
+  "title": "Jan Vanderstorm Jasir Men's Long-Sleeved Shirt",
+  "images": [
+    "https://m.media-amazon.com/images/I/71S5Jaz0fgL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61A1biVfDPL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81TvdIxL-YL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61GIYIQMV3L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81DSEDPbW+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71mg4AKhBlL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81CC2eIDOjL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/414mMTi6nkL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31oX2musrHL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/5124Ql6SlnL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31TwZD6S1pL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41uAHt+xabL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31UbqVNUK3L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41UTpz4TYIL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 35.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0GN1HWBX9",
+      "options": {
+        "Size": "4XL",
+        "Color": "Olive"
+      },
+      "price": 35.99
+    },
+    {
+      "sourceSkuId": "B0GN1Z4FB7",
+      "options": {
+        "Size": "3XL",
+        "Color": "Olive"
+      },
+      "price": 35.99
+    },
+    {
+      "sourceSkuId": "B0GN1J73MT",
+      "options": {
+        "Size": "6XL",
+        "Color": "Olive"
+      },
+      "price": 35.99
+    },
+    {
+      "sourceSkuId": "B0GN2BH5M5",
+      "options": {
+        "Size": "5XL",
+        "Color": "Olive"
+      },
+      "price": 35.99
+    },
+    {
+      "sourceSkuId": "B0GN1YTK68",
+      "options": {
+        "Size": "7XL",
+        "Color": "Olive"
+      },
+      "price": 35.99,
+      "image": "https://m.media-amazon.com/images/I/71S5Jaz0fgL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "12 Feb 2026",
+    "Manufacturer ": "Jan Vanderstorm",
+    "ASIN ": "B0GN244VFM",
+    "Department ": "Men's",
+    "Best Sellers Rank": "2,195,896 in Fashion (See Top 100 in Fashion) 21,271 in Men's Button-Down Shirts"
+  },
+  "store": {
+    "name": "Jan Vanderstorm",
+    "url": "https://www.amazon.de/-/en/stores/JanVanderstorm/page/359D33C4-BBA6-483D-9DDA-D7138E1B9446?lp_asin=B0GN1YTK68&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 5,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 100% Cotton Care instructions Machine Wash Sleeve type Long Sleeve Fit type Relaxed Fit Country of origin Bangladesh About this item JASIR long-sleeved shirt - your new favourite for casual outfits with strong print and refined details This stylish piece for men in large sizes offers the highest wearing comfort up to 7XL with our +Fit comfort special cut Made from 100% cotton, the shirt offers a comfortable feel and is ideal for everyday wear or casual occasions Attractive design with contrasting prints on the front, large numbers and eye-catching text elements Available in sizes 52/54, 56/58, 60/62, 64/66, 68/70, 72/74, 76/78, 80/82, it is the perfect choice for men looking for large sizes See more About this item",
+    "observedAt": "2026-11-27T03:36:00.374Z",
+    "collectionTask": "amazon-de-adults-200-20261126",
+    "browserFetchObserved": true,
+    "candidateCategory": "adult-long-sleeve",
+    "candidateGroup": "men-long-4"
+  }
+}

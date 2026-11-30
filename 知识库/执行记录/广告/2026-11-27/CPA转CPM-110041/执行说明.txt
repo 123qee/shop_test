@@ -1,0 +1,39 @@
+2026-11-27 Joom CPA 转 CPM 执行记录
+
+完成时间（北京时间）：2026-11-27T11:24:27.461595+08:00
+
+6个原CPA活动均已关闭；6个对应CPM活动均已开启。初始手动竞价为每千次曝光0.65美元，自动出价关闭。每组日预算仍为5美元，替换部分合计30美元/天。该数值是日预算上限，并非实际花费承诺。
+
+原活动共1524条商品投放记录；新活动共1275条，去重后1013款商品。249条后台无效/不可配置的商品投放记录未转入。没有删除或修改商品本身，原CPA及其历史商品记录保留。
+
+活动对应关系：
+
+热销产品：原1条 → CPM 1条；未转入0条；日预算5美元。
+原CPA（已关闭）：https://merchant.joom.com/panel/ads/campaigns/6a9a9db5a7e89c0007872164
+新CPM（已开启）：https://merchant.joom.com/panel/ads/campaigns/6b08f2327e92ec00074ee71c
+
+童装卫衣竞价15%：原209条 → CPM 148条；未转入61条；日预算5美元。
+原CPA（已关闭）：https://merchant.joom.com/panel/ads/campaigns/6abdada863e0d400072905cf
+新CPM（已开启）：https://merchant.joom.com/panel/ads/campaigns/6b08f4c2822a8100076cb377
+
+蒋卫华二店的广告：原500条 → CPM 455条；未转入45条；日预算5美元。
+原CPA（已关闭）：https://merchant.joom.com/panel/ads/campaigns/6aac7aa210e2ac00077587fd
+新CPM（已开启）：https://merchant.joom.com/panel/ads/campaigns/6b08f574822a8100076cb37a
+
+童装卫衣：原192条 → CPM 137条；未转入55条；日预算5美元。
+原CPA（已关闭）：https://merchant.joom.com/panel/ads/campaigns/6a9d3599b5cfff0007d9fca1
+新CPM（已开启）：https://merchant.joom.com/panel/ads/campaigns/6b08f5d090b25a0007fdbda6
+
+1：原440条 → CPM 378条；未转入62条；日预算5美元。
+原CPA（已关闭）：https://merchant.joom.com/panel/ads/campaigns/6a8cd24de84d9f0007cae4cb
+新CPM（已开启）：https://merchant.joom.com/panel/ads/campaigns/6b08f6bd0c1d570007035c4c
+
+折扣活动：原182条 → CPM 156条；未转入26条；日预算5美元。
+原CPA（已关闭）：https://merchant.joom.com/panel/ads/campaigns/6a88653b1c9ca4000752a6cf
+新CPM（已开启）：https://merchant.joom.com/panel/ads/campaigns/6b08f77290b25a0007fdbda8
+
+核验：刷新后的CPA筛选列表6组全部关闭；完整活动列表70组，新建6组全部开启；其余58组活动开关状态与执行前一致。逐条核对新活动商品集合和保存后的0.65美元竞价。
+复制表单中的原开始日期由平台锁定，已继承；实际创建并运行时间为本次执行时间。
+未转入明细见“未转入商品清单.json”，原始配置、提交前后数据及最终列表快照均保存在本目录。
+
+后续观察建议：按新活动实际启用时点起统计完整24小时、48小时的花费、曝光、点击、加购、购买及ACOS，避免把原CPA历史表现当成新CPM效果。此次没有追加预算，也没有修改日常自动监控的授权范围。

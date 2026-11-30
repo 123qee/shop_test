@@ -1,0 +1,228 @@
+{
+  "run_type": "user_requested_joom_recent_ad_summary",
+  "recorded_at": "2026-11-29T09:54:04.411504+08:00",
+  "platform": "Joom",
+  "country": null,
+  "store": "全账户，未按店拆分",
+  "currency": "USD",
+  "source": "https://merchant.joom.com/panel/ads/campaigns?limit=100&orderBy=acos&order=asc",
+  "captured_at": "2026-11-29T01:52:15Z/01:53:00Z",
+  "platform_timezone": null,
+  "data_updated_at": "2026年11月29日 3:37:44（页面未标时区）",
+  "completeness": "三个窗口各70活动，100项每页、末页；按后台日期标签统计，真实自然日边界仍未认证；仅留存合计及重点活动",
+  "business_changes": false,
+  "windows": {
+    "recent4": {
+      "window_start": "2026-11-25",
+      "window_end": "2026-11-28",
+      "metrics": {
+        "spent_usd": 28.12,
+        "pogs_usd": 230.78,
+        "purchases": 37,
+        "clicks": 657,
+        "carts": 114,
+        "impressions": 27703,
+        "acos": 0.12184764710980155,
+        "pogs_per_ad_dollar": 8.206970128022759,
+        "net_profit": null
+      }
+    },
+    "last7": {
+      "window_start": "2026-11-22",
+      "window_end": "2026-11-28",
+      "metrics": {
+        "spent_usd": 47.37,
+        "pogs_usd": 391.58,
+        "purchases": 66,
+        "clicks": 1122,
+        "carts": 188,
+        "impressions": 47490,
+        "acos": 0.12097144900148117,
+        "pogs_per_ad_dollar": 8.266413341777497,
+        "net_profit": null
+      }
+    },
+    "last28": {
+      "window_start": "2026-11-01",
+      "window_end": "2026-11-28",
+      "metrics": {
+        "spent_usd": 164.35,
+        "pogs_usd": 1014.27,
+        "purchases": 164,
+        "clicks": 3212,
+        "carts": 597,
+        "impressions": 132705,
+        "acos": 0.16203772171118144,
+        "pogs_per_ad_dollar": 6.171402494675997,
+        "net_profit": null
+      }
+    }
+  },
+  "new_cpm": {
+    "scope": "11/27启用的6个替代活动",
+    "metrics": {
+      "spent_usd": 2.54,
+      "pogs_usd": 0,
+      "purchases": 0,
+      "clicks": 57,
+      "carts": 3,
+      "impressions": 5065,
+      "acos": null,
+      "pogs_per_ad_dollar": 0.0,
+      "net_profit": null
+    },
+    "status": "开启，低样本观察",
+    "daily_budget_each": 5,
+    "initial_cpm_bid": 0.65,
+    "profit_judgment": null
+  },
+  "split29": {
+    "scope": "29组拆分活动，近7天标签",
+    "metrics": {
+      "spent_usd": 4.83,
+      "pogs_usd": 59.99,
+      "purchases": 9,
+      "clicks": 179,
+      "carts": 32,
+      "impressions": 7946,
+      "acos": 0.08051341890315053,
+      "pogs_per_ad_dollar": 12.420289855072465,
+      "net_profit": null
+    }
+  },
+  "campaigns_recent4": [
+    {
+      "id": "6afb186418ef9e0007cf39da",
+      "name": "CPM_50商品_06",
+      "metrics": {
+        "spent_usd": 1.18,
+        "pogs_usd": 0,
+        "purchases": 0,
+        "clicks": 30,
+        "carts": 3,
+        "impressions": 2061,
+        "acos": null,
+        "pogs_per_ad_dollar": 0.0,
+        "net_profit": null
+      }
+    },
+    {
+      "id": "6b08f574822a8100076cb37a",
+      "name": "CPM替代_蒋卫华二店_1127",
+      "metrics": {
+        "spent_usd": 0.81,
+        "pogs_usd": 0,
+        "purchases": 0,
+        "clicks": 19,
+        "carts": 1,
+        "impressions": 1284,
+        "acos": null,
+        "pogs_per_ad_dollar": 0.0,
+        "net_profit": null
+      }
+    },
+    {
+      "id": "6b08f6bd0c1d570007035c4c",
+      "name": "CPM替代_原活动1_1127",
+      "metrics": {
+        "spent_usd": 1.34,
+        "pogs_usd": 0,
+        "purchases": 0,
+        "clicks": 24,
+        "carts": 0,
+        "impressions": 3160,
+        "acos": null,
+        "pogs_per_ad_dollar": 0.0,
+        "net_profit": null
+      }
+    },
+    {
+      "id": "6b03f1779a6f27000701c40c",
+      "name": "拆分_尝试2_01_1123",
+      "metrics": {
+        "spent_usd": 0.73,
+        "pogs_usd": 20,
+        "purchases": 4,
+        "clicks": 45,
+        "carts": 11,
+        "impressions": 1151,
+        "acos": 0.0365,
+        "pogs_per_ad_dollar": 27.397260273972602,
+        "net_profit": null
+      }
+    },
+    {
+      "id": "6b03f035deaaaf0007e18f8a",
+      "name": "拆分_尝试1_01_1123",
+      "metrics": {
+        "spent_usd": 1.26,
+        "pogs_usd": 15,
+        "purchases": 2,
+        "clicks": 44,
+        "carts": 6,
+        "impressions": 1983,
+        "acos": 0.084,
+        "pogs_per_ad_dollar": 11.904761904761905,
+        "net_profit": null
+      }
+    },
+    {
+      "id": "6afb168119acb0000753ec7d",
+      "name": "CPM_50商品_04",
+      "metrics": {
+        "spent_usd": 0.69,
+        "pogs_usd": 7.98,
+        "purchases": 2,
+        "clicks": 16,
+        "carts": 8,
+        "impressions": 1115,
+        "acos": 0.08646616541353383,
+        "pogs_per_ad_dollar": 11.56521739130435,
+        "net_profit": null
+      }
+    },
+    {
+      "id": "6af7c2a5822a8100076caff6",
+      "name": "cpm2",
+      "metrics": {
+        "spent_usd": 2.57,
+        "pogs_usd": 15.93,
+        "purchases": 4,
+        "clicks": 94,
+        "carts": 22,
+        "impressions": 4562,
+        "acos": 0.1613308223477715,
+        "pogs_per_ad_dollar": 6.198443579766537,
+        "net_profit": null
+      }
+    },
+    {
+      "id": "6aac7aa210e2ac00077587fd",
+      "name": "旧CPA二店（当前关闭）",
+      "metrics": {
+        "spent_usd": 8.99,
+        "pogs_usd": 44.96,
+        "purchases": 5,
+        "clicks": 40,
+        "carts": 6,
+        "impressions": 1169,
+        "acos": 0.19995551601423486,
+        "pogs_per_ad_dollar": 5.00111234705228,
+        "net_profit": null
+      }
+    }
+  ],
+  "definitions": {
+    "pogs": "广告售出商品原价总额，不是实际到账或利润",
+    "acos": "花费加总/POGS加总；零POGS时null",
+    "profit": "缺对应订单实收、采购匹配、折扣、卖家费用、退款责任与当前汇率，不能报告净利润"
+  },
+  "notes": [
+    "区间重叠，不能相加",
+    "旧CPA关闭后仍可能产生历史归因结算；不能据报告费用认定仍在投",
+    "近期点击后14天归因可能继续回补，具体适用以已核11/26规则及后台为准",
+    "新CPM启用时间来自11/27执行记录，不用活动继承的旧开始日期",
+    "总体成本比例不代表每个商品可持续盈利"
+  ],
+  "related_report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-29/092846.md"
+}

@@ -1,0 +1,24 @@
+{
+  "recommendation_id": "joom-mainstore-ctr-20261127",
+  "recorded_at": "2026-11-29T09:40:45.857289+08:00",
+  "event_type": "user_requested_joom_readonly_followup",
+  "status": "建议未执行",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/店铺经营/2026-11-29/093151-joom-mainstore-ctr-20261127.json",
+  "observation": {
+    "id": "joom-mainstore-ctr-20261127",
+    "priority": "P2",
+    "scope": "主店高曝光低点击款，高销量款保留",
+    "status": "建议未执行",
+    "evidence": "主店28天曝光+29.78%、点击-3.84%、CTR4.51%→3.34%；Alvin5512曝光23点击CTR0.42%，但仍有7加购1购买",
+    "action": "只对低销量且有可验证图片问题的款小批测试；不整店改图，不因为低CTR忽略已有转化；先处理明确诊断和供给。",
+    "review": "3天看CTR，7天看购买；避免与刚切换CPM的影响混为单一原因",
+    "rules": [
+      "S02",
+      "S04"
+    ],
+    "confidence": "问题定位中，改图效果未验证"
+  },
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/店铺经营/2026-11-29/094045.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-29/094045.json"
+}

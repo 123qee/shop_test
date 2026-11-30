@@ -1,0 +1,86 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B09F6DYKH5",
+  "sourceProductId": "B09F6DYKH5",
+  "title": "Cipo & Baxx CL485 Men's Long-Sleeved Shirt Print Coloured Batik Sweatshirt Shirt",
+  "images": [
+    "https://m.media-amazon.com/images/I/71LBYApSpVL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81Nowf2Ha8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91FmnQcN3AL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81MPzk9vSOL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81fzWmbCfTL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81gacnyWEvL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81aH5EAUlKL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81EpHcLmYyL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31t9CMxl+OL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/412oUhxA0kL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/510SdnloynL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41xCmHE5QxL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41cJVUR5eNL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41Iv-fI42nL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/410x-DhdQnL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 22,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B09F6DYKH5",
+      "options": {
+        "Size": "XL",
+        "Color": "Black"
+      },
+      "price": 22,
+      "image": "https://m.media-amazon.com/images/I/71LBYApSpVL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B09F6DNGVZ",
+      "options": {
+        "Size": "L",
+        "Color": "Black"
+      },
+      "price": 22
+    },
+    {
+      "sourceSkuId": "B09F6F4HT6",
+      "options": {
+        "Size": "S",
+        "Color": "Black"
+      },
+      "price": 22
+    },
+    {
+      "sourceSkuId": "B09F6F5VHJ",
+      "options": {
+        "Size": "M",
+        "Color": "Black"
+      },
+      "price": 22
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "1 Sep 2021",
+    "ASIN ": "B09F68DXT6",
+    "Department ": "Men's",
+    "Best Sellers Rank": "533,130 in Fashion (See Top 100 in Fashion) 3,073 in Men's Sweatshirts"
+  },
+  "store": {
+    "name": "Cipo & Baxx",
+    "url": "https://www.amazon.de/-/en/stores/OriginalCipoBaxx/page/883EEAAB-738D-4E6B-9E0D-57905C82A0A8?lp_asin=B09F6DYKH5&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 4,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 95% Cotton, 5% Elastane Closure type Button Neck style Rundhals-Ausschnitt Sleeve type Long Sleeve Country of origin Turkey About this item Casual long-sleeved shirt from the brand Cipo & Baxx Regular fit Tie Dye Wash Print on the front and back Long sleeve See more About this item",
+    "observedAt": "2026-11-27T03:36:02.493Z",
+    "collectionTask": "amazon-de-adults-200-20261126",
+    "browserFetchObserved": true,
+    "candidateCategory": "adult-long-sleeve",
+    "candidateGroup": "men-long-4"
+  }
+}

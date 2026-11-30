@@ -1,0 +1,140 @@
+{
+  "verified_at": "2026-11-26 17:18 Asia/Shanghai",
+  "extension_version": "0.4.0+20261126-170054",
+  "saved": 0,
+  "total": 2,
+  "one_batch_start": true,
+  "published": false,
+  "code_changed": false,
+  "result": "本轮两款都未保存，尚不能满足任意选择商品后全部自动填写并保存的需求",
+  "products": [
+    {
+      "id": "28574320",
+      "label": "ICharlie",
+      "original_price_cny": 123.56,
+      "original_inventory_total": 255744,
+      "original_updated": "2026-11-14 09:08:51",
+      "saved": false,
+      "reason": "规格升级：Black 1无法唯一匹配到Black 1",
+      "original_color_options": 32,
+      "original_color_names": [
+        "Black 1",
+        "Black 2",
+        "Black 3",
+        "Black 4",
+        "Black 5",
+        "Black 6",
+        "Black 7",
+        "Black 8",
+        "Black 9",
+        "Black 10",
+        "Black 11",
+        "Black 12",
+        "Black 13",
+        "Black 14",
+        "Black 15",
+        "Black 16",
+        "White 1",
+        "White 2",
+        "White 3",
+        "White 4",
+        "White 5",
+        "White 6",
+        "White 7",
+        "White 8",
+        "White 9",
+        "White 10",
+        "White 11",
+        "White 12",
+        "White 13",
+        "White 14",
+        "White 15",
+        "White 16"
+      ],
+      "native_limit": "标准颜色选项没有32个独立对应值；已使用的目标ID会在其余行禁用；自定义列只读，确认后按新属性值ID重建SkuID并去重，不能把全部编号款合成黑白两色",
+      "upgrade_confirmed": false
+    },
+    {
+      "id": "28574315",
+      "label": "Foo Fighters Cobra",
+      "original_price_cny": 115.02,
+      "original_inventory_total": 15984,
+      "original_updated": "2026-11-14 09:08:50",
+      "saved": false,
+      "reason": "1:1与3:4营销图均未生成，首图裁剪后像素不足",
+      "first_image_pixels": [
+        768,
+        768
+      ],
+      "current_strategy": "只使用识别到的第一张产品图片；方图最短边至少800，3:4源裁剪单元至少200",
+      "other_dom_image_sizes": [
+        [
+          768,
+          768
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          1287,
+          1279
+        ],
+        [
+          1287,
+          1279
+        ],
+        [
+          1281,
+          1279
+        ],
+        [
+          1281,
+          1279
+        ],
+        [
+          1292,
+          1279
+        ],
+        [
+          1292,
+          1279
+        ],
+        [
+          1000,
+          700
+        ],
+        [
+          1000,
+          700
+        ]
+      ],
+      "larger_image_suitability": "尚未核实，不能把本件描述为全部原图都缺高清图；现有程序不会自动改选后续图片",
+      "filled_but_not_saved": {
+        "sku_rows": 16,
+        "wireless_detail_blocks": 8
+      }
+    }
+  ],
+  "persistence_verification": {
+    "list_rows": 37,
+    "price_inventory_updated_unchanged": 37,
+    "failed_editor_tabs_closed": true,
+    "erp_tabs_remaining_after_cleanup": 1
+  },
+  "size_chart": "按用户授权跳过",
+  "tools": {
+    "browser_verification": "现有Cua与OpenCLI扩展连接",
+    "devtools_mcp": "本地stdio握手正常，但当前Chrome自动连接失败；本轮未修改插件",
+    "modern_web_guidance": "使用Node22本地CLI搜索verify form submission并查阅forms，本轮仅实测"
+  },
+  "screenshot": "/Users/didi/Desktop/s_test/shop_test/auto_tools/reports/erp-batch-round3-two-20261126-blocked.png"
+}

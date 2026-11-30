@@ -1,0 +1,77 @@
+{
+  "id": "11aeaba9-7a76-4fd8-a948-01701a0b8e27",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0H62WGWPK",
+    "sourceProductId": "B0H62WGWPK",
+    "title": "Cleptomanicx Sweatshirt - Natural Fibre - Long Sleeve - Printed - Crew Neck",
+    "description": "This sweatshirt is the perfect companion for your everyday life – whether as a casual long-sleeved shirt or cosy jumper, it gives you pleasant comfort in any situation. The soft natural fibre material is cuddly on the skin and ensures a pleasantly light, yet warm feel, so you can always move comfortably and freely. The classic crew neck and the practical cuffs on the sleeves offer an optimal fit, while the trendy print design as a modern front print makes the sweatshirt fashionable and versatile. Whether casual in the office, relaxed at home or fashionable on the go – the printed print makes a statement and makes the shirt the ideal companion for every day.",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71uxWC7EzuL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F714DpkWctuL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71AqTVhlG4L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61TGDlkxo2L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61%2BlE49gA0L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31Sv04BJUEL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41HMJS7Ho4L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31oDdcx3uuL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31sqpWJU20L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31lSfFU7j1L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 49.9,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0H62WGWPK",
+        "options": {
+          "Size": "S",
+          "Color": "Green"
+        },
+        "price": 49.9,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71uxWC7EzuL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      }
+    ],
+    "attributes": {
+      "Package Dimensions ": "39 x 34 x 3 cm; 700 g",
+      "Date First Available ": "19 Jun 2026",
+      "Manufacturer ": "Cleptomanicx",
+      "ASIN ": "B0H62LZNK7",
+      "Item model number ": "CXSWDIY",
+      "Department ": "Men's"
+    },
+    "store": {
+      "name": "Brand: Cleptomanicx",
+      "url": "https://www.amazon.de/-/en/Cleptomanicx/b/ref=bl_sl_s_ap_web_2379542031?ie=UTF8&node=2379542031&field-lbr_brands_browse-bin=Cleptomanicx"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "variantCount": 1,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR",
+      "observedProductFacts": "Material composition Cotton Care instructions Machine Wash Closure type Pull On Neck style Crew Neck About this item Pleasantly soft and cuddly - The sweatshirt gives you a cosy, casual feel, ideal for relaxed casual looks. Fashionable and modern - With trendy print and front print you are always stylish and versatile dressed. Comfortable - The loose fit and the soft natural fibres ensure pleasant comfort all day long. Versatile - Whether as a jumper, long-sleeved shirt or casual jumper, this shirt adapts perfectly to your everyday life. Durable print - The high-quality print remains brilliant even after many washes and makes any outfit an eye-catcher. See more About this item",
+      "observedAt": "2026-11-27T03:35:31.524Z",
+      "collectionTask": "amazon-de-adults-200-20261126",
+      "browserFetchObserved": true,
+      "candidateCategory": "adult-crew-sweatshirt",
+      "candidateGroup": "men-sweat-3"
+    },
+    "generatedSku": "1149373994512751"
+  },
+  "grouping": {
+    "groupId": "sweat",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1790736344023_0",
+  "createdAt": "2026-11-27T03:35:55.902Z",
+  "updatedAt": "2026-11-27T03:35:55.902Z",
+  "joomListings": []
+}

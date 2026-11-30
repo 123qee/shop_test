@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "record_type": "title_proposal",
+  "platform": "aliexpress",
+  "captured_at": "2026-11-26T15:53:49+08:00",
+  "report_timezone": "Asia/Shanghai",
+  "status": "待确认",
+  "product_id": null,
+  "product_id_note": "用户只在聊天中提供图片，尚未上架；本次未修改任何商品",
+  "input_image": "参考图.png",
+  "observed_features": [
+    "两件套：黑色连帽套头卫衣 + 黑色束脚卫裤（松紧腰、罗纹裤口）",
+    "卫衣胸前做旧质感米白色大号“67”，“6”带橙棕色描边条纹，两侧印 SIX、SEVEN",
+    "裤子左腿小号“67”印花",
+    "长袖，袖口和下摆罗纹"
+  ],
+  "unknown_facts": [
+    "童装码或成人码、尺码段",
+    "面料成分",
+    "是否加绒、厚薄",
+    "是否有其他颜色 SKU",
+    "图片来源与使用权"
+  ],
+  "titles": [
+    {
+      "id": "main_kids",
+      "text": "67 Six Seven Kids Tracksuit Hoodie and Jogger Pants 2 Piece Set Boys Girls Vintage Number Print Black Casual Streetwear",
+      "chars": 119,
+      "use_when": "童装、仅黑色；只含图片可确认的信息"
+    },
+    {
+      "id": "kids_after_confirmation",
+      "text": "67 Six Seven Kids Tracksuit Hoodie and Jogger Pants 2 Piece Set Boys Girls 4-12Y Fleece Lined Number Print Black Casual",
+      "chars": 119,
+      "use_when": "4-12Y 与 Fleece Lined 为占位，需替换为实际尺码段并确认加绒后使用"
+    },
+    {
+      "id": "adult",
+      "text": "67 Six Seven Tracksuit Men Women Hoodie and Jogger Pants 2 Piece Set Vintage Number Print Black Casual Streetwear",
+      "chars": 113,
+      "use_when": "实际为成人码"
+    }
+  ],
+  "excluded_terms": [
+    {"term": "Brainrot / Steal A Brainrot / Italian Brainrot", "reason": "图上无相关角色，属无关字眼；Steal a Brainrot 为 Roblox 游戏名；本店 Italian Brainrot 梗图款曾被判 NIKE 侵权", "rule": "AE01"},
+    {"term": "Free Shipping / Hot Sale / 2026 New", "reason": "与商品名称无关的促销词和年份", "rule": "AE01"},
+    {"term": "Cotton / Fleece / 3-12Y", "reason": "未经用户确认，写错即虚假描述", "rule": "AE04"}
+  ],
+  "checks": {
+    "title_max_chars": 128,
+    "title_max_chars_source": "项目 ERP 插件 titleMaxChars 默认值（auto_tools/extension/src/erp/aliexpress-form.ts）；官方规则正文未写上限",
+    "duplicate_words": "无（不计 and）",
+    "non_ascii_chars": "无",
+    "brand_list_checked": "知识库/速卖通侵权品牌.md 未收录 67 / Six Seven"
+  },
+  "rule_sources": ["AE01", "AE02", "AE03", "AE04"],
+  "rule_index": "../../../平台规则/速卖通/来源索引.json",
+  "related_records": [
+    {
+      "path": "../../2026-11-20/120600-Joom逐商品广告计划/逐商品清单.md",
+      "platform": "joom",
+      "product_ids": ["6aaa9e2a117009011e83c8c0", "6abf990e18081201572b0da2", "6aaa9dc0df1875012fb9d7b4", "6aaa9dc43f35da0146b41fd0"],
+      "note": "4 款 67 主题童装；6aaa9e2a117009011e83c8c0 有 1 次广告归因购买，其标题含 Roblox 游戏名 Steal A Brainrot，本次未处理；Joom 数据不代表速卖通搜索量"
+    }
+  ],
+  "gaps": [
+    "未取得速卖通搜索词热度：生意参谋搜索词分析未打开，旧联想接口 connectkeyword.aliexpress.com 无法连接",
+    "67 / Six Seven 商标状态未核实（需查 USPTO、EUIPO、WIPO 第25类）",
+    "未查速卖通店内是否已有同款"
+  ],
+  "review_conditions": [
+    "上架后核实审核结果及标题是否被截断",
+    "生效后7天观察曝光、点击、加购"
+  ]
+}

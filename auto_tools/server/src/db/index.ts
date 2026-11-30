@@ -28,6 +28,21 @@ export function getDb(): Database.Database {
  */
 function migrate(d: Database.Database) {
   d.exec(`
+    CREATE TABLE IF NOT EXISTS ae_library_materials (
+      id TEXT PRIMARY KEY, data TEXT NOT NULL, version INTEGER NOT NULL, updated_at TEXT NOT NULL
+    );
+    CREATE TABLE IF NOT EXISTS ae_library_brands (id TEXT PRIMARY KEY, data TEXT NOT NULL);
+    CREATE TABLE IF NOT EXISTS ae_library_meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+    CREATE TABLE IF NOT EXISTS ae_library_cases (
+      id TEXT PRIMARY KEY, brand_id TEXT NOT NULL REFERENCES ae_library_brands(id),
+      shop_id TEXT NOT NULL, case_id TEXT NOT NULL, data TEXT NOT NULL, UNIQUE(shop_id, case_id)
+    );
+    CREATE TABLE IF NOT EXISTS ae_library_jobs (
+      id TEXT PRIMARY KEY, material_id TEXT NOT NULL, material_version INTEGER NOT NULL,
+      status TEXT NOT NULL, updated_at TEXT NOT NULL, data TEXT NOT NULL
+    );
+    CREATE INDEX IF NOT EXISTS idx_ae_library_jobs_material ON ae_library_jobs(material_id, material_version);
+    CREATE INDEX IF NOT EXISTS idx_ae_library_jobs_status ON ae_library_jobs(status);
     CREATE TABLE IF NOT EXISTS miaoshou_drafts (
       id TEXT PRIMARY KEY, product_id TEXT NOT NULL UNIQUE,
       status TEXT NOT NULL, version INTEGER NOT NULL, data TEXT NOT NULL, updated_at TEXT NOT NULL

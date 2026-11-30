@@ -1,0 +1,120 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0H25CQ9MT",
+  "sourceProductId": "B0H25CQ9MT",
+  "title": "s.Oliver Boys 2185791 T-Shirt with Smiley® Print (Pack of 1)",
+  "description": "T-shirt with Smiley® print",
+  "images": [
+    "https://m.media-amazon.com/images/I/71TZPwUIHRL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81viEHdEoBL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61P8t-8ouoL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/816giesx2xL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71ipVKCj4NL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61XYnia4-nL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31rmLBAVkEL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31yObBdTyQL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21pCJeyGVVL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41XGX8brVsL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31zN0xodgSL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21dbZ4YwqOL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 15.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0H25CQ9MT",
+      "options": {
+        "Size": "158-164",
+        "Color": "Black"
+      },
+      "price": 15.99,
+      "image": "https://m.media-amazon.com/images/I/71TZPwUIHRL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0H25QBCHS",
+      "options": {
+        "Size": "146-152",
+        "Color": "Black"
+      },
+      "price": 15.99
+    },
+    {
+      "sourceSkuId": "B0H25CVMCD",
+      "options": {
+        "Size": "158-164",
+        "Color": "9302_beige"
+      },
+      "price": 15.99
+    },
+    {
+      "sourceSkuId": "B0H24YFGM8",
+      "options": {
+        "Size": "134-140",
+        "Color": "9302_beige"
+      },
+      "price": 15.99
+    },
+    {
+      "sourceSkuId": "B0H25F45C7",
+      "options": {
+        "Size": "146-152",
+        "Color": "9302_beige"
+      },
+      "price": 15.99
+    },
+    {
+      "sourceSkuId": "B0H25D5KNW",
+      "options": {
+        "Size": "170-176",
+        "Color": "Black"
+      },
+      "price": 15.99
+    },
+    {
+      "sourceSkuId": "B0H259228P",
+      "options": {
+        "Size": "134-140",
+        "Color": "Black"
+      },
+      "price": 15.99
+    },
+    {
+      "sourceSkuId": "B0H25D2C3D",
+      "options": {
+        "Size": "170-176",
+        "Color": "9302_beige"
+      },
+      "price": 15.99
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "1 x 1 x 1 cm; 5 g",
+    "Date First Available ": "30 Oct 2026",
+    "Manufacturer ": "s.Oliver",
+    "ASIN ": "B0HPTF91M4",
+    "Item model number ": "2185791",
+    "Department ": "Boy's",
+    "Best Sellers Rank": "554,543 in Fashion (See Top 100 in Fashion) 1,687 in Boys' T-Shirts"
+  },
+  "store": {
+    "name": "s.Oliver",
+    "url": "https://www.amazon.de/-/en/stores/EntdeckedieWeltvonsOliver/page/3CC2D299-1AED-42E5-BE08-C32A70D74586?lp_asin=B0H25CQ9MT&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 8,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 100% Cotton Care instructions Machine Wash Closure type Pull On Neck style Crew Neck Country of origin Germany About this item T-shirt with smiley print See more About this item",
+    "observedAt": "2026-11-27T06:02:19.532Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 8,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0H25CQ9MT?th=1&psc=1",
+    "candidateCategory": "kids-short"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "recommendation_id": "joom-tee-category-6aad547abaf5a401f56aeddf",
+  "recorded_at": "2026-11-29T09:31:51.161905+08:00",
+  "event_type": "followup_blocked_manual_browser_takeover",
+  "status": "历史部分修复生效；当前类目未复核",
+  "last_known_status": "部分修复已生效/类目未解决",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/店铺经营/2026-11-27/115150-joom-tee-category-6aad547abaf5a401f56aeddf.json",
+  "business_changes_this_run": false,
+  "current_live_verification": null,
+  "observation": {
+    "id": "joom-tee-category-6aad547abaf5a401f56aeddf",
+    "priority": "P1",
+    "scope": "Joom短袖尾号eddf",
+    "product_id": "6aad547abaf5a401f56aeddf",
+    "status": "历史部分修复生效；当前类目未复核",
+    "evidence": "11/27在售核验：11/26发布短袖标题/描述，但叶子类目仍为卫衣。",
+    "action": "重开在售版本核对类目；若仍错，通过平台允许的建议类目/复核流程处理；不重复改已正确的短袖信息。",
+    "expected": "提高商品匹配准确性",
+    "review": "本日应做3天观察，但未取得新数据；取得新窗口后再评估",
+    "confidence": "历史问题高，当前低",
+    "rules": [
+      "S02",
+      "S03",
+      "S10",
+      "S12"
+    ]
+  },
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/店铺经营/2026-11-29/093151.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-29/093151.json",
+  "review_condition": "用户完成登录并返回浏览器控制后复核；未执行建议不叠加，历史已生效事实不撤销"
+}

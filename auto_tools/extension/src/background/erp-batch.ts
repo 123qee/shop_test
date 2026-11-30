@@ -175,14 +175,19 @@ async function runQueue(): Promise<void> {
             new Promise<never>((_resolve, reject) => { timeout = setTimeout(() => reject(new Error('处理超过 4 分钟，编辑页保留，请检查')), 240000); }),
           ]);
           if (!response?.ok) throw new Error(response?.error || '商品页未返回处理结果');
-          if (response.report?.productId !== productId || !Array.isArray(response.report?.issues)) throw new Error('商品处理结果无法核对，请检查编辑页');
+          if (response.report?.productId !== productId
+            || typeof response.report?.title !== 'string' || !response.report.title.trim()
+            || typeof response.report?.complete !== 'boolean'
+            || !Array.isArray(response.report?.issues) || response.report.issues.some((issue: unknown) => typeof issue !== 'string')
+            || response.report.complete && response.report.issues.length > 0) throw new Error('商品处理结果无法核对，请检查编辑页');
           item.report = response.report as ErpRunReport;
-          item.state = item.report.complete === false ? 'failed' : 'saving';
+          item.state = item.report.complete === true ? 'saving' : 'failed';
           if (item.state === 'failed') item.error = '部分项目未完成，请查看缺项或重试';
           if (item.state === 'saving') {
             await persist();
             const saved = await chrome.tabs.sendMessage(tab.id!, {
-              type: 'ERP_DETAIL_SAVE', productId, expectedTitle: item.title,
+              // 填写会按工作台规则截短标题；保存核对本次报告中的最终标题。
+              type: 'ERP_DETAIL_SAVE', productId, expectedTitle: item.report.title,
             } satisfies ErpBatchMessage);
             if (!saved?.ok || saved.saved !== true) throw new Error(saved?.error || 'ERP 未确认草稿保存');
             item.state = 'saved';

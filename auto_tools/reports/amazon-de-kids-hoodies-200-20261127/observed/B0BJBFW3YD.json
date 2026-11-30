@@ -1,0 +1,55 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0BJBFW3YD",
+  "sourceProductId": "B0BJBFW3YD",
+  "title": "NAME IT Girls' Loofah Hooded Sweatshirt",
+  "description": "Regular fit sweatshirt with hood, long sleeves label, ribbed cuffs, sweatshirt with hood, with long sleeves. Sweatshirt with hood composition 60% cotton 40% polyester",
+  "images": [
+    "https://m.media-amazon.com/images/I/71tnjjfHC9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71TCyvyVIKL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61p2+ouHAXL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41bycuIvLfL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51K7nUQlF8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31SjUiM1nGL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 26.67,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0BJBFW3YD",
+      "options": {},
+      "price": 26.67,
+      "image": "https://m.media-amazon.com/images/I/71tnjjfHC9L._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "29 Oct 2022",
+    "Manufacturer ": "Name it",
+    "ASIN ": "B0BJBFW3YD",
+    "Manufacturer reference ": "13209315-4013018"
+  },
+  "store": {
+    "name": "NAME IT",
+    "url": "https://www.amazon.de/-/en/stores/Nameit/page/591D8109-F55E-46B4-BFD6-4609B8ADFB3F?lp_asin=B0BJBFW3YD&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Care instructions\nMaschinenwäsche, Nur Handwäsche\nClosure type\nPull-on\nNeck style\nHooded Neck\nSleeve type\nLong Sleeve\nAbout this item\nLong Sleeve\nClosure: Pull-on\nRegular\nCare Instructions: Nur Handwäsche, Maschinenwäsche",
+    "observedAt": "2026-11-27T08:11:46.470Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0BJBFW3YD",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/71tnjjfHC9L._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0BJBFW3YD?th=1&psc=1",
+    "observedExtraDescription": "Regular fit sweatshirt with hood, long sleeves label, ribbed cuffs, sweatshirt with hood, with long sleeves. Sweatshirt with hood composition 60% cotton 40% polyester",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 1,
+    "normalPageObserved": true
+  }
+}

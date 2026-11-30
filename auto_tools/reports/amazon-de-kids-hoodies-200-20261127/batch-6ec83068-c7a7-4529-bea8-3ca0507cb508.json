@@ -1,0 +1,73 @@
+{
+  "id": "6ec83068-c7a7-4529-bea8-3ca0507cb508",
+  "source": "amazon",
+  "createdAt": "2026-11-27T08:18:19.262Z",
+  "templateId": null,
+  "total": 10,
+  "collected": 10,
+  "duplicate": 0,
+  "failed": 0,
+  "pending": 0,
+  "items": [
+    {
+      "url": "https://www.amazon.de/dp/B0814X32V2?th=1&psc=1",
+      "status": "collected",
+      "reason": null,
+      "productId": "7444be5f-2ecc-4f9d-8940-ad5b4b3f2092"
+    },
+    {
+      "url": "https://www.amazon.de/dp/B0HSM5TSCH?th=1&psc=1",
+      "status": "collected",
+      "reason": null,
+      "productId": "2872f74c-b30c-4ebe-8918-99667af043f0"
+    },
+    {
+      "url": "https://www.amazon.de/dp/B0DFXPB3WQ?th=1&psc=1",
+      "status": "collected",
+      "reason": null,
+      "productId": "3cb095e1-c6d1-4228-beae-ea375049b480"
+    },
+    {
+      "url": "https://www.amazon.de/dp/B0DFXQDN27?th=1&psc=1",
+      "status": "collected",
+      "reason": null,
+      "productId": "f1b7d7aa-a3c3-4b10-9936-f4ffbf9cb2c2"
+    },
+    {
+      "url": "https://www.amazon.de/dp/B0DGTBD1HY?th=1&psc=1",
+      "status": "collected",
+      "reason": null,
+      "productId": "90c469be-1441-4b7e-abef-f21eee1cb899"
+    },
+    {
+      "url": "https://www.amazon.de/dp/B0DGTBS2CP?th=1&psc=1",
+      "status": "collected",
+      "reason": null,
+      "productId": "690ef0a4-ed89-4126-83fe-6b1656903859"
+    },
+    {
+      "url": "https://www.amazon.de/dp/B0DGTBVTGV?th=1&psc=1",
+      "status": "collected",
+      "reason": null,
+      "productId": "dd23f882-90c9-4f2b-b0e4-8568a80fb3f4"
+    },
+    {
+      "url": "https://www.amazon.de/dp/B0HSM1JWN3?th=1&psc=1",
+      "status": "collected",
+      "reason": null,
+      "productId": "a51dd525-3b07-4424-86a4-6762cab997b2"
+    },
+    {
+      "url": "https://www.amazon.de/dp/B0D6T33KLF?th=1&psc=1",
+      "status": "collected",
+      "reason": null,
+      "productId": "5ca21412-b226-4d9a-8580-38aa692c35d4"
+    },
+    {
+      "url": "https://www.amazon.de/dp/B0BJBF3F3H?th=1&psc=1",
+      "status": "collected",
+      "reason": null,
+      "productId": "4557e3e2-52a1-42ee-8045-034945effa6f"
+    }
+  ]
+}

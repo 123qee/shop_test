@@ -1,0 +1,47 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0GH268G5N",
+  "sourceProductId": "B0GH268G5N",
+  "title": "JAKO Sonic Hooded Jacket - Sports Jacket for Children in Dynamic Style 100% Polyester, Ideal for Sports and Everyday Use, Perfect Fit",
+  "images": [
+    "https://m.media-amazon.com/images/I/615XIoAKJkL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81LKUePla4L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/713cQz77yzL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71G5ZLf2UtL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71e7wAe5uxL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41ufjxQKJpL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41R-T0xQG+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41OM1gkb5lL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41VnzpBjeWL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41OFpzUsPTL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "sourceSkuId": "B0GH268G5N",
+      "options": {},
+      "image": "https://m.media-amazon.com/images/I/615XIoAKJkL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {},
+  "store": {
+    "name": "JAKO",
+    "url": "https://www.amazon.de/-/en/stores/JAKO/page/3FD4D31C-1D86-4691-9671-C6446B7178DF?lp_asin=B0GH268G5N&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "observedAt": "2026-11-27T08:25:28.330Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/615XIoAKJkL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0GH268G5N?th=1&psc=1",
+    "observedExtraDescription": "",
+    "observedSelectedColor": "black/neon yellow",
+    "observedSelectedSize": "152",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 1,
+    "normalPageObserved": true
+  }
+}

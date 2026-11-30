@@ -1,0 +1,711 @@
+{
+  "schema_version": 2,
+  "automation_id": "joom",
+  "run_type": "scheduled_readonly",
+  "recorded_at": "2026-11-27T11:34:32.683688+08:00",
+  "report_timezone": "Asia/Shanghai",
+  "coverage": [
+    {
+      "platform": "Joom",
+      "store": "Nineteen Wear",
+      "status": "账户70活动已读；该店独立汇总未取得",
+      "data_cutoff": "有效完整窗口截至2026-11-26"
+    },
+    {
+      "platform": "Joom",
+      "store": "jwh second",
+      "status": "账户70活动已读；该店独立汇总未取得",
+      "data_cutoff": "有效完整窗口截至2026-11-26"
+    },
+    {
+      "platform": "Joom",
+      "store": "jh",
+      "status": "账户70活动已读；该店独立汇总未取得",
+      "data_cutoff": "有效完整窗口截至2026-11-26"
+    },
+    {
+      "platform": "Mercado Libre",
+      "country": "MX",
+      "status": "不可用：未登录",
+      "data_cutoff": null
+    },
+    {
+      "platform": "Mercado Libre",
+      "country": "BR",
+      "status": "不可用：未登录",
+      "data_cutoff": null
+    },
+    {
+      "platform": "Mercado Libre",
+      "country": "AR",
+      "status": "不可用：未登录",
+      "data_cutoff": null
+    },
+    {
+      "platform": "Mercado Libre",
+      "country": "CL",
+      "status": "不可用：未登录",
+      "data_cutoff": null
+    },
+    {
+      "platform": "Mercado Libre",
+      "country": "CO",
+      "status": "不可用：未登录",
+      "data_cutoff": null
+    }
+  ],
+  "business_settings_changed_this_run": false,
+  "prior_user_authorized_migration": {
+    "source": "/Users/didi/Desktop/s_test/shop_test/知识库/执行记录/广告/2026-11-27/CPA转CPM-110041/执行结果.json",
+    "completed_at": "2026-11-27T11:24:27.461595+08:00",
+    "fresh_list_recheck_at": "2026-11-27T03:31:04.305Z",
+    "old_cpa_all_off": true,
+    "new_cpm_all_on": true,
+    "mappings": [
+      {
+        "old_id": "6a9a9db5a7e89c0007872164",
+        "new_id": "6b08f2327e92ec00074ee71c",
+        "name": "热销产品",
+        "products": 1,
+        "daily_budget": 5,
+        "cpm_bid": 0.65,
+        "old_disabled": true,
+        "new_active": true
+      },
+      {
+        "old_id": "6abdada863e0d400072905cf",
+        "new_id": "6b08f4c2822a8100076cb377",
+        "name": "童装卫衣竞价15%",
+        "source_products": 209,
+        "products": 148,
+        "excluded_inactive": 61,
+        "daily_budget": 5,
+        "cpm_bid": 0.65,
+        "old_disabled": true,
+        "new_active": true
+      },
+      {
+        "old_id": "6aac7aa210e2ac00077587fd",
+        "new_id": "6b08f574822a8100076cb37a",
+        "name": "CPM替代_蒋卫华二店_1127",
+        "source_products": 500,
+        "products": 455,
+        "excluded_inactive": 45,
+        "daily_budget": 5,
+        "cpm_bid": 0.65,
+        "old_disabled": true,
+        "new_active": true
+      },
+      {
+        "old_id": "6a9d3599b5cfff0007d9fca1",
+        "new_id": "6b08f5d090b25a0007fdbda6",
+        "name": "CPM替代_童装卫衣_1127",
+        "source_products": 192,
+        "products": 137,
+        "excluded_inactive": 55,
+        "daily_budget": 5,
+        "cpm_bid": 0.65,
+        "old_disabled": true,
+        "new_active": true
+      },
+      {
+        "old_id": "6a8cd24de84d9f0007cae4cb",
+        "new_id": "6b08f6bd0c1d570007035c4c",
+        "name": "CPM替代_原活动1_1127",
+        "source_products": 440,
+        "products": 378,
+        "excluded_inactive": 62,
+        "daily_budget": 5,
+        "cpm_bid": 0.65,
+        "old_disabled": true,
+        "new_active": true
+      },
+      {
+        "old_id": "6a88653b1c9ca4000752a6cf",
+        "new_id": "6b08f77290b25a0007fdbda8",
+        "name": "CPM替代_折扣活动_1127",
+        "source_products": 182,
+        "products": 156,
+        "excluded_inactive": 26,
+        "daily_budget": 5,
+        "cpm_bid": 0.65,
+        "old_disabled": true,
+        "new_active": true
+      }
+    ],
+    "distinct_retained_products": 1013,
+    "retained_memberships": 1275,
+    "excluded_memberships": 249,
+    "note": "单次用户授权的已执行动作，本次定时任务只读核验，未自动执行业务修改"
+  },
+  "joom": {
+    "windows": {
+      "yesterday": {
+        "platform": "Joom",
+        "country": null,
+        "store": "账户合计，未按店拆分",
+        "source": "https://merchant.joom.com/panel/ads/campaigns?limit=100",
+        "captured_at": "2026-11-27T03:31:22.894Z",
+        "platform_timezone": null,
+        "requested_timezone": "Asia/Shanghai",
+        "window_start": "2026-11-26",
+        "window_end": "2026-11-26",
+        "data_updated_at": "2026年11月27日 3:35:31",
+        "currency": "USD",
+        "completeness": "已读70活动、100项每页、末页；点击加购仅在有数值时为本次已读",
+        "metrics": {
+          "impressions": 6002,
+          "spent": 5.54,
+          "pogs": 66.95,
+          "purchases": 14,
+          "clicks": 184,
+          "carts": 34,
+          "acos": 0.08274831964152352
+        },
+        "definitions": {
+          "pogs": "广告售出商品原价总额，不是卖家到账",
+          "acos": "总花费/总POGS；零POGS为null"
+        },
+        "assumptions": [
+          "请求日期按UTC+8自然日编码，页面显示日期已核对；分析数据时区提示未展开，实际统计时区仍未确认",
+          "页面更新时间未带时区，不能直接当作UTC或北京时间"
+        ]
+      },
+      "last7": {
+        "platform": "Joom",
+        "country": null,
+        "store": "账户合计，未按店拆分",
+        "source": "https://merchant.joom.com/panel/ads/campaigns?limit=100",
+        "captured_at": "2026-11-27T03:26:50.274Z",
+        "platform_timezone": null,
+        "requested_timezone": "Asia/Shanghai",
+        "window_start": "2026-11-20",
+        "window_end": "2026-11-26",
+        "data_updated_at": "2026年11月27日 3:35:31",
+        "currency": "USD",
+        "completeness": "已读70活动、100项每页、末页；点击加购仅在有数值时为本次已读",
+        "metrics": {
+          "impressions": 44338,
+          "spent": 53.05,
+          "pogs": 407.55,
+          "purchases": 70,
+          "clicks": 1077,
+          "carts": 177,
+          "acos": 0.1301680775364986
+        },
+        "definitions": {
+          "pogs": "广告售出商品原价总额，不是卖家到账",
+          "acos": "总花费/总POGS；零POGS为null"
+        },
+        "assumptions": [
+          "请求日期按UTC+8自然日编码，页面显示日期已核对；分析数据时区提示未展开，实际统计时区仍未确认",
+          "页面更新时间未带时区，不能直接当作UTC或北京时间"
+        ]
+      },
+      "last28": {
+        "platform": "Joom",
+        "country": null,
+        "store": "账户合计，未按店拆分",
+        "source": "https://merchant.joom.com/panel/ads/campaigns?limit=100",
+        "captured_at": "2026-11-27T03:26:07.099Z",
+        "platform_timezone": null,
+        "requested_timezone": "Asia/Shanghai",
+        "window_start": "2026-10-30",
+        "window_end": "2026-11-26",
+        "data_updated_at": "2026年11月27日 3:35:31",
+        "currency": "USD",
+        "completeness": "已读70活动、100项每页、末页；点击加购仅在有数值时为本次已读",
+        "metrics": {
+          "impressions": 120668,
+          "spent": 155.06,
+          "pogs": 963.8,
+          "purchases": 159,
+          "clicks": 2998,
+          "carts": 551,
+          "acos": 0.16088400083004772
+        },
+        "definitions": {
+          "pogs": "广告售出商品原价总额，不是卖家到账",
+          "acos": "总花费/总POGS；零POGS为null"
+        },
+        "assumptions": [
+          "请求日期按UTC+8自然日编码，页面显示日期已核对；分析数据时区提示未展开，实际统计时区仍未确认",
+          "页面更新时间未带时区，不能直接当作UTC或北京时间"
+        ]
+      },
+      "preceding7_excluding_yesterday": {
+        "platform": "Joom",
+        "country": null,
+        "store": "账户合计，未按店拆分",
+        "source": "https://merchant.joom.com/panel/ads/campaigns?limit=100",
+        "captured_at": "2026-11-27T03:32:03.544Z",
+        "platform_timezone": null,
+        "requested_timezone": "Asia/Shanghai",
+        "window_start": "2026-11-19",
+        "window_end": "2026-11-25",
+        "data_updated_at": "2026年11月27日 3:35:31",
+        "currency": "USD",
+        "completeness": "已读70活动、100项每页、末页；点击加购仅在有数值时为本次已读",
+        "metrics": {
+          "impressions": 46362,
+          "spent": 60.83,
+          "pogs": 416.01,
+          "purchases": 67,
+          "clicks": null,
+          "carts": null,
+          "acos": 0.14622244657580347
+        },
+        "definitions": {
+          "pogs": "广告售出商品原价总额，不是卖家到账",
+          "acos": "总花费/总POGS；零POGS为null"
+        },
+        "assumptions": [
+          "请求日期按UTC+8自然日编码，页面显示日期已核对；分析数据时区提示未展开，实际统计时区仍未确认",
+          "页面更新时间未带时区，不能直接当作UTC或北京时间"
+        ]
+      },
+      "today": {
+        "platform": "Joom",
+        "country": null,
+        "store": "账户合计",
+        "source": "https://merchant.joom.com/panel/ads/campaigns?limit=100",
+        "captured_at": "2026-11-27T03:28:35.930Z",
+        "platform_timezone": null,
+        "requested_timezone": "Asia/Shanghai",
+        "window_start": "2026-11-27",
+        "window_end": "2026-11-27截至读取",
+        "data_updated_at": "2026年11月27日 3:35:31",
+        "currency": "USD",
+        "completeness": "今日窗口成功显示70行，所有指标显示0；实时完整性无法确认，不作为今天确实未投放的证据",
+        "raw_displayed_metrics": {
+          "impressions": 0,
+          "spent": 0,
+          "pogs": 0,
+          "purchases": 0
+        },
+        "metrics": {
+          "impressions": null,
+          "spent": null,
+          "pogs": null,
+          "purchases": null,
+          "clicks": null,
+          "carts": null,
+          "acos": null
+        },
+        "missing_reason": "更新时间时区未核；今日行零值不足以证明实时完整，未取到昨日同时刻对照"
+      }
+    },
+    "campaigns": [
+      {
+        "platform": "Joom",
+        "country": null,
+        "store": null,
+        "campaign_id": "6af7c2a5822a8100076caff6",
+        "name": "cpm2",
+        "source": "https://merchant.joom.com/panel/ads/campaigns/6af7c2a5822a8100076caff6",
+        "captured_at": "2026-11-27T03:26:50.274Z",
+        "platform_timezone": null,
+        "currency": "USD",
+        "daily_budget": 10,
+        "products": 49,
+        "active": true,
+        "completeness": "两窗口活动行已读，店铺归属未拆分",
+        "windows": {
+          "last28": {
+            "window_start": "2026-10-30",
+            "window_end": "2026-11-26",
+            "spent": 7.9,
+            "pogs": 47.85,
+            "purchases": 12,
+            "acos": 0.16509926854754442
+          },
+          "last7": {
+            "window_start": "2026-11-20",
+            "window_end": "2026-11-26",
+            "spent": 4.84,
+            "pogs": 31.89,
+            "purchases": 8,
+            "acos": 0.1517717152712449
+          }
+        },
+        "data_updated_at": "2026年11月27日 3:35:31"
+      },
+      {
+        "platform": "Joom",
+        "country": null,
+        "store": null,
+        "campaign_id": "6af7c37f0f93510007f57abc",
+        "name": "cpm5",
+        "source": "https://merchant.joom.com/panel/ads/campaigns/6af7c37f0f93510007f57abc",
+        "captured_at": "2026-11-27T03:26:50.274Z",
+        "platform_timezone": null,
+        "currency": "USD",
+        "daily_budget": 10,
+        "products": 49,
+        "active": true,
+        "completeness": "两窗口活动行已读，店铺归属未拆分",
+        "windows": {
+          "last28": {
+            "window_start": "2026-10-30",
+            "window_end": "2026-11-26",
+            "spent": 7.72,
+            "pogs": 23.94,
+            "purchases": 6,
+            "acos": 0.32247284878863824
+          },
+          "last7": {
+            "window_start": "2026-11-20",
+            "window_end": "2026-11-26",
+            "spent": 0.9,
+            "pogs": 15.96,
+            "purchases": 4,
+            "acos": 0.05639097744360902
+          }
+        },
+        "data_updated_at": "2026年11月27日 3:35:31"
+      },
+      {
+        "platform": "Joom",
+        "country": null,
+        "store": null,
+        "campaign_id": "6afb186418ef9e0007cf39da",
+        "name": "CPM_50商品_06",
+        "source": "https://merchant.joom.com/panel/ads/campaigns/6afb186418ef9e0007cf39da",
+        "captured_at": "2026-11-27T03:26:50.274Z",
+        "platform_timezone": null,
+        "currency": "USD",
+        "daily_budget": 10,
+        "products": 50,
+        "active": true,
+        "completeness": "两窗口活动行已读，店铺归属未拆分",
+        "windows": {
+          "last28": {
+            "window_start": "2026-10-30",
+            "window_end": "2026-11-26",
+            "spent": 2.51,
+            "pogs": 18,
+            "purchases": 4,
+            "acos": 0.13944444444444443
+          },
+          "last7": {
+            "window_start": "2026-11-20",
+            "window_end": "2026-11-26",
+            "spent": 1.8,
+            "pogs": 13.5,
+            "purchases": 3,
+            "acos": 0.13333333333333333
+          }
+        },
+        "data_updated_at": "2026年11月27日 3:35:31"
+      },
+      {
+        "platform": "Joom",
+        "country": null,
+        "store": null,
+        "campaign_id": "6afb168119acb0000753ec7d",
+        "name": "CPM_50商品_04",
+        "source": "https://merchant.joom.com/panel/ads/campaigns/6afb168119acb0000753ec7d",
+        "captured_at": "2026-11-27T03:26:50.274Z",
+        "platform_timezone": null,
+        "currency": "USD",
+        "daily_budget": 10,
+        "products": 50,
+        "active": true,
+        "completeness": "两窗口活动行已读，店铺归属未拆分",
+        "windows": {
+          "last28": {
+            "window_start": "2026-10-30",
+            "window_end": "2026-11-26",
+            "spent": 1.61,
+            "pogs": 11.97,
+            "purchases": 3,
+            "acos": 0.13450292397660818
+          },
+          "last7": {
+            "window_start": "2026-11-20",
+            "window_end": "2026-11-26",
+            "spent": 1.14,
+            "pogs": 7.98,
+            "purchases": 2,
+            "acos": 0.14285714285714285
+          }
+        },
+        "data_updated_at": "2026年11月27日 3:35:31"
+      },
+      {
+        "platform": "Joom",
+        "country": null,
+        "store": null,
+        "campaign_id": "6aa266b1ffbca40007fc76a7",
+        "name": "高价产生",
+        "source": "https://merchant.joom.com/panel/ads/campaigns/6aa266b1ffbca40007fc76a7",
+        "captured_at": "2026-11-27T03:26:50.274Z",
+        "platform_timezone": null,
+        "currency": "USD",
+        "daily_budget": 5,
+        "products": 194,
+        "active": true,
+        "completeness": "两窗口活动行已读，店铺归属未拆分",
+        "windows": {
+          "last28": {
+            "window_start": "2026-10-30",
+            "window_end": "2026-11-26",
+            "spent": 5.41,
+            "pogs": 52.47,
+            "purchases": 8,
+            "acos": 0.10310653706880123
+          },
+          "last7": {
+            "window_start": "2026-11-20",
+            "window_end": "2026-11-26",
+            "spent": 0.84,
+            "pogs": 14.49,
+            "purchases": 2,
+            "acos": 0.05797101449275362
+          }
+        },
+        "data_updated_at": "2026年11月27日 3:35:31"
+      },
+      {
+        "platform": "Joom",
+        "country": null,
+        "store": null,
+        "campaign_id": "6af7c7969197610007483bda",
+        "name": "10月成人儿童50cpm1",
+        "source": "https://merchant.joom.com/panel/ads/campaigns/6af7c7969197610007483bda",
+        "captured_at": "2026-11-27T03:26:50.274Z",
+        "platform_timezone": null,
+        "currency": "USD",
+        "daily_budget": 10,
+        "products": 50,
+        "active": true,
+        "completeness": "两窗口活动行已读，店铺归属未拆分",
+        "windows": {
+          "last28": {
+            "window_start": "2026-10-30",
+            "window_end": "2026-11-26",
+            "spent": 1.08,
+            "pogs": 0,
+            "purchases": 0,
+            "acos": null
+          },
+          "last7": {
+            "window_start": "2026-11-20",
+            "window_end": "2026-11-26",
+            "spent": 0.64,
+            "pogs": 0,
+            "purchases": 0,
+            "acos": null
+          }
+        },
+        "data_updated_at": "2026年11月27日 3:35:31"
+      }
+    ],
+    "products": [
+      {
+        "platform": "Joom",
+        "store": "Nineteen Wear",
+        "country": null,
+        "campaign_id": "6af7c2a5822a8100076caff6",
+        "product_id": "6a87c6a7237ea601558dc594",
+        "source": "https://merchant.joom.com/panel/ads/campaigns/6af7c2a5822a8100076caff6",
+        "captured_at": "2026-11-27T03:30:27.383Z",
+        "platform_timezone": null,
+        "window_start": "2026-10-30",
+        "window_end": "2026-11-26",
+        "currency": "USD",
+        "data_updated_at": "2026年11月27日 3:57:25",
+        "completeness": "商品行已读",
+        "cpm_bid": 0.6,
+        "price": 4.55,
+        "impressions": 3433,
+        "clicks": 31,
+        "carts": 6,
+        "purchases": 0,
+        "pogs": 0,
+        "spent": 1.58,
+        "acos": null,
+        "issue_count": 1,
+        "issue_reason": null
+      },
+      {
+        "platform": "Joom",
+        "store": "jwh second",
+        "country": null,
+        "campaign_id": "6b08f574822a8100076cb37a",
+        "product_id": "6aaa83a2fb5605019bbfb9c9",
+        "source": "https://merchant.joom.com/panel/ads/campaigns/6b08f574822a8100076cb37a",
+        "captured_at": "2026-11-27T03:29:43Z",
+        "platform_timezone": null,
+        "window_start": "2026-10-30",
+        "window_end": "2026-11-26",
+        "currency": "USD",
+        "data_updated_at": null,
+        "completeness": "当前CPM竞价与售价已读；所选效果窗口早于创建日，不能用于评价新活动",
+        "cpm_bid": 0.65,
+        "price": 9.99,
+        "full_cost_cny_confirmed": 15,
+        "performance_after_launch": null
+      }
+    ],
+    "removed_4373_absent_from_cpm2": true,
+    "cpm2_members_checked": 49,
+    "profit_break_even_acos": null,
+    "refunds_current": null,
+    "seller_weight_deductions_current": null,
+    "fx_current": null,
+    "missing_financial_reason": "此次未重新逐单匹配实收、佣金、退款和卖家额外扣款；未计算新保本线或最终净利润，旧利润样本不能替代"
+  },
+  "mercadolibre": [
+    {
+      "platform": "Mercado Libre",
+      "country": "MX",
+      "store": null,
+      "account_id": null,
+      "source": "https://sellers.mercadolibre.com/sales-summary",
+      "captured_at": "2026-11-27T03:26:30Z",
+      "platform_timezone": null,
+      "window_start": null,
+      "window_end": null,
+      "data_updated_at": null,
+      "currency": null,
+      "completeness": "登录页阻断，未进入广告账号或活动；不能推断无投放",
+      "metrics": null,
+      "missing_reason": "当前Chrome会话跳转邮箱登录页；未获得有效账号/advertiser_id、站点或广告数据"
+    },
+    {
+      "platform": "Mercado Libre",
+      "country": "BR",
+      "store": null,
+      "account_id": null,
+      "source": "https://sellers.mercadolibre.com/sales-summary",
+      "captured_at": "2026-11-27T03:26:30Z",
+      "platform_timezone": null,
+      "window_start": null,
+      "window_end": null,
+      "data_updated_at": null,
+      "currency": null,
+      "completeness": "登录页阻断，未进入广告账号或活动；不能推断无投放",
+      "metrics": null,
+      "missing_reason": "当前Chrome会话跳转邮箱登录页；未获得有效账号/advertiser_id、站点或广告数据"
+    },
+    {
+      "platform": "Mercado Libre",
+      "country": "AR",
+      "store": null,
+      "account_id": null,
+      "source": "https://sellers.mercadolibre.com/sales-summary",
+      "captured_at": "2026-11-27T03:26:30Z",
+      "platform_timezone": null,
+      "window_start": null,
+      "window_end": null,
+      "data_updated_at": null,
+      "currency": null,
+      "completeness": "登录页阻断，未进入广告账号或活动；不能推断无投放",
+      "metrics": null,
+      "missing_reason": "当前Chrome会话跳转邮箱登录页；未获得有效账号/advertiser_id、站点或广告数据"
+    },
+    {
+      "platform": "Mercado Libre",
+      "country": "CL",
+      "store": null,
+      "account_id": null,
+      "source": "https://sellers.mercadolibre.com/sales-summary",
+      "captured_at": "2026-11-27T03:26:30Z",
+      "platform_timezone": null,
+      "window_start": null,
+      "window_end": null,
+      "data_updated_at": null,
+      "currency": null,
+      "completeness": "登录页阻断，未进入广告账号或活动；不能推断无投放",
+      "metrics": null,
+      "missing_reason": "当前Chrome会话跳转邮箱登录页；未获得有效账号/advertiser_id、站点或广告数据"
+    },
+    {
+      "platform": "Mercado Libre",
+      "country": "CO",
+      "store": null,
+      "account_id": null,
+      "source": "https://sellers.mercadolibre.com/sales-summary",
+      "captured_at": "2026-11-27T03:26:30Z",
+      "platform_timezone": null,
+      "window_start": null,
+      "window_end": null,
+      "data_updated_at": null,
+      "currency": null,
+      "completeness": "登录页阻断，未进入广告账号或活动；不能推断无投放",
+      "metrics": null,
+      "missing_reason": "当前Chrome会话跳转邮箱登录页；未获得有效账号/advertiser_id、站点或广告数据"
+    }
+  ],
+  "excluded_countries": [
+    "UY"
+  ],
+  "prior_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/广告/2026-11-27/104100.json",
+  "store_report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/店铺经营/2026-11-27/104100.md",
+  "recommendations": [
+    {
+      "id": "joom-cpa-cpm-migration-observe-20261127",
+      "scope": "六个替代活动及商品",
+      "current": "CPM0.65美元，每组5美元/天，6组开启",
+      "proposed": "保持0.65美元及每组5美元",
+      "budget_delta_usd_per_day": 0,
+      "reason": "刚于11月27日启用；历史CPA表现不能代替CPM效果；未见新活动预算限制证据",
+      "review": "11月28/29日核对新增花费、点击、加购及购买，满7天再评价稳定性，考虑14天归因回补",
+      "stop_condition": "仅提出复查：若花费加速且持续无加购/购买，先钻取对应商品并核订单贡献利润，再提出降价或暂停方案；不自动操作",
+      "evidence_strength": "当前配置高，迁移后效果不足"
+    },
+    {
+      "id": "joom-cpm2-paulwalker-observe",
+      "scope": "商品6a87c6a7237ea601558dc594",
+      "current": {
+        "cpm_bid": 0.6,
+        "campaign_budget": 10
+      },
+      "proposed": {
+        "cpm_bid": 0.6,
+        "campaign_budget": 10
+      },
+      "reason": "28天31点击6加购0购买，花费1.58美元；仍有加购但样本小",
+      "budget_delta_usd_per_day": 0,
+      "conditional_next_bid": 0.55,
+      "conditional_change_pct": -0.08333333333333334,
+      "review": "3天；若再增20次点击仍无购买，结合归因延迟和真实订单再讨论0.60→0.55",
+      "stop_condition": "不是立即暂停或自动调价指令",
+      "evidence_strength": "中"
+    },
+    {
+      "id": "joom-cpm04-cpm06-maintain-20261127",
+      "scope": "CPM_50商品_04、CPM_50商品_06",
+      "current": "各10美元/天",
+      "proposed": "各10美元/天，商品竞价本次不提出新值",
+      "budget_delta_usd_per_day": 0,
+      "reason": "7天分别1.14/7.98美元、2购买，1.80/13.50美元、3购买；日均花费远低于预算但不能证明每小时均不受限",
+      "review": "3至7天；先看商品级加购成交是否持续",
+      "stop_condition": "未核近期售价/售后贡献利润前不扩量",
+      "evidence_strength": "中低"
+    },
+    {
+      "id": "joom-split-groups-observe-20261123",
+      "scope": "29个拆分测试组",
+      "current": "每组5美元/天",
+      "proposed": "维持每组5美元/天，不重新开启已关闭原大活动",
+      "budget_delta_usd_per_day": 0,
+      "reason": "本次总表仍开启，前期拆分观察样本很小；11/27 10:41归档累计117点击18加购6购买仅为同日此前观察",
+      "review": "11月30日按同批商品比较新增点击、加购及购买",
+      "stop_condition": "零销售ACOS记null，不因界面0%加预算",
+      "evidence_strength": "中低"
+    },
+    {
+      "id": "daily-20261119-ml-cost-and-account-check",
+      "scope": "ML五国",
+      "current": null,
+      "proposed": null,
+      "budget_delta_usd_per_day": 0,
+      "reason": "需恢复登录后逐国核对账号和advertiser_id；没有可靠数据不编造预算调整",
+      "review": "恢复登录后的下一次检查",
+      "stop_condition": "账号归属不一致时不合并金额",
+      "evidence_strength": "数据不足"
+    }
+  ]
+}

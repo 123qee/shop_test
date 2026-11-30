@@ -1,0 +1,29 @@
+{
+  "recommendation_id": "joom-split-groups-observe-20261123",
+  "recorded_at": "2026-11-29T11:05:58.602019+08:00",
+  "event_type": "scheduled_readonly_followup",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/广告/2026-11-29/092846-joom-split-groups-observe-20261123.json",
+  "previous_status": "已开启后观察",
+  "status": "已开启后观察",
+  "observation": {
+    "id": "joom-split-groups-observe-20261123",
+    "scope": "29个拆分活动",
+    "current": {
+      "daily_budget_each_usd": 5
+    },
+    "suggested": {
+      "daily_budget_each_usd": 5,
+      "additional_total_budget_usd": 0
+    },
+    "status": "已开启后观察",
+    "reason": "近7天合计$4.83/POGS$59.99，179点击32加购9购买，ACOS8.05%；尝试2_01 4购买、尝试1_01 2购买，其他稀疏",
+    "review": "11/30按原计划复查，不因0.01美元0单清退",
+    "stop": "没有预算提前耗尽证据，不整体加预算，不重开旧大额度活动",
+    "confidence": "中低"
+  },
+  "review_condition": "11/30按原计划复查，不因0.01美元0单清退",
+  "no_new_evidence_reason": null,
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-29/110558.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/广告/2026-11-29/110558.json"
+}

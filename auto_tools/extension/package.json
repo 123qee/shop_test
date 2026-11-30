@@ -7,7 +7,9 @@
     "build": "node build.mjs",
     "dev": "node build.mjs --watch",
     "typecheck": "tsc -p tsconfig.json",
-    "test:erp": "node scripts/check-erp.mjs && node scripts/check-erp-batch.mjs"
+    "test:erp": "node scripts/check-erp.mjs && node scripts/check-erp-batch.mjs && node scripts/check-erp-upload.mjs && node scripts/check-erp-marketing.mjs",
+    "test:spec-split": "node scripts/check-spec-split.mjs && node scripts/check-spec-split-drafts.mjs && node scripts/check-spec-split-native-api.mjs && node scripts/check-spec-split-browser-helper.mjs && node scripts/check-spec-split-execution.mjs",
+    "test:library": "node scripts/check-library.mjs && node scripts/check-library-editor.mjs"
   },
   "devDependencies": {
     "@types/chrome": "^0.0.270",

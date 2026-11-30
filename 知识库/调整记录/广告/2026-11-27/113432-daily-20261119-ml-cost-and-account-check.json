@@ -1,0 +1,24 @@
+{
+  "recommendation_id": "daily-20261119-ml-cost-and-account-check",
+  "recorded_at": "2026-11-27T11:34:32.683688+08:00",
+  "event_type": "scheduled_readonly_followup",
+  "status": "观察中/本轮建议未执行",
+  "previous_status": "保留此前执行或待处理状态；本轮未重新核验该项具体生效及效果，不推进执行或关闭",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/广告/2026-11-26/111340-daily-20261119-ml-cost-and-account-check.json",
+  "observation": {
+    "id": "daily-20261119-ml-cost-and-account-check",
+    "scope": "ML五国",
+    "current": null,
+    "proposed": null,
+    "budget_delta_usd_per_day": 0,
+    "reason": "需恢复登录后逐国核对账号和advertiser_id；没有可靠数据不编造预算调整",
+    "review": "恢复登录后的下一次检查",
+    "stop_condition": "账号归属不一致时不合并金额",
+    "evidence_strength": "数据不足"
+  },
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-27/113432.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/广告/2026-11-27/113432.json",
+  "execution_evidence": null,
+  "review_condition": "恢复登录后的下一次检查"
+}

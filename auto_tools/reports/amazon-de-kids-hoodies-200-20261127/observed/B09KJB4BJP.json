@@ -1,0 +1,54 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B09KJB4BJP",
+  "sourceProductId": "B09KJB4BJP",
+  "title": "adidas Originals Unisex Children's Camouflage Hooded Sweatshirt",
+  "description": "Stand out and stay comfortable all day in this adidas hooded sweatshirt. A front kangaroo pocket keeps your belongings close and your hands warm, while ribbing at the cuffs means the fit is always snug. The Trefoil logo on the chest and 3 stripes on the sleeves have a camouflage graphic filling for a unique finishing touch.",
+  "images": [
+    "https://m.media-amazon.com/images/I/71GsMph0SrL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/319Aa4g3PtL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 116.21,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B09KJB4BJP",
+      "options": {
+        "Size": "XS",
+        "Color": "Miracle Steel"
+      },
+      "price": 116.21,
+      "image": "https://m.media-amazon.com/images/I/71GsMph0SrL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "12 Dec 2024",
+    "Manufacturer ": "adidas Originals",
+    "ASIN ": "B0DQ9GZXM3",
+    "Item model number ": "RP537",
+    "Department ": "Unisex Kids"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 1,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n70% Cotton, 30% Polyester\nCare instructions\nMachine Wash\nClosure type\nPull On\nNeck style\nHooded Neck\nCountry of origin\nGermany\nAbout this item\nJunior hooded sweatshirt for cozy comfort\nRegular fit: not tight and not loose, the perfect in-between fit\nCUSTOM COVERAGE Release the hood or pull it up to cover\nKangoo bag: keep small items close at hand\nBetter cotton initiative: our cotton products support more sustainable cotton cultivation",
+    "observedAt": "2026-11-27T08:19:26.242Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B09KJB4BJP",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/71GsMph0SrL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B09KJB4BJP?th=1&psc=1",
+    "observedExtraDescription": "Stand out and stay comfortable all day in this adidas hooded sweatshirt. A front kangaroo pocket keeps your belongings close and your hands warm, while ribbing at the cuffs means the fit is always snug. The Trefoil logo on the chest and 3 stripes on the sleeves have a camouflage graphic filling for a unique finishing touch.",
+    "observedSelectedColor": "Miracle Steel",
+    "observedSelectedSize": "XS",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 1,
+    "normalPageObserved": true
+  }
+}

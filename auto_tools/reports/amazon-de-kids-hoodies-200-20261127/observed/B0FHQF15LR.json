@@ -1,0 +1,141 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0FHQF15LR",
+  "sourceProductId": "B0FHQF15LR",
+  "title": "Girls Cotton Zip Up Hoodie Sweatshirt Tie Dye Prints Hooded Sweatshirts Outwear",
+  "description": "Es ist perfekt, um dieses Kleid mit Ihren Lieblingsleggings zu tragen. Lustige Falten am Hals und elastische Rüschenbündchen machen es zu etwas ganz Besonderem.",
+  "images": [
+    "https://m.media-amazon.com/images/I/71N6m7Df+fL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41LGxJbzeEL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 38.04,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0FHQCQXWR",
+      "options": {
+        "Size": "9-10 Jahre",
+        "Color": "Unicorn Blue"
+      },
+      "price": 38.04
+    },
+    {
+      "sourceSkuId": "B0DC65STQS",
+      "options": {
+        "Size": "9-10 Jahre",
+        "Color": "Rainbow Stripes"
+      },
+      "price": 38.04
+    },
+    {
+      "sourceSkuId": "B0DC664RTQ",
+      "options": {
+        "Size": "7-8 Jahre",
+        "Color": "Rainbow Stripes"
+      },
+      "price": 38.04
+    },
+    {
+      "sourceSkuId": "B0DC65BVCF",
+      "options": {
+        "Size": "11-12 Jahre",
+        "Color": "Rainbow Stripes"
+      },
+      "price": 38.04
+    },
+    {
+      "sourceSkuId": "B0FHQG7GFJ",
+      "options": {
+        "Size": "11-12 Jahre",
+        "Color": "2-Unicorn Blue"
+      },
+      "price": 38.04
+    },
+    {
+      "sourceSkuId": "B0D3PTZKQV",
+      "options": {
+        "Size": "11-12 Jahre",
+        "Color": "2-Purple, Blue"
+      },
+      "price": 38.04
+    },
+    {
+      "sourceSkuId": "B08H1YY3HB",
+      "options": {
+        "Size": "9-10 Jahre",
+        "Color": "Colour Strips."
+      },
+      "price": 38.04
+    },
+    {
+      "sourceSkuId": "B08DR9N764",
+      "options": {
+        "Size": "5 Jahre",
+        "Color": "Zip."
+      },
+      "price": 38.04
+    },
+    {
+      "sourceSkuId": "B0D5LCH8DZ",
+      "options": {
+        "Size": "9-10 Jahre",
+        "Color": "Unicorn Heart"
+      },
+      "price": 38.04
+    },
+    {
+      "sourceSkuId": "B08H1YWYBY",
+      "options": {
+        "Size": "7-8 Jahre",
+        "Color": "Colour Strips."
+      },
+      "price": 38.04
+    },
+    {
+      "sourceSkuId": "B0FHQF15LR",
+      "options": {
+        "Size": "7-8 Jahre",
+        "Color": "Unicorn Blue"
+      },
+      "price": 38.04,
+      "image": "https://m.media-amazon.com/images/I/71N6m7Df+fL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0D3PN8N5X",
+      "options": {
+        "Size": "7-8 Jahre",
+        "Color": "2-Purple, Blue"
+      },
+      "price": 38.04
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "28 Nov 2024",
+    "Manufacturer ": "Bleubell",
+    "ASIN ": "B0DP7K4ZCJ",
+    "Department ": "Girl's",
+    "Best Sellers Rank": "907,367 in Fashion (See Top 100 in Fashion) 862 in Girls' Hoodies",
+    "Customer reviews": "4.6 4.6 out of 5 stars (382) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function "
+  },
+  "store": {
+    "name": "Brand: Julerwoo",
+    "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Julerwoo"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 12,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 100% Cotton Care instructions Machine washable, tumble dry, will not fade or deform About this item Fashion Tie Dye Pocket Outfit, Purple, Pink and Blue, Printed Unicorn Embroidery Sweater. Super bright colours make your girls more vibrant and attractive. Kids will like it Material: 100% cotton, high quality, breathable and elastic, super soft and skin-friendly, can be worn inside The tie dye fabric is printed on the representation of the entire fabric, so each garment is unique to you Proper size, comfortable to wear, machine washable, tumble dry, never fade, not deformed Great choice for daily wear, student uniform, formal or casual outdoor situation, perfect gift for birthday, Christmas and unicorn lovers See more About this item",
+    "observedAt": "2026-11-27T06:33:50.656Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "capturedAllVariantCount": 12,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0FHQF15LR?th=1&psc=1",
+    "candidateCategory": "kids-hoodie"
+  }
+}

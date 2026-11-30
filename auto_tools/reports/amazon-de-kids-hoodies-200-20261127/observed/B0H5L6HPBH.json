@@ -1,0 +1,67 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0H5L6HPBH",
+  "sourceProductId": "B0H5L6HPBH",
+  "title": "PAW PATROL Boys' Sweat Jacket with 3D Hood, Jumper Boys with Marshall",
+  "description": "Get ready for prehistoric adventures with this cheerful Paw Patrol zip jacket for children. This green hooded jacket features eye-catching Paw Patrol Dino Rescue inspired artwork with a striking dinosaur graphic on the front, plus PAW Patrol Rex riding on his back, and \"Dino Expert\" text on the chest. The long sleeve design includes red dinosaur footprints along the arm for an extra adventurous touch. On the back, Marshall, Paw Patrol Skye, Rocky and Rubble race together through jungle leaves, accompanied by the lettering \"Stomp Around\" for an action-packed Paw Patrol dinosaur look that kids will love. The hood is designed with playful red 3D dinosaur spikes, making this hoodie particularly eye-catching for boys in everyday life, playing outside and layering on cooler days. Complete with an easy-to-use Rhubarb rubber zip, this sweat jacket combines comfort, cheerful style and PAW Patrol film-inspired excitement for young fans.",
+  "images": [
+    "https://m.media-amazon.com/images/I/71mYTba2UPL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81L+P+0RU9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91dYp2Owj5L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71Vg0qv1rHL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81PRSSry6CL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/910bdm8l5eL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91pU-SEYmIL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91CYIuyRBJL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41wH7zTx+wL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41VuyrtCAoL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51S31bunzbL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41GSwaeGrtL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41D2oBu9NvL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/518dtTk0+fL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41jqORffnAL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 25.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0H5KYPHJH",
+      "options": {
+        "Size": "92"
+      },
+      "price": 25.99
+    },
+    {
+      "sourceSkuId": "B0H5L6HPBH",
+      "options": {
+        "Size": "98"
+      },
+      "price": 25.99,
+      "image": "https://m.media-amazon.com/images/I/71mYTba2UPL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "16 Jun 2026",
+    "Manufacturer ": "Fashion UK",
+    "ASIN ": "B0H5KYV9VH",
+    "Best Sellers Rank": "409,279 in Fashion (See Top 100 in Fashion) 815 in Boys' Hoodies",
+    "Customer reviews": "4.9 4.9 out of 5 stars (37) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 2,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 100% Cotton Care instructions Machine Wash Closure type Zipper Weave type Plain Country of origin India About this item Dino Rescue Adventure Style: featuring PAW Patrol Rex riding on a dinosaur on the front, this sweat jacket brings boys cheerful PAW Patrol Dino Rescue fun to daily adventures 3D dino hood with spikes: The hood features striking red dinosaur spikes, transforming this children's sweatshirt into a prehistorically inspired PAW PATROL dinosaur outfit that kids will love to show off Epic PAW Patrol back print: Marshall, PAW Patrol Skye, Rocky, and Rubble race together through jungle leaves with \"Stomp Around\" graphics, inspired by the action-packed world of the PAW Patrol movie Made for little explorers: Long-sleeved zip-up boys' jacket, designed for comfort during outdoor play, on school days, and adventures on cooler days, easily combines with boys' outfit looks and children's clothing Full of cheerful dino details: Red dinosaur footprints along the sleeves and a playful Rhubarb Rubber zipper add extra excitement to this PAW Patrol Dino Sweatshirt for Boys, Hoodies, and Kids' Hoodie Look See more About this item",
+    "observedAt": "2026-11-27T06:27:50.128Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "capturedAllVariantCount": 2,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0H5L6HPBH?th=1&psc=1",
+    "candidateCategory": "kids-hoodie"
+  }
+}

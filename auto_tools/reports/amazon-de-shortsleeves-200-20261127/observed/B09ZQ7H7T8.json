@@ -1,0 +1,104 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B09ZQ7H7T8",
+  "sourceProductId": "B09ZQ7H7T8",
+  "title": "Ragwear CYCO ORGANIC T-Shirts 100% Vegan Streetwear for Boys",
+  "description": "The vegan T-shirt 'CYCO ORGANIC' by Ragwear is not only suitable for bicycle fans. All active guys will love it. The comfortable cut, short sleeves and the small label patch look just good. The soft, sustainable organic cotton is very comfortable to wear and is fun for everyone. The combination talent also makes styling very easy. Vegan T-shirt with bicycle print for school and leisure. Comfortable fit with freedom of movement for action and fun. Soft, sustainable jersey material made from 100% cotton to feel good. Short sleeves with label patch. Crew neck. Inner: labels with positive messages. Straight hem with incorporated gemstones shungite and quartz for support and balance",
+  "images": [
+    "https://m.media-amazon.com/images/I/5180WDHI11L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71bT5bInMSL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71HA+17+9SL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/814kEsnyHTL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81RSOOSC8GL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81EJw47FyiL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81esl-TtN3L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21rzDjtcKcL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31R3ixGOh5L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/315i3UQAr4L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31I0SpRBoUL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41l4aNuHYeL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41Pf9YYw1uL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 12.5,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B09ZQ7H7T8",
+      "options": {
+        "Size": "158-164",
+        "Color": "White"
+      },
+      "price": 12.5,
+      "image": "https://m.media-amazon.com/images/I/5180WDHI11L._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B09ZQ8BK3X",
+      "options": {
+        "Size": "146-152",
+        "Color": "White"
+      },
+      "price": 12.5
+    },
+    {
+      "sourceSkuId": "B09ZQ8TYD2",
+      "options": {
+        "Size": "146-152",
+        "Color": "Black"
+      },
+      "price": 12.5
+    },
+    {
+      "sourceSkuId": "B09ZQ8TYMV",
+      "options": {
+        "Size": "122-128",
+        "Color": "Black"
+      },
+      "price": 12.5
+    },
+    {
+      "sourceSkuId": "B09ZQ8Q2XX",
+      "options": {
+        "Size": "158-164",
+        "Color": "Black"
+      },
+      "price": 12.5
+    },
+    {
+      "sourceSkuId": "B09ZQ9BHT4",
+      "options": {
+        "Size": "134-140",
+        "Color": "White"
+      },
+      "price": 12.5
+    }
+  ],
+  "attributes": {
+    "Item Weight ": "30 g",
+    "Date First Available ": "24 Aug 2024",
+    "Manufacturer ": "Ragwear",
+    "ASIN ": "B09X6HJD2P",
+    "Department ": "Jungen",
+    "Best Sellers Rank": "950,772 in Fashion (See Top 100 in Fashion) 3,395 in Boys' T-Shirts"
+  },
+  "store": {
+    "name": "Brand: Ragwear",
+    "url": "https://www.amazon.de/-/en/Ragwear/b/ref=bl_sl_s_ap_web_19465473031?ie=UTF8&node=19465473031&field-lbr_brands_browse-bin=Ragwear"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 6,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 100% Cotton Care instructions Machine Wash Closure type Pull On Neck style Round Neck Country of origin China About this item Vegan t-shirt with bicycle print for school and leisure. Comfortable fit with freedom of movement for action and fun Soft, sustainable jersey material made from 100% cotton to feel good. Short sleeves with label patch Crew neck inside: labels with positive messages Straight hem with incorporated gemstones shungite and quartz for support and balance 100% cotton (organic) Total length: 55 cm for size 134-140, arm length: 17 cm for size 134-140 See more About this item",
+    "observedAt": "2026-11-27T06:02:10.999Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 6,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B09ZQ7H7T8?th=1&psc=1",
+    "candidateCategory": "kids-short"
+  }
+}

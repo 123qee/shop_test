@@ -1,0 +1,112 @@
+{
+  "id": "a9d95404-1c86-4d3d-8e0a-36f85625ca0f",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B08Y95G7XP",
+    "sourceProductId": "B08Y95G7XP",
+    "title": "Staccato Hooded sweatshirt with colour blocking design - navy old white",
+    "description": "Cool look and cuddly feel are the perfect combination for this stylish boys' sweat jacket from Staccato.",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61VMJpXn9%2BL._AC_SL1200_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61VMJpXn9%2BL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61x5qo9qj4L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41%2BfnS4E5GL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41zg4QizXwL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 28.49,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B08Y95G7XP",
+        "options": {
+          "Size": "152"
+        },
+        "price": 28.49,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61VMJpXn9%2BL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B08Y95DGH2",
+        "options": {
+          "Size": "140"
+        },
+        "price": 28.49
+      },
+      {
+        "sourceSkuId": "B08Y93SK2W",
+        "options": {
+          "Size": "164"
+        },
+        "price": 28.49
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "8 Mar 2021",
+      "Manufacturer ": "Staccato",
+      "ASIN ": "B08Y932VGM"
+    },
+    "store": {
+      "name": "Staccato",
+      "url": "https://www.amazon.de/-/en/stores/STACCATO/page/8E64C8BB-8659-466F-9376-255DB2B0374E?lp_asin=B08Y95G7XP&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "variantCount": 3,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR",
+      "observedProductFacts": "Material composition\nObermaterial: 70% Baumwolle 30% Polyester\nNeck style\nMit Kapuze\nSleeve type\nLangarm\nPattern\nGeometrisch\nAbout this item\nCool look and cosy wearing comfort are the perfect combination for this stylish boys' sweat jacket from STACCATO.\nThe pleasant cotton material mix and the cuddly soft inside ensure maximum comfort.\nThe model impresses not only with its trendy colour blocking design, but also with great wearing comfort.\nThe elasticated ribbed cuffs ensure a perfect fit.",
+      "observedAt": "2026-11-27T08:10:43.141Z",
+      "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+      "observedPrimaryAsin": "B08Y95G7XP",
+      "observedHeroImage": "https://m.media-amazon.com/images/I/61VMJpXn9+L._AC_SL1200_.jpg",
+      "candidateCategory": "kids-zip-hoodie-with-pockets",
+      "observedDetailUrl": "https://www.amazon.de/dp/B08Y95G7XP?th=1&psc=1",
+      "observedExtraDescription": "Cool look and cuddly feel are the perfect combination for this stylish boys' sweat jacket from Staccato.",
+      "observedSelectedSize": "152",
+      "capturedAllFitTypes": [],
+      "capturedAllVariantCount": 3,
+      "normalPageObserved": true,
+      "selectedStyleScope": {
+        "color": null,
+        "style": null
+      },
+      "retainedVariantCount": 3,
+      "familyFingerprint": "f14ddc7da43cf6aa0ec8aaa24ff9c55326d862128efec3bdfc828a8527d63a9d",
+      "ageEvidence": {
+        "fitTypes": [],
+        "sizes": [
+          "140",
+          "152",
+          "164"
+        ]
+      },
+      "collectionReview": {
+        "task": "amazon-de-kids-hoodies-200-20261127",
+        "status": "qualified",
+        "category": "kids-zip-hoodie-with-pockets",
+        "hood": true,
+        "zipper": true,
+        "pockets": true,
+        "evidence": "Child source sizes and normal Amazon.de detail saved. Image/source description shows hood, full front zip and front or side pockets. Category review 43",
+        "reviewedAt": "2026-11-27T08:15:46.134154+00:00"
+      }
+    },
+    "generatedSku": "4368441959347034"
+  },
+  "grouping": {
+    "groupId": "sweat",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1788612705598_0",
+  "createdAt": "2026-11-27T08:15:47.352Z",
+  "updatedAt": "2026-11-27T08:15:47.352Z",
+  "joomListings": []
+}

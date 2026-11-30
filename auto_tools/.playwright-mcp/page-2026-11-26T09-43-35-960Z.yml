@@ -1,0 +1,1270 @@
+- generic [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e7]:
+        - generic [ref=e12]:
+          - link "首页" [ref=e18] [cursor=pointer]:
+            - /url: "#/dashboard"
+          - link "产品" [ref=e26] [cursor=pointer]:
+            - /url: "#/product/acquisition/data"
+          - link "订单" [ref=e34] [cursor=pointer]:
+            - /url: "#/order/pendingw?tab=Pending"
+          - link "物流" [ref=e42] [cursor=pointer]:
+            - /url: "#/logistics/configlist"
+          - link "仓库" [ref=e50] [cursor=pointer]:
+            - /url: "#/warehouse/selfEmployed/inventorylist"
+          - link "采购" [ref=e58] [cursor=pointer]:
+            - /url: "#/purchase/local"
+          - link "报表" [ref=e66] [cursor=pointer]:
+            - /url: "#/report/overview"
+          - link "客服" [ref=e74] [cursor=pointer]:
+            - /url: "#/service/ali/dispute"
+          - link "平台" [ref=e80] [cursor=pointer]:
+            - /url: "#/platform/alishop?platform=AliExpress"
+        - generic [ref=e83]:
+          - link [ref=e84] [cursor=pointer]:
+            - /url: http://www.szjson.com/deal.aspx?sys=2
+            - paragraph [ref=e85]: 帮助手册
+          - generic [ref=e87]:
+            - button "" [ref=e88] [cursor=pointer]
+            - text:  
+          - button " 15216050719 " [ref=e94] [cursor=pointer]:
+            - generic [ref=e95]: 
+            - generic [ref=e96]: "15216050719"
+            - generic [ref=e97]: 
+          - link "" [ref=e98] [cursor=pointer]:
+            - /url: javascript:;
+            - generic "系统设置" [ref=e99]: 
+          - link "" [ref=e101] [cursor=pointer]:
+            - /url: javascript:;
+          - generic [ref=e103]:
+            - generic: 
+            - generic: 
+            - generic: 
+      - generic [ref=e105]:
+        - main [ref=e106]:
+          - generic [ref=e108]:
+            - generic [ref=e109]:
+              - generic [ref=e110]:
+                - text: 当前位置：
+                - generic [ref=e111] [cursor=pointer]: 速卖通 >
+                - generic [ref=e112] [cursor=pointer]: 速卖通采集箱 >
+                - generic [ref=e799] [cursor=pointer]: 编辑
+              - navigation [ref=e113]:
+                - generic [ref=e114] [cursor=pointer]: 店铺&分类
+                - generic [ref=e116] [cursor=pointer]: 产品属性
+                - generic [ref=e117] [cursor=pointer]: 基本信息
+                - generic [ref=e118] [cursor=pointer]: 库存与价格
+                - generic [ref=e119] [cursor=pointer]: 详情描述
+                - generic [ref=e120] [cursor=pointer]: 包装与物流
+                - generic [ref=e121] [cursor=pointer]: 其他信息
+              - generic [ref=e122]:
+                - generic [ref=e123]: 店铺&分类
+                - generic [ref=e126]:
+                  - generic [ref=e127]:
+                    - generic [ref=e128]: "*店铺名称"
+                    - generic [ref=e131]:
+                      - textbox "请选择店铺" [ref=e132] [cursor=pointer]: cn1078201182qoyae
+                      - generic:
+                        - generic [ref=e133]: 
+                        - text: 
+                  - generic [ref=e135]:
+                    - generic [ref=e136]: "*产品标题"
+                    - generic [ref=e139]:
+                      - textbox "请输入内容" [ref=e140]: Men's and Women's T-shirts ICharlie Cotton T-shirts Front-necked Tops Patterned Daily Leisure and Cuteness Printed T Shirt
+                      - generic [ref=e141]:
+                        - generic [ref=e142]:
+                          - img [ref=e145] [cursor=pointer]
+                          - button "AI" [ref=e146] [cursor=pointer]
+                        - generic [ref=e147]: 122/128
+                  - generic [ref=e149]:
+                    - generic [ref=e150]: 产品图片
+                    - generic [ref=e151]:
+                      - text: 点击图片拖动，即可调整图片顺序 （主图最多可以上传6张）
+                      - button "添加水印" [ref=e153] [cursor=pointer]
+                      - button "图片编辑" [ref=e155] [cursor=pointer]
+                  - generic [ref=e161]:
+                    - generic [ref=e805] [cursor=pointer]:
+                      - checkbox [checked]
+                    - generic [ref=e813] [cursor=pointer]:
+                      - checkbox [checked]
+                    - generic [ref=e821] [cursor=pointer]:
+                      - checkbox [checked]
+                    - generic [ref=e829] [cursor=pointer]:
+                      - checkbox [checked]
+                    - generic [ref=e837] [cursor=pointer]:
+                      - checkbox [checked]
+                    - generic [ref=e845] [cursor=pointer]:
+                      - checkbox [checked]
+                    - generic [ref=e854] [cursor=pointer]:
+                      - checkbox
+                    - generic [ref=e858]: 请添加图片
+                  - generic [ref=e186]:
+                    - generic [ref=e187]: "*产品分类"
+                    - generic [ref=e191] [cursor=pointer]:
+                      - generic [ref=e862]: 男装 > 上衣，T恤 > T恤
+                      - generic [ref=e192]: 
+                  - generic [ref=e193]: 最近使用：
+              - generic [ref=e197]:
+                - generic [ref=e199]:
+                  - generic [ref=e200]: 产品属性
+                  - button "刷新" [ref=e201] [cursor=pointer]
+                - generic [ref=e203]:
+                  - generic [ref=e864]:
+                    - generic [ref=e865]: "* 品牌"
+                    - generic [ref=e867]:
+                      - generic [ref=e869]:
+                        - textbox "请选择" [ref=e870] [cursor=pointer]
+                        - generic: 
+                      - button "刷新" [ref=e873] [cursor=pointer]
+                  - generic [ref=e875]:
+                    - generic [ref=e876]: "* 产地（国家或地区）"
+                    - generic [ref=e880]:
+                      - textbox "请选择" [ref=e881] [cursor=pointer]: 美国(Origin)(US(Origin))
+                      - generic: 
+                  - generic [ref=e885]:
+                    - generic [ref=e886]: "* 袖长(cm)"
+                    - generic [ref=e890]:
+                      - textbox "请选择" [ref=e891] [cursor=pointer]: 短款（4-16inch）(Short (4 - 16 Inch))
+                      - generic: 
+                  - generic [ref=e895]:
+                    - generic [ref=e896]: "* 风格"
+                    - generic [ref=e900]:
+                      - textbox "请选择" [ref=e901] [cursor=pointer]: 时尚的(Fashionable)
+                      - generic: 
+                  - generic [ref=e905]:
+                    - generic [ref=e906]: "* 材质"
+                    - generic [ref=e908] [cursor=pointer]:
+                      - generic [ref=e909]:
+                        - text: COTTON
+                        - generic [ref=e910]: 
+                      - generic [ref=e911]: 
+                  - generic [ref=e913]:
+                    - generic [ref=e914]: "* 适用场景"
+                    - generic [ref=e918]:
+                      - textbox "请选择" [ref=e919] [cursor=pointer]: 运动(Sports)
+                      - generic: 
+                  - generic [ref=e923]:
+                    - generic [ref=e924]: "* 适用季节"
+                    - generic [ref=e928]:
+                      - textbox "请选择" [ref=e929] [cursor=pointer]: 四季(Four Seasons)
+                      - generic: 
+                  - generic [ref=e933]:
+                    - generic [ref=e934]: "* 编织工艺"
+                    - generic [ref=e938]:
+                      - textbox "请选择" [ref=e939] [cursor=pointer]: 无纺(Non-Woven)
+                      - generic: 
+                  - generic [ref=e943]:
+                    - generic [ref=e944]: "* 特殊功能"
+                    - generic [ref=e946] [cursor=pointer]:
+                      - generic [ref=e947]:
+                        - text: 透气
+                        - generic [ref=e948]: 
+                      - generic [ref=e949]:
+                        - text: 轻量
+                        - generic [ref=e950]: 
+                      - generic [ref=e951]:
+                        - text: 吸湿排汗
+                        - generic [ref=e952]: 
+                      - generic [ref=e953]:
+                        - text: 快干
+                        - generic [ref=e954]: 
+                      - generic [ref=e955]:
+                        - text: 可持续
+                        - generic [ref=e956]: 
+                      - generic [ref=e957]:
+                        - text: 防皱
+                        - generic [ref=e958]: 
+                      - generic [ref=e959]: 
+                  - generic [ref=e961]:
+                    - generic [ref=e962]: "* 高关注化学品"
+                    - generic [ref=e964] [cursor=pointer]:
+                      - generic [ref=e965]:
+                        - text: 无
+                        - generic [ref=e966]: 
+                      - generic [ref=e967]: 
+                  - generic [ref=e969]:
+                    - generic [ref=e970]: "* 产品保养说明"
+                    - generic [ref=e974]:
+                      - textbox "请选择" [ref=e975] [cursor=pointer]: 机洗(Machine Wash)
+                      - generic: 
+                  - generic [ref=e979]:
+                    - generic [ref=e980]: 性别
+                    - generic [ref=e984]:
+                      - textbox "请选择" [ref=e985] [cursor=pointer]: 男性(Men)
+                      - generic: 
+                  - generic [ref=e989]:
+                    - generic [ref=e990]: 上衣类型
+                    - generic [ref=e994]:
+                      - textbox "请选择" [ref=e995] [cursor=pointer]: T恤(TEES)
+                      - generic: 
+                  - generic [ref=e999]:
+                    - generic [ref=e1000]: 产品类型
+                    - generic [ref=e1004]:
+                      - textbox "请选择" [ref=e1005] [cursor=pointer]: tops(tops)
+                      - generic: 
+                  - generic [ref=e1009]:
+                    - generic [ref=e1010]: 领型
+                    - generic [ref=e1014]:
+                      - textbox "请选择" [ref=e1015] [cursor=pointer]
+                      - generic: 
+                  - generic [ref=e1019]:
+                    - generic [ref=e1020]: 袖型
+                    - textbox "请输入" [ref=e1024]
+                  - generic [ref=e1026]:
+                    - generic [ref=e1027]: 图案类型
+                    - combobox [ref=e1030]:
+                      - generic [ref=e1031]:
+                        - textbox "请选择或输入内容" [ref=e1032]
+                        - generic: 
+                  - generic [ref=e1036]:
+                    - generic [ref=e1037]: 是否带帽
+                    - generic [ref=e1041]:
+                      - textbox "请选择" [ref=e1042] [cursor=pointer]
+                      - generic: 
+                  - generic [ref=e1046]:
+                    - generic [ref=e1047]: 面料类型
+                    - generic [ref=e1051]:
+                      - textbox "请选择" [ref=e1052] [cursor=pointer]
+                      - generic: 
+                  - generic [ref=e1056]:
+                    - generic [ref=e1057]: 闭合方式
+                    - generic [ref=e1059] [cursor=pointer]:
+                      - generic [ref=e1060]: 请选择
+                      - generic [ref=e1061]: 
+                  - generic [ref=e1063]:
+                    - generic [ref=e1064]: 来源地
+                    - combobox [ref=e1067]:
+                      - generic [ref=e1068]:
+                        - textbox "请选择或输入内容" [ref=e1069]
+                        - generic: 
+                  - generic [ref=e205]:
+                    - generic [ref=e206]: 自定义属性
+                    - generic [ref=e210] [cursor=pointer]:
+                      - generic [ref=e211]: +
+                      - text: 添加自定义属性
+              - generic [ref=e212]:
+                - generic [ref=e213]: 基本信息
+                - generic [ref=e216]:
+                  - generic [ref=e217]:
+                    - generic [ref=e218]: 产品分组
+                    - generic [ref=e220]:
+                      - generic [ref=e221]: 未选择分组
+                      - generic [ref=e222] [cursor=pointer]: 选择分组
+                  - generic [ref=e223]:
+                    - generic [ref=e224]: 营销图片
+                    - generic [ref=e225]: 比例1:1白底图（像素≥800*800）或3:4（像素≥750*1000） 图片规则详情
+                  - generic [ref=e228]:
+                    - generic [ref=e230]:
+                      - generic: 1:1白底图
+                      - generic [ref=e231]: 引用产品图片
+                    - generic [ref=e237]:
+                      - generic: 3:4场景图
+                      - generic [ref=e238]: 引用产品图片
+                  - generic [ref=e243]:
+                    - generic [ref=e244]: 产品视频
+                    - generic [ref=e245]:
+                      - button "重新上传 " [ref=e1072] [cursor=pointer]:
+                        - generic [ref=e248]:
+                          - text: 重新上传
+                          - generic [ref=e249]: 
+                      - text: 建议视频比例为1:1、3:4、9:16、时长180秒内，大小500M内，内容含商品主体 (视频所占内容大。为了节省空间，视频数据在本地只保留7天)
+                  - generic [ref=e1075]:
+                    - generic [ref=e1078]:
+                      - button "播放" [ref=e1079] [cursor=pointer]
+                      - button "下载" [ref=e1080] [cursor=pointer]
+                      - button "更换封面" [ref=e1081] [cursor=pointer]
+                      - button "删除" [ref=e1082] [cursor=pointer]
+                    - text: 
+                  - generic [ref=e1083]:
+                    - generic [ref=e1084]: 资质信息
+                    - generic [ref=e1085]:
+                      - text: 按类目返回显示需要填充的资质信息
+                      - generic [ref=e1086]:
+                        - text: 注：建议尽量上传完整的资质信息，否则将可能会导致平台审核产品不通过，判定产品存在违规行为，影响店铺经营！
+                        - button "刷新" [ref=e1087] [cursor=pointer]
+                  - generic [ref=e255]:
+                    - generic [ref=e1088]:
+                      - tablist [ref=e1092]:
+                        - tab "欧盟资质" [selected] [ref=e1094]
+                        - tab "波兰资质" [ref=e1095]
+                      - generic:
+                        - tabpanel "欧盟资质"
+                    - generic [ref=e256]:
+                      - generic [ref=e257]:
+                        - text: 提交欧盟资质申请欧盟销售
+                        - switch [checked] [ref=e258]:
+                          - checkbox [checked]
+                          - generic [ref=e259] [cursor=pointer]
+                      - generic [ref=e1096]:
+                        - generic [ref=e1097]: 纺织品实物标签
+                        - generic [ref=e1098]: 引用产品图片
+                      - generic [ref=e1106]:
+                        - generic [ref=e1107]: 实物检测_REACH检测报告
+                        - generic [ref=e1108]: 引用产品图片
+                      - generic [ref=e1116]:
+                        - generic [ref=e1117]: "*纺织纤维成分信息-欧盟"
+                        - generic [ref=e1118]:
+                          - generic [ref=e1119]: 波兰资质
+                          - textbox [ref=e1121]
+                  - generic [ref=e260]:
+                    - generic [ref=e261]: 欧盟责任人
+                    - generic [ref=e262]:
+                      - generic [ref=e264]:
+                        - textbox "请选择欧盟责任人" [ref=e265] [cursor=pointer]: 暂不关联
+                        - generic: 
+                      - button "刷新" [ref=e268] [cursor=pointer]
+                  - generic [ref=e269]:
+                    - generic [ref=e271]:
+                      - text: 关联制造商
+                      - generic [ref=e272]: 
+                    - generic [ref=e273]:
+                      - generic [ref=e275]:
+                        - textbox "请选择关联制造商" [ref=e276] [cursor=pointer]: 暂不关联
+                        - generic: 
+                      - button "刷新" [ref=e279] [cursor=pointer]
+                  - text: 
+              - generic [ref=e280]:
+                - generic [ref=e281]: 价格与库存
+                - generic [ref=e284]:
+                  - generic [ref=e285]:
+                    - generic [ref=e287]:
+                      - generic [ref=e288]: "*计件单位"
+                      - generic [ref=e291]:
+                        - textbox "请选择单位" [ref=e292] [cursor=pointer]: 件/个 piece/pieces
+                        - generic:
+                          - generic [ref=e293]: 
+                          - text: 
+                    - generic [ref=e296]:
+                      - generic [ref=e297]: 销售方式
+                      - generic [ref=e299] [cursor=pointer]:
+                        - generic [ref=e300]:
+                          - checkbox "(打包出售)"
+                        - generic [ref=e302]: (打包出售)
+                  - generic [ref=e1122]:
+                    - generic [ref=e1123]:
+                      - generic [ref=e1124]: 尺寸
+                      - generic [ref=e1127] [cursor=pointer]:
+                        - generic [ref=e1128]: 请选择尺寸
+                        - generic "选择尺寸" [ref=e1129]: 
+                    - generic [ref=e1130]:
+                      - generic [ref=e1131]: 颜色
+                      - generic [ref=e1134] [cursor=pointer]:
+                        - generic [ref=e1135]: 请选择颜色
+                        - generic "选择颜色" [ref=e1136]: 
+                    - generic [ref=e1137]:
+                      - generic [ref=e1139]:
+                        - text: 发货地
+                        - generic [ref=e1140] [cursor=pointer]: 
+                      - generic [ref=e1142] [cursor=pointer]:
+                        - generic [ref=e1143]:
+                          - text: 美国
+                          - generic [ref=e1144]: 
+                        - generic "选择发货地" [ref=e1145]: 
+                    - generic [ref=e1146]:
+                      - generic [ref=e1147]: 是否打包售卖
+                      - generic [ref=e1150] [cursor=pointer]:
+                        - generic [ref=e1151]: 请选择是否打包售卖
+                        - generic "选择是否打包售卖" [ref=e1152]: 
+                  - generic [ref=e303]:
+                    - generic [ref=e304]: 批发价
+                    - generic [ref=e306] [cursor=pointer]:
+                      - generic [ref=e307]:
+                        - checkbox "支持"
+                      - generic [ref=e309]: 支持
+                  - generic [ref=e312]:
+                    - generic [ref=e1153]:
+                      - text: 在标题栏中输入或选择内容可以进行筛选和批量填充
+                      - generic [ref=e1154]: 批量填充
+                    - table [ref=e315]:
+                      - rowgroup [ref=e316]:
+                        - row [ref=e1156]:
+                          - columnheader "尺寸" [ref=e1157]
+                          - columnheader "发货地" [ref=e1160]
+                          - columnheader "* 零售价(CNY) 批量" [ref=e1163]:
+                            - generic [ref=e320]:
+                              - text: "* 零售价(CNY)"
+                              - button "批量" [ref=e321] [cursor=pointer]
+                          - columnheader "* 货值(CNY) 批量" [ref=e1164]:
+                            - generic [ref=e324]:
+                              - text: "* 货值(CNY)"
+                              - button "批量" [ref=e325] [cursor=pointer]
+                          - columnheader "实际收入 设置" [ref=e326]:
+                            - generic [ref=e329]:
+                              - img [ref=e332] [cursor=pointer]
+                              - text: 实际收入
+                              - generic [ref=e333]: 设置
+                          - columnheader "* 库存" [ref=e335]
+                          - columnheader "* 是否原箱" [ref=e338]:
+                            - generic [ref=e341]:
+                              - img [ref=e345] [cursor=pointer]
+                              - generic [ref=e346]: "*"
+                              - generic [ref=e347]: 是否原箱
+                          - columnheader "* 重量（kg）" [ref=e348]:
+                            - generic [ref=e351]:
+                              - generic [ref=e352]: "*"
+                              - generic [ref=e353]: 重量（kg）
+                          - columnheader "* 尺寸（cm）" [ref=e354]:
+                            - generic [ref=e357]:
+                              - generic [ref=e358]: "*"
+                              - generic [ref=e359]: 尺寸（cm）
+                          - columnheader "物流属性 批量" [ref=e360]:
+                            - generic [ref=e363]:
+                              - img [ref=e367] [cursor=pointer]
+                              - generic [ref=e368]: 物流属性
+                              - generic [ref=e369] [cursor=pointer]: 批量
+                          - columnheader "* 商品编码 ( 自动生成 高级 )" [ref=e1165]:
+                            - generic [ref=e371]:
+                              - text: "* 商品编码"
+                              - generic [ref=e1166]:
+                                - text: (
+                                - generic "设置自动生成编码的规则" [ref=e1167] [cursor=pointer]: 自动生成
+                                - generic "设置自动生成编码的规则" [ref=e1169] [cursor=pointer]: 高级
+                                - text: )
+                          - columnheader "EAN Code 批量" [ref=e1170]:
+                            - generic [ref=e1172]:
+                              - text: EAN Code
+                              - button "批量" [ref=e1173] [cursor=pointer]
+                          - columnheader "GTIN码 批量" [ref=e1174]:
+                            - generic [ref=e1176]:
+                              - text: GTIN码
+                              - button "批量" [ref=e1177] [cursor=pointer]
+                          - columnheader "UPC码 批量" [ref=e1178]:
+                            - generic [ref=e1180]:
+                              - text: UPC码
+                              - button "批量" [ref=e1181] [cursor=pointer]
+                          - columnheader "仓库SKU" [ref=e372]
+                      - rowgroup [ref=e375]:
+                        - row [ref=e1182]:
+                          - cell "S" [ref=e1183]
+                          - cell "美国" [ref=e1187]
+                          - cell "" [ref=e1189]:
+                            - generic [ref=e1190]:
+                              - textbox [ref=e1191]
+                              - generic [ref=e1192] [cursor=pointer]: 
+                          - cell [ref=e1193]:
+                            - textbox [ref=e1195]
+                          - cell "0.00" [ref=e1196]
+                          - cell [ref=e1197]:
+                            - textbox [ref=e1199]
+                          - cell "" [ref=e1200]:
+                            - generic [ref=e1203]:
+                              - textbox "请选择" [ref=e1204] [cursor=pointer]
+                              - generic: 
+                          - cell [ref=e1207]:
+                            - spinbutton [ref=e1210]
+                          - cell "X X" [ref=e1211]:
+                            - generic [ref=e1213]:
+                              - spinbutton "长(cm)" [ref=e1215]
+                              - generic [ref=e1216]: X
+                              - spinbutton "宽(cm)" [ref=e1218]
+                              - generic [ref=e1219]: X
+                              - spinbutton "高(cm)" [ref=e1221]
+                          - cell [ref=e1222]
+                          - cell [ref=e1224]:
+                            - textbox [ref=e1226]
+                          - cell [ref=e1227]:
+                            - textbox "请输入8-13位数字" [ref=e1229]
+                          - cell [ref=e1230]:
+                            - textbox "请输入最多20位数字" [ref=e1232]
+                          - cell [ref=e1233]:
+                            - textbox "请输入12位数字" [ref=e1235]
+                          - cell "未配对 配对" [ref=e1236]:
+                            - generic [ref=e1237]:
+                              - generic [ref=e1238]: 未配对
+                              - button "配对" [ref=e1239] [cursor=pointer]
+                        - row [ref=e1240]:
+                          - cell "M" [ref=e1241]
+                          - cell "美国" [ref=e1245]
+                          - cell "" [ref=e1247]:
+                            - generic [ref=e1248]:
+                              - textbox [ref=e1249]
+                              - generic [ref=e1250] [cursor=pointer]: 
+                          - cell [ref=e1251]:
+                            - textbox [ref=e1253]
+                          - cell "0.00" [ref=e1254]
+                          - cell [ref=e1255]:
+                            - textbox [ref=e1257]
+                          - cell "" [ref=e1258]:
+                            - generic [ref=e1261]:
+                              - textbox "请选择" [ref=e1262] [cursor=pointer]
+                              - generic: 
+                          - cell [ref=e1265]:
+                            - spinbutton [ref=e1268]
+                          - cell "X X" [ref=e1269]:
+                            - generic [ref=e1271]:
+                              - spinbutton "长(cm)" [ref=e1273]
+                              - generic [ref=e1274]: X
+                              - spinbutton "宽(cm)" [ref=e1276]
+                              - generic [ref=e1277]: X
+                              - spinbutton "高(cm)" [ref=e1279]
+                          - cell [ref=e1280]
+                          - cell [ref=e1282]:
+                            - textbox [ref=e1284]
+                          - cell [ref=e1285]:
+                            - textbox "请输入8-13位数字" [ref=e1287]
+                          - cell [ref=e1288]:
+                            - textbox "请输入最多20位数字" [ref=e1290]
+                          - cell [ref=e1291]:
+                            - textbox "请输入12位数字" [ref=e1293]
+                          - cell "未配对 配对" [ref=e1294]:
+                            - generic [ref=e1295]:
+                              - generic [ref=e1296]: 未配对
+                              - button "配对" [ref=e1297] [cursor=pointer]
+                        - row [ref=e1298]:
+                          - cell "L" [ref=e1299]
+                          - cell "美国" [ref=e1303]
+                          - cell "" [ref=e1305]:
+                            - generic [ref=e1306]:
+                              - textbox [ref=e1307]
+                              - generic [ref=e1308] [cursor=pointer]: 
+                          - cell [ref=e1309]:
+                            - textbox [ref=e1311]
+                          - cell "0.00" [ref=e1312]
+                          - cell [ref=e1313]:
+                            - textbox [ref=e1315]
+                          - cell "" [ref=e1316]:
+                            - generic [ref=e1319]:
+                              - textbox "请选择" [ref=e1320] [cursor=pointer]
+                              - generic: 
+                          - cell [ref=e1323]:
+                            - spinbutton [ref=e1326]
+                          - cell "X X" [ref=e1327]:
+                            - generic [ref=e1329]:
+                              - spinbutton "长(cm)" [ref=e1331]
+                              - generic [ref=e1332]: X
+                              - spinbutton "宽(cm)" [ref=e1334]
+                              - generic [ref=e1335]: X
+                              - spinbutton "高(cm)" [ref=e1337]
+                          - cell [ref=e1338]
+                          - cell [ref=e1340]:
+                            - textbox [ref=e1342]
+                          - cell [ref=e1343]:
+                            - textbox "请输入8-13位数字" [ref=e1345]
+                          - cell [ref=e1346]:
+                            - textbox "请输入最多20位数字" [ref=e1348]
+                          - cell [ref=e1349]:
+                            - textbox "请输入12位数字" [ref=e1351]
+                          - cell "未配对 配对" [ref=e1352]:
+                            - generic [ref=e1353]:
+                              - generic [ref=e1354]: 未配对
+                              - button "配对" [ref=e1355] [cursor=pointer]
+                        - row [ref=e1356]:
+                          - cell "XL" [ref=e1357]
+                          - cell "美国" [ref=e1361]
+                          - cell "" [ref=e1363]:
+                            - generic [ref=e1364]:
+                              - textbox [ref=e1365]
+                              - generic [ref=e1366] [cursor=pointer]: 
+                          - cell [ref=e1367]:
+                            - textbox [ref=e1369]
+                          - cell "0.00" [ref=e1370]
+                          - cell [ref=e1371]:
+                            - textbox [ref=e1373]
+                          - cell "" [ref=e1374]:
+                            - generic [ref=e1377]:
+                              - textbox "请选择" [ref=e1378] [cursor=pointer]
+                              - generic: 
+                          - cell [ref=e1381]:
+                            - spinbutton [ref=e1384]
+                          - cell "X X" [ref=e1385]:
+                            - generic [ref=e1387]:
+                              - spinbutton "长(cm)" [ref=e1389]
+                              - generic [ref=e1390]: X
+                              - spinbutton "宽(cm)" [ref=e1392]
+                              - generic [ref=e1393]: X
+                              - spinbutton "高(cm)" [ref=e1395]
+                          - cell [ref=e1396]
+                          - cell [ref=e1398]:
+                            - textbox [ref=e1400]
+                          - cell [ref=e1401]:
+                            - textbox "请输入8-13位数字" [ref=e1403]
+                          - cell [ref=e1404]:
+                            - textbox "请输入最多20位数字" [ref=e1406]
+                          - cell [ref=e1407]:
+                            - textbox "请输入12位数字" [ref=e1409]
+                          - cell "未配对 配对" [ref=e1410]:
+                            - generic [ref=e1411]:
+                              - generic [ref=e1412]: 未配对
+                              - button "配对" [ref=e1413] [cursor=pointer]
+                        - row [ref=e1414]:
+                          - cell "XXL" [ref=e1415]
+                          - cell "美国" [ref=e1419]
+                          - cell "" [ref=e1421]:
+                            - generic [ref=e1422]:
+                              - textbox [ref=e1423]
+                              - generic [ref=e1424] [cursor=pointer]: 
+                          - cell [ref=e1425]:
+                            - textbox [ref=e1427]
+                          - cell "0.00" [ref=e1428]
+                          - cell [ref=e1429]:
+                            - textbox [ref=e1431]
+                          - cell "" [ref=e1432]:
+                            - generic [ref=e1435]:
+                              - textbox "请选择" [ref=e1436] [cursor=pointer]
+                              - generic: 
+                          - cell [ref=e1439]:
+                            - spinbutton [ref=e1442]
+                          - cell "X X" [ref=e1443]:
+                            - generic [ref=e1445]:
+                              - spinbutton "长(cm)" [ref=e1447]
+                              - generic [ref=e1448]: X
+                              - spinbutton "宽(cm)" [ref=e1450]
+                              - generic [ref=e1451]: X
+                              - spinbutton "高(cm)" [ref=e1453]
+                          - cell [ref=e1454]
+                          - cell [ref=e1456]:
+                            - textbox [ref=e1458]
+                          - cell [ref=e1459]:
+                            - textbox "请输入8-13位数字" [ref=e1461]
+                          - cell [ref=e1462]:
+                            - textbox "请输入最多20位数字" [ref=e1464]
+                          - cell [ref=e1465]:
+                            - textbox "请输入12位数字" [ref=e1467]
+                          - cell "未配对 配对" [ref=e1468]:
+                            - generic [ref=e1469]:
+                              - generic [ref=e1470]: 未配对
+                              - button "配对" [ref=e1471] [cursor=pointer]
+                        - row [ref=e1472]:
+                          - cell "XXXL" [ref=e1473]
+                          - cell "美国" [ref=e1477]
+                          - cell "" [ref=e1479]:
+                            - generic [ref=e1480]:
+                              - textbox [ref=e1481]
+                              - generic [ref=e1482] [cursor=pointer]: 
+                          - cell [ref=e1483]:
+                            - textbox [ref=e1485]
+                          - cell "0.00" [ref=e1486]
+                          - cell [ref=e1487]:
+                            - textbox [ref=e1489]
+                          - cell "" [ref=e1490]:
+                            - generic [ref=e1493]:
+                              - textbox "请选择" [ref=e1494] [cursor=pointer]
+                              - generic: 
+                          - cell [ref=e1497]:
+                            - spinbutton [ref=e1500]
+                          - cell "X X" [ref=e1501]:
+                            - generic [ref=e1503]:
+                              - spinbutton "长(cm)" [ref=e1505]
+                              - generic [ref=e1506]: X
+                              - spinbutton "宽(cm)" [ref=e1508]
+                              - generic [ref=e1509]: X
+                              - spinbutton "高(cm)" [ref=e1511]
+                          - cell [ref=e1512]
+                          - cell [ref=e1514]:
+                            - textbox [ref=e1516]
+                          - cell [ref=e1517]:
+                            - textbox "请输入8-13位数字" [ref=e1519]
+                          - cell [ref=e1520]:
+                            - textbox "请输入最多20位数字" [ref=e1522]
+                          - cell [ref=e1523]:
+                            - textbox "请输入12位数字" [ref=e1525]
+                          - cell "未配对 配对" [ref=e1526]:
+                            - generic [ref=e1527]:
+                              - generic [ref=e1528]: 未配对
+                              - button "配对" [ref=e1529] [cursor=pointer]
+                        - row [ref=e1530]:
+                          - cell "4XL" [ref=e1531]
+                          - cell "美国" [ref=e1535]
+                          - cell "" [ref=e1537]:
+                            - generic [ref=e1538]:
+                              - textbox [ref=e1539]
+                              - generic [ref=e1540] [cursor=pointer]: 
+                          - cell [ref=e1541]:
+                            - textbox [ref=e1543]
+                          - cell "0.00" [ref=e1544]
+                          - cell [ref=e1545]:
+                            - textbox [ref=e1547]
+                          - cell "" [ref=e1548]:
+                            - generic [ref=e1551]:
+                              - textbox "请选择" [ref=e1552] [cursor=pointer]
+                              - generic: 
+                          - cell [ref=e1555]:
+                            - spinbutton [ref=e1558]
+                          - cell "X X" [ref=e1559]:
+                            - generic [ref=e1561]:
+                              - spinbutton "长(cm)" [ref=e1563]
+                              - generic [ref=e1564]: X
+                              - spinbutton "宽(cm)" [ref=e1566]
+                              - generic [ref=e1567]: X
+                              - spinbutton "高(cm)" [ref=e1569]
+                          - cell [ref=e1570]
+                          - cell [ref=e1572]:
+                            - textbox [ref=e1574]
+                          - cell [ref=e1575]:
+                            - textbox "请输入8-13位数字" [ref=e1577]
+                          - cell [ref=e1578]:
+                            - textbox "请输入最多20位数字" [ref=e1580]
+                          - cell [ref=e1581]:
+                            - textbox "请输入12位数字" [ref=e1583]
+                          - cell "未配对 配对" [ref=e1584]:
+                            - generic [ref=e1585]:
+                              - generic [ref=e1586]: 未配对
+                              - button "配对" [ref=e1587] [cursor=pointer]
+                        - row [ref=e1588]:
+                          - cell "5XL" [ref=e1589]
+                          - cell "美国" [ref=e1593]
+                          - cell "" [ref=e1595]:
+                            - generic [ref=e1596]:
+                              - textbox [ref=e1597]
+                              - generic [ref=e1598] [cursor=pointer]: 
+                          - cell [ref=e1599]:
+                            - textbox [ref=e1601]
+                          - cell "0.00" [ref=e1602]
+                          - cell [ref=e1603]:
+                            - textbox [ref=e1605]
+                          - cell "" [ref=e1606]:
+                            - generic [ref=e1609]:
+                              - textbox "请选择" [ref=e1610] [cursor=pointer]
+                              - generic: 
+                          - cell [ref=e1613]:
+                            - spinbutton [ref=e1616]
+                          - cell "X X" [ref=e1617]:
+                            - generic [ref=e1619]:
+                              - spinbutton "长(cm)" [ref=e1621]
+                              - generic [ref=e1622]: X
+                              - spinbutton "宽(cm)" [ref=e1624]
+                              - generic [ref=e1625]: X
+                              - spinbutton "高(cm)" [ref=e1627]
+                          - cell [ref=e1628]
+                          - cell [ref=e1630]:
+                            - textbox [ref=e1632]
+                          - cell [ref=e1633]:
+                            - textbox "请输入8-13位数字" [ref=e1635]
+                          - cell [ref=e1636]:
+                            - textbox "请输入最多20位数字" [ref=e1638]
+                          - cell [ref=e1639]:
+                            - textbox "请输入12位数字" [ref=e1641]
+                          - cell "未配对 配对" [ref=e1642]:
+                            - generic [ref=e1643]:
+                              - generic [ref=e1644]: 未配对
+                              - button "配对" [ref=e1645] [cursor=pointer]
+                  - generic: 请将价格和库存必填信息填写完整
+                  - generic [ref=e424]:
+                    - generic [ref=e425]: 区域调价
+                    - generic [ref=e426]:
+                      - button [ref=e428] [cursor=pointer]:
+                        - button "请选择引用模板 " [ref=e429]:
+                          - generic [ref=e430]:
+                            - text: 请选择引用模板
+                            - generic [ref=e431]: 
+                      - generic [ref=e434] [cursor=pointer]:
+                        - generic [ref=e435]: 请选择调价国家
+                        - generic "选择调价国家" [ref=e436]: 
+              - text:          
+              - generic [ref=e437]:
+                - generic [ref=e438]: 详情描述
+                - generic [ref=e441]:
+                  - generic [ref=e443]:
+                    - generic [ref=e444]: 尺码表
+                    - generic [ref=e446]:
+                      - radiogroup [ref=e1647]:
+                        - radio "新版" [ref=e1648]:
+                          - radio "新版" [ref=e1649]
+                        - radio "旧版" [checked] [ref=e1651]:
+                          - radio "旧版" [checked] [ref=e1652]
+                      - generic [ref=e447]:
+                        - generic [ref=e449]:
+                          - textbox "请选择尺码表" [ref=e450] [cursor=pointer]
+                          - generic: 
+                        - button "同步" [ref=e453] [cursor=pointer]
+                        - text: 编辑线上模板
+                  - generic [ref=e455]:
+                    - generic [ref=e456]: "*pc端描述"
+                    - generic [ref=e457]:
+                      - generic [ref=e458] [cursor=pointer]: 导入无线描述
+                      - text: 产品详细描述是买家了解产品的必要环节，详细描述一般包含产品功能属性，产品细节图片等内容
+                  - application "所见即所得编辑器, myCkeEditor3857" [ref=e463]:
+                    - group "工具栏" [ref=e464]:
+                      - toolbar [ref=e465]:
+                        - button "源码" [ref=e466]
+                        - separator [ref=e469]
+                        - button "加粗" [ref=e470]
+                        - button "倾斜" [ref=e472]
+                        - button "下划线" [ref=e474]
+                        - button "删除线" [ref=e476]
+                      - toolbar [ref=e478]:
+                        - button "文本颜色" [ref=e479]
+                        - button "背景颜色" [ref=e482]
+                      - toolbar [ref=e485]:
+                        - button "左对齐" [ref=e486]
+                        - button "居中" [ref=e488]
+                        - button "右对齐" [ref=e490]
+                        - button "两端对齐" [ref=e492]
+                      - toolbar [ref=e494]:
+                        - button "项目列表" [ref=e495]
+                        - button "编号列表" [ref=e497]
+                      - toolbar [ref=e499]:
+                        - button "减少缩进量" [disabled] [ref=e500]
+                        - button "增加缩进量" [ref=e502]
+                      - toolbar [ref=e504]:
+                        - button "下标" [ref=e505]
+                        - button "上标" [ref=e507]
+                      - toolbar [ref=e509]:
+                        - button "插入水平线" [ref=e510]
+                        - button "清除格式" [ref=e512]
+                        - separator [ref=e514]
+                        - button "新建" [ref=e515]
+                        - button "预览" [ref=e517]
+                      - toolbar [ref=e519]:
+                        - button "撤消" [ref=e520]
+                        - button "重做" [disabled] [ref=e522]
+                        - button "全屏" [ref=e524]
+                        - separator [ref=e526]
+                        - button "详描" [ref=e527]
+                        - button "图片" [ref=e530]
+                      - toolbar [ref=e533]:
+                        - button "样式" [ref=e534]
+                        - button "字体" [ref=e538]
+                        - button "大小" [ref=e542]
+                        - button "格式" [ref=e546]
+                      - toolbar [ref=e550]:
+                        - button "粘贴" [ref=e551]
+                        - button "粘贴为无格式文本" [ref=e553]
+                        - button "从 MS Word 粘贴" [ref=e555]
+                        - button "表格" [ref=e557]
+                      - toolbar [ref=e559]:
+                        - button "插入/编辑超链接" [ref=e560]
+                        - button "取消超链接" [disabled] [ref=e562]
+                      - toolbar [ref=e564]:
+                        - button "选择图片" [ref=e565]:
+                          - generic [ref=e566]: 
+                        - separator [ref=e568]
+                        - button "选择视频" [ref=e569]:
+                          - generic [ref=e570]: 
+                        - separator [ref=e572]
+                        - button "图片翻译" [ref=e573]:
+                          - generic [ref=e574]: 
+                        - separator [ref=e576]
+                        - button "尺码模板" [ref=e577]:
+                          - generic [ref=e578]: 
+                        - separator [ref=e580]
+                        - button "营销模块" [ref=e581]
+                    - iframe [ref=e584]:
+                      - generic [ref=f3e2]:
+                        - paragraph [ref=f3e3]
+                        - paragraph [ref=f3e9]
+                    - generic "拖拽以改变大小" [ref=e585]: ◢
+                    - generic "統計" [ref=e586]: 字符数 667
+                  - generic [ref=e588]:
+                    - generic [ref=e589]: 无线详情描述
+                    - generic [ref=e590]:
+                      - generic [ref=e591] [cursor=pointer]: 导入pc端描述
+                      - text: 该编辑器详描内容用于APP端浏览商品时的详描展示。您也可以先用上方PC详描编辑完成后, 再点击导入PC详描。
+                  - generic [ref=e595]:
+                    - generic [ref=e596]:
+                      - generic [ref=e597] [cursor=pointer]
+                      - paragraph [ref=e598]: 自主编辑模板
+                    - generic [ref=e599]:
+                      - generic [ref=e600] [cursor=pointer]
+                      - paragraph [ref=e601]: 通用详细模板
+              - generic [ref=e602]:
+                - generic [ref=e603]: 包装与物流
+                - generic [ref=e606]:
+                  - generic [ref=e607]:
+                    - generic [ref=e608]:
+                      - generic [ref=e609]: "*包装后重量"
+                      - generic [ref=e610]:
+                        - spinbutton "请输入包装后的重量" [ref=e612]: "0.25"
+                        - generic [ref=e613] [cursor=pointer]: (KG/件/个)
+                    - generic [ref=e614]:
+                      - generic [ref=e615]: "* 包装后尺寸"
+                      - textbox "长（cm）" [ref=e619]: "10"
+                      - generic [ref=e620]: X
+                      - textbox "宽（cm）" [ref=e624]: "10"
+                      - generic [ref=e625]: X
+                      - textbox "高（cm）" [ref=e629]: "2"
+                      - generic [ref=e630] [cursor=pointer]: (每件/个 200cm³)
+                    - generic [ref=e631]:
+                      - generic [ref=e632]: "*运费模板"
+                      - generic [ref=e633]:
+                        - generic [ref=e635]:
+                          - textbox "请选择运费模板" [ref=e636] [cursor=pointer]
+                          - generic: 
+                        - button "同步" [ref=e639] [cursor=pointer]
+                    - generic [ref=e640]:
+                      - generic [ref=e641]: "*服务模板"
+                      - generic [ref=e642]:
+                        - generic [ref=e644]:
+                          - textbox "请选择服务模板" [ref=e645] [cursor=pointer]: Service Template for New Sellers
+                          - generic:
+                            - generic [ref=e646]: 
+                            - text: 
+                        - button "同步" [ref=e648] [cursor=pointer]
+                  - generic [ref=e649]:
+                    - generic [ref=e652] [cursor=pointer]:
+                      - generic [ref=e653]:
+                        - checkbox "重量自定义计量"
+                      - generic [ref=e655]: 重量自定义计量
+                    - generic [ref=e657]:
+                      - text: 买家购买
+                      - spinbutton "请输入" [disabled] [ref=e659]
+                      - text: 件/个以内，不增加运费
+                    - generic [ref=e660]:
+                      - text: 每多购买
+                      - spinbutton "请输入" [disabled] [ref=e662]
+                      - text: 件/个，增加
+                      - spinbutton "请输入" [disabled] [ref=e664]
+                      - text: KG
+                    - generic [ref=e665]:
+                      - generic [ref=e666]: 扣减方式
+                      - radiogroup [ref=e668]:
+                        - radio "下单减库存" [checked] [ref=e669] [cursor=pointer]:
+                          - radio [checked] [aria-hidden] [ref=e672]
+                        - radio "付款减库存" [ref=e674] [cursor=pointer]:
+                          - radio [aria-hidden] [ref=e677]
+                  - generic [ref=e698]:
+                    - generic [ref=e699]:
+                      - text: "*"
+                      - generic [ref=e700]:
+                        - text: 海关监管属性
+                        - generic [ref=e701]: 
+                    - button "设置" [ref=e703] [cursor=pointer]
+                  - text:  
+              - generic [ref=e704]:
+                - generic [ref=e706]:
+                  - generic [ref=e707]: 其他信息
+                  - generic [ref=e708]:
+                    - generic [ref=e709] [cursor=pointer]: 查找货源
+                    - generic [ref=e710] [cursor=pointer]: 添加来源
+                - generic [ref=e713]:
+                  - generic [ref=e714]: 来源URL：
+                  - generic [ref=e716]:
+                    - textbox "请输入" [ref=e717]: https://www.aliexpress.com/item/3256813391208773.html?algo_pvid=8599e6db-816a-4829-9923-d2e9683cbba3&algo_exp_id=8599e6db-816a-4829-9923-d2e9683cbba3-29&pdp_ext_f=%7B%22order%22%3A%221%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21USD%2118.52%215.52%21%21%21122.83%2136.62%21%402132946217946175112111763e0f50%2112000061574722538%21sea%21US%216004519251%21ABX%211%210%21n_tag%3A-29910%3Bd%3Aa37cfea7%3Bm03_new_user%3A-29895&curPageLogUid=QVO2kT4t1HxB&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005013577523525%7C_p_origin_prod%3A
+                    - generic [ref=e718]: 访问
+              - generic [ref=e720]:
+                - generic [ref=e721] [cursor=pointer]:
+                  - generic [ref=e722]:
+                    - checkbox "加入半托管"
+                  - generic [ref=e724]: 加入半托管
+                - button "发布" [ref=e726] [cursor=pointer]
+                - button "保存" [ref=e727] [cursor=pointer]
+                - button "保存并移入待发布" [ref=e1654] [cursor=pointer]
+                - button "引用模板" [ref=e729] [cursor=pointer]
+                - generic [ref=e730]:
+                  - button "一键翻译" [ref=e731] [cursor=pointer]
+                  - text:    
+            - generic [ref=e733]:
+              - paragraph [ref=e736]: 1 项问题需要优化
+              - generic [ref=e1656]:
+                - generic [ref=e1657]: 发布预检查
+                - generic [ref=e1659] [cursor=pointer]:
+                  - generic [ref=e1660]: "-请完整填写零售价"
+                  - generic [ref=e1661]: "-请完整填写货值"
+                  - generic [ref=e1662]: "-请完整填写重量"
+                  - generic [ref=e1663]: "-请完整填写尺寸"
+                  - generic [ref=e1664]: "-请填写商品编码"
+            - text:  
+            - generic [ref=e737]:
+              - generic:
+                - generic [ref=e738] [cursor=pointer]
+                - generic [ref=e740] [cursor=pointer]
+                - generic [ref=e742] [cursor=pointer]
+                - generic [ref=e744] [cursor=pointer]
+                - generic [ref=e746] [cursor=pointer]
+                - generic [ref=e748] [cursor=pointer]
+                - generic [ref=e750] [cursor=pointer]
+                - generic [ref=e752] [cursor=pointer]
+                - generic [ref=e754] [cursor=pointer]
+                - generic [ref=e756] [cursor=pointer]
+                - generic [ref=e758] [cursor=pointer]
+                - generic [ref=e760] [cursor=pointer]
+                - generic [ref=e762] [cursor=pointer]
+                - generic [ref=e764] [cursor=pointer]
+              - generic: 
+          - generic [ref=e767]:
+            - text: 深圳市江胜科技有限公司 ©2010-2019 SZ JSON Inc. All Rights Reserved
+            - link "粤ICP备13053658号" [ref=e768] [cursor=pointer]:
+              - /url: https://beian.miit.gov.cn/#/Integrated/index
+        - text:  
+    - generic [ref=e769]:
+      - generic:
+        - generic [ref=e770] [cursor=pointer]
+        - generic [ref=e772] [cursor=pointer]
+        - generic [ref=e774] [cursor=pointer]
+        - generic [ref=e776] [cursor=pointer]
+        - generic [ref=e778] [cursor=pointer]
+        - generic [ref=e780] [cursor=pointer]
+        - generic [ref=e782] [cursor=pointer]
+        - generic [ref=e784] [cursor=pointer]
+        - generic [ref=e786] [cursor=pointer]
+        - generic [ref=e788] [cursor=pointer]
+        - generic [ref=e790] [cursor=pointer]
+        - generic [ref=e792] [cursor=pointer]
+        - generic [ref=e794] [cursor=pointer]
+        - generic [ref=e796] [cursor=pointer]
+      - generic: 
+  - dialog "dialog" [ref=e1667]:
+    - generic [ref=e1669]:
+      - text: 速卖通平台类目规格属性升级
+      - link "平台公告" [ref=e1670] [cursor=pointer]:
+        - /url: https://www.yuque.com/xinghui-acymr/zug5gc/nus2rknr6kz55kuy
+    - generic [ref=e1673]:
+      - table [ref=e1675]:
+        - rowgroup [ref=e1681]:
+          - row [ref=e1682]:
+            - columnheader "产品原规格" [ref=e1683]
+            - columnheader "匹配新规格" [ref=e1685]
+            - columnheader "自定义名称" [ref=e1687]
+            - columnheader "产品数" [ref=e1689]
+      - table [ref=e1692]:
+        - rowgroup [ref=e1698]:
+          - row [ref=e1699]:
+            - cell "Black 1" [ref=e1700]
+            - cell "" [ref=e1702]:
+              - generic [ref=e1706]:
+                - textbox "请选择" [ref=e1707] [cursor=pointer]
+                - generic: 
+            - cell [ref=e1710]
+            - cell "1" [ref=e1711]
+          - row [ref=e1713]:
+            - cell "Black 2" [ref=e1714]
+            - cell "" [ref=e1716]:
+              - generic [ref=e1720]:
+                - textbox "请选择" [ref=e1721] [cursor=pointer]
+                - generic: 
+            - cell [ref=e1724]
+            - cell "1" [ref=e1725]
+          - row [ref=e1727]:
+            - cell "Black 3" [ref=e1728]
+            - cell "" [ref=e1730]:
+              - generic [ref=e1734]:
+                - textbox "请选择" [ref=e1735] [cursor=pointer]
+                - generic: 
+            - cell [ref=e1738]
+            - cell "1" [ref=e1739]
+          - row [ref=e1741]:
+            - cell "Black 4" [ref=e1742]
+            - cell "" [ref=e1744]:
+              - generic [ref=e1748]:
+                - textbox "请选择" [ref=e1749] [cursor=pointer]
+                - generic: 
+            - cell [ref=e1752]
+            - cell "1" [ref=e1753]
+          - row [ref=e1755]:
+            - cell "Black 5" [ref=e1756]
+            - cell "" [ref=e1758]:
+              - generic [ref=e1762]:
+                - textbox "请选择" [ref=e1763] [cursor=pointer]
+                - generic: 
+            - cell [ref=e1766]
+            - cell "1" [ref=e1767]
+          - row [ref=e1769]:
+            - cell "Black 6" [ref=e1770]
+            - cell "" [ref=e1772]:
+              - generic [ref=e1776]:
+                - textbox "请选择" [ref=e1777] [cursor=pointer]
+                - generic: 
+            - cell [ref=e1780]
+            - cell "1" [ref=e1781]
+          - row [ref=e1783]:
+            - cell "Black 7" [ref=e1784]
+            - cell "" [ref=e1786]:
+              - generic [ref=e1790]:
+                - textbox "请选择" [ref=e1791] [cursor=pointer]
+                - generic: 
+            - cell [ref=e1794]
+            - cell "1" [ref=e1795]
+          - row [ref=e1797]:
+            - cell "Black 8" [ref=e1798]
+            - cell "" [ref=e1800]:
+              - generic [ref=e1804]:
+                - textbox "请选择" [ref=e1805] [cursor=pointer]
+                - generic: 
+            - cell [ref=e1808]
+            - cell "1" [ref=e1809]
+          - row [ref=e1811]:
+            - cell "Black 9" [ref=e1812]
+            - cell "" [ref=e1814]:
+              - generic [ref=e1818]:
+                - textbox "请选择" [ref=e1819] [cursor=pointer]
+                - generic: 
+            - cell [ref=e1822]
+            - cell "1" [ref=e1823]
+          - row [ref=e1825]:
+            - cell "Black 10" [ref=e1826]
+            - cell "" [ref=e1828]:
+              - generic [ref=e1832]:
+                - textbox "请选择" [ref=e1833] [cursor=pointer]
+                - generic: 
+            - cell [ref=e1836]
+            - cell "1" [ref=e1837]
+          - row [ref=e1839]:
+            - cell "Black 11" [ref=e1840]
+            - cell "" [ref=e1842]:
+              - generic [ref=e1846]:
+                - textbox "请选择" [ref=e1847] [cursor=pointer]
+                - generic: 
+            - cell [ref=e1850]
+            - cell "1" [ref=e1851]
+          - row [ref=e1853]:
+            - cell "Black 12" [ref=e1854]
+            - cell "" [ref=e1856]:
+              - generic [ref=e1860]:
+                - textbox "请选择" [ref=e1861] [cursor=pointer]
+                - generic: 
+            - cell [ref=e1864]
+            - cell "1" [ref=e1865]
+          - row [ref=e1867]:
+            - cell "Black 13" [ref=e1868]
+            - cell "" [ref=e1870]:
+              - generic [ref=e1874]:
+                - textbox "请选择" [ref=e1875] [cursor=pointer]
+                - generic: 
+            - cell [ref=e1878]
+            - cell "1" [ref=e1879]
+          - row [ref=e1881]:
+            - cell "Black 14" [ref=e1882]
+            - cell "" [ref=e1884]:
+              - generic [ref=e1888]:
+                - textbox "请选择" [ref=e1889] [cursor=pointer]
+                - generic: 
+            - cell [ref=e1892]
+            - cell "1" [ref=e1893]
+          - row [ref=e1895]:
+            - cell "Black 15" [ref=e1896]
+            - cell "" [ref=e1898]:
+              - generic [ref=e1902]:
+                - textbox "请选择" [ref=e1903] [cursor=pointer]
+                - generic: 
+            - cell [ref=e1906]
+            - cell "1" [ref=e1907]
+          - row [ref=e1909]:
+            - cell "Black 16" [ref=e1910]
+            - cell "" [ref=e1912]:
+              - generic [ref=e1916]:
+                - textbox "请选择" [ref=e1917] [cursor=pointer]
+                - generic: 
+            - cell [ref=e1920]
+            - cell "1" [ref=e1921]
+          - row [ref=e1923]:
+            - cell "White 1" [ref=e1924]
+            - cell "" [ref=e1926]:
+              - generic [ref=e1930]:
+                - textbox "请选择" [ref=e1931] [cursor=pointer]
+                - generic: 
+            - cell [ref=e1934]
+            - cell "1" [ref=e1935]
+          - row [ref=e1937]:
+            - cell "White 2" [ref=e1938]
+            - cell "" [ref=e1940]:
+              - generic [ref=e1944]:
+                - textbox "请选择" [ref=e1945] [cursor=pointer]
+                - generic: 
+            - cell [ref=e1948]
+            - cell "1" [ref=e1949]
+          - row [ref=e1951]:
+            - cell "White 3" [ref=e1952]
+            - cell "" [ref=e1954]:
+              - generic [ref=e1958]:
+                - textbox "请选择" [ref=e1959] [cursor=pointer]
+                - generic: 
+            - cell [ref=e1962]
+            - cell "1" [ref=e1963]
+          - row [ref=e1965]:
+            - cell "White 4" [ref=e1966]
+            - cell "" [ref=e1968]:
+              - generic [ref=e1972]:
+                - textbox "请选择" [ref=e1973] [cursor=pointer]
+                - generic: 
+            - cell [ref=e1976]
+            - cell "1" [ref=e1977]
+          - row [ref=e1979]:
+            - cell "White 5" [ref=e1980]
+            - cell "" [ref=e1982]:
+              - generic [ref=e1986]:
+                - textbox "请选择" [ref=e1987] [cursor=pointer]
+                - generic: 
+            - cell [ref=e1990]
+            - cell "1" [ref=e1991]
+          - row [ref=e1993]:
+            - cell "White 6" [ref=e1994]
+            - cell "" [ref=e1996]:
+              - generic [ref=e2000]:
+                - textbox "请选择" [ref=e2001] [cursor=pointer]
+                - generic: 
+            - cell [ref=e2004]
+            - cell "1" [ref=e2005]
+          - row [ref=e2007]:
+            - cell "White 7" [ref=e2008]
+            - cell "" [ref=e2010]:
+              - generic [ref=e2014]:
+                - textbox "请选择" [ref=e2015] [cursor=pointer]
+                - generic: 
+            - cell [ref=e2018]
+            - cell "1" [ref=e2019]
+          - row [ref=e2021]:
+            - cell "White 8" [ref=e2022]
+            - cell "" [ref=e2024]:
+              - generic [ref=e2028]:
+                - textbox "请选择" [ref=e2029] [cursor=pointer]
+                - generic: 
+            - cell [ref=e2032]
+            - cell "1" [ref=e2033]
+          - row [ref=e2035]:
+            - cell "White 9" [ref=e2036]
+            - cell "" [ref=e2038]:
+              - generic [ref=e2042]:
+                - textbox "请选择" [ref=e2043] [cursor=pointer]
+                - generic: 
+            - cell [ref=e2046]
+            - cell "1" [ref=e2047]
+          - row [ref=e2049]:
+            - cell "White 10" [ref=e2050]
+            - cell "" [ref=e2052]:
+              - generic [ref=e2056]:
+                - textbox "请选择" [ref=e2057] [cursor=pointer]
+                - generic: 
+            - cell [ref=e2060]
+            - cell "1" [ref=e2061]
+          - row [ref=e2063]:
+            - cell "White 11" [ref=e2064]
+            - cell "" [ref=e2066]:
+              - generic [ref=e2070]:
+                - textbox "请选择" [ref=e2071] [cursor=pointer]
+                - generic: 
+            - cell [ref=e2074]
+            - cell "1" [ref=e2075]
+          - row [ref=e2077]:
+            - cell "White 12" [ref=e2078]
+            - cell "" [ref=e2080]:
+              - generic [ref=e2084]:
+                - textbox "请选择" [ref=e2085] [cursor=pointer]
+                - generic: 
+            - cell [ref=e2088]
+            - cell "1" [ref=e2089]
+          - row [ref=e2091]:
+            - cell "White 13" [ref=e2092]
+            - cell "" [ref=e2094]:
+              - generic [ref=e2098]:
+                - textbox "请选择" [ref=e2099] [cursor=pointer]
+                - generic: 
+            - cell [ref=e2102]
+            - cell "1" [ref=e2103]
+          - row [ref=e2105]:
+            - cell "White 14" [ref=e2106]
+            - cell "" [ref=e2108]:
+              - generic [ref=e2112]:
+                - textbox "请选择" [ref=e2113] [cursor=pointer]
+                - generic: 
+            - cell [ref=e2116]
+            - cell "1" [ref=e2117]
+          - row [ref=e2119]:
+            - cell "White 15" [ref=e2120]
+            - cell "" [ref=e2122]:
+              - generic [ref=e2126]:
+                - textbox "请选择" [ref=e2127] [cursor=pointer]
+                - generic: 
+            - cell [ref=e2130]
+            - cell "1" [ref=e2131]
+          - row [ref=e2133]:
+            - cell "White 16" [ref=e2134]
+            - cell "" [ref=e2136]:
+              - generic [ref=e2140]:
+                - textbox "请选择" [ref=e2141] [cursor=pointer]
+                - generic: 
+            - cell [ref=e2144]
+            - cell "1" [ref=e2145]
+    - generic [ref=e2147]:
+      - text: 更新后的尺寸属性值不支持自定义名称
+      - button "确定" [ref=e2148] [cursor=pointer]

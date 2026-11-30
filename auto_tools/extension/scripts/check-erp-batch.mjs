@@ -52,13 +52,17 @@ function harness(options = {}) {
           return { ok: true };
         }
         if (message.type === 'ERP_DETAIL_CANCEL') return { ok: true };
-        if (message.type === 'ERP_DETAIL_SAVE') return options.saveFailure ? { ok: false, error: 'ERP 未确认草稿保存' } : { ok: true, saved: true };
+        if (message.type === 'ERP_DETAIL_SAVE') {
+          if (message.expectedTitle !== tabs.get(id)?.title) return { ok: false, error: '草稿保存前商品身份核对失败，未点击保存' };
+          return options.saveFailure ? { ok: false, error: 'ERP 未确认草稿保存' } : { ok: true, saved: true };
+        }
         if (message.type === 'ERP_DETAIL_RUN') {
           runs.push(message.productId); active++; maxActive = Math.max(maxActive, active);
           try {
             if (options.gate && runs.length === 1) await options.gate;
             if (options.timeout) return await new Promise(() => {});
-            return { ok: true, report: { productId: message.productId, title: message.expectedTitle, skuCount: 8, complete: !options.partial, issues: options.partial ? ['缺少字段'] : [], log: ['已填写'] } };
+            if (options.shortenTitle) tabs.get(id).title = Array.from(message.expectedTitle).slice(0, 128).join('');
+            return { ok: true, report: { productId: message.productId, title: tabs.get(id)?.title, skuCount: 8, complete: !options.partial, issues: options.partial ? ['缺少字段'] : [], log: ['已填写'], ...options.reportOverrides } };
           } finally { active--; }
         }
         throw new Error(`Unexpected message ${message.type}`);
@@ -186,6 +190,43 @@ test('必填项通过但 ERP 未确认保存时，不会显示为已保存', asy
   assert.equal(h.state().items[0].state, 'failed');
   assert.match(h.state().items[0].error, /ERP 未确认草稿保存/);
   assert.equal(h.messages.some(({ message }) => message.type === 'ERP_DETAIL_SAVE'), true);
+});
+
+test('长标题填写后按最终标题保存，仍保留原始勾选标题供核对', async () => {
+  const h = harness({ shortenTitle: true });
+  const selected = { ...row(0), title: `${'Cotton tee '.repeat(16)}😀` };
+  await h.send({ type: 'ERP_BATCH_START', rows: [selected] });
+  await h.until(() => h.state()?.state === 'completed');
+  const expectedTitle = Array.from(selected.title).slice(0, 128).join('');
+  assert.equal(h.state().items[0].state, 'saved');
+  assert.equal(h.state().items[0].title, selected.title);
+  assert.equal(h.state().items[0].report.title, expectedTitle);
+  const saved = h.messages.find(({ message }) => message.type === 'ERP_DETAIL_SAVE');
+  assert.equal(saved.message.expectedTitle, expectedTitle);
+  assert.equal(saved.message.productId, '2000');
+});
+
+test('商品身份、最终标题或完成状态异常的报告不能触发保存', async t => {
+  for (const [name, reportOverrides] of [
+    ['商品 ID 不匹配', { productId: '9999' }],
+    ['没有最终标题', { title: undefined }],
+    ['最终标题为空白', { title: '  \n ' }],
+    ['最终标题不是文字', { title: 123 }],
+    ['没有完成状态', { complete: undefined }],
+    ['完成状态不是布尔值', { complete: 'true' }],
+    ['缺项不是列表', { issues: null }],
+    ['缺项不是文字', { issues: [null] }],
+    ['完成报告仍含缺项', { complete: true, issues: ['缺少字段'] }],
+  ]) {
+    await t.test(name, async () => {
+      const h = harness({ reportOverrides });
+      await h.send({ type: 'ERP_BATCH_START', rows: [row(0)] });
+      await h.until(() => h.state()?.state === 'completed');
+      assert.equal(h.state().items[0].state, 'failed');
+      assert.match(h.state().items[0].error, /商品处理结果无法核对/);
+      assert.equal(h.messages.some(({ message }) => message.type === 'ERP_DETAIL_SAVE'), false);
+    });
+  }
 });
 
 

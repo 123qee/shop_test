@@ -1,0 +1,94 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0GYLZ8638",
+  "sourceProductId": "B0GYLZ8638",
+  "title": "s.Oliver Boys' 2183837 Long-Sleeved Sweatshirt Jacket (Pack of 1)",
+  "description": "This oversize sweatshirt jacket for girls combines casual comfort with practical details for school and leisure. The brushed sweat fabric provides pleasant warmth, while the lined hood, dropped shoulders with long sleeves and ribbed cuffs as well as the full-length zip set functional accents. Zip pockets, ribbed trim on the hem and a subtle minimal print complete the sweat jacket – can be combined with jeans or leggings.",
+  "images": [
+    "https://m.media-amazon.com/images/I/81KpK5MOeLL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91xj6yY3EyL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81Amqy6lsIL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81yblZEgeeL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71pSsMANmiL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/812WwTJThlL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81NLdFlwEtL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31DwZSg39jL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41EAtuLoMDL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31c3yT0JfpL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/412E7f-kzAL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21oVXKQDCoL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31KEWVonUsL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31fppO5oJJL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 36.69,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0GYLZ8638",
+      "options": {
+        "Size": "134-140",
+        "Color": "9825_dark Grey"
+      },
+      "price": 36.69,
+      "image": "https://m.media-amazon.com/images/I/81KpK5MOeLL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0GYLX6NJM",
+      "options": {
+        "Size": "158-164",
+        "Color": "9825_dark Grey"
+      },
+      "price": 36.69
+    },
+    {
+      "sourceSkuId": "B0GYLKKL2R",
+      "options": {
+        "Size": "170-176",
+        "Color": "9825_dark Grey"
+      },
+      "price": 36.69
+    },
+    {
+      "sourceSkuId": "B0GYLHHNJ8",
+      "options": {
+        "Size": "146-152",
+        "Color": "9825_dark Grey"
+      },
+      "price": 36.69
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "2 Oct 2026",
+    "Manufacturer ": "s.Oliver",
+    "ASIN ": "B0HLT7CYQ9",
+    "Item model number ": "2183837",
+    "Department ": "Boy's"
+  },
+  "store": {
+    "name": "s.Oliver",
+    "url": "https://www.amazon.de/-/en/stores/EntdeckedieWeltvonsOliver/page/3CC2D299-1AED-42E5-BE08-C32A70D74586?lp_asin=B0GYLZ8638&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 4,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n60% Cotton, 40% Polyester\nCare instructions\nMachine Wash\nClosure type\nZipper\nWeave type\nOuter fabric: 60% cotton, 40% polyester; cuff/waistband: 95% cotton, 5% elastane\nCountry of origin\nSingapore\nAbout this item\nOversized sweatshirt jacket - This casual sweatshirt jacket for girls impresses with its comfortable oversize fit and soft, brushed sweat material on the inside for comfortable wearing in everyday life and leisure\nLined hood - The hooded sweatshirt with full zip provides practical protection and can be quickly put on and taken off - ideal as a transitional jacket or for sporty leisure looks\nPRACTICAL DETAILS - Overcut shoulders and long sleeve with ribbed cuffs ensure a loose fit, while the zip pocket offers space for small items\nSporty minimal print - The subtle print gives the girls' sweat jacket a modern look without intrusive pattern - versatile with jeans, leggings or skirts\nRobust workmanship: ribbed trim on the hem and durable sweat fabric make this hooded jacket an everyday companion for active children\nSee more\nAbout this item",
+    "observedAt": "2026-11-27T08:12:41.262Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0GYLZ8638",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/81KpK5MOeLL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0GYLZ8638?th=1&psc=1",
+    "observedExtraDescription": "This oversize sweatshirt jacket for girls combines casual comfort with practical details for school and leisure. The brushed sweat fabric provides pleasant warmth, while the lined hood, dropped shoulders with long sleeves and ribbed cuffs as well as the full-length zip set functional accents. Zip pockets, ribbed trim on the hem and a subtle minimal print complete the sweat jacket – can be combined with jeans or leggings.",
+    "observedSelectedColor": "9825_dark Grey",
+    "observedSelectedSize": "134-140",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 4,
+    "normalPageObserved": true
+  }
+}

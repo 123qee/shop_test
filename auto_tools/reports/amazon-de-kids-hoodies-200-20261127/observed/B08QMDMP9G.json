@@ -1,0 +1,70 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B08QMDMP9G",
+  "sourceProductId": "B08QMDMP9G",
+  "title": "hummel HMLGO Kids Cotton Hoodie",
+  "description": "With this HMLGO Kids Cotton Hoodie with cool mesh inner lining and high drawstring as well as cool bumblebee chevrons on the shoulders, you can stand out in the crowd.",
+  "images": [
+    "https://m.media-amazon.com/images/I/71PlbJLQQfL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61Oc8ZFFi4L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61MoNycRtNL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/819aQczS8kL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71RBhp-wKEL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31X-4jkvafL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31DnuvE855L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/310fxyjlNrL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31GhRPqcfmL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31liBIzE1jL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "sourceSkuId": "B08QMDMP9G",
+      "options": {
+        "Size": "176",
+        "Color": "Pink"
+      },
+      "image": "https://m.media-amazon.com/images/I/71PlbJLQQfL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B08QMQ2DT1",
+      "options": {
+        "Size": "176",
+        "Color": "Orchid"
+      }
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "25 x 20 x 6 cm; 500 g",
+    "Date First Available ": "20 Mar 2019",
+    "Manufacturer ": "hummel",
+    "ASIN ": "B0CHG25F3X",
+    "Item model number ": "203509",
+    "Department ": "Unisex Kids",
+    "Best Sellers Rank": "348,405 in Fashion (See Top 100 in Fashion) 1,293 in Boys' Hoodies",
+    "Customer reviews": "4.6 4.6 out of 5 stars (744) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function "
+  },
+  "store": {
+    "name": "hummel",
+    "url": "https://www.amazon.de/-/en/stores/Hummel/page/3002DB9B-2074-4CA3-BA64-935CE2E5A270?lp_asin=B08QMDMP9G&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 2,
+    "variantPriceSource": "landing-asin",
+    "observedProductFacts": "Material composition\n80% Cotton, 20% Polyester\nCare instructions\nMachine Wash\nClosure type\nPull On\nWeave type\nPlain\nAbout this item\nHigh collar\nSleek shoulder chevrons\nKeep-cool mesh lining",
+    "observedAt": "2026-11-27T08:12:35.171Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B08QMDMP9G",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/71PlbJLQQfL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B08QMDMP9G?th=1&psc=1",
+    "observedExtraDescription": "With this HMLGO Kids Cotton Hoodie with cool mesh inner lining and high drawstring as well as cool bumblebee chevrons on the shoulders, you can stand out in the crowd.",
+    "observedSelectedColor": "Pink",
+    "observedSelectedSize": "176",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 2,
+    "normalPageObserved": true
+  }
+}

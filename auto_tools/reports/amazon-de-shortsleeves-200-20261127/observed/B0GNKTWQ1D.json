@@ -1,0 +1,100 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0GNKTWQ1D",
+  "sourceProductId": "B0GNKTWQ1D",
+  "title": "Cerda Children's T-Shirt | Short Sleeve Cotton T-Shirt for Boys with Official Motif | Lightweight and Breathable",
+  "description": "Cerda Children's T-Shirt | Short Sleeve Cotton T-Shirt for Boys with Official Motif | Lightweight and Breathable",
+  "images": [
+    "https://m.media-amazon.com/images/I/716okkq5DlL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81KjCh1HokL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61v3kCcQUKL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61L47SQnGlL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41gWIqDKpXL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/410CIG1044L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51PaWHKjdpL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41qPYdulZvL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/4134NKsJNPL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 9.34,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0GN9YC8N8",
+      "options": {
+        "Size": "Ages 7 - 8",
+        "Color": "Sonic the Hedgehog"
+      },
+      "price": 9.34
+    },
+    {
+      "sourceSkuId": "B0GNKRTSS3",
+      "options": {
+        "Size": "9 - 10 years",
+        "Color": "Hot Wheels"
+      },
+      "price": 9.34
+    },
+    {
+      "sourceSkuId": "B0GNKTWQ1D",
+      "options": {
+        "Size": "Ages 7 - 8",
+        "Color": "Hot Wheels"
+      },
+      "price": 9.34,
+      "image": "https://m.media-amazon.com/images/I/716okkq5DlL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0GNKB7HTF",
+      "options": {
+        "Size": "Ages 11 - 12",
+        "Color": "Hot Wheels"
+      },
+      "price": 9.34
+    },
+    {
+      "sourceSkuId": "B0GNB4C6KC",
+      "options": {
+        "Size": "9 - 10 years",
+        "Color": "Sonic the Hedgehog"
+      },
+      "price": 9.34
+    },
+    {
+      "sourceSkuId": "B0GNBR3QQS",
+      "options": {
+        "Size": "Ages 11 - 12",
+        "Color": "Sonic the Hedgehog"
+      },
+      "price": 9.34
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "13 Feb 2026",
+    "Manufacturer ": "Cerda",
+    "ASIN ": "B0GNS5L9JC",
+    "Department ": "Unisex Kids",
+    "Best Sellers Rank": "268,678 in Fashion (See Top 100 in Fashion) 137 in Boys' Activewear T-Shirts",
+    "Customer reviews": "4.6 4.6 out of 5 stars (26) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "store": {
+    "name": "CERDÁ LIFE'S LITTLE MOMENTS",
+    "url": "https://www.amazon.de/-/en/stores/CERD%C3%81LIFESLITTLEMOMENTS/page/A7FE7DFD-D035-4110-A833-32D2EB295BF5?lp_asin=B0GNKTWQ1D&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 6,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 100% Cotton Care instructions Machine Wash Closure type Pull On Neck style Round Neck Country of origin China About this item OFFICIAL HOT WHEELS GRAPHICS FOR YOUNG FANS - This short-sleeved kids' t-shirt features an eye-catching, distinctive character print that adds a playful touch to everyday outfits. Perfect for children who love colorful designs and exciting motifs. SOFT 100% COTTON SINGLE JERSEY FOR BREATHABLE COMFORT - Made from lightweight cotton fabric, this t-shirt feels comfortable against the skin and provides good air circulation to keep children comfortable while playing, at school or on warm days. COMFORTABLE EVERYDAY FIT FOR ACTIVE KIDS – With classic crew neck and loose short-sleeve cut, allowing freedom of movement. Ideal for running, playing or relaxing without restrictions. DURABLE MATERIAL AND LONG-LASTING PRINT QUALITY – Reinforced seams and high-quality print help to maintain color intensity and shape even after frequent washing – perfect for the active daily life of children. VERSATILE CLOTHING PIECE AND GREAT GIFT IDEA – Easily matches with shorts or jeans and is suitable for leisure, holidays or cozy days at home. A great gift for young Hot Wheels fans. See more About this item",
+    "observedAt": "2026-11-27T06:01:45.397Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 6,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0GNKTWQ1D?th=1&psc=1",
+    "candidateCategory": "kids-short"
+  }
+}

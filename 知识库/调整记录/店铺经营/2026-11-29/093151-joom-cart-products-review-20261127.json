@@ -1,0 +1,30 @@
+{
+  "recommendation_id": "joom-cart-products-review-20261127",
+  "recorded_at": "2026-11-29T09:31:51.161905+08:00",
+  "event_type": "followup_blocked_manual_browser_takeover",
+  "status": "待新窗口复查，未再次编辑",
+  "last_known_status": "观察中/建议未执行",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/店铺经营/2026-11-27/115150-joom-cart-products-review-20261127.json",
+  "business_changes_this_run": false,
+  "current_live_verification": null,
+  "observation": {
+    "id": "joom-cart-products-review-20261127",
+    "priority": "P2",
+    "scope": "Huntrix/AllSaints/Montirex/KATSEYE四款",
+    "status": "待新窗口复查，未再次编辑",
+    "evidence": "11/27读取11/20–26分别23/9/0、15/5/0、17/5/0、13/4/0（点击/加购/购买），本轮无全店新商品漏斗。",
+    "action": "取得新数据后核尺码可售、地区限制、到手总价与运费时效；从真实在售生效日计算3/7/14天，保留高销量商品。",
+    "expected": "减少加购到成交的流失",
+    "review": "恢复后先核实际生效日，低样本继续观察；不把旧7天当优化后结果",
+    "confidence": "历史中、当前低",
+    "rules": [
+      "S03",
+      "S06",
+      "S11",
+      "S16"
+    ]
+  },
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/店铺经营/2026-11-29/093151.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-29/093151.json",
+  "review_condition": "用户完成登录并返回浏览器控制后复核；未执行建议不叠加，历史已生效事实不撤销"
+}

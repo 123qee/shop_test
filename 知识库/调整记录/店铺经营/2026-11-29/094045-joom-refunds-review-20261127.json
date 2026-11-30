@@ -1,0 +1,24 @@
+{
+  "recommendation_id": "joom-refunds-review-20261127",
+  "recorded_at": "2026-11-29T09:40:45.857289+08:00",
+  "event_type": "user_requested_joom_readonly_followup",
+  "status": "观察中/建议未执行",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/店铺经营/2026-11-29/093151-joom-refunds-review-20261127.json",
+  "observation": {
+    "id": "joom-refunds-review-20261127",
+    "priority": "P1",
+    "scope": "二店评分及退款",
+    "status": "观察中/建议未执行",
+    "evidence": "当前店铺评分1.3；同日广告任务滚动56天退款5/145=3.45%",
+    "action": "先看评价文本、样本量与退款原因，再定位尺码、错货或物流；不要仅凭评分猜原因或给未证实补救。",
+    "review": "今天至3天；保留高销量内容，先消除可证明的问题",
+    "rules": [
+      "S27",
+      "S29"
+    ],
+    "confidence": "评分显示高、根因未知"
+  },
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/店铺经营/2026-11-29/094045.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-29/094045.json"
+}

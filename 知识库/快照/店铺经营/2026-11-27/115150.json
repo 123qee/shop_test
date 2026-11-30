@@ -1,0 +1,1951 @@
+{
+  "schema_version": 2,
+  "automation_id": "joom-2",
+  "captured_at": "2026-11-27T11:51:50.831690+08:00",
+  "ui_capture_period": [
+    "2026-11-27T03:35:54Z",
+    "2026-11-27T03:48:12Z"
+  ],
+  "report_timezone": "Asia/Shanghai",
+  "platform_timezone": null,
+  "timezone_note": "请求日期编码采用UTC+8；平台分析时区标签未展开确认。订单页滚动7天与统计报表完整自然日口径不同。",
+  "settings_changed": false,
+  "store_sales": {
+    "d7": {
+      "window": [
+        "2026-11-19",
+        "2026-11-25"
+      ],
+      "previous_window": [
+        "2026-11-12",
+        "2026-11-18"
+      ],
+      "rows": {
+        "Nineteen Wear": {
+          "current": {
+            "purchases": 82,
+            "gmv_usd": 432.37,
+            "impressions": 40892,
+            "clicks": 1360,
+            "ctr": 0.033258339039420916,
+            "purchase_per_click": 0.060294117647058824
+          },
+          "previous": {
+            "purchases": 41,
+            "gmv_usd": 194.69,
+            "impressions": 39873,
+            "clicks": 1214,
+            "ctr": 0.030446668171444334,
+            "purchase_per_click": 0.03377265238879736
+          }
+        },
+        "jwh second": {
+          "current": {
+            "purchases": 49,
+            "gmv_usd": 354.29,
+            "impressions": 15836,
+            "clicks": 1053,
+            "ctr": 0.06649406415761556,
+            "purchase_per_click": 0.04653371320037987
+          },
+          "previous": {
+            "purchases": 34,
+            "gmv_usd": 263.33,
+            "impressions": 11266,
+            "clicks": 734,
+            "ctr": 0.06515178412923842,
+            "purchase_per_click": 0.04632152588555858
+          }
+        },
+        "jh": {
+          "current": {
+            "purchases": 9,
+            "gmv_usd": 113,
+            "impressions": 7703,
+            "clicks": 285,
+            "ctr": 0.036998571984940935,
+            "purchase_per_click": 0.031578947368421054
+          },
+          "previous": {
+            "purchases": 3,
+            "gmv_usd": 44,
+            "impressions": 6030,
+            "clicks": 266,
+            "ctr": 0.04411276948590381,
+            "purchase_per_click": 0.011278195488721804
+          }
+        }
+      },
+      "totals": {
+        "current": {
+          "purchases": 140,
+          "gmv_usd": 899.66,
+          "impressions": 64431,
+          "clicks": 2698,
+          "ctr": 0.041874253076935014,
+          "purchase_per_click": 0.05189028910303929
+        },
+        "previous": {
+          "purchases": 78,
+          "gmv_usd": 502.02,
+          "impressions": 57169,
+          "clicks": 2214,
+          "ctr": 0.03872728226836222,
+          "purchase_per_click": 0.03523035230352303
+        }
+      }
+    },
+    "d28": {
+      "window": [
+        "2026-10-29",
+        "2026-11-25"
+      ],
+      "previous_window": [
+        "2026-10-01",
+        "2026-10-28"
+      ],
+      "rows": {
+        "Nineteen Wear": {
+          "current": {
+            "purchases": 198,
+            "gmv_usd": 1004.17,
+            "impressions": 139183,
+            "clicks": 4693,
+            "ctr": 0.03371819834318846,
+            "purchase_per_click": 0.042190496484125296
+          },
+          "previous": {
+            "purchases": 217,
+            "gmv_usd": 1033.24,
+            "impressions": 110414,
+            "clicks": 5053,
+            "ctr": 0.045764124114695603,
+            "purchase_per_click": 0.04294478527607362
+          }
+        },
+        "jwh second": {
+          "current": {
+            "purchases": 112,
+            "gmv_usd": 812.52,
+            "impressions": 41448,
+            "clicks": 2683,
+            "ctr": 0.06473171202470565,
+            "purchase_per_click": 0.04174431606410734
+          },
+          "previous": {
+            "purchases": 15,
+            "gmv_usd": 122.93,
+            "impressions": 12202,
+            "clicks": 735,
+            "ctr": 0.060236026880839205,
+            "purchase_per_click": 0.02040816326530612
+          }
+        },
+        "jh": {
+          "current": {
+            "purchases": 21,
+            "gmv_usd": 261,
+            "impressions": 22111,
+            "clicks": 1071,
+            "ctr": 0.04843742933381575,
+            "purchase_per_click": 0.0196078431372549
+          },
+          "previous": {
+            "purchases": 5,
+            "gmv_usd": 43,
+            "impressions": 9034,
+            "clicks": 348,
+            "ctr": 0.038521142351118,
+            "purchase_per_click": 0.014367816091954023
+          }
+        }
+      },
+      "totals": {
+        "current": {
+          "purchases": 331,
+          "gmv_usd": 2077.69,
+          "impressions": 202742,
+          "clicks": 8447,
+          "ctr": 0.04166378944668594,
+          "purchase_per_click": 0.03918550964839588
+        },
+        "previous": {
+          "purchases": 237,
+          "gmv_usd": 1199.17,
+          "impressions": 131650,
+          "clicks": 6136,
+          "ctr": 0.04660843144701861,
+          "purchase_per_click": 0.0386245110821382
+        }
+      }
+    },
+    "day": {
+      "window": [
+        "2026-11-25",
+        "2026-11-25"
+      ],
+      "previous_window": [
+        "2026-11-24",
+        "2026-11-24"
+      ],
+      "rows": {
+        "Nineteen Wear": {
+          "current": {
+            "purchases": 9,
+            "gmv_usd": 38.94,
+            "impressions": 5316,
+            "clicks": 219,
+            "ctr": 0.041196388261851014,
+            "purchase_per_click": 0.0410958904109589
+          },
+          "previous": {
+            "purchases": 9,
+            "gmv_usd": 54.94,
+            "impressions": 5129,
+            "clicks": 155,
+            "ctr": 0.030220315851043088,
+            "purchase_per_click": 0.05806451612903226
+          }
+        },
+        "jwh second": {
+          "current": {
+            "purchases": 9,
+            "gmv_usd": 64.96,
+            "impressions": 2223,
+            "clicks": 162,
+            "ctr": 0.0728744939271255,
+            "purchase_per_click": 0.05555555555555555
+          },
+          "previous": {
+            "purchases": 6,
+            "gmv_usd": 39.98,
+            "impressions": 2621,
+            "clicks": 153,
+            "ctr": 0.05837466615795498,
+            "purchase_per_click": 0.0392156862745098
+          }
+        },
+        "jh": {
+          "current": {
+            "purchases": 2,
+            "gmv_usd": 20,
+            "impressions": 1023,
+            "clicks": 42,
+            "ctr": 0.04105571847507331,
+            "purchase_per_click": 0.047619047619047616
+          },
+          "previous": {
+            "purchases": 2,
+            "gmv_usd": 40,
+            "impressions": 1085,
+            "clicks": 61,
+            "ctr": 0.05622119815668203,
+            "purchase_per_click": 0.03278688524590164
+          }
+        }
+      },
+      "totals": {
+        "current": {
+          "purchases": 20,
+          "gmv_usd": 123.9,
+          "impressions": 8562,
+          "clicks": 423,
+          "ctr": 0.04940434477925718,
+          "purchase_per_click": 0.04728132387706856
+        },
+        "previous": {
+          "purchases": 17,
+          "gmv_usd": 134.92,
+          "impressions": 8835,
+          "clicks": 369,
+          "ctr": 0.04176570458404075,
+          "purchase_per_click": 0.04607046070460705
+        }
+      }
+    }
+  },
+  "store_sales_source": "https://merchant.joom.com/panel/analytics/orders",
+  "store_sales_updated_label": "2026年11月26日 13:23:14",
+  "country_metrics": {
+    "d7": [
+      {
+        "country": "荷兰",
+        "purchases": 9,
+        "impressions": 2355,
+        "clicks": 131,
+        "gmv_usd": 42.44,
+        "carts": null,
+        "purchase_per_click": 0.06870229007633588
+      },
+      {
+        "country": "捷克",
+        "purchases": 8,
+        "impressions": 3589,
+        "clicks": 136,
+        "gmv_usd": 54.44,
+        "carts": null,
+        "purchase_per_click": 0.058823529411764705
+      },
+      {
+        "country": "匈牙利",
+        "purchases": 5,
+        "impressions": 2062,
+        "clicks": 105,
+        "gmv_usd": 38.97,
+        "carts": null,
+        "purchase_per_click": 0.047619047619047616
+      },
+      {
+        "country": "西班牙",
+        "purchases": 6,
+        "impressions": 3129,
+        "clicks": 128,
+        "gmv_usd": 33.02,
+        "carts": null,
+        "purchase_per_click": 0.046875
+      },
+      {
+        "country": "法国",
+        "purchases": 11,
+        "impressions": 4929,
+        "clicks": 199,
+        "gmv_usd": 96.92,
+        "carts": null,
+        "purchase_per_click": 0.05527638190954774
+      },
+      {
+        "country": "俄罗斯",
+        "purchases": 0,
+        "impressions": 7106,
+        "clicks": 162,
+        "gmv_usd": 0,
+        "carts": null,
+        "purchase_per_click": 0.0
+      },
+      {
+        "country": "波兰",
+        "purchases": 8,
+        "impressions": 3436,
+        "clicks": 144,
+        "gmv_usd": 62.91,
+        "carts": null,
+        "purchase_per_click": 0.05555555555555555
+      },
+      {
+        "country": "瑞典",
+        "purchases": 11,
+        "impressions": 3256,
+        "clicks": 149,
+        "gmv_usd": 53.45,
+        "carts": null,
+        "purchase_per_click": 0.0738255033557047
+      },
+      {
+        "country": "英国",
+        "purchases": 32,
+        "impressions": 4916,
+        "clicks": 297,
+        "gmv_usd": 171.41,
+        "carts": null,
+        "purchase_per_click": 0.10774410774410774
+      },
+      {
+        "country": "意大利",
+        "purchases": 6,
+        "impressions": 1575,
+        "clicks": 91,
+        "gmv_usd": 52.95,
+        "carts": null,
+        "purchase_per_click": 0.06593406593406594
+      },
+      {
+        "country": "乌兹别克斯坦",
+        "purchases": 1,
+        "impressions": 3803,
+        "clicks": 135,
+        "gmv_usd": 9.99,
+        "carts": null,
+        "purchase_per_click": 0.007407407407407408
+      },
+      {
+        "country": "德国",
+        "purchases": 17,
+        "impressions": 6781,
+        "clicks": 305,
+        "gmv_usd": 108.38,
+        "carts": null,
+        "purchase_per_click": 0.05573770491803279
+      }
+    ],
+    "d28": [
+      {
+        "country": "俄罗斯",
+        "purchases": 3,
+        "impressions": 23135,
+        "clicks": 674,
+        "gmv_usd": 23.97,
+        "carts": null,
+        "purchase_per_click": 0.004451038575667656
+      },
+      {
+        "country": "法国",
+        "purchases": 21,
+        "impressions": 14307,
+        "clicks": 625,
+        "gmv_usd": 163.49,
+        "carts": null,
+        "purchase_per_click": 0.0336
+      },
+      {
+        "country": "匈牙利",
+        "purchases": 14,
+        "impressions": 5723,
+        "clicks": 348,
+        "gmv_usd": 131.98,
+        "carts": null,
+        "purchase_per_click": 0.040229885057471264
+      },
+      {
+        "country": "英国",
+        "purchases": 76,
+        "impressions": 14286,
+        "clicks": 803,
+        "gmv_usd": 377.67,
+        "carts": null,
+        "purchase_per_click": 0.09464508094645081
+      },
+      {
+        "country": "瑞典",
+        "purchases": 27,
+        "impressions": 8419,
+        "clicks": 377,
+        "gmv_usd": 158.83,
+        "carts": null,
+        "purchase_per_click": 0.07161803713527852
+      },
+      {
+        "country": "瑞士",
+        "purchases": 8,
+        "impressions": 5975,
+        "clicks": 174,
+        "gmv_usd": 57.93,
+        "carts": null,
+        "purchase_per_click": 0.04597701149425287
+      },
+      {
+        "country": "捷克",
+        "purchases": 15,
+        "impressions": 10353,
+        "clicks": 371,
+        "gmv_usd": 91.91,
+        "carts": null,
+        "purchase_per_click": 0.04043126684636118
+      },
+      {
+        "country": "波兰",
+        "purchases": 16,
+        "impressions": 9658,
+        "clicks": 412,
+        "gmv_usd": 136.86,
+        "carts": null,
+        "purchase_per_click": 0.038834951456310676
+      },
+      {
+        "country": "西班牙",
+        "purchases": 10,
+        "impressions": 9047,
+        "clicks": 353,
+        "gmv_usd": 52.52,
+        "carts": null,
+        "purchase_per_click": 0.028328611898016998
+      },
+      {
+        "country": "德国",
+        "purchases": 44,
+        "impressions": 22407,
+        "clicks": 987,
+        "gmv_usd": 280.31,
+        "carts": null,
+        "purchase_per_click": 0.044579533941236066
+      },
+      {
+        "country": "意大利",
+        "purchases": 10,
+        "impressions": 4328,
+        "clicks": 405,
+        "gmv_usd": 91.43,
+        "carts": null,
+        "purchase_per_click": 0.024691358024691357
+      },
+      {
+        "country": "荷兰",
+        "purchases": 17,
+        "impressions": 7791,
+        "clicks": 372,
+        "gmv_usd": 86.36,
+        "carts": null,
+        "purchase_per_click": 0.0456989247311828
+      },
+      {
+        "country": "乌兹别克斯坦",
+        "purchases": 2,
+        "impressions": 22037,
+        "clicks": 733,
+        "gmv_usd": 14.49,
+        "carts": null,
+        "purchase_per_click": 0.002728512960436562
+      }
+    ]
+  },
+  "country_source": "https://merchant.joom.com/panel/analytics/orders/countries",
+  "country_coverage": {
+    "d7_store_country_rows": 36,
+    "d28_store_country_rows": 39,
+    "not_all_countries": true,
+    "ukraine_missing_from_country_table": true,
+    "country_carts_available": false,
+    "caveat": "切换日期后曾观察到子行旧值残留；已刷新页面重新展开三店，最终7天数据来自刷新后。国家行不覆盖全店合计，缺失国家不记0。"
+  },
+  "products": {
+    "source": "https://merchant.joom.com/panel/analytics/products",
+    "window": [
+      "2026-11-20",
+      "2026-11-26"
+    ],
+    "visible_rows_read": 500,
+    "selection": "默认购买次数排名500行；保留重点32行",
+    "selected_metrics": {
+      "6a8e93db439ebe0137e1f261": {
+        "purchases": 8,
+        "sales_units": 9,
+        "impressions": 1808,
+        "clicks": 56,
+        "carts": 17
+      },
+      "6a87c67efa1f4801e8bb33b3": {
+        "purchases": 6,
+        "sales_units": 6,
+        "impressions": 881,
+        "clicks": 34,
+        "carts": 8
+      },
+      "6ad07a3a303ef201d397d0cc": {
+        "purchases": 5,
+        "sales_units": 5,
+        "impressions": 179,
+        "clicks": 32,
+        "carts": 14
+      },
+      "6aaa83a2fb5605019bbfb9c9": {
+        "purchases": 5,
+        "sales_units": 5,
+        "impressions": 1239,
+        "clicks": 107,
+        "carts": 24
+      },
+      "6a8e23aef788ec01b9b32142": {
+        "purchases": 5,
+        "sales_units": 5,
+        "impressions": 1017,
+        "clicks": 75,
+        "carts": 23
+      },
+      "6aefde971b779d01d3d01111": {
+        "purchases": 4,
+        "sales_units": 4,
+        "impressions": 89,
+        "clicks": 30,
+        "carts": 16
+      },
+      "6ac4e7d566bc81018cd91fa2": {
+        "purchases": 4,
+        "sales_units": 4,
+        "impressions": 2165,
+        "clicks": 154,
+        "carts": 19
+      },
+      "6aa1166ced97a90165b916c2": {
+        "purchases": 4,
+        "sales_units": 4,
+        "impressions": 458,
+        "clicks": 43,
+        "carts": 10
+      },
+      "6a87c6a5fa1f4801e8bb36ec": {
+        "purchases": 4,
+        "sales_units": 4,
+        "impressions": 576,
+        "clicks": 20,
+        "carts": 5
+      },
+      "6acb1556209fdc01301e852b": {
+        "purchases": 3,
+        "sales_units": 3,
+        "impressions": 279,
+        "clicks": 35,
+        "carts": 4
+      },
+      "6a85abb71fe9fe0103bd458d": {
+        "purchases": 3,
+        "sales_units": 3,
+        "impressions": 1116,
+        "clicks": 48,
+        "carts": 8
+      },
+      "6a8c5ad5535d350144b5e91a": {
+        "purchases": 2,
+        "sales_units": 2,
+        "impressions": 58,
+        "clicks": 9,
+        "carts": 3
+      },
+      "6a844ff5f5f49401f2c57cb8": {
+        "purchases": 2,
+        "sales_units": 2,
+        "impressions": 1076,
+        "clicks": 47,
+        "carts": 16
+      },
+      "6a844e24312d3d019e785eed": {
+        "purchases": 2,
+        "sales_units": 2,
+        "impressions": 9,
+        "clicks": 3,
+        "carts": 2
+      },
+      "6acb84c3ea271001b5e62c86": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 209,
+        "clicks": 23,
+        "carts": 4
+      },
+      "6acb848bea271001b5e628ae": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 110,
+        "clicks": 13,
+        "carts": 2
+      },
+      "6aba59d7f8dad801a1e28aff": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 182,
+        "clicks": 18,
+        "carts": 2
+      },
+      "6aba58eb5ef7d90176397e63": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 70,
+        "clicks": 5,
+        "carts": 3
+      },
+      "6aad547abaf5a401f56aeddf": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 280,
+        "clicks": 21,
+        "carts": 5
+      },
+      "6aad3c73fb803b01aabdbf08": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 39,
+        "clicks": 8,
+        "carts": 3
+      },
+      "6aad3c05572aa0016f88e8b4": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 1174,
+        "clicks": 65,
+        "carts": 9
+      },
+      "6a9913389afb930121412339": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 79,
+        "clicks": 4,
+        "carts": 2
+      },
+      "6a8e93bd17a6590152d59f47": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 97,
+        "clicks": 10,
+        "carts": 1
+      },
+      "6a868a318809ae01f99f4373": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 3576,
+        "clicks": 9,
+        "carts": 7
+      },
+      "6a8555fc22882d01e960880d": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 895,
+        "clicks": 25,
+        "carts": 5
+      },
+      "6a847121c0b112015bfa29b5": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 191,
+        "clicks": 9,
+        "carts": 2
+      },
+      "6a844efff5f49401f2c577b3": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 429,
+        "clicks": 9,
+        "carts": 4
+      },
+      "6af2725f91f35a019a244aea": {
+        "purchases": 0,
+        "sales_units": 0,
+        "impressions": 17,
+        "clicks": 13,
+        "carts": 4
+      },
+      "6af26eae91f35a019a24246a": {
+        "purchases": 0,
+        "sales_units": 0,
+        "impressions": 185,
+        "clicks": 23,
+        "carts": 9
+      },
+      "6aefe7607da39a01738b1f87": {
+        "purchases": 0,
+        "sales_units": 0,
+        "impressions": 30,
+        "clicks": 15,
+        "carts": 5
+      },
+      "6aefdeef1b779d01d3d01325": {
+        "purchases": 0,
+        "sales_units": 0,
+        "impressions": 37,
+        "clicks": 17,
+        "carts": 5
+      },
+      "6ad07ab3303ef201d397e7ce": {
+        "purchases": 0,
+        "sales_units": 0,
+        "impressions": 52,
+        "clicks": 7,
+        "carts": 3
+      }
+    },
+    "post_change_effect": null
+  },
+  "product_overview": {
+    "all": 6154,
+    "active": 3435,
+    "unpublished": 3,
+    "restricted": 2716,
+    "needs_improvement": 2276,
+    "out_of_stock": 0,
+    "price_jump": 2,
+    "price_jump_risk": 61,
+    "eu_blocked": 3056,
+    "eu_available": 3080,
+    "ip_region_blocked": 3061,
+    "ip_region_available": 3075,
+    "overlap_note": "非互斥计数，不相加"
+  },
+  "product_tracking": [
+    {
+      "id": "6aaa83a2fb5605019bbfb9c9",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": {
+        "purchases": 5,
+        "sales_units": 5,
+        "impressions": 1239,
+        "clicks": 107,
+        "carts": 24
+      },
+      "metrics_missing_reason": null,
+      "current_run_changes": false
+    },
+    {
+      "id": "6a844ff5f5f49401f2c57cb8",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": {
+        "purchases": 2,
+        "sales_units": 2,
+        "impressions": 1076,
+        "clicks": 47,
+        "carts": 16
+      },
+      "metrics_missing_reason": null,
+      "current_run_changes": false
+    },
+    {
+      "id": "6a9d3659018d89019e5b223f",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6aaa9d193f35da0146b4137e",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6a9c2ac53f8ce801f4d022c1",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6a844e24312d3d019e785eed",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": {
+        "purchases": 2,
+        "sales_units": 2,
+        "impressions": 9,
+        "clicks": 3,
+        "carts": 2
+      },
+      "metrics_missing_reason": null,
+      "current_run_changes": false
+    },
+    {
+      "id": "6a868a318809ae01f99f4373",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "在售",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 3576,
+        "clicks": 9,
+        "carts": 7
+      },
+      "metrics_missing_reason": null,
+      "current_run_changes": false
+    },
+    {
+      "id": "6acb84c3ea271001b5e62c86",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 209,
+        "clicks": 23,
+        "carts": 4
+      },
+      "metrics_missing_reason": null,
+      "current_run_changes": false
+    },
+    {
+      "id": "6aba11f93296da01504106d5",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6aaaa454117009011e8406ee",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6a844efff5f49401f2c577b3",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 429,
+        "clicks": 9,
+        "carts": 4
+      },
+      "metrics_missing_reason": null,
+      "current_run_changes": false
+    },
+    {
+      "id": "6aad3c16572aa0016f88ec15",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6aaaa4403f35da0146b464fe",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": true,
+      "published_date": "2026-11-26",
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false,
+      "verification": "巴萨短袖新标题、单件包装与尺码表已在售；此前没有在售版本的状态已过时。",
+      "active_url": "https://merchant.joom.com/panel/products/6aaaa4403f35da0146b464fe/active",
+      "followup_due_dates": [
+        "2026-11-29",
+        "2026-12-03",
+        "2026-12-10"
+      ]
+    },
+    {
+      "id": "6aca4e88c936e8010af8fb45",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6aaa9d48117009011e83bd72",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6acb1556209fdc01301e852b",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": {
+        "purchases": 3,
+        "sales_units": 3,
+        "impressions": 279,
+        "clicks": 35,
+        "carts": 4
+      },
+      "metrics_missing_reason": null,
+      "current_run_changes": false
+    },
+    {
+      "id": "6aba59d7f8dad801a1e28aff",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 182,
+        "clicks": 18,
+        "carts": 2
+      },
+      "metrics_missing_reason": null,
+      "current_run_changes": false
+    },
+    {
+      "id": "6aaa9da23f35da0146b41b77",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6acb8578c936e8010a0b726e",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6af26eae91f35a019a24246a",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": {
+        "purchases": 0,
+        "sales_units": 0,
+        "impressions": 185,
+        "clicks": 23,
+        "carts": 9
+      },
+      "metrics_missing_reason": null,
+      "current_run_changes": false
+    },
+    {
+      "id": "6acb848bea271001b5e628ae",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 110,
+        "clicks": 13,
+        "carts": 2
+      },
+      "metrics_missing_reason": null,
+      "current_run_changes": false
+    },
+    {
+      "id": "6ab0de9efba191018889abaf",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6a9bf7e53f8ce801f4cec087",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6a847121c0b112015bfa29b5",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 191,
+        "clicks": 9,
+        "carts": 2
+      },
+      "metrics_missing_reason": null,
+      "current_run_changes": false
+    },
+    {
+      "id": "6a8e93bd17a6590152d59f47",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 97,
+        "clicks": 10,
+        "carts": 1
+      },
+      "metrics_missing_reason": null,
+      "current_run_changes": false
+    },
+    {
+      "id": "6abdb3b8f4213201673d5ca2",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6ab0de7e3da82a014a5b5217",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6aad47c3c423af01296b808d",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6aad3c73fb803b01aabdbf08",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 39,
+        "clicks": 8,
+        "carts": 3
+      },
+      "metrics_missing_reason": null,
+      "current_run_changes": false
+    },
+    {
+      "id": "6aba58eb5ef7d90176397e63",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品诊断/2026-11-26/新30款优化/提交计划.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 70,
+        "clicks": 5,
+        "carts": 3
+      },
+      "metrics_missing_reason": null,
+      "current_run_changes": false
+    },
+    {
+      "id": "6acacbe8c936e8010a00028b",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6aaa9dc0df1875012fb9d7b4",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6aaa83d0fb5605019bbfbdb9",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6ac2453ee6eb45016fa3507f",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6a9670b0838e7601026c9c92",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "在售",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6a8555fc22882d01e960880d",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 895,
+        "clicks": 25,
+        "carts": 5
+      },
+      "metrics_missing_reason": null,
+      "current_run_changes": false
+    },
+    {
+      "id": "6a8b9573ab1469014ebf1813",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6ab9d78178409e01c28d548a",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6a9d41b23f8ce801f4da5a56",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "在售",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6a9913389afb930121412339",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "在售",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 79,
+        "clicks": 4,
+        "carts": 2
+      },
+      "metrics_missing_reason": null,
+      "current_run_changes": false
+    },
+    {
+      "id": "6a8c5ad5535d350144b5e91a",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "在售",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": {
+        "purchases": 2,
+        "sales_units": 2,
+        "impressions": 58,
+        "clicks": 9,
+        "carts": 3
+      },
+      "metrics_missing_reason": null,
+      "current_run_changes": false
+    },
+    {
+      "id": "6aca2186545d2a013047ebfd",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "在售",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6aaa9d243f35da0146b4155a",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6a87c669fa1f4801e8bb31fe",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "在售",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6a87c6eb35e86a010857c9b7",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6aca4f01c936e8010af90676",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6abf6d2fe037ee011e75d4dc",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6a842f66e32015012461bc44",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": true,
+      "published_date": "2026-11-26",
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false,
+      "verification": "描述Material: Polyester；属性Material: polyester，原棉/涤纶冲突已修正。",
+      "active_url": "https://merchant.joom.com/panel/products/6a842f66e32015012461bc44/active",
+      "followup_due_dates": [
+        "2026-11-29",
+        "2026-12-03",
+        "2026-12-10"
+      ]
+    },
+    {
+      "id": "6aad3c05572aa0016f88e8b4",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 1174,
+        "clicks": 65,
+        "carts": 9
+      },
+      "metrics_missing_reason": null,
+      "current_run_changes": false
+    },
+    {
+      "id": "6a9d63aed2a23f016e4359ed",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "在售",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": null,
+      "metrics_missing_reason": "未在已读取500行排名中匹配；不能认定为0",
+      "current_run_changes": false
+    },
+    {
+      "id": "6ac4e7d566bc81018cd91fa2",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom四款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": {
+        "purchases": 4,
+        "sales_units": 4,
+        "impressions": 2165,
+        "clicks": 154,
+        "carts": 19
+      },
+      "metrics_missing_reason": null,
+      "current_run_changes": false
+    },
+    {
+      "id": "6a85abb71fe9fe0103bd458d",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom四款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": {
+        "purchases": 3,
+        "sales_units": 3,
+        "impressions": 1116,
+        "clicks": 48,
+        "carts": 8
+      },
+      "metrics_missing_reason": null,
+      "current_run_changes": false
+    },
+    {
+      "id": "6aad547abaf5a401f56aeddf",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom四款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": true,
+      "published_date": "2026-11-26",
+      "post_change_effect": null,
+      "metrics_d7": {
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 280,
+        "clicks": 21,
+        "carts": 5
+      },
+      "metrics_missing_reason": null,
+      "current_run_changes": false,
+      "verification": "短袖标题、短袖描述与移除异常袖长已生效；叶子类目仍为Hoodies & Sweatshirts (kids unisex)，类目问题未解决。",
+      "active_url": "https://merchant.joom.com/panel/products/6aad547abaf5a401f56aeddf/active",
+      "followup_due_dates": [
+        "2026-11-29",
+        "2026-12-03",
+        "2026-12-10"
+      ]
+    },
+    {
+      "id": "6ad07ab3303ef201d397e7ce",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom四款调整/执行核验.json"
+      ],
+      "has_active_version": true,
+      "list_status": "在售",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": {
+        "purchases": 0,
+        "sales_units": 0,
+        "impressions": 52,
+        "clicks": 7,
+        "carts": 3
+      },
+      "metrics_missing_reason": null,
+      "current_run_changes": false
+    },
+    {
+      "id": "6af2725f91f35a019a244aea",
+      "historical_sources": [
+        "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/104100.json"
+      ],
+      "has_active_version": true,
+      "list_status": "待优化",
+      "current_edit_published": null,
+      "published_date": null,
+      "post_change_effect": null,
+      "metrics_d7": {
+        "purchases": 0,
+        "sales_units": 0,
+        "impressions": 17,
+        "clicks": 13,
+        "carts": 4
+      },
+      "metrics_missing_reason": null,
+      "current_run_changes": false
+    }
+  ],
+  "tracking_coverage": {
+    "list_checked": 55,
+    "active_exists": 55,
+    "needs_improvement": 46,
+    "list_active": 9,
+    "specific_current_edit_live_verified": 3,
+    "older_history_not_fully_rechecked": true
+  },
+  "health": {
+    "source": "https://merchant.joom.com/panel/stores",
+    "captured_at": "2026-11-27T03:47:14.911Z",
+    "stores": [
+      {
+        "store": "Nineteen Wear",
+        "status": "活性",
+        "performance": "未知",
+        "orders_last30": 219,
+        "cancel_rate": 0.012,
+        "quality_refund_rate": 0,
+        "orders_over10_cancel_rate": 0,
+        "orders_over10_quality_refund_rate": 0,
+        "active_products": 1629,
+        "all_products": 2896,
+        "product_limit": 3000,
+        "followers": 5,
+        "rating": 3.3
+      },
+      {
+        "store": "jh",
+        "status": "活性",
+        "performance": "未知",
+        "orders_last30": 22,
+        "cancel_rate": 0,
+        "quality_refund_rate": 0,
+        "orders_over10_cancel_rate": 0,
+        "orders_over10_quality_refund_rate": 0,
+        "active_products": 529,
+        "all_products": 838,
+        "product_limit": 3000,
+        "followers": 0,
+        "rating": 2.5
+      },
+      {
+        "store": "jwh second",
+        "status": "活性",
+        "performance": "未知",
+        "orders_last30": 123,
+        "cancel_rate": 0,
+        "quality_refund_rate": 0,
+        "orders_over10_cancel_rate": 0,
+        "orders_over10_quality_refund_rate": 0,
+        "active_products": 1277,
+        "all_products": 2420,
+        "product_limit": 3000,
+        "followers": 0,
+        "rating": 1.5
+      }
+    ],
+    "caveats": [
+      "表现字段为未知，不能报为健康良好",
+      "质量退款率与56天全部原因退款率口径不同",
+      "评分评价样本数本轮未读取",
+      "订单取消率、质量退款率的官方评估窗口未核实；不按30天订单列推定"
+    ]
+  },
+  "refunds": {
+    "window": [
+      "2026-10-01",
+      "2026-11-25"
+    ],
+    "updated_label": "2026年11月26日 13:26:42",
+    "rows": [
+      {
+        "store": "Nineteen Wear",
+        "approved": 415,
+        "approved_gmv": 2037.41,
+        "refunded": 19,
+        "refund_gmv": 87.84,
+        "refund_rate": 0.0458
+      },
+      {
+        "store": "jwh second",
+        "approved": 127,
+        "approved_gmv": 935.45,
+        "refunded": 3,
+        "refund_gmv": 19.99,
+        "refund_rate": 0.0236
+      },
+      {
+        "store": "jh",
+        "approved": 26,
+        "approved_gmv": 304,
+        "refunded": 1,
+        "refund_gmv": 10,
+        "refund_rate": 0.0385
+      }
+    ],
+    "reason_detail": null
+  },
+  "fulfillment": {
+    "pending": 18,
+    "awaiting_tracking": 63,
+    "about_to_cancel": 0,
+    "pending_rows_read": 18,
+    "remaining_raw_values": [
+      189,
+      188,
+      187,
+      187,
+      185,
+      184,
+      183,
+      183,
+      181,
+      156,
+      155,
+      154,
+      154,
+      152,
+      152,
+      152,
+      147,
+      124
+    ],
+    "remaining_unit": null,
+    "pending_ukraine_orders": 1,
+    "rolling7_orders": 144,
+    "previous_rolling7_orders": 94,
+    "rolling7_cancelled": 2,
+    "previous_rolling7_cancelled": 0,
+    "note": "订单状态与最新完整日国家统计不同窗口；乌克兰有1笔当前待处理订单，不能说完全无成交。"
+  },
+  "mercadolibre": {
+    "source": "https://sellers.mercadolibre.com/sales-summary",
+    "status": "login_required",
+    "account": null,
+    "excluded": [
+      "UY"
+    ],
+    "markets": {
+      "MX": {
+        "metrics": null,
+        "reason": "login_required"
+      },
+      "BR": {
+        "metrics": null,
+        "reason": "login_required"
+      },
+      "AR": {
+        "metrics": null,
+        "reason": "login_required"
+      },
+      "CL": {
+        "metrics": null,
+        "reason": "login_required"
+      },
+      "CO": {
+        "metrics": null,
+        "reason": "login_required"
+      }
+    }
+  },
+  "profit_break_even_acos": null,
+  "profit_note": "缺匹配结算、费用、汇率及退款，不用GMV或广告POGS直接推定利润。",
+  "recommendations": [
+    {
+      "id": "joom-country-fr-ru-20261127",
+      "priority": "P1",
+      "status": "观察中/建议未执行",
+      "scope": "国家与店铺",
+      "reason": "英国297点击32购买；法国199/11；俄罗斯162/0。二店德国150/8，jh德国36/0，国家表现不可直接套用所有店铺。",
+      "action": "优先检查英法德瑞荷可售商品的到手价、配送及尺码；俄/乌兹先查地区限制、结账和物流，不根据高点击自动扩量。",
+      "review": "3天/7天复查同口径；国家加购缺失，审美原因未确认。"
+    },
+    {
+      "id": "joom-mainstore-ctr-20261127",
+      "priority": "P1",
+      "status": "建议未执行",
+      "scope": "Nineteen Wear",
+      "reason": "28天曝光139183对110414，点击4693对5053，CTR3.37%对4.58%；7天购买已回升。",
+      "action": "先筛高曝光低点击且低销量商品，检查主图、标题、价格和目标国家；一次小批测试，保留高销量款。",
+      "review": "以实际上线日为起点观察3/7/14天；同步区分广告迁移影响。"
+    },
+    {
+      "id": "joom-cart-products-review-20261127",
+      "priority": "P1",
+      "status": "观察中/建议未执行",
+      "scope": "Huntrix/AllSaints/Montirex/KATSEYE四款",
+      "reason": "7天分别23/9/0、15/5/0、17/5/0、13/4/0（点击/加购/购买）。",
+      "action": "优先核对可售尺码、地区限制、实物信息、到手价与配送；近期改过的款等待完整观察期，不连续改文案。",
+      "review": "3天复查新增购买；3/7/14天根据真实在售生效时间比较，低样本不判定失败。"
+    },
+    {
+      "id": "joom-tee-category-6aad547abaf5a401f56aeddf",
+      "priority": "P1",
+      "status": "部分修复已生效/类目未解决",
+      "scope": "短袖尾号eddf",
+      "reason": "在售版本11/26发布，短袖标题描述正确，类目仍是卫衣。",
+      "action": "申请或通过后台允许流程修正至童装T恤类目；不再修改已正确的短袖信息。",
+      "review": "类目修正后重开在售版本核验；本轮未提交或联系客服。"
+    },
+    {
+      "id": "joom-refunds-review-20261127",
+      "priority": "P1",
+      "status": "观察中/建议未执行",
+      "scope": "退款与评分",
+      "reason": "NW56天19/415退款4.58%，店铺取消率1.2%；二店评分1.5，评价样本数未核。",
+      "action": "按退款原因和商品定位，查看低分评价内容，再决定尺码、质量或物流修复。",
+      "review": "3天；不能将滚动退款计数差当作当日新增退款，也不能仅凭评分推断质量问题。"
+    },
+    {
+      "id": "joom-fulfillment-20261127",
+      "priority": "P1",
+      "status": "建议未执行",
+      "scope": "18待处理/63待上网",
+      "reason": "界面即将取消0；18待处理全部读取，剩余时效原始数字124至189，单位未确认。",
+      "action": "先按剩余时效升序处理，核对63笔待上网的交运扫描；不得仅凭待上网数量认定逾期。",
+      "review": "当天；当前未代发货、取消订单或承诺买家送达时间。"
+    },
+    {
+      "id": "joom-catalog-restrictions-20261127",
+      "priority": "P2",
+      "status": "建议未执行",
+      "scope": "商品可售范围",
+      "reason": "6154商品、3435在售、2716限售、2276待优化；EU阻止3056与IP地区阻止3061有重叠。",
+      "action": "先处理有点击加购商品的实际限制原因；不批量删除商品，不将地区限制等同全球下架。",
+      "review": "先完成限制原因和材料核对，再评估国家放量。"
+    },
+    {
+      "id": "joom-top-products-preserve-20261127",
+      "priority": "P2",
+      "status": "观察中/建议未执行",
+      "scope": "高销量商品",
+      "reason": "NBHD7天56点击17加购8购买；CR7套装107点击24加购5购买。",
+      "action": "保留当前商品内容，优先保障尺码供给和履约；广告沿用本日广告报告观察建议。",
+      "review": "本次未提高预算。全CPA转CPM已由此前用户授权执行；不能继续沿用旧CPA建议。"
+    },
+    {
+      "id": "ml-store-login-20261127",
+      "priority": "P1",
+      "status": "需恢复登录",
+      "scope": "MX/BR/AR/CL/CO，不含UY",
+      "reason": "销售汇总跳转登录页，尚未确认当前账号。",
+      "action": "登录恢复后按国家分别读取店铺数据，保留数据缺失，不填零。",
+      "review": "登录恢复后；此前登录页面已保留。"
+    }
+  ],
+  "related_ad_report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-27/113432.md",
+  "migration_execution": "/Users/didi/Desktop/s_test/shop_test/知识库/执行记录/广告/2026-11-27/CPA转CPM-110041/执行结果.json",
+  "missing": [
+    "国家加购",
+    "国家报表未展示的国家及同期对照",
+    "完整类目业绩排名",
+    "全部历史优化商品逐项在售核验",
+    "3/7/14天净优化增量",
+    "63待上网逐单扫描详情",
+    "退款原因和评价文本",
+    "平台统计时区",
+    "美客多五国全部经营指标"
+  ]
+}

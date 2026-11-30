@@ -77,7 +77,16 @@ export class TemplateDecisionService {
       throw new TemplateDecisionError('没有可以撤销的记录', 409);
     }
     if (!sameState(snapshot(record), target.after)) throw new TemplateDecisionError('这件商品之后又被修改过，不能撤销', 409);
+    const collected = target.before.collectedImages ? {
+      ...record.collected,
+      images: target.before.collectedImages,
+      variants: record.collected.variants.map((variant, index) => ({
+        ...variant,
+        image: target.before.collectedVariantImages?.[index],
+      })),
+    } : undefined;
     const restored = this.repo.update(id, {
+      ...(collected ? { collected } : {}),
       templateId: target.before.templateId,
       templateConfirmed: target.before.templateConfirmed,
       status: target.before.status,

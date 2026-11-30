@@ -1,0 +1,66 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0G465RSY4",
+  "sourceProductId": "B0G465RSY4",
+  "title": "STAR WARS Boys Star Wars the Mandalorian and Grogu Bounty Hunter Zip Hoodie Mineral Wash Fleece Youth",
+  "description": "The hunt is on. This Star Wars The Mandalorian Bounty Hunter Zip Hoodie is made for boys who follow The Way. Made from a fleece blend of 60% cotton and 40% polyester with a soft hand screen printed finish, the hoodie features a Mandalorian Bounty Hunter chest graphic and matching sleeve lettering on a mineral wash base that gives each piece a unique look. The full-length zip and attached hood make it a garment suitable for everything from autumn to spring. Officially licensed Star Wars apparel. Available in sizes S to Youth XL. Machine wash cold.",
+  "images": [
+    "https://m.media-amazon.com/images/I/81oP7io5hyL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81CmJSQm6xL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/713UUFY8UnL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81wjIA6JcoL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91-t9VEsQsL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41jk950SXnL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41665K5i86L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41EtEM4IrML._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41or2PY9y-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51hFDR9umwL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 43.41,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0G465RSY4",
+      "options": {
+        "Size": "XL",
+        "Color": "Kastanienbraun"
+      },
+      "price": 43.41,
+      "image": "https://m.media-amazon.com/images/I/81oP7io5hyL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "14 Aug 2026",
+    "Manufacturer ": "Star Wars",
+    "ASIN ": "B0HF76BZ84",
+    "Item model number ": "RWMD0012-90345050",
+    "Department ": "Boy's"
+  },
+  "store": {
+    "name": "Star Wars",
+    "url": "https://www.amazon.de/-/en/stores/StarWars/page/FE241724-D295-4A02-B0ED-38C3E80F8161?lp_asin=B0G465RSY4&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 1,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n60% Baumwolle, 40% Polyester\nCare instructions\nMaschinenwäsche\nNeck style\nCrew Neck\nSleeve type\nLangarm\nAbout this item\nOffizielles Lizenzprodukt: Dies ist ein offiziell lizenzierter Star Wars The Mandalorian Zip Hoodie für Jungen, die von The Way leben, mit einer Bounty Hunter Charakter-Grafik auf der Brust und Bounty Hunter Schriftzug entlang des Ärmels\nStoff: Hergestellt aus 60 % Baumwolle und 40 % Polyester-Fleece für ein weiches, angenehmes Handgefühl, das nach dem Tragen standhält\nPassform und Konstruktion: Kapuzenpullover mit Reißverschluss in Standard-Passform mit durchgehendem Reißverschluss vorne und angenähter Kapuze; weicher Hand-Siebdruck-Grafik verleiht dem Kleidungsstück einen erstklassigen lizenzierten Look\nGrafisches Detail: Verfügt über eine Mandalorianische Bounty Hunter-Grafik auf der Brust und Bounty Hunter-Schriftzug auf dem linken Ärmel; Mineralwaschung verleiht jedem Hoodie einen einzigartigen, getragenen Look\nPflege und Größe: Maschinenwäsche kalt, erhältlich in den Größen S bis Jugend XL; fällt normal aus\nSee more\nAbout this item",
+    "observedAt": "2026-11-27T07:57:29.591Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0G465RSY4",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/81oP7io5hyL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0G465RSY4?th=1&psc=1",
+    "observedExtraDescription": "The hunt is on. This Star Wars The Mandalorian Bounty Hunter Zip Hoodie is made for boys who follow The Way. Made from a fleece blend of 60% cotton and 40% polyester with a soft hand screen printed finish, the hoodie features a Mandalorian Bounty Hunter chest graphic and matching sleeve lettering on a mineral wash base that gives each piece a unique look. The full-length zip and attached hood make it a garment suitable for everything from autumn to spring. Officially licensed Star Wars apparel. Available in sizes S to Youth XL. Machine wash cold.",
+    "observedSelectedColor": "Kastanienbraun",
+    "observedSelectedSize": "XL",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 1,
+    "normalPageObserved": true
+  }
+}

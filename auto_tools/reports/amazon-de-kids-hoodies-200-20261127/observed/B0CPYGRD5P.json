@@ -1,0 +1,68 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0CPYGRD5P",
+  "sourceProductId": "B0CPYGRD5P",
+  "title": "NAME IT Girls' Organic Cotton Hoodie",
+  "description": "Sweat Fille Name It Fobirte Sweatshirt in Grau für Freizeit und Sport. Die Sportbekleidung der Marke Name it hat für jeden Sport die richtige Ausrüstung und vereint Technologie und Komfort in jedem Kleidungsstück, ohne dabei den Stil zu vernachlässigen.",
+  "images": [
+    "https://m.media-amazon.com/images/I/51g7xC8avZL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/51g7xC8avZL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41QAOz8xjKL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 34.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0CPYGRD5P",
+      "options": {
+        "Size": "134-140",
+        "Color": "Dark Sapphire"
+      },
+      "price": 34.99,
+      "image": "https://m.media-amazon.com/images/I/51g7xC8avZL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0BZR2HP54",
+      "options": {
+        "Size": "122-128",
+        "Color": "Dark Sapphire"
+      },
+      "price": 34.99
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "6 Dec 2023",
+    "Manufacturer ": "Name it",
+    "ASIN ": "B0CPN4PBLG",
+    "Item model number ": "13213487",
+    "Department ": "Girl's",
+    "Best Sellers Rank": "2,124,559 in Fashion (See Top 100 in Fashion) 1,880 in Girls' Hoodies"
+  },
+  "store": {
+    "name": "NAME IT",
+    "url": "https://www.amazon.de/-/en/stores/Nameit/page/591D8109-F55E-46B4-BFD6-4609B8ADFB3F?lp_asin=B0CPYGRD5P&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 2,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n60% Cotton, 40% Polyester\nCare instructions\nMachine Wash\nClosure type\nPull On\nWeave type\nSmooth weave\nCountry of origin\nBangladesh\nAbout this item\n0",
+    "observedAt": "2026-11-27T08:12:04.949Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0CPYGRD5P",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/51g7xC8avZL._AC_SL1000_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0CPYGRD5P?th=1&psc=1",
+    "observedExtraDescription": "Sweat Fille Name It Fobirte Sweatshirt in Grau für Freizeit und Sport. Die Sportbekleidung der Marke Name it hat für jeden Sport die richtige Ausrüstung und vereint Technologie und Komfort in jedem Kleidungsstück, ohne dabei den Stil zu vernachlässigen.",
+    "observedSelectedColor": "Dark Sapphire",
+    "observedSelectedSize": "134-140",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 2,
+    "normalPageObserved": true
+  }
+}

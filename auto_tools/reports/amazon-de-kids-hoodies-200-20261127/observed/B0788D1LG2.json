@@ -1,0 +1,163 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0788D1LG2",
+  "sourceProductId": "B0788D1LG2",
+  "title": "adidas Boys' Stadium Full Zip Hooded Jacket",
+  "description": "The Adidas YB Stadium Fz is made of soft cotton and polyester, which provides comfort and keeps you dry and warm by wicking away sweat. It has a regular fit for perfect balance of freedom of movement. It has a front, full-length zip and a lined hood for easy on and off. The cuffs and hem have a ribbed construction for durability and a snug fit. It has side pockets for extra storage when needed. The Adidas logo is on the sleeve for an authentic look.",
+  "images": [
+    "https://m.media-amazon.com/images/I/91R2SICtdFL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/915EpRedDlL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/A1bbImiiCeL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/A1ZNqIHmvUL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81tT4GFyA4L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71nNM52NJoL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51OysR63MqL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61kUheuEw0L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61u1jswIJVL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61bNCW5fD9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41b+-ST5xYL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41CJHwrV4BL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 65,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0788D1LG2",
+      "options": {
+        "Size": "140",
+        "Color": "Stadium Heather/Black"
+      },
+      "price": 65,
+      "image": "https://m.media-amazon.com/images/I/91R2SICtdFL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B07G3CVLF8",
+      "options": {
+        "Size": "164",
+        "Color": "Stadium Heather/Ash Silv"
+      },
+      "price": 65
+    },
+    {
+      "sourceSkuId": "B07DFH7R57",
+      "options": {
+        "Size": "164",
+        "Color": "Stadium Heather/Base Green"
+      },
+      "price": 65
+    },
+    {
+      "sourceSkuId": "B07DFDWM97",
+      "options": {
+        "Size": "152",
+        "Color": "Stadium Heather/Base Green"
+      },
+      "price": 65
+    },
+    {
+      "sourceSkuId": "B07DFBDKFT",
+      "options": {
+        "Size": "140",
+        "Color": "Stadium Heather/Base Green"
+      },
+      "price": 65
+    },
+    {
+      "sourceSkuId": "B07G4JT3L3",
+      "options": {
+        "Size": "176",
+        "Color": "Stadium Heather/Ash Silv"
+      },
+      "price": 65
+    },
+    {
+      "sourceSkuId": "B07DFDC8JK",
+      "options": {
+        "Size": "116",
+        "Color": "Stadium Heather/Base Green"
+      },
+      "price": 65
+    },
+    {
+      "sourceSkuId": "B07G4KFGRK",
+      "options": {
+        "Size": "116",
+        "Color": "Stadium Heather/Ash Silv"
+      },
+      "price": 65
+    },
+    {
+      "sourceSkuId": "B07DFCG189",
+      "options": {
+        "Size": "128",
+        "Color": "Stadium Heather/Base Green"
+      },
+      "price": 65
+    },
+    {
+      "sourceSkuId": "B07G39TS28",
+      "options": {
+        "Size": "140",
+        "Color": "Stadium Heather/Ash Silv"
+      },
+      "price": 65
+    },
+    {
+      "sourceSkuId": "B07DF4JNY1",
+      "options": {
+        "Size": "176",
+        "Color": "Stadium Heather/Base Green"
+      },
+      "price": 65
+    },
+    {
+      "sourceSkuId": "B07G4KCV4P",
+      "options": {
+        "Size": "128",
+        "Color": "Stadium Heather/Ash Silv"
+      },
+      "price": 65
+    },
+    {
+      "sourceSkuId": "B07G397DMX",
+      "options": {
+        "Size": "152",
+        "Color": "Stadium Heather/Ash Silv"
+      },
+      "price": 65
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "29.2 x 21.4 x 4 cm; 399.16 g",
+    "Date First Available ": "14 Dec 2017",
+    "Manufacturer ": "adidas",
+    "ASIN ": "B0788D1LG2",
+    "Item model number ": "CW9309",
+    "Country of origin ": "Germany",
+    "Department ": "Boy's",
+    "Customer reviews": "3.6 3.6 out of 5 stars (4) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 13,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n74% Cotton, 26% Polyester\nCare instructions\nHand Wash Only\nCountry of origin\nGermany\nAbout this item\nMade of soft cotton and polyester that provides comfort and keeps you dry and warm by wicking away sweat\nIt has a regular fit for perfect balance of freedom of movement\nIt has a front full zip and lined hood for easy on and off\nThe cuffs and hem have a ribbed construction for durability and a snug fit\nIt has side pockets for additional storage when needed",
+    "observedAt": "2026-11-27T08:10:08.398Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0788D1LG2",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/91R2SICtdFL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0788D1LG2?th=1&psc=1",
+    "observedExtraDescription": "The Adidas YB Stadium Fz is made of soft cotton and polyester, which provides comfort and keeps you dry and warm by wicking away sweat. It has a regular fit for perfect balance of freedom of movement. It has a front, full-length zip and a lined hood for easy on and off. The cuffs and hem have a ribbed construction for durability and a snug fit. It has side pockets for extra storage when needed. The Adidas logo is on the sleeve for an authentic look.",
+    "observedSelectedColor": "Stadium Heather/Black",
+    "observedSelectedSize": "140",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 13,
+    "normalPageObserved": true
+  }
+}

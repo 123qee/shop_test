@@ -1,0 +1,29 @@
+{
+  "check": "manual image deletion follow-up",
+  "productId": "635e902b-752c-47cc-a23f-e794ea4cb9c8",
+  "auditAction": "product.image.delete",
+  "auditCreatedAt": "2026-11-29T09:06:48.703Z",
+  "imageCount": {
+    "before": 2,
+    "after": 1
+  },
+  "collectedImageCount": {
+    "before": 2,
+    "after": 1
+  },
+  "changedImageFields": [
+    "images",
+    "collectedImages",
+    "imageUrl"
+  ],
+  "nonImageFieldsChanged": [],
+  "unchangedSnapshotFields": [
+    "status",
+    "templateId",
+    "templateConfirmed",
+    "editedAt",
+    "edited",
+    "collectedVariantImages"
+  ],
+  "falsePositiveCause": "The earlier comparison treated collectedImages as a non-image field; it contains image URLs."
+}

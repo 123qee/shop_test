@@ -1,0 +1,125 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0GH2SPLXX",
+  "sourceProductId": "B0GH2SPLXX",
+  "title": "ONLY Women's Onlkita S/S Tee Cen Cs JRS Onlkita S/S Tee Cen Cs JRS (Pack of 1)",
+  "description": "Discover the ONLKITA S/S TEE CEN CS JRS from ONLY, the perfect t-shirt for the autumn season. With its casual, stylish design and comfortable cut, it is ideal for young fashion enthusiasts. The cotton blend ensures comfortable wearing properties, while the timeless look offers versatile combination options - be it with jeans or skirts. This t-shirt will quickly become a favourite piece in your wardrobe. Rely on quality and style with ONLY and enjoy every day in this fashionable essential!With cool styles that you can easily combine with favourites in your wardrobe, you will always look great at school, work and everyday life. Jersey is a soft, stretchy material that ensures maximum comfort. - Product type: T-shirt. - Neck: round neck. - Sleeves: short-sleeved. - Print: print on the front of the product. - Fit: normal cut.",
+  "images": [
+    "https://m.media-amazon.com/images/I/61WrJOIGZgL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31XcbU2fXjL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 15.27,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0GH23MC9P",
+      "options": {
+        "Size": "M",
+        "Color": "Fig"
+      },
+      "price": 15.27
+    },
+    {
+      "sourceSkuId": "B0GH2WQTCZ",
+      "options": {
+        "Size": "S",
+        "Color": "Coffee Bean"
+      },
+      "price": 15.27
+    },
+    {
+      "sourceSkuId": "B0GH2LBYHD",
+      "options": {
+        "Size": "XL",
+        "Color": "Fig"
+      },
+      "price": 15.27
+    },
+    {
+      "sourceSkuId": "B0GH2S2MSN",
+      "options": {
+        "Size": "XS",
+        "Color": "Fig"
+      },
+      "price": 15.27
+    },
+    {
+      "sourceSkuId": "B0GH2D6CN4",
+      "options": {
+        "Size": "M",
+        "Color": "Black"
+      },
+      "price": 15.27
+    },
+    {
+      "sourceSkuId": "B0GH2DB34B",
+      "options": {
+        "Size": "XL",
+        "Color": "Cloud Dancer"
+      },
+      "price": 15.27
+    },
+    {
+      "sourceSkuId": "B0GH2M3MB5",
+      "options": {
+        "Size": "L",
+        "Color": "Black"
+      },
+      "price": 15.27
+    },
+    {
+      "sourceSkuId": "B0GH2HMC9J",
+      "options": {
+        "Size": "S",
+        "Color": "Cloud Dancer"
+      },
+      "price": 15.27
+    },
+    {
+      "sourceSkuId": "B0GH2SPLXX",
+      "options": {
+        "Size": "L",
+        "Color": "Fig"
+      },
+      "price": 15.27,
+      "image": "https://m.media-amazon.com/images/I/61WrJOIGZgL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0GH2J8MJ8",
+      "options": {
+        "Size": "XS",
+        "Color": "Cloud Dancer"
+      },
+      "price": 15.27
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "15 Jan 2026",
+    "Manufacturer ": "Bestseller A/S",
+    "ASIN ": "B0GH358NL2",
+    "Item model number ": "15382230",
+    "Department ": "Women's",
+    "Best Sellers Rank": "229,421 in Fashion (See Top 100 in Fashion) 2,373 in Women's T-Shirts"
+  },
+  "store": {
+    "name": "ONLY",
+    "url": "https://www.amazon.de/-/en/stores/only/page/DDA3641F-20EC-4F5E-842C-2EBA13221527?lp_asin=B0GH2SPLXX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 10,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 100% Cotton Care instructions Machine Wash Closure type Pull On Neck style Round Neck About this item Only, Teen T-Shirt, Regular Fit, Print, Crew Neck, Short Sleeve See more About this item",
+    "observedAt": "2026-11-27T05:59:05.097Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 10,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0GH2SPLXX?th=1&psc=1",
+    "candidateCategory": "adult-short"
+  }
+}

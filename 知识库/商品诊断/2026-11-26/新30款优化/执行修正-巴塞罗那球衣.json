@@ -1,0 +1,29 @@
+{
+  "platform": "Joom",
+  "productId": "6aaaa4403f35da0146b464fe",
+  "reason": "首轮去除错误卫衣尺寸后，平台提示儿童T恤类目必填胸围且无旧在售版本；从原商品尺码图的95–165cm七行按100–160顺序映射胸围、衣长、肩宽，并从相册移除尺码表图及未核实的透气功能图。映射需供货方复核。",
+  "sourceImage": "素材/巴塞罗那原尺码图.jpg",
+  "sourceGallery": "素材/巴塞罗那球衣图册.jpg",
+  "newDescription": "Kids' Barcelona graphic short-sleeve soccer jersey with a crew neckline.\nPACKAGE: One garment.\n\nGARMENT MEASUREMENTS (cm)\nSize: 100, Bust: 64 cm, Length: 44 cm, Shoulders: 29 cm\nSize: 110, Bust: 66 cm, Length: 46 cm, Shoulders: 30 cm\nSize: 120, Bust: 68 cm, Length: 49 cm, Shoulders: 32 cm\nSize: 130, Bust: 72 cm, Length: 52 cm, Shoulders: 33 cm\nSize: 140, Bust: 76 cm, Length: 55 cm, Shoulders: 34 cm\nSize: 150, Bust: 80 cm, Length: 58 cm, Shoulders: 35 cm\nSize: 160, Bust: 84 cm, Length: 61 cm, Shoulders: 36 cm\n\nFIT: Compare these garment measurements with a similar jersey before ordering.\nCARE: Follow the garment care label.",
+  "result": {
+    "id": "6aaaa4403f35da0146b464fe",
+    "httpStatus": 200,
+    "apiCode": 0,
+    "descriptionMatches": true,
+    "extraImagesMatch": true,
+    "mainImageInvariant": true,
+    "variantInvariant": true,
+    "beforeState": "rejected",
+    "afterState": "pending",
+    "hasActiveVersion": false,
+    "review": [
+      {
+        "code": "J1103",
+        "title": "Images are being processed"
+      }
+    ],
+    "afterUpdated": "2026-11-26T09:12:15Z",
+    "imageCountBefore": 5,
+    "imageCountAfter": 3
+  }
+}

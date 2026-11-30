@@ -1,0 +1,24 @@
+{
+  "recommendation_id": "ml-ad-access-20261129",
+  "recorded_at": "2026-11-29T11:05:58.602019+08:00",
+  "event_type": "scheduled_readonly_followup",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/广告/2026-11-29/092846-ml-ad-access-20261129.json",
+  "previous_status": "需恢复登录",
+  "status": "登录受阻，数据不足",
+  "observation": {
+    "id": "ml-ad-access-20261129",
+    "scope": "MX/BR/AR/CL/CO",
+    "current": null,
+    "suggested": null,
+    "status": "登录受阻，数据不足",
+    "reason": "销售汇总再次跳邮箱登录；账号和advertiserId未核实",
+    "review": "登录恢复后从各国实际广告入口核账户归属、币种及归因",
+    "stop": "乌拉圭排除；不套Joom成本或用缺失填零",
+    "confidence": "访问状态高，效果未知"
+  },
+  "review_condition": "登录恢复后从各国实际广告入口核账户归属、币种及归因",
+  "no_new_evidence_reason": null,
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/广告/2026-11-29/110558.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/广告/2026-11-29/110558.json"
+}

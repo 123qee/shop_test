@@ -1,0 +1,49 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B01GRF79B4",
+  "sourceProductId": "B01GRF79B4",
+  "title": "adidas Boys' all-over print hooded jacket",
+  "description": "The Adidas all-over print hooded jacket for boys is made from soft fleece material. The Climalite technology wicks sweat away from the skin and transports it to the surface of the fabric. The side pockets are convenient for storing small items and the full-length zip is quick and easy to use. The figure-hugging fit and ribbed cuffs on the hem and sleeves ensure a good fit and prevent draughts from coming to the body. The Adidas logo print on the left front is an eye-catcher and rounds off the design.",
+  "images": [
+    "https://m.media-amazon.com/images/I/71N9hUFZ5jL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71zg5GH5yQL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41EfIpi9srL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41Vwcp9ZOKL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 49.8,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B01GRF79B4",
+      "options": {
+        "Size": "128",
+        "Color": "Utility Black/Black"
+      },
+      "price": 49.8,
+      "image": "https://m.media-amazon.com/images/I/71N9hUFZ5jL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {},
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 1,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedAt": "2026-11-27T08:11:29.615Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B01GRF79B4",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/71N9hUFZ5jL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B01GRF79B4?th=1&psc=1",
+    "observedExtraDescription": "Climalite wicks sweat away from the skin away\nSide pockets\nRibbed cuffs and hem; All-over graphic print\nCut with a body-conscious fit.\n› See more product details\nThe Adidas all-over print hooded jacket for boys is made from soft fleece material. The Climalite technology wicks sweat away from the skin and transports it to the surface of the fabric. The side pockets are convenient for storing small items and the full-length zip is quick and easy to use. The figure-hugging fit and ribbed cuffs on the hem and sleeves ensure a good fit and prevent draughts from coming to the body. The Adidas logo print on the left front is an eye-catcher and rounds off the design.",
+    "observedSelectedColor": "Utility Black/Black",
+    "observedSelectedSize": "128",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 1,
+    "normalPageObserved": true
+  }
+}

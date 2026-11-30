@@ -1,0 +1,80 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B08DL9GSPB",
+  "sourceProductId": "B08DL9GSPB",
+  "title": "hummel Kids hmlGo Cotton Zip Hoodie",
+  "description": "This fashionable HMLGO Kids cotton zip hoodie has everything - a roll-top drawstring collar, a full-length zip and sporty shoulder polyamide fabrics as well as a subtly printed Hummel logo.",
+  "images": [
+    "https://m.media-amazon.com/images/I/81pol53ZA0L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81dWy5tbChL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91Ae-Ycb9FL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81LCMttbopL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31N0OJOETIL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31Ix05MWM5L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31kmWB5C5oL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31TWYvOkF3L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 19.98,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B07KSBM7GL",
+      "options": {
+        "Size": "164",
+        "Color": "Evergreen"
+      },
+      "price": 19.98
+    },
+    {
+      "sourceSkuId": "B08DL9GSPB",
+      "options": {
+        "Size": "176",
+        "Color": "Cotton Candy"
+      },
+      "price": 19.98,
+      "image": "https://m.media-amazon.com/images/I/81pol53ZA0L._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B07NHCLLC5",
+      "options": {
+        "Size": "128",
+        "Color": "Navy"
+      },
+      "price": 19.98
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "25 x 20 x 8 cm; 800 g",
+    "Date First Available ": "26 Aug 2022",
+    "Manufacturer ": "Hummel (HUMBC)",
+    "ASIN ": "B0DF6RFDT6",
+    "Department ": "Unisex Kids",
+    "Best Sellers Rank": "312,486 in Fashion (See Top 100 in Fashion) 626 in Boys' Hoodies",
+    "Customer reviews": "4.6 4.6 out of 5 stars (542) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function "
+  },
+  "store": {
+    "name": "hummel",
+    "url": "https://www.amazon.de/-/en/stores/Hummel/page/3002DB9B-2074-4CA3-BA64-935CE2E5A270?lp_asin=B08DL9GSPB&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 3,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n80% cotton, 20% polyester\nCare instructions\nMachine Wash\nClosure type\nZipper\nNeck style\nHooded Neck\nCountry of origin\nIndia\nAbout this item\nMain material: sweat fabric/lining: mesh fabric\nChildren's long-sleeved hoodie (unisex) - zip\nLogo and chevrons in water based print\nNo drawstring in the hood for children's sizes\nMaterial: Lining: 100% Polyester; Main Fabric: 80% Cotton, 20% Polyester. Care: machine wash at 40°C, do not dry clean, iron at low temperature (max. 110°C), do not tumble dry, do not bleach",
+    "observedAt": "2026-11-27T06:44:30.183Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B08DL9GSPB?th=1&psc=1",
+    "observedExtraDescription": "This fashionable HMLGO Kids cotton zip hoodie has everything - a roll-top drawstring collar, a full-length zip and sporty shoulder polyamide fabrics as well as a subtly printed Hummel logo.",
+    "observedSelectedColor": "Cotton Candy",
+    "observedSelectedSize": "176",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 3,
+    "normalPageObserved": true
+  }
+}

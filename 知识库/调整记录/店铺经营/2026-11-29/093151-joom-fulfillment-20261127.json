@@ -1,0 +1,24 @@
+{
+  "recommendation_id": "joom-fulfillment-20261127",
+  "recorded_at": "2026-11-29T09:31:51.161905+08:00",
+  "event_type": "followup_blocked_manual_browser_takeover",
+  "status": "本轮未复核，保留原建议",
+  "last_known_status": "建议未执行",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/店铺经营/2026-11-27/115150-joom-fulfillment-20261127.json",
+  "business_changes_this_run": false,
+  "current_live_verification": null,
+  "observation": {
+    "id": "joom-fulfillment-20261127",
+    "priority": "P1",
+    "scope": "Joom三店待处理/待上网订单",
+    "status": "本轮未复核，保留原建议",
+    "evidence": "此前11/27经营报告18待处理、63待上网仅为旧值；11/29广告任务导航显示订单33不等于已核实待处理订单数。",
+    "action": "恢复读取后按真实倒计时升序核对待处理及物流扫描，并确认是否有即将取消订单。",
+    "expected": "避免取消和迟发",
+    "review": "恢复浏览器后首先检查，当前数量和截止时间未取得",
+    "confidence": "当前证据不足"
+  },
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/店铺经营/2026-11-29/093151.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-29/093151.json",
+  "review_condition": "用户完成登录并返回浏览器控制后复核；未执行建议不叠加，历史已生效事实不撤销"
+}

@@ -1,0 +1,96 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0CY9KHNP8",
+  "sourceProductId": "B0CY9KHNP8",
+  "title": "Maltese Dog with Heart Vintage Dog Motif Women's Men's Long Sleeve Shirt",
+  "description": "Maltese dog motif with heart for men and women. Ideal for anyone who owns a Maltese dog. The dog motif with heart is ideal for the dog mum and the dog dad. Perfect for walking your own dog.",
+  "images": [
+    "https://m.media-amazon.com/images/I/A18Zbr2L5LL._CLa%7C2140%2C2000%7CB1Vun-ol3AL.png%7C0%2C0%2C2140%2C2000%2B0.0%2C0.0%2C2140.0%2C2000.0_AC_SL1500_.png",
+    "https://m.media-amazon.com/images/I/A18Zbr2L5LL._CLa%7C2140%2C2000%7CB1Vun-ol3AL.png%7C0%2C0%2C2140%2C2000%2B0.0%2C0.0%2C2140.0%2C2000.0_AC_SX342_SY445_QL70_ML2_.png",
+    "https://m.media-amazon.com/images/I/81ue6qlIVLL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51c+qJCOWzL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 22.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "MC_Assembly_1#B078RYQ516",
+      "options": {
+        "Fit Type": "Adult Unisex",
+        "Color": "Black",
+        "Size": "XL"
+      },
+      "price": 22.99
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B078RZR8ZR",
+      "options": {
+        "Fit Type": "Adult Unisex",
+        "Color": "Black",
+        "Size": "M"
+      },
+      "price": 22.99
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B078RZNR9S",
+      "options": {
+        "Fit Type": "Adult Unisex",
+        "Color": "Black",
+        "Size": "L"
+      },
+      "price": 22.99
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B078RV2JNW",
+      "options": {
+        "Fit Type": "Adult Unisex",
+        "Color": "Black",
+        "Size": "XXL"
+      },
+      "price": 22.99
+    },
+    {
+      "sourceSkuId": "MC_Assembly_1#B078RWLY49",
+      "options": {
+        "Fit Type": "Adult Unisex",
+        "Color": "Black",
+        "Size": "S"
+      },
+      "price": 22.99
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "25.4 x 25.4 x 5.08 cm; 226.8 g",
+    "Date First Available ": "17 Mar 2024",
+    "Manufacturer ": "Malteser Hundemotive mit Herz",
+    "ASIN ": "B0CY9KHNP8",
+    "Manufacturer reference ": "Y93SMJ3F8BF",
+    "Department ": "Unisex",
+    "Best Sellers Rank": "972,734 in Fashion (See Top 100 in Fashion) 2,406 in Novelty Tank Tops"
+  },
+  "store": {
+    "name": "Brand: Malteser Hundemotive mit Herz",
+    "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Malteser+Hundemotive+mit+Herz"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 5,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "sourceImagesPreserved": true,
+    "observedCompositeImages": [
+      "https://m.media-amazon.com/images/I/A18Zbr2L5LL._CLa%7C2140%2C2000%7CB1Vun-ol3AL.png%7C0%2C0%2C2140%2C2000%2B0.0%2C0.0%2C2140.0%2C2000.0_AC_SL1500_.png",
+      "https://m.media-amazon.com/images/I/A18Zbr2L5LL._CLa%7C2140%2C2000%7CB1Vun-ol3AL.png%7C0%2C0%2C2140%2C2000%2B0.0%2C0.0%2C2140.0%2C2000.0_AC_SX342_SY445_QL70_ML2_.png"
+    ],
+    "observedProductFacts": "Material composition Plain colours: 100% cotton; mottled grey: 90% cotton, 10% polyester; all other mottled colours: 50% cotton, 50% polyester Care instructions Care instructions: machine wash cold with like colors, tumble dry low Sleeve type Long Sleeve About this item Maltese dog motif with heart for men and women. Ideal for anyone who owns a Maltese dog. The dog motif with heart is ideal for the dog mum and the dog dad. Perfect for walking your own dog. Classic cut, double stitched hem See more About this item",
+    "observedAt": "2026-11-27T03:36:12.763Z",
+    "collectionTask": "amazon-de-adults-200-20261126",
+    "browserFetchObserved": true,
+    "candidateCategory": "adult-long-sleeve",
+    "candidateGroup": "men-long-4"
+  }
+}

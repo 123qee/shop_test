@@ -1,0 +1,1004 @@
+{
+  "groupKey": "28574320:design:16",
+  "group": 16,
+  "readiness": "READY",
+  "readyToCreate": true,
+  "issues": [],
+  "payload": {
+    "CurrencyCode": "CNY",
+    "GrossWeight": 0.22,
+    "HsCode": "{\"euHsCode\":\"6208990099\",\"extendInfo\":\"{\\\"actual_hsCode\\\":\\\"6109100070\\\"}\",\"features\":{\"itemMd5Biz\":\"4c88ce3aad69d4e34f69d1a21355a97b\",\"mergeVersionBiz\":\"9\",\"hs6Biz\":\"610910\"},\"hsCode\":\"6109100070\",\"pvList\":[{\"propertyName\":\"种类\",\"valueName\":\"T恤\"},{\"propertyName\":\"适用人群\",\"valueName\":\"其他\"},{\"propertyName\":\"性别\",\"valueName\":\"男女通用\"}],\"version\":\"V2\"}",
+    "PackageHeight": 2,
+    "PackageLength": 15,
+    "PackageWidth": 15,
+    "FreightTemplateID": 50052120445,
+    "PromiseTemplateID": 0,
+    "ProductPropertys": {},
+    "DeliveryTime": "",
+    "IsPackSell": false,
+    "BaseUnit": "",
+    "AddUnit": "",
+    "AddWeight": "",
+    "ReduceStrategy": "PlaceOrderWithhold",
+    "EnableEuQualification": true,
+    "Qualifications": [
+      {
+        "Key": "textile_label",
+        "Type": "image",
+        "Value": "https://erp2-product.cnfth.com/file/C3A3A301FC54FDF65198ECA4B573B5B2/image/17649/00/28574315/8503a900765edb7a4162dc9ad01d3a50.jpg"
+      },
+      {
+        "Key": "REACH_testing_report",
+        "Type": "image",
+        "Value": ""
+      },
+      {
+        "Key": "fiber_composition",
+        "Type": "text",
+        "Value": "100% cotton"
+      }
+    ],
+    "MsrEuId": "960",
+    "ManufacturerId": 50220104,
+    "ProductUnit": null,
+    "PackageType": false,
+    "LotNum": null,
+    "BulkDiscount": null,
+    "BulkOrder": null,
+    "CategoryProperty": {
+      "CarModels": [],
+      "CategoryPropertyDetails": [
+        {
+          "InputContent": "",
+          "Unit": "",
+          "PropertyID": 2,
+          "PropertyValueId": [
+            201512802
+          ]
+        },
+        {
+          "InputContent": "",
+          "Unit": "",
+          "PropertyID": 219,
+          "PropertyValueId": [
+            9441741844
+          ]
+        },
+        {
+          "InputContent": "",
+          "Unit": "",
+          "PropertyID": 266081643,
+          "PropertyValueId": [
+            100015199
+          ]
+        },
+        {
+          "InputContent": "",
+          "Unit": "",
+          "PropertyID": 100007732,
+          "PropertyValueId": [
+            200001498
+          ]
+        },
+        {
+          "InputContent": "",
+          "Unit": "",
+          "PropertyID": 326,
+          "PropertyValueId": [
+            200000072
+          ]
+        },
+        {
+          "InputContent": "",
+          "Unit": "",
+          "PropertyID": 10,
+          "PropertyValues": [
+            {
+              "Id": 47,
+              "Percent": 100
+            }
+          ]
+        },
+        {
+          "InputContent": "",
+          "Unit": "",
+          "PropertyID": 200006489,
+          "PropertyValueId": [
+            1139
+          ]
+        },
+        {
+          "InputContent": "",
+          "Unit": "",
+          "PropertyID": 200443303,
+          "PropertyValueId": [
+            1870
+          ]
+        },
+        {
+          "InputContent": "",
+          "Unit": "",
+          "PropertyID": 340863826,
+          "PropertyValueId": [
+            4388665
+          ]
+        },
+        {
+          "InputContent": "",
+          "Unit": "",
+          "PropertyID": 200000202,
+          "PropertyValueId": [
+            32455562043
+          ]
+        },
+        {
+          "InputContent": "",
+          "Unit": "",
+          "PropertyID": 400000603,
+          "PropertyValueId": [
+            23399591357
+          ]
+        },
+        {
+          "InputContent": "",
+          "Unit": "",
+          "PropertyID": 290294697,
+          "PropertyValueId": [
+            32455544127
+          ]
+        },
+        {
+          "InputContent": "",
+          "Unit": "",
+          "PropertyID": 284,
+          "PropertyValueId": [
+            493
+          ]
+        },
+        {
+          "InputContent": "",
+          "Unit": "",
+          "PropertyID": 200000317,
+          "PropertyValueId": [
+            200001205
+          ]
+        },
+        {
+          "InputContent": "",
+          "Unit": "",
+          "PropertyID": 200000137,
+          "PropertyValueId": [
+            3233
+          ]
+        },
+        {
+          "InputContent": "",
+          "Unit": "",
+          "PropertyID": 200000457,
+          "PropertyValueId": [
+            100006504
+          ]
+        },
+        {
+          "InputContent": "",
+          "Unit": "",
+          "PropertyID": 200000362,
+          "PropertyValueId": []
+        },
+        {
+          "InputContent": "印花",
+          "Unit": "",
+          "PropertyID": 200000329,
+          "PropertyValueId": [
+            200001250
+          ]
+        },
+        {
+          "InputContent": "",
+          "Unit": "",
+          "PropertyID": 200001031,
+          "PropertyValueId": [
+            200005297
+          ]
+        },
+        {
+          "InputContent": "",
+          "Unit": "",
+          "PropertyID": 100002012,
+          "PropertyValueId": [
+            100006537
+          ]
+        },
+        {
+          "InputContent": "",
+          "Unit": "",
+          "PropertyID": 200001153,
+          "PropertyValueId": []
+        },
+        {
+          "InputContent": "中国",
+          "Unit": "",
+          "PropertyID": 200005985,
+          "PropertyValueId": [
+            200660004
+          ]
+        }
+      ]
+    },
+    "TaxType": "Including",
+    "LadderPrice": [],
+    "ShopID": 136934,
+    "CategoryID": 200000783,
+    "Subject": "Men's and Women's T-shirts ICharlie Cotton T-shirts Front-necked Tops Patterned Daily Leisure and Cuteness Prin - Style Group 16",
+    "ProductGroups": [],
+    "CustomProductPropertys": [],
+    "ImageUrls": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/Sf9507281b1214bd9b13ff18f816ea7f0p.png",
+      "https://ae-pic-a1.aliexpress-media.com/kf/S816e1d8661c24413af2161872f9c1c9a3.png",
+      "https://ae-pic-a1.aliexpress-media.com/kf/S87265c3292d24bb3a9186e1ce4c59a6cB.jpeg",
+      "https://ae-pic-a1.aliexpress-media.com/kf/Sd9cc196ce31446729d746bc0a9070734e.png",
+      "https://ae-pic-a1.aliexpress-media.com/kf/S02cb0f3eb99740efbf38fccfca9d202fh.jpeg"
+    ],
+    "MarketImageS": "https://erp2-product.cnfth.com/file/C3A3A301FC54FDF65198ECA4B573B5B2/image/ErpProductImageTemp/f3012bd7715e4bf380a07369f3aa90a7/540eecced463030cf83e452efc8e1708.jpg",
+    "MarketImageL": "https://erp2-product.cnfth.com/file/C3A3A301FC54FDF65198ECA4B573B5B2/image/ErpProductImageTemp/1cb06cdcb82f4404a6559e681f09d535/a444da41ee074357b876bf855a4e1cf5.jpg",
+    "SourceUrls": "https://www.aliexpress.com/item/3256813391208773.html?algo_pvid=8599e6db-816a-4829-9923-d2e9683cbba3&algo_exp_id=8599e6db-816a-4829-9923-d2e9683cbba3-29&pdp_ext_f=%7B%22order%22%3A%221%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21USD%2118.52%215.52%21%21%21122.83%2136.62%21%402132946217946175112111763e0f50%2112000061574722538%21sea%21US%216004519251%21ABX%211%210%21n_tag%3A-29910%3Bd%3Aa37cfea7%3Bm03_new_user%3A-29895&curPageLogUid=QVO2kT4t1HxB&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005013577523525%7C_p_origin_prod%3A",
+    "Multimedia": null,
+    "InstallVideo": null,
+    "ProductManual": "",
+    "SizechartID": "",
+    "SizechartIdList": [],
+    "IsNewSize": true,
+    "NationalQuoteConfiguration": null,
+    "AlictSkus": null,
+    "PopChoiceCountrys": [],
+    "PopChoiceJoinStatus": null,
+    "WebDetail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"html\",\"html\":{\"content\":\"<p><img src=\\\"https://ae-pic-a1.aliexpress-media.com/kf/Sf9507281b1214bd9b13ff18f816ea7f0p.png\\\" /></p><p><img src=\\\"https://ae-pic-a1.aliexpress-media.com/kf/S816e1d8661c24413af2161872f9c1c9a3.png\\\" /></p><p><img src=\\\"https://ae-pic-a1.aliexpress-media.com/kf/S5221b893bf0647f3b11bf13f9b035d1cl.png\\\" slate-data-type=\\\"image\\\"><img src=\\\"https://ae-pic-a1.aliexpress-media.com/kf/Sd9cc196ce31446729d746bc0a9070734e.png\\\" slate-data-type=\\\"image\\\"><img src=\\\"https://ae-pic-a1.aliexpress-media.com/kf/S87265c3292d24bb3a9186e1ce4c59a6cB.jpeg\\\" slate-data-type=\\\"image\\\"><img src=\\\"https://ae-pic-a1.aliexpress-media.com/kf/S04923e263ea148ccbac58b47500727047.jpeg\\\" slate-data-type=\\\"image\\\"><img src=\\\"https://ae-pic-a1.aliexpress-media.com/kf/S02cb0f3eb99740efbf38fccfca9d202fh.jpeg\\\" slate-data-type=\\\"image\\\"></p>\\n<script>window.adminAccountId=6006134512;</script>\\n\"}}]}",
+    "MobileDetail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"images\":[{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf9507281b1214bd9b13ff18f816ea7f0p.png\",\"style\":{}}]},{\"type\":\"image\",\"images\":[{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S816e1d8661c24413af2161872f9c1c9a3.png\",\"style\":{}}]},{\"type\":\"image\",\"images\":[{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5221b893bf0647f3b11bf13f9b035d1cl.png\",\"style\":{}}]},{\"type\":\"image\",\"images\":[{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd9cc196ce31446729d746bc0a9070734e.png\",\"style\":{}}]},{\"type\":\"image\",\"images\":[{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S87265c3292d24bb3a9186e1ce4c59a6cB.jpeg\",\"style\":{}}]},{\"type\":\"image\",\"images\":[{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S04923e263ea148ccbac58b47500727047.jpeg\",\"style\":{}}]},{\"type\":\"image\",\"images\":[{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S02cb0f3eb99740efbf38fccfca9d202fh.jpeg\",\"style\":{}}]}]}",
+    "SkuProperty": [
+      {
+        "SkuID": "14:193;5:100014064",
+        "SkuCode": "IC28574320-D16-B-S",
+        "SkuPropertyList": [
+          {
+            "SkuPropertyID": 14,
+            "SkuPropertyValueID": 193,
+            "SkuPropertyValueName": "黑色",
+            "SkuImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sf9507281b1214bd9b13ff18f816ea7f0p.png",
+            "PropertyValueDefinitionName": "Black  16"
+          },
+          {
+            "SkuPropertyID": 5,
+            "SkuPropertyValueID": 100014064,
+            "SkuPropertyValueName": "S"
+          }
+        ],
+        "SkuPrice": 85,
+        "SkuStock": 999,
+        "OriginalBox": true,
+        "PackageWeight": 0.22,
+        "PackageWidth": 20,
+        "PackageHeight": 2,
+        "PackageLength": 20,
+        "LogisticAttrList": [
+          {
+            "Value": 1983471271
+          }
+        ],
+        "CargoPrice": 45
+      },
+      {
+        "SkuID": "14:193;5:361386",
+        "SkuCode": "IC28574320-D16-B-M",
+        "SkuPropertyList": [
+          {
+            "SkuPropertyID": 14,
+            "SkuPropertyValueID": 193,
+            "SkuPropertyValueName": "黑色",
+            "SkuImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sf9507281b1214bd9b13ff18f816ea7f0p.png",
+            "PropertyValueDefinitionName": "Black  16"
+          },
+          {
+            "SkuPropertyID": 5,
+            "SkuPropertyValueID": 361386,
+            "SkuPropertyValueName": "M"
+          }
+        ],
+        "SkuPrice": 85,
+        "SkuStock": 999,
+        "OriginalBox": true,
+        "PackageWeight": 0.22,
+        "PackageWidth": 20,
+        "PackageHeight": 2,
+        "PackageLength": 20,
+        "LogisticAttrList": [
+          {
+            "Value": 1983471271
+          }
+        ],
+        "CargoPrice": 45
+      },
+      {
+        "SkuID": "14:193;5:361385",
+        "SkuCode": "IC28574320-D16-B-L",
+        "SkuPropertyList": [
+          {
+            "SkuPropertyID": 14,
+            "SkuPropertyValueID": 193,
+            "SkuPropertyValueName": "黑色",
+            "SkuImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sf9507281b1214bd9b13ff18f816ea7f0p.png",
+            "PropertyValueDefinitionName": "Black  16"
+          },
+          {
+            "SkuPropertyID": 5,
+            "SkuPropertyValueID": 361385,
+            "SkuPropertyValueName": "L"
+          }
+        ],
+        "SkuPrice": 85,
+        "SkuStock": 999,
+        "OriginalBox": true,
+        "PackageWeight": 0.22,
+        "PackageWidth": 20,
+        "PackageHeight": 2,
+        "PackageLength": 20,
+        "LogisticAttrList": [
+          {
+            "Value": 1983471271
+          }
+        ],
+        "CargoPrice": 45
+      },
+      {
+        "SkuID": "14:193;5:100014065",
+        "SkuCode": "IC28574320-D16-B-XL",
+        "SkuPropertyList": [
+          {
+            "SkuPropertyID": 14,
+            "SkuPropertyValueID": 193,
+            "SkuPropertyValueName": "黑色",
+            "SkuImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sf9507281b1214bd9b13ff18f816ea7f0p.png",
+            "PropertyValueDefinitionName": "Black  16"
+          },
+          {
+            "SkuPropertyID": 5,
+            "SkuPropertyValueID": 100014065,
+            "SkuPropertyValueName": "XL"
+          }
+        ],
+        "SkuPrice": 85,
+        "SkuStock": 999,
+        "OriginalBox": true,
+        "PackageWeight": 0.22,
+        "PackageWidth": 20,
+        "PackageHeight": 2,
+        "PackageLength": 20,
+        "LogisticAttrList": [
+          {
+            "Value": 1983471271
+          }
+        ],
+        "CargoPrice": 45
+      },
+      {
+        "SkuID": "14:193;5:4182",
+        "SkuCode": "IC28574320-D16-B-XXL",
+        "SkuPropertyList": [
+          {
+            "SkuPropertyID": 14,
+            "SkuPropertyValueID": 193,
+            "SkuPropertyValueName": "黑色",
+            "SkuImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sf9507281b1214bd9b13ff18f816ea7f0p.png",
+            "PropertyValueDefinitionName": "Black  16"
+          },
+          {
+            "SkuPropertyID": 5,
+            "SkuPropertyValueID": 4182,
+            "SkuPropertyValueName": "XXL"
+          }
+        ],
+        "SkuPrice": 85,
+        "SkuStock": 999,
+        "OriginalBox": true,
+        "PackageWeight": 0.22,
+        "PackageWidth": 20,
+        "PackageHeight": 2,
+        "PackageLength": 20,
+        "LogisticAttrList": [
+          {
+            "Value": 1983471271
+          }
+        ],
+        "CargoPrice": 45
+      },
+      {
+        "SkuID": "14:193;5:4183",
+        "SkuCode": "IC28574320-D16-B-XXXL",
+        "SkuPropertyList": [
+          {
+            "SkuPropertyID": 14,
+            "SkuPropertyValueID": 193,
+            "SkuPropertyValueName": "黑色",
+            "SkuImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sf9507281b1214bd9b13ff18f816ea7f0p.png",
+            "PropertyValueDefinitionName": "Black  16"
+          },
+          {
+            "SkuPropertyID": 5,
+            "SkuPropertyValueID": 4183,
+            "SkuPropertyValueName": "XXXL"
+          }
+        ],
+        "SkuPrice": 85,
+        "SkuStock": 999,
+        "OriginalBox": true,
+        "PackageWeight": 0.22,
+        "PackageWidth": 20,
+        "PackageHeight": 2,
+        "PackageLength": 20,
+        "LogisticAttrList": [
+          {
+            "Value": 1983471271
+          }
+        ],
+        "CargoPrice": 45
+      },
+      {
+        "SkuID": "14:193;5:200000990",
+        "SkuCode": "IC28574320-D16-B-4XL",
+        "SkuPropertyList": [
+          {
+            "SkuPropertyID": 14,
+            "SkuPropertyValueID": 193,
+            "SkuPropertyValueName": "黑色",
+            "SkuImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sf9507281b1214bd9b13ff18f816ea7f0p.png",
+            "PropertyValueDefinitionName": "Black  16"
+          },
+          {
+            "SkuPropertyID": 5,
+            "SkuPropertyValueID": 200000990,
+            "SkuPropertyValueName": "4XL"
+          }
+        ],
+        "SkuPrice": 85,
+        "SkuStock": 999,
+        "OriginalBox": true,
+        "PackageWeight": 0.22,
+        "PackageWidth": 20,
+        "PackageHeight": 2,
+        "PackageLength": 20,
+        "LogisticAttrList": [
+          {
+            "Value": 1983471271
+          }
+        ],
+        "CargoPrice": 45
+      },
+      {
+        "SkuID": "14:193;5:200000991",
+        "SkuCode": "IC28574320-D16-B-5XL",
+        "SkuPropertyList": [
+          {
+            "SkuPropertyID": 14,
+            "SkuPropertyValueID": 193,
+            "SkuPropertyValueName": "黑色",
+            "SkuImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sf9507281b1214bd9b13ff18f816ea7f0p.png",
+            "PropertyValueDefinitionName": "Black  16"
+          },
+          {
+            "SkuPropertyID": 5,
+            "SkuPropertyValueID": 200000991,
+            "SkuPropertyValueName": "5XL"
+          }
+        ],
+        "SkuPrice": 85,
+        "SkuStock": 999,
+        "OriginalBox": true,
+        "PackageWeight": 0.22,
+        "PackageWidth": 20,
+        "PackageHeight": 2,
+        "PackageLength": 20,
+        "LogisticAttrList": [
+          {
+            "Value": 1983471271
+          }
+        ],
+        "CargoPrice": 45
+      },
+      {
+        "SkuID": "14:29;5:100014064",
+        "SkuCode": "IC28574320-D16-W-S",
+        "SkuPropertyList": [
+          {
+            "SkuPropertyID": 14,
+            "SkuPropertyValueID": 29,
+            "SkuPropertyValueName": "白色",
+            "SkuImage": "https://ae-pic-a1.aliexpress-media.com/kf/S816e1d8661c24413af2161872f9c1c9a3.png",
+            "PropertyValueDefinitionName": "White  16"
+          },
+          {
+            "SkuPropertyID": 5,
+            "SkuPropertyValueID": 100014064,
+            "SkuPropertyValueName": "S"
+          }
+        ],
+        "SkuPrice": 85,
+        "SkuStock": 999,
+        "OriginalBox": true,
+        "PackageWeight": 0.22,
+        "PackageWidth": 20,
+        "PackageHeight": 2,
+        "PackageLength": 20,
+        "LogisticAttrList": [
+          {
+            "Value": 1983471271
+          }
+        ],
+        "CargoPrice": 45
+      },
+      {
+        "SkuID": "14:29;5:361386",
+        "SkuCode": "IC28574320-D16-W-M",
+        "SkuPropertyList": [
+          {
+            "SkuPropertyID": 14,
+            "SkuPropertyValueID": 29,
+            "SkuPropertyValueName": "白色",
+            "SkuImage": "https://ae-pic-a1.aliexpress-media.com/kf/S816e1d8661c24413af2161872f9c1c9a3.png",
+            "PropertyValueDefinitionName": "White  16"
+          },
+          {
+            "SkuPropertyID": 5,
+            "SkuPropertyValueID": 361386,
+            "SkuPropertyValueName": "M"
+          }
+        ],
+        "SkuPrice": 85,
+        "SkuStock": 999,
+        "OriginalBox": true,
+        "PackageWeight": 0.22,
+        "PackageWidth": 20,
+        "PackageHeight": 2,
+        "PackageLength": 20,
+        "LogisticAttrList": [
+          {
+            "Value": 1983471271
+          }
+        ],
+        "CargoPrice": 45
+      },
+      {
+        "SkuID": "14:29;5:361385",
+        "SkuCode": "IC28574320-D16-W-L",
+        "SkuPropertyList": [
+          {
+            "SkuPropertyID": 14,
+            "SkuPropertyValueID": 29,
+            "SkuPropertyValueName": "白色",
+            "SkuImage": "https://ae-pic-a1.aliexpress-media.com/kf/S816e1d8661c24413af2161872f9c1c9a3.png",
+            "PropertyValueDefinitionName": "White  16"
+          },
+          {
+            "SkuPropertyID": 5,
+            "SkuPropertyValueID": 361385,
+            "SkuPropertyValueName": "L"
+          }
+        ],
+        "SkuPrice": 85,
+        "SkuStock": 999,
+        "OriginalBox": true,
+        "PackageWeight": 0.22,
+        "PackageWidth": 20,
+        "PackageHeight": 2,
+        "PackageLength": 20,
+        "LogisticAttrList": [
+          {
+            "Value": 1983471271
+          }
+        ],
+        "CargoPrice": 45
+      },
+      {
+        "SkuID": "14:29;5:100014065",
+        "SkuCode": "IC28574320-D16-W-XL",
+        "SkuPropertyList": [
+          {
+            "SkuPropertyID": 14,
+            "SkuPropertyValueID": 29,
+            "SkuPropertyValueName": "白色",
+            "SkuImage": "https://ae-pic-a1.aliexpress-media.com/kf/S816e1d8661c24413af2161872f9c1c9a3.png",
+            "PropertyValueDefinitionName": "White  16"
+          },
+          {
+            "SkuPropertyID": 5,
+            "SkuPropertyValueID": 100014065,
+            "SkuPropertyValueName": "XL"
+          }
+        ],
+        "SkuPrice": 85,
+        "SkuStock": 999,
+        "OriginalBox": true,
+        "PackageWeight": 0.22,
+        "PackageWidth": 20,
+        "PackageHeight": 2,
+        "PackageLength": 20,
+        "LogisticAttrList": [
+          {
+            "Value": 1983471271
+          }
+        ],
+        "CargoPrice": 45
+      },
+      {
+        "SkuID": "14:29;5:4182",
+        "SkuCode": "IC28574320-D16-W-XXL",
+        "SkuPropertyList": [
+          {
+            "SkuPropertyID": 14,
+            "SkuPropertyValueID": 29,
+            "SkuPropertyValueName": "白色",
+            "SkuImage": "https://ae-pic-a1.aliexpress-media.com/kf/S816e1d8661c24413af2161872f9c1c9a3.png",
+            "PropertyValueDefinitionName": "White  16"
+          },
+          {
+            "SkuPropertyID": 5,
+            "SkuPropertyValueID": 4182,
+            "SkuPropertyValueName": "XXL"
+          }
+        ],
+        "SkuPrice": 85,
+        "SkuStock": 999,
+        "OriginalBox": true,
+        "PackageWeight": 0.22,
+        "PackageWidth": 20,
+        "PackageHeight": 2,
+        "PackageLength": 20,
+        "LogisticAttrList": [
+          {
+            "Value": 1983471271
+          }
+        ],
+        "CargoPrice": 45
+      },
+      {
+        "SkuID": "14:29;5:4183",
+        "SkuCode": "IC28574320-D16-W-XXXL",
+        "SkuPropertyList": [
+          {
+            "SkuPropertyID": 14,
+            "SkuPropertyValueID": 29,
+            "SkuPropertyValueName": "白色",
+            "SkuImage": "https://ae-pic-a1.aliexpress-media.com/kf/S816e1d8661c24413af2161872f9c1c9a3.png",
+            "PropertyValueDefinitionName": "White  16"
+          },
+          {
+            "SkuPropertyID": 5,
+            "SkuPropertyValueID": 4183,
+            "SkuPropertyValueName": "XXXL"
+          }
+        ],
+        "SkuPrice": 85,
+        "SkuStock": 999,
+        "OriginalBox": true,
+        "PackageWeight": 0.22,
+        "PackageWidth": 20,
+        "PackageHeight": 2,
+        "PackageLength": 20,
+        "LogisticAttrList": [
+          {
+            "Value": 1983471271
+          }
+        ],
+        "CargoPrice": 45
+      },
+      {
+        "SkuID": "14:29;5:200000990",
+        "SkuCode": "IC28574320-D16-W-4XL",
+        "SkuPropertyList": [
+          {
+            "SkuPropertyID": 14,
+            "SkuPropertyValueID": 29,
+            "SkuPropertyValueName": "白色",
+            "SkuImage": "https://ae-pic-a1.aliexpress-media.com/kf/S816e1d8661c24413af2161872f9c1c9a3.png",
+            "PropertyValueDefinitionName": "White  16"
+          },
+          {
+            "SkuPropertyID": 5,
+            "SkuPropertyValueID": 200000990,
+            "SkuPropertyValueName": "4XL"
+          }
+        ],
+        "SkuPrice": 85,
+        "SkuStock": 999,
+        "OriginalBox": true,
+        "PackageWeight": 0.22,
+        "PackageWidth": 20,
+        "PackageHeight": 2,
+        "PackageLength": 20,
+        "LogisticAttrList": [
+          {
+            "Value": 1983471271
+          }
+        ],
+        "CargoPrice": 45
+      },
+      {
+        "SkuID": "14:29;5:200000991",
+        "SkuCode": "IC28574320-D16-W-5XL",
+        "SkuPropertyList": [
+          {
+            "SkuPropertyID": 14,
+            "SkuPropertyValueID": 29,
+            "SkuPropertyValueName": "白色",
+            "SkuImage": "https://ae-pic-a1.aliexpress-media.com/kf/S816e1d8661c24413af2161872f9c1c9a3.png",
+            "PropertyValueDefinitionName": "White  16"
+          },
+          {
+            "SkuPropertyID": 5,
+            "SkuPropertyValueID": 200000991,
+            "SkuPropertyValueName": "5XL"
+          }
+        ],
+        "SkuPrice": 85,
+        "SkuStock": 999,
+        "OriginalBox": true,
+        "PackageWeight": 0.22,
+        "PackageWidth": 20,
+        "PackageHeight": 2,
+        "PackageLength": 20,
+        "LogisticAttrList": [
+          {
+            "Value": 1983471271
+          }
+        ],
+        "CargoPrice": 45
+      }
+    ],
+    "MinPrice": 85,
+    "MaxPrice": 85,
+    "SkuStock": 15984
+  },
+  "mapping": [
+    {
+      "sourceSkuId": "5:100014064;14:361;200007763:201336106",
+      "draftSkuId": "14:193;5:100014064",
+      "skuCode": "IC28574320-D16-B-S",
+      "sourceSkuCode": null,
+      "codeOrigin": "generated",
+      "sourceColorId": "-27",
+      "sourceColorName": "Black  16",
+      "targetColorId": "193",
+      "sizeId": "100014064",
+      "sizeName": "S",
+      "imageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Sf9507281b1214bd9b13ff18f816ea7f0p.png"
+    },
+    {
+      "sourceSkuId": "5:361386;14:364;200007763:201336106",
+      "draftSkuId": "14:193;5:361386",
+      "skuCode": "IC28574320-D16-B-M",
+      "sourceSkuCode": null,
+      "codeOrigin": "generated",
+      "sourceColorId": "-27",
+      "sourceColorName": "Black  16",
+      "targetColorId": "193",
+      "sizeId": "361386",
+      "sizeName": "M",
+      "imageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Sf9507281b1214bd9b13ff18f816ea7f0p.png"
+    },
+    {
+      "sourceSkuId": "5:361385;14:367;200007763:201336106",
+      "draftSkuId": "14:193;5:361385",
+      "skuCode": "IC28574320-D16-B-L",
+      "sourceSkuCode": null,
+      "codeOrigin": "generated",
+      "sourceColorId": "-27",
+      "sourceColorName": "Black  16",
+      "targetColorId": "193",
+      "sizeId": "361385",
+      "sizeName": "L",
+      "imageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Sf9507281b1214bd9b13ff18f816ea7f0p.png"
+    },
+    {
+      "sourceSkuId": "5:100014065;14:370;200007763:201336106",
+      "draftSkuId": "14:193;5:100014065",
+      "skuCode": "IC28574320-D16-B-XL",
+      "sourceSkuCode": null,
+      "codeOrigin": "generated",
+      "sourceColorId": "-27",
+      "sourceColorName": "Black  16",
+      "targetColorId": "193",
+      "sizeId": "100014065",
+      "sizeName": "XL",
+      "imageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Sf9507281b1214bd9b13ff18f816ea7f0p.png"
+    },
+    {
+      "sourceSkuId": "5:4182;14:373;200007763:201336106",
+      "draftSkuId": "14:193;5:4182",
+      "skuCode": "IC28574320-D16-B-XXL",
+      "sourceSkuCode": null,
+      "codeOrigin": "generated",
+      "sourceColorId": "-27",
+      "sourceColorName": "Black  16",
+      "targetColorId": "193",
+      "sizeId": "4182",
+      "sizeName": "XXL",
+      "imageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Sf9507281b1214bd9b13ff18f816ea7f0p.png"
+    },
+    {
+      "sourceSkuId": "5:4183;14:376;200007763:201336106",
+      "draftSkuId": "14:193;5:4183",
+      "skuCode": "IC28574320-D16-B-XXXL",
+      "sourceSkuCode": null,
+      "codeOrigin": "generated",
+      "sourceColorId": "-27",
+      "sourceColorName": "Black  16",
+      "targetColorId": "193",
+      "sizeId": "4183",
+      "sizeName": "XXXL",
+      "imageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Sf9507281b1214bd9b13ff18f816ea7f0p.png"
+    },
+    {
+      "sourceSkuId": "5:200000990;14:379;200007763:201336106",
+      "draftSkuId": "14:193;5:200000990",
+      "skuCode": "IC28574320-D16-B-4XL",
+      "sourceSkuCode": null,
+      "codeOrigin": "generated",
+      "sourceColorId": "-27",
+      "sourceColorName": "Black  16",
+      "targetColorId": "193",
+      "sizeId": "200000990",
+      "sizeName": "4XL",
+      "imageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Sf9507281b1214bd9b13ff18f816ea7f0p.png"
+    },
+    {
+      "sourceSkuId": "5:200000991;14:382;200007763:201336106",
+      "draftSkuId": "14:193;5:200000991",
+      "skuCode": "IC28574320-D16-B-5XL",
+      "sourceSkuCode": null,
+      "codeOrigin": "generated",
+      "sourceColorId": "-27",
+      "sourceColorName": "Black  16",
+      "targetColorId": "193",
+      "sizeId": "200000991",
+      "sizeName": "5XL",
+      "imageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Sf9507281b1214bd9b13ff18f816ea7f0p.png"
+    },
+    {
+      "sourceSkuId": "5:100014064;14:745;200007763:201336106",
+      "draftSkuId": "14:29;5:100014064",
+      "skuCode": "IC28574320-D16-W-S",
+      "sourceSkuCode": null,
+      "codeOrigin": "generated",
+      "sourceColorId": "-32",
+      "sourceColorName": "White  16",
+      "targetColorId": "29",
+      "sizeId": "100014064",
+      "sizeName": "S",
+      "imageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S816e1d8661c24413af2161872f9c1c9a3.png"
+    },
+    {
+      "sourceSkuId": "5:361386;14:748;200007763:201336106",
+      "draftSkuId": "14:29;5:361386",
+      "skuCode": "IC28574320-D16-W-M",
+      "sourceSkuCode": null,
+      "codeOrigin": "generated",
+      "sourceColorId": "-32",
+      "sourceColorName": "White  16",
+      "targetColorId": "29",
+      "sizeId": "361386",
+      "sizeName": "M",
+      "imageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S816e1d8661c24413af2161872f9c1c9a3.png"
+    },
+    {
+      "sourceSkuId": "5:361385;14:751;200007763:201336106",
+      "draftSkuId": "14:29;5:361385",
+      "skuCode": "IC28574320-D16-W-L",
+      "sourceSkuCode": null,
+      "codeOrigin": "generated",
+      "sourceColorId": "-32",
+      "sourceColorName": "White  16",
+      "targetColorId": "29",
+      "sizeId": "361385",
+      "sizeName": "L",
+      "imageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S816e1d8661c24413af2161872f9c1c9a3.png"
+    },
+    {
+      "sourceSkuId": "5:100014065;14:754;200007763:201336106",
+      "draftSkuId": "14:29;5:100014065",
+      "skuCode": "IC28574320-D16-W-XL",
+      "sourceSkuCode": null,
+      "codeOrigin": "generated",
+      "sourceColorId": "-32",
+      "sourceColorName": "White  16",
+      "targetColorId": "29",
+      "sizeId": "100014065",
+      "sizeName": "XL",
+      "imageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S816e1d8661c24413af2161872f9c1c9a3.png"
+    },
+    {
+      "sourceSkuId": "5:4182;14:757;200007763:201336106",
+      "draftSkuId": "14:29;5:4182",
+      "skuCode": "IC28574320-D16-W-XXL",
+      "sourceSkuCode": null,
+      "codeOrigin": "generated",
+      "sourceColorId": "-32",
+      "sourceColorName": "White  16",
+      "targetColorId": "29",
+      "sizeId": "4182",
+      "sizeName": "XXL",
+      "imageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S816e1d8661c24413af2161872f9c1c9a3.png"
+    },
+    {
+      "sourceSkuId": "5:4183;14:760;200007763:201336106",
+      "draftSkuId": "14:29;5:4183",
+      "skuCode": "IC28574320-D16-W-XXXL",
+      "sourceSkuCode": null,
+      "codeOrigin": "generated",
+      "sourceColorId": "-32",
+      "sourceColorName": "White  16",
+      "targetColorId": "29",
+      "sizeId": "4183",
+      "sizeName": "XXXL",
+      "imageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S816e1d8661c24413af2161872f9c1c9a3.png"
+    },
+    {
+      "sourceSkuId": "5:200000990;14:763;200007763:201336106",
+      "draftSkuId": "14:29;5:200000990",
+      "skuCode": "IC28574320-D16-W-4XL",
+      "sourceSkuCode": null,
+      "codeOrigin": "generated",
+      "sourceColorId": "-32",
+      "sourceColorName": "White  16",
+      "targetColorId": "29",
+      "sizeId": "200000990",
+      "sizeName": "4XL",
+      "imageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S816e1d8661c24413af2161872f9c1c9a3.png"
+    },
+    {
+      "sourceSkuId": "5:200000991;14:766;200007763:201336106",
+      "draftSkuId": "14:29;5:200000991",
+      "skuCode": "IC28574320-D16-W-5XL",
+      "sourceSkuCode": null,
+      "codeOrigin": "generated",
+      "sourceColorId": "-32",
+      "sourceColorName": "White  16",
+      "targetColorId": "29",
+      "sizeId": "200000991",
+      "sizeName": "5XL",
+      "imageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S816e1d8661c24413af2161872f9c1c9a3.png"
+    }
+  ],
+  "proof": {
+    "skuCount": 16,
+    "sizeNames": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL",
+      "4XL",
+      "5XL"
+    ],
+    "sourceColorNames": [
+      "Black  16",
+      "White  16"
+    ],
+    "mainImages": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/Sf9507281b1214bd9b13ff18f816ea7f0p.png",
+      "https://ae-pic-a1.aliexpress-media.com/kf/S816e1d8661c24413af2161872f9c1c9a3.png",
+      "https://ae-pic-a1.aliexpress-media.com/kf/S87265c3292d24bb3a9186e1ce4c59a6cB.jpeg",
+      "https://ae-pic-a1.aliexpress-media.com/kf/Sd9cc196ce31446729d746bc0a9070734e.png",
+      "https://ae-pic-a1.aliexpress-media.com/kf/S02cb0f3eb99740efbf38fccfca9d202fh.jpeg"
+    ],
+    "pcImageCount": 7,
+    "mobileImageCount": 7,
+    "marketing": {
+      "sourceImageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Sf9507281b1214bd9b13ff18f816ea7f0p.png",
+      "squareUrl": "https://erp2-product.cnfth.com/file/C3A3A301FC54FDF65198ECA4B573B5B2/image/ErpProductImageTemp/f3012bd7715e4bf380a07369f3aa90a7/540eecced463030cf83e452efc8e1708.jpg",
+      "portraitUrl": "https://erp2-product.cnfth.com/file/C3A3A301FC54FDF65198ECA4B573B5B2/image/ErpProductImageTemp/1cb06cdcb82f4404a6559e681f09d535/a444da41ee074357b876bf855a4e1cf5.jpg",
+      "squareWidth": 2048,
+      "squareHeight": 2048,
+      "portraitWidth": 750,
+      "portraitHeight": 1000
+    }
+  }
+}

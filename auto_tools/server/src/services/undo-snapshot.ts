@@ -14,6 +14,9 @@ export interface UndoSnapshot {
   status: ProductStatus;
   edited: EditableProduct | null;
   editedAt: string | null;
+  /** Image-only undo state; legacy snapshots omit these fields. */
+  collectedImages?: string[];
+  collectedVariantImages?: Array<string | undefined>;
 }
 
 export function snapshot(record: ProductRecord): UndoSnapshot {
@@ -23,6 +26,8 @@ export function snapshot(record: ProductRecord): UndoSnapshot {
     status: record.status,
     edited: record.edited,
     editedAt: record.editedAt ?? null,
+    collectedImages: [...record.collected.images],
+    collectedVariantImages: record.collected.variants.map((variant) => variant.image),
   };
 }
 
@@ -30,7 +35,9 @@ export function sameState(a: UndoSnapshot, b: UndoSnapshot): boolean {
   return a.templateId === b.templateId
     && a.templateConfirmed === b.templateConfirmed
     && a.status === b.status
-    && JSON.stringify(a.edited) === JSON.stringify(b.edited);
+    && JSON.stringify(a.edited) === JSON.stringify(b.edited)
+    && (a.collectedImages === undefined || b.collectedImages === undefined || JSON.stringify(a.collectedImages) === JSON.stringify(b.collectedImages))
+    && (a.collectedVariantImages === undefined || b.collectedVariantImages === undefined || JSON.stringify(a.collectedVariantImages) === JSON.stringify(b.collectedVariantImages));
 }
 
 export function isSnapshot(value: unknown): value is UndoSnapshot {

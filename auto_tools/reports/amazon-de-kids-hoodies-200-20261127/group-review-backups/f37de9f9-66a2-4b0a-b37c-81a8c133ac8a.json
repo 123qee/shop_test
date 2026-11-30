@@ -1,0 +1,145 @@
+{
+  "id": "f37de9f9-66a2-4b0a-b37c-81a8c133ac8a",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0C4PFT3WJ",
+    "sourceProductId": "B0C4PFT3WJ",
+    "title": "PUMA TeamGOAL Casuals Jr 658596 Children's Hooded Jacket Blue",
+    "description": "teamGOAL Casuals Hooded Jacket Jr",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F617CIS3iYiL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51d6C-ZAc-L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31CdcW8yDiL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F21NIQBKze2L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 27.63,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0C4PJ2766",
+        "options": {
+          "Size": "128",
+          "Color": "Puma Black/Puma White."
+        },
+        "price": 27.63
+      },
+      {
+        "sourceSkuId": "B0C4PFT3WJ",
+        "options": {
+          "Size": "152",
+          "Color": "Puma Black/Puma White."
+        },
+        "price": 27.63,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F617CIS3iYiL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B0C4PFMPXX",
+        "options": {
+          "Size": "176",
+          "Color": "Puma Black/Puma White."
+        },
+        "price": 27.63
+      },
+      {
+        "sourceSkuId": "B0C4PFLB7G",
+        "options": {
+          "Size": "140",
+          "Color": "Puma Black/Puma White."
+        },
+        "price": 27.63
+      },
+      {
+        "sourceSkuId": "B0C4PCX8T8",
+        "options": {
+          "Size": "116",
+          "Color": "Puma Black/Puma White."
+        },
+        "price": 27.63
+      },
+      {
+        "sourceSkuId": "B0C4PC7XFF",
+        "options": {
+          "Size": "164",
+          "Color": "Puma Black/Puma White."
+        },
+        "price": 27.63
+      }
+    ],
+    "attributes": {
+      "Package Dimensions ": "25 x 20 x 8 cm; 800 g",
+      "Date First Available ": "28 Jan 2020",
+      "Manufacturer ": "PUMA",
+      "ASIN ": "B0CJDR793B",
+      "Item model number ": "658596",
+      "Department ": "Boy's",
+      "Best Sellers Rank": "22,743 in Fashion (See Top 100 in Fashion) 7 in Boys' Activewear Jackets",
+      "Customer reviews": "4.7 4.7 out of 5 stars (172) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function "
+    },
+    "store": {
+      "name": "PUMA",
+      "url": "https://www.amazon.de/-/en/stores/PUMASchuheKleidungAccessoires/page/93F31D11-0CCD-4246-B0C3-406A6874ED29?lp_asin=B0C4PFT3WJ&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "variantCount": 33,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR",
+      "observedProductFacts": "Material composition\n100% Cotton\nCare instructions\nMachine Wash\nClosure type\nZipper\nWeave type\nPlain fabric\nCountry of origin\nTurkey\nAbout this item\nFreedom of movement\nComfort\nBreathable",
+      "observedAt": "2026-11-27T06:45:25.997Z",
+      "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+      "candidateCategory": "kids-zip-hoodie-with-pockets",
+      "observedDetailUrl": "https://www.amazon.de/dp/B0C4PFT3WJ?th=1&psc=1",
+      "observedExtraDescription": "teamGOAL Casuals Hooded Jacket Jr",
+      "observedSelectedColor": "Puma Black/Puma White.",
+      "observedSelectedSize": "152",
+      "capturedAllFitTypes": [],
+      "capturedAllVariantCount": 33,
+      "normalPageObserved": true,
+      "selectedStyleScope": {
+        "color": "Puma Black/Puma White.",
+        "style": null
+      },
+      "retainedVariantCount": 6,
+      "familyFingerprint": "db0c5266b42a7205f523312ca42405e29f0c3ae00972ce6998c1a2646a65b2d9",
+      "ageEvidence": {
+        "fitTypes": [],
+        "sizes": [
+          "116",
+          "128",
+          "140",
+          "152",
+          "164",
+          "176"
+        ]
+      },
+      "collectionReview": {
+        "task": "amazon-de-kids-hoodies-200-20261127",
+        "status": "qualified",
+        "category": "kids-zip-hoodie-with-pockets",
+        "hood": true,
+        "zipper": true,
+        "pockets": true,
+        "evidence": "Main image reviewed: hood, full zip and two front/side pockets; child sizes verified",
+        "reviewedAt": "2026-11-27T07:08:18.730478+00:00"
+      }
+    },
+    "generatedSku": "4024327114950850"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "原商品信息不足，请手动确认分组"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1787322369866_0",
+  "createdAt": "2026-11-27T07:08:20.486Z",
+  "updatedAt": "2026-11-27T07:08:20.486Z",
+  "joomListings": []
+}

@@ -1,0 +1,71 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0DVH8F5L3",
+  "sourceProductId": "B0DVH8F5L3",
+  "title": "s.Oliver Junior Men's Sweat Jacket",
+  "description": "Sweat jacket.",
+  "images": [
+    "https://m.media-amazon.com/images/I/61Qdt2FHCfL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81DX3hyEH+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61ylIuf1ubL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81hMkLLiqDL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61KiWf-I8QL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61hGzzZGHSL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31YobtHvcAL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41vlGkbu66L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21VrYJRgpUL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31p9vMJw8-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31bZhKQa8vL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21edawiNSmL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 30.59,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0DVH8F5L3",
+      "options": {
+        "Size": "92-98 Große Größen",
+        "Color": "5836_deep Blue"
+      },
+      "price": 30.59,
+      "image": "https://m.media-amazon.com/images/I/61Qdt2FHCfL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "1 x 1 x 1 cm; 1 g",
+    "Date First Available ": "1 July 2025",
+    "Manufacturer ": "s.Oliver Junior",
+    "ASIN ": "B0FG8K4JLQ",
+    "Item model number ": "2171791",
+    "Department ": "Men's",
+    "Best Sellers Rank": "1,982,027 in Fashion (See Top 100 in Fashion) 1,761 in Girls' Hoodies",
+    "Customer reviews": "5.0 5.0 out of 5 stars (1) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+  },
+  "store": {
+    "name": "s.Oliver",
+    "url": "https://www.amazon.de/-/en/stores/EntdeckedieWeltvonsOliver/page/3CC2D299-1AED-42E5-BE08-C32A70D74586?lp_asin=B0DVH8F5L3&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 1,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\nOuter fabric: 95% cotton, 5% elastane; cuff/waistband: 95% cotton, 5% elastane\nCare instructions\nMachine Wash\nClosure type\nZipper\nWeave type\nOuter Material: 95% Cotton, 5% Elastane; Cuff/Waistband: 95% Cotton, 5% Elastane\nCountry of origin\nBangladesh\nAbout this item\nSweat jacket",
+    "observedAt": "2026-11-27T08:12:48.366Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0DVH8F5L3",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/61Qdt2FHCfL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0DVH8F5L3?th=1&psc=1",
+    "observedExtraDescription": "Sweat jacket.",
+    "observedSelectedColor": "5836_deep Blue",
+    "observedSelectedSize": "92-98 Große Größen",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 1,
+    "normalPageObserved": true
+  }
+}

@@ -1,0 +1,1435 @@
+{
+  "platform": "Joom",
+  "checkedAt": "2026-11-26T09:13:00.268Z",
+  "products": [
+    {
+      "order": 1,
+      "id": "6aaa83a2fb5605019bbfb9c9",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 210,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 5,
+      "review": [
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Shoulders Measurement.",
+          "note": "Add the \"Shoulders\" measurement to the size table — it is recommended for the Clothing Sets (kids unisex) category."
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the Clothing Sets (kids unisex) category."
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Sleeve Measurement.",
+          "note": "Add the \"Sleeve\" measurement to the size table — it is recommended for the Clothing Sets (kids unisex) category."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:10:21Z"
+    },
+    {
+      "order": 2,
+      "id": "6a844ff5f5f49401f2c57cb8",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 28,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 5,
+      "review": [
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1133",
+          "title": "Product has duplicate images",
+          "note": "Remove duplicate images from product."
+        },
+        {
+          "code": "J1518",
+          "title": "Product content inconsistent",
+          "note": "Check the highlighted attributes and disable the wrong value or edit the product card."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:10:21Z"
+    },
+    {
+      "order": 3,
+      "id": "6a9d3659018d89019e5b223f",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 105,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 6,
+      "review": [
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the Hoodies & Sweatshirts (kids unisex) category."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:10:22Z"
+    },
+    {
+      "order": 4,
+      "id": "6aaa9d193f35da0146b4137e",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 49,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 6,
+      "review": [
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1451",
+          "title": "Regional restrictions: copyright violation.",
+          "note": "This product violates copyright and cannot be sold in certain regions. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "AE",
+            "AL",
+            "AM",
+            "AT",
+            "AU",
+            "AZ",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CA",
+            "CH",
+            "CL",
+            "CO",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "EG",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IT",
+            "KG",
+            "KR",
+            "KZ",
+            "LT",
+            "LU",
+            "LV",
+            "MD",
+            "ME",
+            "MK",
+            "MR",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "NZ",
+            "PE",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "SA",
+            "SE",
+            "SI",
+            "SK",
+            "UA",
+            "UZ",
+            "ZA"
+          ]
+        },
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the Clothing Sets (Girls) category."
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Hips Measurement.",
+          "note": "Add the \"Hips\" measurement to the size table — it is recommended for the Clothing Sets (Girls) category."
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Waist Measurement.",
+          "note": "Add the \"Waist\" measurement to the size table — it is recommended for the Clothing Sets (Girls) category."
+        },
+        {
+          "code": "J1173",
+          "title": "Regional restrictions: copyright violation.",
+          "note": "Depiction of the famous Disney character Minnie Mouse on the clothing set."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:10:21Z"
+    },
+    {
+      "order": 5,
+      "id": "6a9c2ac53f8ce801f4d022c1",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 70,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 6,
+      "review": [
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the Hoodies & Sweatshirts (kids unisex) category."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:10:22Z"
+    },
+    {
+      "order": 6,
+      "id": "6a844e24312d3d019e785eed",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 41,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 6,
+      "review": [
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1133",
+          "title": "Product has duplicate images",
+          "note": "Remove duplicate images from product."
+        },
+        {
+          "code": "J1518",
+          "title": "Product content inconsistent",
+          "note": "Check the highlighted attributes and disable the wrong value or edit the product card."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:10:26Z"
+    },
+    {
+      "order": 7,
+      "id": "6a868a318809ae01f99f4373",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 24,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 5,
+      "review": [
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:09:04Z"
+    },
+    {
+      "order": 8,
+      "id": "6acb84c3ea271001b5e62c86",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 56,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 6,
+      "review": [
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1451",
+          "title": "Regional restrictions: copyright violation.",
+          "note": "This product violates copyright and cannot be sold in certain regions. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "AE",
+            "AL",
+            "AM",
+            "AT",
+            "AU",
+            "AZ",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CA",
+            "CL",
+            "CO",
+            "CY",
+            "CZ",
+            "DK",
+            "EE",
+            "EG",
+            "ES",
+            "FI",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IT",
+            "KG",
+            "KR",
+            "KZ",
+            "LT",
+            "LU",
+            "LV",
+            "MD",
+            "ME",
+            "MK",
+            "MR",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "NZ",
+            "PE",
+            "PT",
+            "RO",
+            "RS",
+            "SA",
+            "SI",
+            "SK",
+            "UA",
+            "UZ",
+            "ZA"
+          ]
+        },
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1135",
+          "title": "Size table found in images",
+          "note": "Move size table out of images — use the size table feature instead. Read how to create size chart."
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the Hoodies & Sweatshirts (kids unisex) category."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:10:25Z"
+    },
+    {
+      "order": 9,
+      "id": "6aba11f93296da01504106d5",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 105,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 5,
+      "review": [
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Shoulders Measurement.",
+          "note": "Add the \"Shoulders\" measurement to the size table — it is recommended for the Clothing Sets (Girls) category."
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the Clothing Sets (Girls) category."
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Sleeve Measurement.",
+          "note": "Add the \"Sleeve\" measurement to the size table — it is recommended for the Clothing Sets (Girls) category."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:11:57Z"
+    },
+    {
+      "order": 10,
+      "id": "6aaaa454117009011e8406ee",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 7,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 4,
+      "review": [
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1163",
+          "title": "Product does not match store specialization",
+          "note": "Move product to a store that matches its category."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:12:52Z"
+    },
+    {
+      "order": 11,
+      "id": "6a844efff5f49401f2c577b3",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 22,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 3,
+      "review": [
+        {
+          "code": "J1451",
+          "title": "Regional restrictions: copyright violation.",
+          "note": "This product violates copyright and cannot be sold in certain regions. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "AE",
+            "AL",
+            "AM",
+            "AT",
+            "AU",
+            "AZ",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CA",
+            "CL",
+            "CO",
+            "CY",
+            "CZ",
+            "DK",
+            "EE",
+            "EG",
+            "ES",
+            "FI",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IT",
+            "KG",
+            "KR",
+            "KZ",
+            "LT",
+            "LU",
+            "LV",
+            "MD",
+            "ME",
+            "MK",
+            "MR",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "NZ",
+            "PE",
+            "PT",
+            "RO",
+            "RS",
+            "SA",
+            "SI",
+            "SK",
+            "UA",
+            "UZ",
+            "ZA"
+          ]
+        },
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1133",
+          "title": "Product has duplicate images",
+          "note": "Remove duplicate images from product."
+        },
+        {
+          "code": "J1159",
+          "title": "Variant size not in size table",
+          "note": "Fix variant size or update size table — the sizes of some variants do not match any row. Read how to create size chart."
+        },
+        {
+          "code": "J1518",
+          "title": "Product content inconsistent",
+          "note": "Check the highlighted attributes and disable the wrong value or edit the product card."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:10:25Z"
+    },
+    {
+      "order": 12,
+      "id": "6aad3c16572aa0016f88ec15",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 280,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 6,
+      "review": [
+        {
+          "code": "J1140",
+          "title": "Product has duplicate variants",
+          "note": "Remove duplicate variants.",
+          "regions": []
+        },
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1451",
+          "title": "Regional restrictions: copyright violation.",
+          "note": "This product violates copyright and cannot be sold in certain regions. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "AE",
+            "AL",
+            "AM",
+            "AT",
+            "AU",
+            "AZ",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CA",
+            "CL",
+            "CO",
+            "CY",
+            "CZ",
+            "DK",
+            "EE",
+            "EG",
+            "ES",
+            "FI",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IT",
+            "KG",
+            "KR",
+            "KZ",
+            "LT",
+            "LU",
+            "LV",
+            "MD",
+            "ME",
+            "MK",
+            "MR",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "NZ",
+            "PE",
+            "PT",
+            "RO",
+            "RS",
+            "SA",
+            "SI",
+            "SK",
+            "UA",
+            "UZ",
+            "ZA"
+          ]
+        },
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the Hoodies & Sweatshirts (kids unisex) category."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:10:30Z"
+    },
+    {
+      "order": 13,
+      "id": "6aaaa4403f35da0146b464fe",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": false,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 21,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 3,
+      "review": [
+        {
+          "code": "J1103",
+          "title": "Images are being processed"
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:12:15Z"
+    },
+    {
+      "order": 14,
+      "id": "6aca4e88c936e8010af8fb45",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 126,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 4,
+      "review": [
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Shoulders Measurement.",
+          "note": "Add the \"Shoulders\" measurement to the size table — it is recommended for the Clothing Sets (kids unisex) category."
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the Clothing Sets (kids unisex) category."
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Sleeve Measurement.",
+          "note": "Add the \"Sleeve\" measurement to the size table — it is recommended for the Clothing Sets (kids unisex) category."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:12:25Z"
+    },
+    {
+      "order": 15,
+      "id": "6aaa9d48117009011e83bd72",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 161,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 6,
+      "review": [
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the Clothing Sets (boys) category."
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Hips Measurement.",
+          "note": "Add the \"Hips\" measurement to the size table — it is recommended for the Clothing Sets (boys) category."
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Waist Measurement.",
+          "note": "Add the \"Waist\" measurement to the size table — it is recommended for the Clothing Sets (boys) category."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:10:30Z"
+    },
+    {
+      "order": 16,
+      "id": "6acb1556209fdc01301e852b",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 7,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 6,
+      "review": [
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the T-Shirts (kids unisex) category."
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Sleeve Measurement.",
+          "note": "Add the \"Sleeve\" measurement to the size table — it is recommended for the T-Shirts (kids unisex) category."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:10:29Z"
+    },
+    {
+      "order": 17,
+      "id": "6aba59d7f8dad801a1e28aff",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 56,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 6,
+      "review": [
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the Hoodies & Sweatshirts (kids unisex) category."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:10:34Z"
+    },
+    {
+      "order": 18,
+      "id": "6aaa9da23f35da0146b41b77",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 203,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 6,
+      "review": [
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the Clothing Sets (boys) category."
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Hips Measurement.",
+          "note": "Add the \"Hips\" measurement to the size table — it is recommended for the Clothing Sets (boys) category."
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Waist Measurement.",
+          "note": "Add the \"Waist\" measurement to the size table — it is recommended for the Clothing Sets (boys) category."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:10:34Z"
+    },
+    {
+      "order": 19,
+      "id": "6acb8578c936e8010a0b726e",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 35,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 6,
+      "review": [
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1135",
+          "title": "Size table found in images",
+          "note": "Move size table out of images — use the size table feature instead. Read how to create size chart."
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the Hoodies & Sweatshirts (kids unisex) category."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:10:34Z"
+    },
+    {
+      "order": 20,
+      "id": "6af26eae91f35a019a24246a",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 140,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 6,
+      "review": [
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the Hoodies & Sweatshirts (kids unisex) category."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:10:34Z"
+    },
+    {
+      "order": 21,
+      "id": "6acb848bea271001b5e628ae",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 21,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 6,
+      "review": [
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1451",
+          "title": "Regional restrictions: copyright violation.",
+          "note": "This product violates copyright and cannot be sold in certain regions. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "AE",
+            "AL",
+            "AM",
+            "AT",
+            "AU",
+            "AZ",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CA",
+            "CL",
+            "CO",
+            "CY",
+            "CZ",
+            "DK",
+            "EE",
+            "EG",
+            "ES",
+            "FI",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IL",
+            "IT",
+            "KG",
+            "KR",
+            "KZ",
+            "LT",
+            "LU",
+            "LV",
+            "MD",
+            "ME",
+            "MK",
+            "MR",
+            "MT",
+            "MX",
+            "NL",
+            "NO",
+            "NZ",
+            "PE",
+            "PT",
+            "RO",
+            "RS",
+            "SA",
+            "SI",
+            "SK",
+            "UA",
+            "UZ",
+            "ZA"
+          ]
+        },
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the Hoodies & Sweatshirts (kids unisex) category."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:10:34Z"
+    },
+    {
+      "order": 22,
+      "id": "6ab0de9efba191018889abaf",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 56,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 6,
+      "review": [
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the T-Shirts (kids unisex) category."
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Sleeve Measurement.",
+          "note": "Add the \"Sleeve\" measurement to the size table — it is recommended for the T-Shirts (kids unisex) category."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:10:38Z"
+    },
+    {
+      "order": 23,
+      "id": "6a9bf7e53f8ce801f4cec087",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 11,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 5,
+      "review": [
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1163",
+          "title": "Product does not match store specialization",
+          "note": "Move product to a store that matches its category."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:10:38Z"
+    },
+    {
+      "order": 24,
+      "id": "6a847121c0b112015bfa29b5",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 35,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 5,
+      "review": [
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1133",
+          "title": "Product has duplicate images",
+          "note": "Remove duplicate images from product."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:10:38Z"
+    },
+    {
+      "order": 25,
+      "id": "6a8e93bd17a6590152d59f47",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 84,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 6,
+      "review": [
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the T-Shirts (kids unisex) category."
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Sleeve Measurement.",
+          "note": "Add the \"Sleeve\" measurement to the size table — it is recommended for the T-Shirts (kids unisex) category."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:10:38Z"
+    },
+    {
+      "order": 26,
+      "id": "6abdb3b8f4213201673d5ca2",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 42,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 6,
+      "review": [
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the Hoodies & Sweatshirts (kids unisex) category."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:10:38Z"
+    },
+    {
+      "order": 27,
+      "id": "6ab0de7e3da82a014a5b5217",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 105,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 5,
+      "review": [
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the T-Shirts (kids unisex) category."
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Sleeve Measurement.",
+          "note": "Add the \"Sleeve\" measurement to the size table — it is recommended for the T-Shirts (kids unisex) category."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:12:35Z"
+    },
+    {
+      "order": 28,
+      "id": "6aad47c3c423af01296b808d",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 56,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 4,
+      "review": [
+        {
+          "code": "J1140",
+          "title": "Product has duplicate variants",
+          "note": "Remove duplicate variants.",
+          "regions": []
+        },
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the Jackets (Girls) category."
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Hips Measurement.",
+          "note": "Add the \"Hips\" measurement to the size table — it is recommended for the Jackets (Girls) category."
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Waist Measurement.",
+          "note": "Add the \"Waist\" measurement to the size table — it is recommended for the Jackets (Girls) category."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:10:42Z"
+    },
+    {
+      "order": 29,
+      "id": "6aad3c73fb803b01aabdbf08",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 238,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 5,
+      "review": [
+        {
+          "code": "J1140",
+          "title": "Product has duplicate variants",
+          "note": "Remove duplicate variants.",
+          "regions": []
+        },
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the Hoodies & Sweatshirts (Girls) category."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:12:36Z"
+    },
+    {
+      "order": 30,
+      "id": "6aba58eb5ef7d90176397e63",
+      "httpStatus": 200,
+      "state": "pending",
+      "hasActiveVersion": true,
+      "isPublishedVersion": false,
+      "nameMatches": true,
+      "descriptionMatches": true,
+      "variantCount": 49,
+      "variantCountMatches": true,
+      "mainImageMatches": true,
+      "mainImageState": "processed",
+      "imageCount": 6,
+      "review": [
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1107",
+          "title": "Product is awaiting review"
+        },
+        {
+          "code": "J1135",
+          "title": "Size table found in images",
+          "note": "Move size table out of images — use the size table feature instead. Read how to create size chart."
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the Hoodies & Sweatshirts (kids unisex) category."
+        }
+      ],
+      "updateTimestamp": "2026-11-26T09:10:42Z"
+    }
+  ]
+}

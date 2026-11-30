@@ -1,0 +1,54 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0GHNDMHTF",
+  "sourceProductId": "B0GHNDMHTF",
+  "title": "NAME IT Nkfvix LS Top",
+  "description": "Discover the nkfvix ls top from name it - perfect for the autumn season! This stylish t-shirt for children ensures comfort and casual chic. With its unique design and high-quality materials, it will quickly become a favourite piece in any wardrobe. The long sleeves provide comfortable warmth on cooler days, while the loose cut ensures freedom of movement. Pair it with jeans or leggings for a cool look. A must-have that belongs in autumn everyday life. Update your child's wardrobe with cool and fun tops that are perfect for everyday wear and special occasions. Jersey is a lightweight, stretchy fabric with a soft surface and interior for a comfortable feel and freedom of movement. - Product type: top. - Neck: round neck. - Sleeves: long-sleeved. - Print: rubber print for softness. - Fit: normal cut.",
+  "images": [
+    "https://m.media-amazon.com/images/I/71i6qa0pr0L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61zGvmZI0WL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71s-gHfDw-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/415dwvPyLhL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31Tpf4YCAYL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31cHgIdZ3sL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 8.08,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0GHNDMHTF",
+      "options": {},
+      "price": 8.08,
+      "image": "https://m.media-amazon.com/images/I/71i6qa0pr0L._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "28.8 x 24.4 x 2 cm; 135 g",
+    "Date First Available ": "19 Jan 2026",
+    "Manufacturer ": "Bestseller A/S",
+    "ASIN ": "B0GHNDMHTF",
+    "Item model number ": "13224952",
+    "Department ": "Girl's",
+    "Best Sellers Rank": "529,819 in Fashion (See Top 100 in Fashion) 775 in Girls' T-Shirts"
+  },
+  "store": {
+    "name": "NAME IT",
+    "url": "https://www.amazon.de/-/en/stores/Nameit/page/591D8109-F55E-46B4-BFD6-4609B8ADFB3F?lp_asin=B0GHNDMHTF&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 95% Cotton, 5% Elastane Care instructions Machine Wash Closure type Pull On Neck style Round Neck About this item Name It Kids, T-shirt, child, regular cut, print, round neck, long sleeves See more About this item",
+    "observedAt": "2026-11-27T06:02:59.131Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 1,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0GHNDMHTF?th=1&psc=1",
+    "candidateCategory": "kids-short"
+  }
+}

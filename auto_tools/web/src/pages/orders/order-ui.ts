@@ -52,6 +52,13 @@ export function relativeTime(iso: string | undefined, now = Date.now()): string 
   return formatChinaDateTime(iso);
 }
 
+/** 列表里用的短时间（北京时间）：今年的省略年份，显示 MM-DD HH:mm。 */
+export function shortChinaDateTime(iso: string | undefined, now = new Date()): string {
+  const full = formatChinaDateTime(iso);
+  if (!full) return '';
+  return full.slice(0, 4) === formatChinaDateTime(now.toISOString()).slice(0, 4) ? full.slice(5) : full;
+}
+
 export function fileSize(bytes: number): string {
   if (bytes < 1024) return `${bytes} B`;
   if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`;

@@ -1,0 +1,94 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0GQ3H4FFY",
+  "sourceProductId": "B0GQ3H4FFY",
+  "title": "Stylish Boys Outfit Set with Printed Hooded Jacket Comfortable Trousers as Playwear for Babies Toddlers",
+  "images": [
+    "https://m.media-amazon.com/images/I/71+QQZ414bL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81Y55qWHNOL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81puuTwBbsL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81fHHp0xK8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81tsPPtff8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61iB5usrXZL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81NfPmFZz1L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/412rhqNaR7L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51PTP6GJxyL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51PJVSIap5L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51jPU76qF4L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51BcKvspDBL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/310kXwKnySL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51K17Mr6y0L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 10.19,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0GQ3DWNJV",
+      "options": {
+        "Color": "Blue",
+        "Size": "2-3 Jahre"
+      },
+      "price": 10.19
+    },
+    {
+      "sourceSkuId": "B0GQ3H4FFY",
+      "options": {
+        "Color": "Blue",
+        "Size": "12-18 Monate"
+      },
+      "price": 10.19,
+      "image": "https://m.media-amazon.com/images/I/71+QQZ414bL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0GQ3GL2WJ",
+      "options": {
+        "Color": "Blue",
+        "Size": "6-9 Monate"
+      },
+      "price": 10.19
+    },
+    {
+      "sourceSkuId": "B0GQ3G71CM",
+      "options": {
+        "Color": "Blue",
+        "Size": "9-12 Monate"
+      },
+      "price": 10.19
+    },
+    {
+      "sourceSkuId": "B0GQ3D9C9C",
+      "options": {
+        "Color": "Blue",
+        "Size": "18-24 Monate"
+      },
+      "price": 10.19
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "25 Feb 2026",
+    "Manufacturer ": "Generic",
+    "ASIN ": "B0GQ38TNHM",
+    "Department ": "Boy's"
+  },
+  "store": {
+    "name": "Brand: Generic",
+    "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Generic"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 5,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "About this item Dieses 2-teilige Set besteht einer Kapuzenjacke mit Grafikdruck einer lässigen Hose, perfekt für Babys Kleinkinder von 6 Monaten bis 3 Jahren. Ideal für verschiedene Anlässe wie Freizeit, Strand, Schule, Partys gesellige Treffen im Winter. Das Ensemble im trendigen Stil kombiniert einen bedruckten Kapuzenpullover mit gemütlicher langer Hose für einen kuscheligen modischen . Vielseitig kombinierbar mit Accessoires wie Sonnenbrillen, Mützen, Taschen, Gürteln passenden Schuhen für einen komplettierten Auftritt. Einfache Pflege: Das Kinderoutfit ist maschinenwaschbar für die Handwäsche geeignet, von Bleichen wird jedoch abgeraten. Additional information Country of origin China See more About this item",
+    "observedAt": "2026-11-27T06:26:21.125Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "capturedAllVariantCount": 5,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B0GQ3H4FFY?th=1&psc=1",
+    "candidateCategory": "kids-hoodie"
+  }
+}

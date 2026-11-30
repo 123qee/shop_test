@@ -15,6 +15,7 @@ import { mercadoLibreRouter } from './routes/mercadolibre.js';
 import { plannerRouter } from './routes/planner.js';
 import { ordersRouter } from './routes/orders.js';
 import { miaoshouRouter } from './routes/miaoshou.js';
+import { aliexpressLibraryRouter } from './routes/aliexpress-library.js';
 import { logger } from './util/logger.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -52,6 +53,7 @@ export function createApp() {
   app.use('/api', plannerRouter);
   app.use('/api', ordersRouter);
   app.use('/api', miaoshouRouter);
+  app.use('/api', aliexpressLibraryRouter);
 
   // 生产环境托管 web 后台(web/dist)
   const webDist = path.resolve(__dirname, '../../web/dist');

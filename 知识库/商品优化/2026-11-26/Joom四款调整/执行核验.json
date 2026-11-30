@@ -1,0 +1,59 @@
+{
+  "platform": "Joom",
+  "date": "2026-11-26",
+  "report_timezone": "Asia/Shanghai",
+  "authorization": "用户选定原建议第1、2、3、5款，表示4XL应该不供应，授权制作图片并处理袖长信息",
+  "products": [
+    {
+      "id": "6ac4e7d566bc81018cd91fa2",
+      "store": "jh",
+      "state": "saved_in_review",
+      "active_effective_at": null,
+      "before": {"title": "Kids Letter Print Hoodie and Pants Set, Unisex 2-Piece Tracksuit, Ages 3-13", "description_age": "3–14", "collar": "Round neck"},
+      "after": {"title": "Kids Letter Print Hoodie and Pants Set, Unisex 2-Piece Tracksuit", "description_age": null, "neckline": "Hooded", "package": "1 pullover hoodie and 1 pair of pants"},
+      "verified": {"reopened": true, "same_variant_fields": true, "variant_count": 126},
+      "remaining": "原图 Jordan 标志的图案授权未验证，新图待核；等待在售更新"
+    },
+    {
+      "id": "6a85abb71fe9fe0103bd458d",
+      "store": "Nineteen Wear",
+      "suggestion_id": "cart-20261118-chem-4xl",
+      "state": "variant_switches_off_verified_after_reload",
+      "approved_scope": "单独暂停4XL可售",
+      "source": "https://merchant.joom.com/help-center/china/articles/667711250a35380881b436d4",
+      "other_variants_enabled": 36,
+      "disabled_variants": [
+        {"sku": "12000057401186632", "color": "WHITE", "size": "4XL", "enabled_before": true, "enabled_after": false, "inventory_before": 990, "inventory_after": 990},
+        {"sku": "12000057401186627", "color": "black", "size": "4XL", "enabled_before": true, "enabled_after": false, "inventory_before": 990, "inventory_after": 990},
+        {"sku": "12000057401186629", "color": "Ivory", "size": "4XL", "enabled_before": true, "enabled_after": false, "inventory_before": 990, "inventory_after": 990},
+        {"sku": "12000057401186628", "color": "GRAY", "size": "4XL", "enabled_before": true, "enabled_after": false, "inventory_before": 990, "inventory_after": 990},
+        {"sku": "12000057401186631", "color": "Red", "size": "4XL", "enabled_before": true, "enabled_after": false, "inventory_before": 990, "inventory_after": 990},
+        {"sku": "12000057401186630", "color": "Navy Blue", "size": "4XL", "enabled_before": true, "enabled_after": false, "inventory_before": 989, "inventory_after": 989}
+      ],
+      "remaining": "复查尺码诊断和买家端"
+    },
+    {
+      "id": "6aad547abaf5a401f56aeddf",
+      "store": "jwh second",
+      "suggestion_id": "joom-product-6aad547abaf5a401f56aeddf",
+      "state": "saved_in_review",
+      "active_effective_at": null,
+      "before": {"title": "Kids Winter Thermal Printed Hoodie Jacket", "size_sleeve_cm": {"100": 39, "110": 41, "120": 43, "130": 45, "140": 47, "150": 49, "160": 51}},
+      "after": {"title": "Kids' Printed Short-Sleeve Crew Neck T-Shirt", "size_sleeve_cm": null, "size_rows_preserved": 7},
+      "verified": {"reopened": true, "same_variant_fields": true, "variant_count": 7},
+      "observed_category": "Hoodies & Sweatshirts (kids unisex)",
+      "recommended_category": "T-Shirts (kids unisex)",
+      "remaining": "类目字段锁定，最终类目待平台复核；没有实测袖长"
+    },
+    {
+      "id": "6ad07ab3303ef201d397e7ce",
+      "store": "jwh second",
+      "state": "saved_in_review",
+      "active_effective_at": null,
+      "before": {"smallest_size_copy": "XXS/2XS", "english_detail_images": 0},
+      "after": {"smallest_size_copy": "2XS", "english_detail_images": 1, "package": "1 T-shirt", "color": "white"},
+      "verified": {"reopened": true, "same_variant_fields": true, "variant_count": 8, "english_detail_images": 1},
+      "asset": "素材/芝士吐司短袖-英文详情.png"
+    }
+  ]
+}

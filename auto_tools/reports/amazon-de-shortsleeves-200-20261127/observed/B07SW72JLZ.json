@@ -1,0 +1,88 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B07SW72JLZ",
+  "sourceProductId": "B07SW72JLZ",
+  "title": "Marvel Boys Spiderman T-Shirt",
+  "description": "Boys Spider Man T-Shirt. Your little Aveneger will look great with this Spider Man shirt! This black shirt features Spider Man and Ultimate Spider Man in action, on a cityscape as a background. Your favourite net shooting heroes! Black sleeves complete this top, with a printed logo of the famous Spider Man. A must-have Marvel eyelet shirt for the wardrobe of any Spider Man fan. Combine this short-sleeved top with jeans!",
+  "images": [
+    "https://m.media-amazon.com/images/I/81h7VwGglHL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91TWZTzhMbL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91XADKCLOVL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41XwMGusblL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/512HNOZsF-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51lGfyUJt3L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 13.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B07SW5CNMD",
+      "options": {
+        "Size": "116",
+        "Color": "Multicoloured"
+      },
+      "price": 13.99
+    },
+    {
+      "sourceSkuId": "B07SYBFWTH",
+      "options": {
+        "Size": "122",
+        "Color": "Multicoloured"
+      },
+      "price": 13.99
+    },
+    {
+      "sourceSkuId": "B07ST26PQF",
+      "options": {
+        "Size": "140",
+        "Color": "Multicoloured"
+      },
+      "price": 13.99
+    },
+    {
+      "sourceSkuId": "B07SXBJSBZ",
+      "options": {
+        "Size": "98",
+        "Color": "Multicoloured"
+      },
+      "price": 13.99
+    },
+    {
+      "sourceSkuId": "B07SW72JLZ",
+      "options": {
+        "Size": "146",
+        "Color": "Multicoloured"
+      },
+      "price": 13.99,
+      "image": "https://m.media-amazon.com/images/I/81h7VwGglHL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "10 Jun 2019",
+    "ASIN ": "B07SV43P6Q",
+    "Department ": "Boy's",
+    "Best Sellers Rank": "76,463 in Fashion (See Top 100 in Fashion) 155 in Boys' T-Shirts 2,777 in Novelty & Special Use",
+    "Customer reviews": "4.6 4.6 out of 5 stars (1,813) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, functio"
+  },
+  "store": {
+    "name": "Marvel",
+    "url": "https://www.amazon.de/-/en/stores/MARVEL/page/A2F20140-D263-4640-8AE2-CE07B4536B2D?lp_asin=B07SW72JLZ&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 5,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 60% Cotton, 40% Polyester Care instructions Machine Wash Closure type Pull On Neck style Crew Neck Country of origin India About this item Spider Man T-shirt for children. This black shirt features Spider Man and Ultimate Spider Man in action, on a cityscape as a background. Black sleeves complete this top, with a printed logo of the famous Spider Man. Your favourite net shooting heroes! Officially licensed Marvel product, exclusively designed for Character DE. See more About this item",
+    "observedAt": "2026-11-27T06:01:48.554Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 5,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B07SW72JLZ?th=1&psc=1",
+    "candidateCategory": "kids-short"
+  }
+}

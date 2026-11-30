@@ -1,0 +1,78 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B08WJ2JQ33",
+  "sourceProductId": "B08WJ2JQ33",
+  "title": "ROCK-IT Apparel Children's Hooded Jacket Mel I Premium Unisex Hoodie I Very Soft Fabric I with Sleeve Print [Sizes 98-164] Hooded Sweater Jacket I Pullover Zip Hoodie",
+  "images": [
+    "https://m.media-amazon.com/images/I/71sVl7jENnL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81Cc3Y1hvlL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/716TRxaRmlL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81b7HHwyTTL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71ba+w5+lyL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41rdGSpSpyL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51zHdeuhrYL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/414VToGBTKL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/517PLhZnZHL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41xm1a9UGZL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 24.9,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B08WJ2JQ33",
+      "options": {
+        "Size": "134-140",
+        "Color": "Blue"
+      },
+      "price": 24.9,
+      "image": "https://m.media-amazon.com/images/I/71sVl7jENnL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B08WH8DK8R",
+      "options": {
+        "Size": "98-104",
+        "Color": "Blue"
+      },
+      "price": 24.9
+    },
+    {
+      "sourceSkuId": "B08WHKNGK1",
+      "options": {
+        "Size": "122-128",
+        "Color": "Blue"
+      },
+      "price": 24.9
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "25 x 25 x 3 cm; 500 g",
+    "Date First Available ": "11 Feb 2021",
+    "Manufacturer ": "ROCK-IT Apparel",
+    "ASIN ": "B08WJ535C7",
+    "Item model number ": "_RI1069_",
+    "Department ": "Unisex Kids",
+    "Best Sellers Rank": "811,173 in Fashion (See Top 100 in Fashion) 1,547 in Boys' Hoodies",
+    "Customer reviews": "4.8 4.8 out of 5 stars (20) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "store": {
+    "name": "ROCK-IT Apparel",
+    "url": "https://www.amazon.de/-/en/stores/ROCK-ITApparel/page/66B9A3A1-A759-4E9F-A03F-A4320427E287?lp_asin=B08WJ2JQ33&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 3,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition 80% Cotton, 20% Polyester Care instructions Machine Wash Closure type Zipper Weave type Jersey Country of origin Pakistan About this item Cool zipped hoodie children's sweatshirt jacket: The original unisex kids hooded jacket from ROCK-IT Apparel is ideal for playing, climbing, football or even chilling on the couch High-quality fabric: the premium zip hoodie is made from fluffy soft, fleece on the inside, cotton fabric in top workmanship. Hood with drawstring: the hood is double stitched to a high quality and therefore also soft and fluffy and has a drawstring with fashionable wide cord. The right size: the size chart can be found under the shop images in the article view. EXCELLENT QUALITY: Our products are manufactured to strict quality standards. Our goal is to provide high-quality products at fair prices. See more About this item",
+    "observedAt": "2026-11-27T06:26:12.588Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "capturedAllVariantCount": 3,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B08WJ2JQ33?th=1&psc=1",
+    "candidateCategory": "kids-hoodie"
+  }
+}

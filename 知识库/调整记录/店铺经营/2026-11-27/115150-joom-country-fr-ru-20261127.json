@@ -1,0 +1,20 @@
+{
+  "recommendation_id": "joom-country-fr-ru-20261127",
+  "recorded_at": "2026-11-27T11:51:50.831690+08:00",
+  "event_type": "readonly_followup",
+  "status": "观察中/建议未执行",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/店铺经营/2026-11-27/104100-joom-country-fr-ru-20261127.json",
+  "previous_status": "观察中/建议未执行",
+  "observation": {
+    "id": "joom-country-fr-ru-20261127",
+    "priority": "P1",
+    "status": "观察中/建议未执行",
+    "scope": "国家与店铺",
+    "reason": "英国297点击32购买；法国199/11；俄罗斯162/0。二店德国150/8，jh德国36/0，国家表现不可直接套用所有店铺。",
+    "action": "优先检查英法德瑞荷可售商品的到手价、配送及尺码；俄/乌兹先查地区限制、结账和物流，不根据高点击自动扩量。",
+    "review": "3天/7天复查同口径；国家加购缺失，审美原因未确认。"
+  },
+  "business_changes": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/店铺经营/2026-11-27/115150.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+}

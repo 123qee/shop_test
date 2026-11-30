@@ -1,0 +1,55 @@
+{
+  "id": "f552b892-fe7a-47fc-a577-0231a5a5a234",
+  "source": "amazon",
+  "createdAt": "2026-11-27T08:37:49.793Z",
+  "templateId": null,
+  "total": 7,
+  "collected": 7,
+  "duplicate": 0,
+  "failed": 0,
+  "pending": 0,
+  "items": [
+    {
+      "url": "https://www.amazon.de/dp/B0H4ZCN2DR?th=1&psc=1",
+      "status": "collected",
+      "reason": null,
+      "productId": "e6d8e0f0-8db8-40d3-84ed-a5aaf98bd67a"
+    },
+    {
+      "url": "https://www.amazon.de/dp/B0GMJC7S8L?th=1&psc=1",
+      "status": "collected",
+      "reason": null,
+      "productId": "9fef5bd0-0e7e-4a9b-84bf-03bf978c2211"
+    },
+    {
+      "url": "https://www.amazon.de/dp/B09R5139B9?th=1&psc=1",
+      "status": "collected",
+      "reason": null,
+      "productId": "ba5de960-896c-46e0-90b5-4543f8efeb4a"
+    },
+    {
+      "url": "https://www.amazon.de/dp/B09R4X2FLG?th=1&psc=1",
+      "status": "collected",
+      "reason": null,
+      "productId": "51fe80ef-3b1b-42f5-ad11-65c0ffb37876"
+    },
+    {
+      "url": "https://www.amazon.de/dp/B09R515WL6?th=1&psc=1",
+      "status": "collected",
+      "reason": null,
+      "productId": "7e132f9b-dfad-4486-ae80-cdab61aa46d6"
+    },
+    {
+      "url": "https://www.amazon.de/dp/B09R4ZJMQG?th=1&psc=1",
+      "status": "collected",
+      "reason": null,
+      "productId": "31514bdd-0ead-4ef2-a24f-85a24a558e35"
+    },
+    {
+      "url": "https://www.amazon.de/dp/B099ZJ2HQG?th=1&psc=1",
+      "status": "collected",
+      "reason": null,
+      "productId": "d7dddaaf-f127-4f0f-8cb7-5560ab305830"
+    }
+  ]
+}

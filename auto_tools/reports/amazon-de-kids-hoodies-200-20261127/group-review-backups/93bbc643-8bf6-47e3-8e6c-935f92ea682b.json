@@ -1,0 +1,107 @@
+{
+  "id": "93bbc643-8bf6-47e3-8e6c-935f92ea682b",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0D2Y9MQQ3",
+    "sourceProductId": "B0D2Y9MQQ3",
+    "title": "s.Oliver Wärmender Hoodie mit Metallic-Print",
+    "description": "Hoodie mit Metallic Print.",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61q4ZaSOP%2BL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71aIGqCZFcL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51cBpT9jqNL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F610rD6ayz1L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51sntxcExSL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F21oTwQbAl8L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31VbPKi-MNL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F21lqFGlmwWL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F21i4G0fce8L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F21AbHdVhjWL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 25.99,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0D2Y9MQQ3",
+        "options": {
+          "Size": "146-152 Große Größen",
+          "Color": "0210_ecru"
+        },
+        "price": 25.99,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61q4ZaSOP%2BL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      }
+    ],
+    "attributes": {
+      "Package Dimensions ": "1 x 1 x 1 cm; 5 g",
+      "Date First Available ": "10 Oct 2025",
+      "Manufacturer ": "s.Oliver",
+      "ASIN ": "B0FVM33JWM",
+      "Item model number ": "2156667",
+      "Department ": "Mädchen",
+      "Best Sellers Rank": "1,064,295 in Fashion (See Top 100 in Fashion) 1,025 in Girls' Hoodies"
+    },
+    "store": {
+      "name": "s.Oliver",
+      "url": "https://www.amazon.de/-/en/stores/EntdeckedieWeltvonsOliver/page/3CC2D299-1AED-42E5-BE08-C32A70D74586?lp_asin=B0D2Y9MQQ3&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "variantCount": 3,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR",
+      "observedProductFacts": "Material composition\n90% Cotton, 10% Polyester\nCare instructions\nGentle cycle at 30 °C, do not iron hot, not suitable for tumble drying, do not bleach, do not dry clean\nClosure type\nPull On\nWeave type\n90% Cotton, 10% Polyester\nCountry of origin\nBangladesh\nAbout this item\nFixed hood\nSleeves with ribbed cuffs\nHem with ribbed trim",
+      "observedAt": "2026-11-27T08:12:54.431Z",
+      "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+      "observedPrimaryAsin": "B0D2Y9MQQ3",
+      "observedHeroImage": "https://m.media-amazon.com/images/I/61q4ZaSOP+L._AC_SL1500_.jpg",
+      "candidateCategory": "kids-pullover-hoodie-without-pockets",
+      "observedDetailUrl": "https://www.amazon.de/dp/B0D2Y9MQQ3?th=1&psc=1",
+      "observedExtraDescription": "Hoodie mit Metallic Print.",
+      "observedSelectedColor": "0210_ecru",
+      "observedSelectedSize": "146-152 Große Größen",
+      "capturedAllFitTypes": [],
+      "capturedAllVariantCount": 3,
+      "normalPageObserved": true,
+      "selectedStyleScope": {
+        "color": "0210_ecru",
+        "style": null
+      },
+      "retainedVariantCount": 1,
+      "familyFingerprint": "9b23efd6f6be7faebb869eabeaa522a50a0d7a14f4c60e991adf864a7ba4c237",
+      "ageEvidence": {
+        "fitTypes": [],
+        "sizes": [
+          "146-152 Große Größen"
+        ]
+      },
+      "collectionReview": {
+        "task": "amazon-de-kids-hoodies-200-20261127",
+        "status": "qualified",
+        "category": "kids-pullover-hoodie-without-pockets",
+        "hood": true,
+        "zipper": false,
+        "pockets": false,
+        "evidence": "Child source sizes confirmed. Full-resolution front image shows ordinary hooded pullover, no zip, no front pocket or side pocket opening; source description does not list pockets. Category review 71",
+        "reviewedAt": "2026-11-27T08:15:57.068365+00:00"
+      }
+    },
+    "generatedSku": "5222562716944453"
+  },
+  "grouping": {
+    "groupId": "sweat",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1788612705598_0",
+  "createdAt": "2026-11-27T08:15:58.634Z",
+  "updatedAt": "2026-11-27T08:15:58.634Z",
+  "joomListings": []
+}

@@ -1,0 +1,29 @@
+{
+  "recommendation_id": "product-live-followup-6aad3c05572aa0016f88e8b4",
+  "recorded_at": "2026-11-27T11:51:50.831690+08:00",
+  "event_type": "readonly_product_check",
+  "status": "已有在售版本/本次修改生效未逐项核验",
+  "observation": {
+    "id": "6aad3c05572aa0016f88e8b4",
+    "historical_sources": [
+      "/Users/didi/Desktop/s_test/shop_test/知识库/商品优化/2026-11-26/Joom第二批20款调整/执行核验.json"
+    ],
+    "has_active_version": true,
+    "list_status": "待优化",
+    "current_edit_published": null,
+    "published_date": null,
+    "post_change_effect": null,
+    "metrics_d7": {
+      "purchases": 1,
+      "sales_units": 1,
+      "impressions": 1174,
+      "clicks": 65,
+      "carts": 9
+    },
+    "metrics_missing_reason": null,
+    "current_run_changes": false
+  },
+  "business_changes": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/店铺经营/2026-11-27/115150.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-27/115150.json"
+}

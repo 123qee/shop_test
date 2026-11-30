@@ -5,6 +5,7 @@ import { settingsService } from './settings-service.js';
 import { auditService } from './audit-service.js';
 import { scoreProduct } from './quality.js';
 import { imagesForCollectedSource } from './image-service.js';
+import { amazonImageAliasesFromRaw, dedupeAmazonImageUrls } from '@shared/amazon-images';
 import { randomVariantSku } from '../util/sku.js';
 import { DEFAULT_JOOM_COLOR, listingHasLanguageRisk, normalizeProductColors } from './listing-language.js';
 import { dedupeCollectedVariants, dedupeEditableProduct } from './variant-dedupe.js';
@@ -192,12 +193,18 @@ export class ProductService {
       ? record.edited
       : applyDefaults(deriveEditable(record.collected), defaults ?? settingsService.getDefaultsFor(record.templateId));
     // 已保存的旧草稿也要走内置颜色规范化,否则会绕过采集时的默认映射。
-    return normalizeProductColors(editable).product;
+    const normalized = normalizeProductColors(editable).product;
+    return record.collected.source === 'amazon'
+      ? { ...normalized, images: dedupeAmazonImageUrls(normalized.images, amazonImageAliasesFromRaw(record.collected.raw)) }
+      : normalized;
   }
 
   saveEdited(id: string, edited: EditableProduct, confirmTemplate = false): ProductRecord | null {
     const before = this.repo.get(id);
-    const cleaned = dedupeEditableProduct(normalizeProductColors(edited).product);
+    const images = before?.collected.source === 'amazon'
+      ? dedupeAmazonImageUrls(edited.images, amazonImageAliasesFromRaw(before.collected.raw))
+      : edited.images;
+    const cleaned = dedupeEditableProduct(normalizeProductColors({ ...edited, images }).product);
     const saved = this.repo.update(id, { edited: cleaned, status: 'edited', templateConfirmed: confirmTemplate && Boolean(before?.templateId && settingsService.getConfig().templates.some((t) => t.id === before.templateId)) ? true : before?.templateConfirmed });
     if (saved) auditService.record({ productId: id, action: 'product.save', summary: '保存商品编辑', before: before ? this.getEditable(before) : undefined, after: cleaned });
     return saved;
@@ -231,29 +238,30 @@ export class ProductService {
     return saved;
   }
 
-  /**
-   * 分拣时删除单张图片：只从可编辑草稿里去掉，采集原始数据保持不变（与编辑页的删除一致）。
-   * 草稿会被固化到 edited，之后换模板时这张图不会重新出现。
-   */
+  /** 分拣仅删除选中的图片，保留商品状态和所有非图片字段。 */
   removeDraftImage(id: string, imageUrl: string): ProductRecord | null {
     const before = this.repo.get(id);
     if (!before) return null;
     const editable = this.getEditable(before);
     if (!editable.images.includes(imageUrl)) return before;
-    const edited: EditableProduct = {
-      ...editable,
-      images: editable.images.filter((image) => image !== imageUrl),
-      variants: editable.variants.map((variant) => variant.image === imageUrl ? { ...variant, image: undefined } : variant),
+    const collected = {
+      ...before.collected,
+      images: before.collected.images.filter((image) => image !== imageUrl),
+      variants: before.collected.variants.map((variant) => variant.image === imageUrl ? { ...variant, image: undefined } : variant),
     };
-    const saved = this.repo.update(id, { edited, status: 'edited' });
+    const edited = before.edited ? {
+      ...before.edited,
+      images: before.edited.images.filter((image) => image !== imageUrl),
+      variants: before.edited.variants.map((variant) => variant.image === imageUrl ? { ...variant, image: undefined } : variant),
+    } : undefined;
+    const saved = this.repo.update(id, { collected, ...(edited ? { edited } : {}) });
     if (saved) {
-      // 完整前后状态写进审计，撤销时据此还原图片、变体上的图片引用和草稿状态。
       auditService.record({
         productId: id,
         action: IMAGE_DELETE_ACTION,
         summary: '分拣删除商品图片',
         before: { imageUrl, images: editable.images, ...snapshot(before) },
-        after: { images: edited.images, ...snapshot(saved) },
+        after: { images: this.getEditable(saved).images, ...snapshot(saved) },
       });
     }
     return saved;

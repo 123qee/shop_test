@@ -1,0 +1,100 @@
+{
+  "extensionBuild": "0.4.0+20261126-180252",
+  "extensionReloaded": true,
+  "erpPageBuildConfirmed": true,
+  "testSuites": {
+    "erp": 75,
+    "library": 36,
+    "specSplit": 91,
+    "total": 202,
+    "failures": 0
+  },
+  "typecheck": "passed",
+  "realChromeCanvasChecks": 6,
+  "draftsCreated": 16,
+  "skuPreserved": 256,
+  "sourceProductId": "28574320",
+  "draftProductIds": [
+    "28655161",
+    "28655162",
+    "28655163",
+    "28655164",
+    "28655165",
+    "28655166",
+    "28655167",
+    "28655168",
+    "28655169",
+    "28655170",
+    "28655171",
+    "28655172",
+    "28655173",
+    "28655174",
+    "28655175",
+    "28655176"
+  ],
+  "published": 0,
+  "sizeChartTemplate": "skipped as authorized",
+  "representativeUiChecks": [
+    {
+      "productId": "28655161",
+      "skuCount": 16,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL",
+        "4XL",
+        "5XL"
+      ],
+      "marketing": [
+        [
+          1350,
+          1350
+        ],
+        [
+          750,
+          1000
+        ]
+      ],
+      "upgradeDialog": false
+    },
+    {
+      "productId": "28655176",
+      "skuCount": 16,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL",
+        "4XL",
+        "5XL"
+      ],
+      "marketing": [
+        [
+          2048,
+          2048
+        ],
+        [
+          750,
+          1000
+        ]
+      ],
+      "upgradeDialog": false
+    }
+  ],
+  "listUi": {
+    "status": "ReadyRelease",
+    "count": 16,
+    "screenshot": "drafts-16-ui.jpg"
+  },
+  "approach": {
+    "complexSpecifications": "approved new-draft split by original Black N/White N group; original preserved",
+    "marketing": "same first photo, contain on white canvas, bounded upscale; native upload and first bound image verification",
+    "limitation": "this numbered source was split by approved operator workflow; no claim that the generic batch button automatically splits arbitrary complex specifications"
+  },
+  "modernWebGuidance": "Searched image resizing/canvas and form/select topics; no applicable new canvas guide applied. Used stable Canvas2D and existing ERP controls."
+}

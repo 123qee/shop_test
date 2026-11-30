@@ -1,4 +1,5 @@
 import type { CollectedProduct, Price, Variant } from '@shared/types';
+import { amazonGalleryFromScripts, normalizeAmazonImageUrl, type AmazonImageGallery } from '@shared/amazon-images';
 import type { SourceExtractor } from './types.js';
 import { productVideosFromPage } from './media.js';
 
@@ -73,14 +74,12 @@ function moneyFromText(text: string | null | undefined): { value: number; curren
 }
 
 /**
- * Amazon 图片统一成 1500px 版本:保留图片 id,替换尺寸后缀。
- * 列表页缩略图(_AC_UL320_)与详情页 hiRes 都会规范到同一格式,便于去重。
+ * 统一显示尺寸，但保留合成印花图的 CLa 内容，不能只留下空白衣服的图片 ID。
  */
 function normalizeImage(url: string | null | undefined): string | null {
   const abs = absUrl(url);
   if (!abs) return null;
-  const match = abs.match(/^https:\/\/m\.media-amazon\.com\/images\/I\/([^./?]+)\./i);
-  return match ? `https://m.media-amazon.com/images/I/${match[1]}._AC_SL1500_.jpg` : null;
+  return normalizeAmazonImageUrl(abs);
 }
 
 function dedupe(values: Array<string | null | undefined>): string[] {
@@ -110,18 +109,18 @@ function inlineObjects(key: string): Array<Record<string, unknown>> {
 }
 
 /** 当前 ASIN 的主图(来自 colorImages.initial),没有时退回 DOM 上的图库。 */
-function detailImages(): string[] {
-  const fromScript = scriptsContaining("'colorImages'")
-    .flatMap((text) => Array.from(text.matchAll(/"hiRes"\s*:\s*"(https:[^"]+)"/g)).map((match) => match[1]));
+function detailImages(): AmazonImageGallery {
+  const fromScript = amazonGalleryFromScripts(scriptsContaining('colorImages'));
+  // hiRes 与 thumb/large 可能是不同图片 ID；正式图库每项只取一张，不再追加缩略图库。
+  if (fromScript.images.length) return fromScript;
   const landing = document.querySelector<HTMLImageElement>('#landingImage, #imgTagWrapperId img');
   const gallery = Array.from(document.querySelectorAll<HTMLImageElement>('#altImages img'))
     .map((img) => img.getAttribute('src'));
-  return dedupe([
-    ...fromScript.map(normalizeImage),
+  return { images: dedupe([
     normalizeImage(landing?.getAttribute('data-old-hires')),
     normalizeImage(landing?.getAttribute('src')),
     ...gallery.map(normalizeImage),
-  ]).slice(0, 20);
+  ]).slice(0, 20), aliases: {} };
 }
 
 function detailPrice(): Price | undefined {
@@ -270,7 +269,8 @@ async function extractDetail(): Promise<CollectedProduct | null> {
   const asin = asinFromUrl(url) || document.querySelector<HTMLInputElement>('input#ASIN')?.value?.toUpperCase() || '';
   const title = clean(document.querySelector('#productTitle')?.textContent) || clean(document.querySelector('h1')?.textContent);
   if (!title) return null;
-  const images = detailImages();
+  const gallery = detailImages();
+  const images = gallery.images;
   const price = detailPrice();
   const variants = detailVariants(asin, price, images[0]);
   const store = detailStore();
@@ -296,6 +296,7 @@ async function extractDetail(): Promise<CollectedProduct | null> {
     raw: {
       platform: 'amazon',
       parser: 'dom+inline-json',
+      amazonImageAliases: gallery.aliases,
       variantCount: variants.length,
       variantPriceSource: variants.length ? 'landing-asin' : undefined,
       displayedCurrency,

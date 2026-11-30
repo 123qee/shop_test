@@ -1,0 +1,128 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B076HW6F1J",
+  "sourceProductId": "B076HW6F1J",
+  "title": "Minecraft - Short Sleeve T-Shirt - Boys",
+  "description": "Product Description T-shirt Safety Warning Always read the label and product information before use.",
+  "images": [
+    "https://m.media-amazon.com/images/I/81UoqdISF4L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71Ugk1ENnGL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91CETe2IU9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71uWkkVrLML._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71854fD8oPL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/3151I9MBF7L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41t5iva18SL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41H9S26hMlL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41w-qjys2ML._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/318X--Moy3L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71Lo0-ZeK8L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 11.89,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B076HW6F1J",
+      "options": {
+        "Color": "2-Green",
+        "Size": "2-8 - 9 years"
+      },
+      "price": 11.89,
+      "image": "https://m.media-amazon.com/images/I/81UoqdISF4L._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B01MQTIW65",
+      "options": {
+        "Color": "Blue",
+        "Size": "2-6 - 7 years"
+      },
+      "price": 11.89
+    },
+    {
+      "sourceSkuId": "B076HVVVRW",
+      "options": {
+        "Color": "2-Green",
+        "Size": "2-10 - 11 years"
+      },
+      "price": 11.89
+    },
+    {
+      "sourceSkuId": "B01MYX983C",
+      "options": {
+        "Color": "Blue",
+        "Size": "2-128"
+      },
+      "price": 11.89
+    },
+    {
+      "sourceSkuId": "B07G2J1LPP",
+      "options": {
+        "Color": "Blue",
+        "Size": "2-8 - 9 years"
+      },
+      "price": 11.89
+    },
+    {
+      "sourceSkuId": "B076HV6TMP",
+      "options": {
+        "Color": "2-Green",
+        "Size": "2-13 - 14 years"
+      },
+      "price": 11.89
+    },
+    {
+      "sourceSkuId": "B01MSWL33U",
+      "options": {
+        "Color": "Royal",
+        "Size": "5 - 6 years"
+      },
+      "price": 11.89
+    },
+    {
+      "sourceSkuId": "B01GLOAF2Q",
+      "options": {
+        "Color": "Blue",
+        "Size": "Ages 7 - 8"
+      },
+      "price": 11.89
+    },
+    {
+      "sourceSkuId": "B01MRUX5WJ",
+      "options": {
+        "Color": "Blue",
+        "Size": "152"
+      },
+      "price": 11.89
+    }
+  ],
+  "attributes": {
+    "Is Discontinued By Manufacturer ": "No",
+    "Date First Available ": "15 Jan 2020",
+    "Manufacturer ": "Fashion UK",
+    "ASIN ": "B01GU65T4Y",
+    "Item model number ": "UTNS144_22",
+    "Department ": "Baby Boys",
+    "Best Sellers Rank": "68,025 in Fashion (See Top 100 in Fashion) 132 in Boys' T-Shirts",
+    "Customer reviews": "4.6 4.6 out of 5 stars (15,518) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, functi"
+  },
+  "store": {
+    "name": "Minecraft",
+    "url": "https://www.amazon.de/-/en/stores/Microsoft+Minecraft+Store/page/2025B2A2-B5DD-4A38-BBB2-D31E05287E0A?lp_asin=B076HW6F1J&ref_=ast_bln"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 9,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition Cotton Care instructions Machine wash, tumble dry low and iron on low heat Closure type Pull On Neck style V-Neck Country of origin India About this item Minecraft T-Shirt See more About this item",
+    "observedAt": "2026-11-27T06:01:43.056Z",
+    "collectionTask": "amazon-de-shortsleeves-200-20261127",
+    "capturedAllVariantCount": 9,
+    "capturedAllFitTypes": [],
+    "observedDetailUrl": "https://www.amazon.de/dp/B076HW6F1J?th=1&psc=1",
+    "candidateCategory": "kids-short"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "recommendation_id": "joom-country-fr-ru-20261127",
+  "priority": "P2",
+  "status": "待确认",
+  "object": "英国、法国、荷兰、德国、俄罗斯",
+  "before": {
+    "UK_7d_purchases": 37,
+    "FR_7d_purchases": 10,
+    "FR_previous7_purchases": 4,
+    "RU_7d_clicks": 161,
+    "RU_7d_purchases": 0
+  },
+  "after": {
+    "action": "先保障英法荷已有成交SKU的真实尺码、可售地区、到手价和配送；俄罗斯先查具体SKU地区可售及结账；不据此加预算",
+    "business_value": null
+  },
+  "expected": "国家转化",
+  "review_condition": "7日同口径复查；无国家加购字段，乌克兰7/28天未完整覆盖；不把审美假设当事实",
+  "rules": [
+    "S03",
+    "S06",
+    "S16",
+    "S21"
+  ],
+  "recorded_at": "2026-11-29T11:24:05.194501+08:00",
+  "business_changes_this_run": false,
+  "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-29/112405.json",
+  "rule_verified_on": "2026-11-26",
+  "rule_scope": "中国卖家服装类目；逐目的国及商品适用，项目建议不等于平台效果保证"
+}

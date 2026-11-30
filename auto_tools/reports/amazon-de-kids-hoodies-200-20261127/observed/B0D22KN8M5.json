@@ -1,0 +1,112 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0D22KN8M5",
+  "sourceProductId": "B0D22KN8M5",
+  "title": "adidas Star Wars Mandalorian Unisex Children's Hoodie",
+  "description": "For young Mandalorian fans, this adidas track jacket for children is a must-have. Comfortable and lightweight, perfect for cold days as well as intergalactic adventures. The reverse features a colorful print of Grogu and Din Djarin by The Mandalorian in shimmering ink and puff print.",
+  "images": [
+    "https://m.media-amazon.com/images/I/71Gnqf3RAiL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71jpgLubm1L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/714z9K+GZTL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71km6ZBQu2L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71RQuRWl1PL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31E35CD25DL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31pcP0TujEL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41uaBLputwL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31XkgbOErCL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41dujLVRTEL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 74.81,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0D22LCM51",
+      "options": {
+        "Size": "XL",
+        "Color": "Black / Iron Metallic"
+      },
+      "price": 74.81
+    },
+    {
+      "sourceSkuId": "B0D289DK9T",
+      "options": {
+        "Size": "2 Jahre",
+        "Color": "Silber Grün / Cyber Metallic"
+      },
+      "price": 74.81
+    },
+    {
+      "sourceSkuId": "B0D22KN8M5",
+      "options": {
+        "Size": "XS",
+        "Color": "Black / Iron Metallic"
+      },
+      "price": 74.81,
+      "image": "https://m.media-amazon.com/images/I/71Gnqf3RAiL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B0D287BSLF",
+      "options": {
+        "Size": "XS",
+        "Color": "Silver Green/Cyber Metallic"
+      },
+      "price": 74.81
+    },
+    {
+      "sourceSkuId": "B0D2816MW7",
+      "options": {
+        "Size": "3 Jahre",
+        "Color": "Silver Green/Cyber Metallic"
+      },
+      "price": 74.81
+    },
+    {
+      "sourceSkuId": "B0D284DGXV",
+      "options": {
+        "Size": "4 years",
+        "Color": "Silver Green/Cyber Metallic"
+      },
+      "price": 74.81
+    },
+    {
+      "sourceSkuId": "B0D22N1LBN",
+      "options": {
+        "Size": "M",
+        "Color": "Black / Iron Metallic"
+      },
+      "price": 74.81
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "29 May 2025",
+    "Manufacturer ": "adidas",
+    "ASIN ": "B0FB8DGKF1",
+    "Item model number ": "KRG61",
+    "Department ": "Unisex Kids",
+    "Best Sellers Rank": "3,087,124 in Fashion (See Top 100 in Fashion)",
+    "Customer reviews": "4.9 4.9 out of 5 stars (16) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 7,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n75% Cotton, 25% Polyester\nCare instructions\nMachine Wash\nClosure type\nZipper\nNeck style\nHooded Neck\nCountry of origin\nVietnam\nAbout this item\nSweat jacket with hood for The Mandalorian fans\nRegular fit: not tight and not loose, perfect fit between the two\nFull zip with hood: full zip and hood provide full coverage\nKangaroo pockets: keep small items close at hand\nGraphics: The Mandalorian Graphics; Officially Licensed by Lucasfilm Ltd",
+    "observedAt": "2026-11-27T08:11:41.397Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0D22KN8M5",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/71Gnqf3RAiL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0D22KN8M5?th=1&psc=1",
+    "observedExtraDescription": "For young Mandalorian fans, this adidas track jacket for children is a must-have. Comfortable and lightweight, perfect for cold days as well as intergalactic adventures. The reverse features a colorful print of Grogu and Din Djarin by The Mandalorian in shimmering ink and puff print.",
+    "observedSelectedColor": "Black / Iron Metallic",
+    "observedSelectedSize": "XS",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 7,
+    "normalPageObserved": true
+  }
+}

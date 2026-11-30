@@ -1,0 +1,24 @@
+{
+  "recommendation_id": "joom-country-fr-ru-20261127",
+  "recorded_at": "2026-11-29T09:40:45.857289+08:00",
+  "event_type": "user_requested_joom_readonly_followup",
+  "status": "建议未执行",
+  "previous_event": "/Users/didi/Desktop/s_test/shop_test/知识库/调整记录/店铺经营/2026-11-29/093151-joom-country-fr-ru-20261127.json",
+  "observation": {
+    "id": "joom-country-fr-ru-20261127",
+    "priority": "P2",
+    "scope": "优先保障英国可售商品，其次荷法德等",
+    "status": "建议未执行",
+    "evidence": "英国273点击37购买，其中二店144/22；荷兰131/10、法国184/10、德国318/15；俄罗斯161/0",
+    "action": "先保障英国已有成交商品的尺码与履约；逐款核地区资格，KATSEYE本款英国已限售，不能套用国家扩量；俄罗斯先查结账与可售限制，不归因审美。",
+    "review": "7天；国家加购缺失且国家行并非全部国家",
+    "rules": [
+      "S16",
+      "S21"
+    ],
+    "confidence": "窗口表现中高、扩量利润未核"
+  },
+  "business_changes_this_run": false,
+  "report": "/Users/didi/Desktop/s_test/shop_test/知识库/日报/店铺经营/2026-11-29/094045.md",
+  "snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-29/094045.json"
+}

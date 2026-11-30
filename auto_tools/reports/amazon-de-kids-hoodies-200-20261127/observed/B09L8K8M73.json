@@ -1,0 +1,69 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B09L8K8M73",
+  "sourceProductId": "B09L8K8M73",
+  "title": "LEGO Unisex Cardigan",
+  "description": "Soft LEGO® Ninjago® sweat jacket with hood and ribbed cuffs. Cool prints on the front.",
+  "images": [
+    "https://m.media-amazon.com/images/I/51Q3HWSiidL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/51Q3HWSiidL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41KHoLIktpL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51O4nvbhLzL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31Eqz2JIwVL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31DMJ16tJqL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31htKple1vL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 29.95,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B09L8K8M73",
+      "options": {
+        "Size": "104",
+        "Color": "590"
+      },
+      "price": 29.95,
+      "image": "https://m.media-amazon.com/images/I/51Q3HWSiidL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B09L8MN3FY",
+      "options": {
+        "Size": "104",
+        "Color": "960"
+      },
+      "price": 29.95
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "8 Nov 2021",
+    "Manufacturer ": "KABOOKI A/S",
+    "ASIN ": "B09L8ZF72Z",
+    "Item model number ": "12010724",
+    "Department ": "Unisex",
+    "Best Sellers Rank": "1,718,087 in Fashion (See Top 100 in Fashion) 3,103 in Boys' Hoodies",
+    "Customer reviews": "4.6 4.6 out of 5 stars (17) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 2,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n100% Cotton\nCare instructions\nMachine Wash\nClosure type\nZipper\nWeave type\nBraided\nAbout this item\n100% cotton knitted.\nSweatshirt fabric, 240 g/m², brushed inside.\nYKK main zip.\nPrint on the sleeve.",
+    "observedAt": "2026-11-27T08:10:37.689Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B09L8K8M73",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/51Q3HWSiidL._AC_SL1000_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B09L8K8M73?th=1&psc=1",
+    "observedExtraDescription": "Soft LEGO® Ninjago® sweat jacket with hood and ribbed cuffs. Cool prints on the front.",
+    "observedSelectedColor": "590",
+    "observedSelectedSize": "104",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 2,
+    "normalPageObserved": true
+  }
+}

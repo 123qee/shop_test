@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "sourceProductId": "28574320",
+  "rawDifferences": [
+    {
+      "path": "$.CategoryProperty.CarModels",
+      "before": [],
+      "beforeMissing": false,
+      "afterMissing": true
+    },
+    {
+      "path": "$.Multimedia.FileName",
+      "before": null,
+      "beforeMissing": false,
+      "afterMissing": true
+    },
+    {
+      "path": "$.Multimedia.CoverImageUrl",
+      "before": "https://erp2-product.cnfth.com/file/C3A3A301FC54FDF65198ECA4B573B5B2/image/ErpProductImageTemp/719059b00c8344eb9a88c231fd2344f5/3159a7ee17d01f87fa5164505e6aa121.jpg",
+      "beforeMissing": false,
+      "afterMissing": true
+    },
+    {
+      "path": "$.from",
+      "before": "box",
+      "beforeMissing": false,
+      "afterMissing": true
+    },
+    {
+      "path": "$.EnableEuQualification",
+      "before": true,
+      "beforeMissing": false,
+      "afterMissing": true
+    }
+  ],
+  "excludedClientFields": [
+    {
+      "path": "$.CategoryProperty.CarModels",
+      "originalValue": [],
+      "finalMissing": true,
+      "reason": "本轮已确认的Vue客户端派生字段，仅匹配指定路径、指定原值且API侧缺失时剔除"
+    },
+    {
+      "path": "$.Multimedia.FileName",
+      "originalValue": null,
+      "finalMissing": true,
+      "reason": "本轮已确认的Vue客户端派生字段，仅匹配指定路径、指定原值且API侧缺失时剔除"
+    },
+    {
+      "path": "$.Multimedia.CoverImageUrl",
+      "originalValue": "https://erp2-product.cnfth.com/file/C3A3A301FC54FDF65198ECA4B573B5B2/image/ErpProductImageTemp/719059b00c8344eb9a88c231fd2344f5/3159a7ee17d01f87fa5164505e6aa121.jpg",
+      "finalMissing": true,
+      "reason": "本轮已确认的Vue客户端派生字段，仅匹配指定路径、指定原值且API侧缺失时剔除"
+    },
+    {
+      "path": "$.from",
+      "originalValue": "box",
+      "finalMissing": true,
+      "reason": "本轮已确认的Vue客户端派生字段，仅匹配指定路径、指定原值且API侧缺失时剔除"
+    },
+    {
+      "path": "$.EnableEuQualification",
+      "originalValue": true,
+      "finalMissing": true,
+      "reason": "本轮已确认的Vue客户端派生字段，仅匹配指定路径、指定原值且API侧缺失时剔除"
+    }
+  ],
+  "comparedTopLevelFields": 42,
+  "comparedNodes": {
+    "nodes": 7808,
+    "objects": 1297,
+    "arrays": 787,
+    "scalars": 5724
+  },
+  "remainingDifferences": [],
+  "initialCanonicalSha256": "8c0ff412df9b21eacb03227d652f72117bc8bbc8b7b160084cab93551b2773ba",
+  "finalCanonicalSha256": "8c0ff412df9b21eacb03227d652f72117bc8bbc8b7b160084cab93551b2773ba",
+  "originalSkuCount": 256,
+  "finalSkuCount": 256,
+  "gmtModifiedIdentical": true
+}

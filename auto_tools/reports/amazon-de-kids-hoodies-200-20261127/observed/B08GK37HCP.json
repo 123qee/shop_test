@@ -1,0 +1,111 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B08GK37HCP",
+  "sourceProductId": "B08GK37HCP",
+  "title": "hummel Hmllead Children's Zip Hoodie",
+  "description": "This versatile hmlLead zip poly hoodie kids is the perfect additional layer for the little ones during football training. The Beecool technology regulates the temperature, so that your children feel comfortable at all times. Thanks to its lightweight fabric and elegant design, this hummel hoodie does not look out of place anywhere and is a great addition to any children's wardrobe.",
+  "images": [
+    "https://m.media-amazon.com/images/I/91ujeg7snWL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61QHMBEbuRL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91RMc7RIJ0L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/A15Ok7KfL+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91i1EkkK7vL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/A10xr6qCFML._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41qobTklwKL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41MM2AukHsL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/310+WNln0zL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51Z0Gwb3m8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/410AAN8BxbL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/512qJZAi4FL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 29.41,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B08GK392VL",
+      "options": {
+        "Size": "16 years",
+        "Color": "Red"
+      },
+      "price": 29.41
+    },
+    {
+      "sourceSkuId": "B08GK35RB2",
+      "options": {
+        "Size": "116",
+        "Color": "Blue (True Blue)"
+      },
+      "price": 29.41
+    },
+    {
+      "sourceSkuId": "B08GK1YQ9C",
+      "options": {
+        "Size": "164",
+        "Color": "Red"
+      },
+      "price": 29.41
+    },
+    {
+      "sourceSkuId": "B08GK36QLR",
+      "options": {
+        "Size": "16 years",
+        "Color": "Black"
+      },
+      "price": 29.41
+    },
+    {
+      "sourceSkuId": "B08GK37HCP",
+      "options": {
+        "Size": "16 years",
+        "Color": "Blue (True Blue)"
+      },
+      "price": 29.41,
+      "image": "https://m.media-amazon.com/images/I/91ujeg7snWL._AC_SL1500_.jpg"
+    },
+    {
+      "sourceSkuId": "B08GK437Y7",
+      "options": {
+        "Size": "176",
+        "Color": "Biking Red"
+      },
+      "price": 29.41
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "25 x 20 x 8 cm; 800 g",
+    "Date First Available ": "23 Aug 2020",
+    "Manufacturer ": "hummel",
+    "ASIN ": "B08MSRYCKN",
+    "Manufacturer reference ": "56729",
+    "Department ": "Boy's",
+    "Best Sellers Rank": "667,640 in Fashion (See Top 100 in Fashion) 1,265 in Boys' Hoodies",
+    "Customer reviews": "4.0 4.0 out of 5 stars (6) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+  },
+  "store": {
+    "name": "hummel",
+    "url": "https://www.amazon.de/-/en/stores/Hummel/page/3002DB9B-2074-4CA3-BA64-935CE2E5A270?lp_asin=B08GK37HCP&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 6,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR",
+    "observedProductFacts": "Material composition\n96% Polyester, 4% Elastane\nCare instructions\nHand Wash Only\nClosure type\nZipper\nWeave type\nPlain\nAbout this item\nBrand: Hummel\nExtras: hood\nLining: default\nType: jacket\nTeam: default\nMaterial 1: Polyester",
+    "observedAt": "2026-11-27T08:10:19.701Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B08GK37HCP",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/91ujeg7snWL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B08GK37HCP?th=1&psc=1",
+    "observedExtraDescription": "This versatile hmlLead zip poly hoodie kids is the perfect additional layer for the little ones during football training. The Beecool technology regulates the temperature, so that your children feel comfortable at all times. Thanks to its lightweight fabric and elegant design, this hummel hoodie does not look out of place anywhere and is a great addition to any children's wardrobe.",
+    "observedSelectedColor": "Blue (True Blue)",
+    "observedSelectedSize": "16 years",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 6,
+    "normalPageObserved": true
+  }
+}

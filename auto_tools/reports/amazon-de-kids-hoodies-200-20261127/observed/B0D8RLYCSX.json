@@ -1,0 +1,41 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0D8RLYCSX",
+  "sourceProductId": "B0D8RLYCSX",
+  "title": "adidas Unisex Kids Essentials Linear Logo Hooded Jacket",
+  "description": "Make yourself comfortable at home or when meeting friends. This adidas hoodie for children and teens is made from a soft cotton mix and therefore super comfortable. A adidas logo also shows your sports enthusiasm, even if you are not on the court or in the dance studio. Our cotton products support more sustainable cotton cultivation.",
+  "images": [
+    "https://m.media-amazon.com/images/I/81TSB+515eL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/919xWGg2tbL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81YiwwdLorL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71cO96VReEL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31XhshQbxWL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41yNcL-m1DL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41-H1udAO9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31fU3fx2lbL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "sourceSkuId": "B0D8RLYCSX",
+      "options": {},
+      "image": "https://m.media-amazon.com/images/I/81TSB+515eL._AC_SL1500_.jpg"
+    }
+  ],
+  "attributes": {},
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "variantCount": 0,
+    "observedAt": "2026-11-27T08:11:29.142Z",
+    "collectionTask": "amazon-de-kids-hoodies-200-20261127",
+    "observedPrimaryAsin": "B0D8RLYCSX",
+    "observedHeroImage": "https://m.media-amazon.com/images/I/81TSB+515eL._AC_SL1500_.jpg",
+    "candidateCategory": "kids-hoodie",
+    "observedDetailUrl": "https://www.amazon.de/dp/B0D8RLYCSX?th=1&psc=1",
+    "observedExtraDescription": "Slim fit\nFull zip, hood\n77% Cotton / 23% Recycled Polyester (French Terry)\nKangaroo pockets\n› See more product details\nMake yourself comfortable at home or when meeting friends. This adidas hoodie for children and teens is made from a soft cotton mix and therefore super comfortable. A adidas logo also shows your sports enthusiasm, even if you are not on the court or in the dance studio. Our cotton products support more sustainable cotton cultivation.",
+    "capturedAllFitTypes": [],
+    "capturedAllVariantCount": 1,
+    "normalPageObserved": true
+  }
+}
