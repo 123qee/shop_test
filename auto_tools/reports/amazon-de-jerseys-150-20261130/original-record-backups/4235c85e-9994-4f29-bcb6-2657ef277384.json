@@ -1,0 +1,110 @@
+{
+  "id": "4235c85e-9994-4f29-bcb6-2657ef277384",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0FNRRYDBF",
+    "sourceProductId": "B0FNRRYDBF",
+    "title": "Nike Men's Netherlands National Team Dri-fit Stadium Away T-Shirt (Pack of 1)",
+    "description": "The Nike Netherlands away jersey 2026 for men impresses with a clear white base and a distinctive chest stripe with colour gradient in different orange tones. This design element picks up the iconic Orange colour identity of the Dutch national team and provides a dynamic look. The Nike Dri-FIT functional material supports effective moisture management and helps wick sweat away from the skin. The breathable material ensures comfortable wearing comfort and freedom of movement. The Netherlands Away fan jersey 2026 is suitable for fans, training or leisure.",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61T1yrkdlkL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/61VyRkTl34L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61OIFITWDLL._AC_SL1500_.jpg",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51FQrCRj%2BpL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/81-6lfBBu9L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71uUwdmlyHL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81PLpyHVniL._AC_SL1500_.jpg"
+    ],
+    "videos": [],
+    "price": {
+      "value": 52.35,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0FNQX3HPC",
+        "options": {
+          "Size": "S",
+          "Color": "White/Hyper Crimson/Black"
+        },
+        "price": 52.35
+      },
+      {
+        "sourceSkuId": "B0FNRNG9X8",
+        "options": {
+          "Size": "XL",
+          "Color": "White/Hyper Crimson/Black"
+        },
+        "price": 52.35
+      },
+      {
+        "sourceSkuId": "B0FNRRYDBF",
+        "options": {
+          "Size": "M",
+          "Color": "White/Hyper Crimson/Black"
+        },
+        "price": 52.35,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61T1yrkdlkL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B0FNRP9F6T",
+        "options": {
+          "Size": "L",
+          "Color": "White/Hyper Crimson/Black"
+        },
+        "price": 52.35
+      },
+      {
+        "sourceSkuId": "B0FNRQ5529",
+        "options": {
+          "Size": "XXL",
+          "Color": "White/Hyper Crimson/Black"
+        },
+        "price": 52.35
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "30 Dec 2025",
+      "Manufacturer ": "Nike",
+      "ASIN ": "B0GDCG22HM",
+      "Item model number ": "IB5391",
+      "Department ": "Men's",
+      "Best Sellers Rank": "61,127 in Sports & Outdoors (See Top 100 in Sports & Outdoors) 198 in Sports Fan T-Shirts",
+      "Customer reviews": "5.0 5.0 out of 5 stars (6) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+    },
+    "store": {
+      "name": "NIKE",
+      "url": "https://www.amazon.de/-/en/stores/Nike/page/D2812EE0-9907-4D79-BD56-932D6EF25D65?lp_asin=B0FNRRYDBF&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/31bx832lEpL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61T1yrkdlkL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31FeMKjKGnL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61VyRkTl34L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31I3Xi8DhNL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61OIFITWDLL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/21UARki5BGL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51FQrCRj+pL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51AYr4NituL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81-6lfBBu9L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41pe9wAc7fL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71uUwdmlyHL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41ArCxBECFL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81PLpyHVniL._AC_SL1500_.jpg"
+      },
+      "variantCount": 5,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "1623246636432243"
+  },
+  "grouping": {
+    "groupId": "men-short",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-30T05:24:46.506Z",
+  "updatedAt": "2026-11-30T05:24:46.506Z",
+  "joomListings": []
+}

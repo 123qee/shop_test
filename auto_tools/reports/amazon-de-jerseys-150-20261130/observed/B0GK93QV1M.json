@@ -1,0 +1,63 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0GK93QV1M",
+  "sourceProductId": "B0GK93QV1M",
+  "title": "Replica Italy Rugby Home Jersey",
+  "description": "Polo collar. Officially licensed product. Official and certified product, designed and manufactured by Macron for and with the club, in compliance with all criteria for authenticity and traceability of the production chain. Embossed print Sublimated print",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51Scc2dIgwL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61wGzvBLZXL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F514OOKjLKVL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F619OZyBPW-L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+  ],
+  "videos": [],
+  "price": {
+    "value": 61.84,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0FNRJZPBB",
+      "options": {
+        "Size": "XXL",
+        "Color": "Blue"
+      },
+      "price": 61.84
+    },
+    {
+      "sourceSkuId": "B0GK93QV1M",
+      "options": {
+        "Size": "3XL",
+        "Color": "Blue"
+      },
+      "price": 61.84,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51Scc2dIgwL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "28 Jan 2026",
+    "Manufacturer ": "macron",
+    "ASIN ": "B0GK9PY8YJ",
+    "Item model number ": "70009208",
+    "Department ": "Men's",
+    "Best Sellers Rank": "805,049 in Fashion (See Top 100 in Fashion) 26 in Men's Rugby Training Shirts"
+  },
+  "store": {
+    "name": "Brand: Macron",
+    "url": "https://www.amazon.de/-/en/Macron/b/ref=bl_sl_s_ap_web_3460241031?ie=UTF8&node=3460241031&field-lbr_brands_browse-bin=Macron"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/31JGHJBqleL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51Scc2dIgwL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41ILfQvzH1L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61wGzvBLZXL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31GWXtIKjUL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/514OOKjLKVL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41YbBTntj9L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/619OZyBPW-L._AC_SL1500_.jpg"
+    },
+    "variantCount": 2,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "6405913905544272"
+}

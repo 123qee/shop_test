@@ -1,0 +1,27 @@
+{
+  "recommendation_id": "joom-cr7-price-weight-20261129",
+  "recorded_at": "2026-11-30T08:47:54.501482+08:00",
+  "event_type": "user_requested_joom_readonly_followup",
+  "priority": "P2",
+  "status": "观察中",
+  "business_changes": false,
+  "before": {
+    "price_usd": 20,
+    "weight_kg": 0.5
+  },
+  "after": {
+    "price_usd": 20,
+    "weight_kg": 0.5,
+    "verified_variants": 210
+  },
+  "suggestion": "保持价格重量及广告竞价0.65/活动预算5美元，核重点国家真实结账价与配送；不将滚动6购买认定为20美元新价成绩。",
+  "review_condition": "12/2检查3完整日、12/6检查7日；有新价订单后按实际折扣/佣金核贡献利润",
+  "rule_ids": [
+    "S10",
+    "S20",
+    "S23"
+  ],
+  "rule_verified_on": "2026-11-26",
+  "rule_scope": "Joom中国卖家服装；逐商品及目的国适用",
+  "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-30/084754-Joom复查.json"
+}

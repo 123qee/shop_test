@@ -1,0 +1,97 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0FNRMCZN1",
+  "sourceProductId": "B0FNRMCZN1",
+  "title": "Nike Men's Nigeria National Team Dri-Fit Stadium Home T-Shirt",
+  "description": "The Nike Nigeria home jersey 2026 for men combines traditional design with modern functionality and high wearing comfort.",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71Oc0PCWG-L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://m.media-amazon.com/images/I/716nBgEHhuL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/513ieFWIQ3L._AC_SL1500_.jpg",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F610lYqptzBL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://m.media-amazon.com/images/I/91MvyMMmtLL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71PjztYHJBL._AC_SL1500_.jpg",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81%2BC1kPMOgL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81AKG6P-N0L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://m.media-amazon.com/images/I/91tPiTZAvtL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 23.13,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0FNRPR7BP",
+      "options": {
+        "Size": "S",
+        "Color": "Pine Green/Electric Green/White"
+      },
+      "price": 23.13
+    },
+    {
+      "sourceSkuId": "B0FNRM7RZC",
+      "options": {
+        "Size": "L",
+        "Color": "Pine Green/Electric Green/White"
+      },
+      "price": 23.13
+    },
+    {
+      "sourceSkuId": "B0FNRNZ3LZ",
+      "options": {
+        "Size": "XXL",
+        "Color": "Pine Green/Electric Green/White"
+      },
+      "price": 23.13
+    },
+    {
+      "sourceSkuId": "B0FNRNM5WQ",
+      "options": {
+        "Size": "XL",
+        "Color": "Pine Green/Electric Green/White"
+      },
+      "price": 23.13
+    },
+    {
+      "sourceSkuId": "B0FNRMCZN1",
+      "options": {
+        "Size": "M",
+        "Color": "Pine Green/Electric Green/White"
+      },
+      "price": 23.13,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71Oc0PCWG-L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "20 April 2026",
+    "Manufacturer ": "Nike",
+    "ASIN ": "B0GXVX1H47",
+    "Item model number ": "IB5308",
+    "Department ": "Men's",
+    "Best Sellers Rank": "237,217 in Fashion (See Top 100 in Fashion) 167 in Men's Football Training Shirts"
+  },
+  "store": {
+    "name": "NIKE",
+    "url": "https://www.amazon.de/-/en/stores/Nike/page/D2812EE0-9907-4D79-BD56-932D6EF25D65?lp_asin=B0FNRMCZN1&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/41QphXGWjCL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71Oc0PCWG-L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31iAQRtXFPL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/716nBgEHhuL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31ttuvTWa2L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/513ieFWIQ3L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41YAzFL-NfL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/610lYqptzBL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51tA+9bgtfL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/91MvyMMmtLL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41vpxzdejwL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71PjztYHJBL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51xZu8bwk1L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81+C1kPMOgL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51I-I5knV5L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81AKG6P-N0L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/614FXwHYr6L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/91tPiTZAvtL._AC_SL1500_.jpg"
+    },
+    "variantCount": 5,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "3517973014073900"
+}

@@ -1,0 +1,115 @@
+{
+  "id": "c621b5e8-8c8a-495c-a2a7-c9622134aa43",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0H6K384GL",
+    "sourceProductId": "B0H6K384GL",
+    "title": "26 Football Jersey Personalised Football Jersey T-Shirts",
+    "description": "Discover the perfect football jersey 1. Custom design - Personalise your jersey with your desired name and number. - Perfect as a Germany jersey with your own name or for other favourite teams. - A highlight as a football jersey for children with name or individual men's jersey. 2. Extremely comfortable to wear. - Our football jersey is made of breathable, quick-drying material. - Whether as a sports t-shirt, children's football jersey or classic football shirt, it keeps you dry and comfortable during training. 3. Wide range of sizes. - Fits the whole family: from children's jersey to men's football jersey. - Special cuts such as the Germany jersey for women guarantee an optimal fit at any football match. 4. Worldwide Country Themes - Choose your desired design from these 7 major nations to support: - Argentina - Brazil. - Germany. - France. - Portugal. - Spain. - England. 5. Versatile. - Wear the men's football jersey at the next championship, for leisure or at the party. - A wonderful gift for designing the jersey yourself for unforgettable football gifts for boys.",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71ER37erz7L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/71Tf5IL-+7L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/711bm+2XSPL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/818Yzpe6YlL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61rQwnpmn8L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71WmPOdX72L._AC_SL1500_.jpg"
+    ],
+    "videos": [],
+    "price": {
+      "value": 9.99,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0H6JXH5B4",
+        "options": {
+          "Color": "Germany"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B0H6K65XP8",
+        "options": {
+          "Color": "Brazil"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B0H6K13KYW",
+        "options": {
+          "Color": "Argentina"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B0H6K384GL",
+        "options": {
+          "Color": "Spain"
+        },
+        "price": 9.99,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71ER37erz7L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B0H6K759TW",
+        "options": {
+          "Color": "France"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B0H6K2M5LH",
+        "options": {
+          "Color": "Portugal"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B0H6JXHCZK",
+        "options": {
+          "Color": "England"
+        },
+        "price": 9.99
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "24 Jun 2026",
+      "Manufacturer ": "Gizoaiz",
+      "ASIN ": "B0H6JTSF44",
+      "Department ": "Unisex",
+      "Best Sellers Rank": "215,579 in Fashion (See Top 100 in Fashion) 237 in Boys' Football Training Shirts"
+    },
+    "store": {
+      "name": "Brand: Gizoaiz",
+      "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Gizoaiz"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/41Vxetlhf4L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71ER37erz7L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/413Cs1XMihL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71Tf5IL-+7L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/4172WNIvkEL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/711bm+2XSPL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51wJo8P6eDL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/818Yzpe6YlL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31yXO8KCr0L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61rQwnpmn8L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31kXzb6ipcL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71WmPOdX72L._AC_SL1500_.jpg"
+      },
+      "variantCount": 7,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "5593949379207219"
+  },
+  "grouping": {
+    "groupId": "short",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-30T05:41:21.266Z",
+  "updatedAt": "2026-11-30T05:41:21.266Z",
+  "joomListings": []
+}

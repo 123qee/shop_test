@@ -1,0 +1,73 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0G44MQSXN",
+  "sourceProductId": "B0G44MQSXN",
+  "title": "MAMUN Retro Football Jersey Mix Germany/Italy",
+  "description": "Experience pure football passion with our exclusive football jersey. This shirt combines sporty design, high wearing comfort and a perfect fit - ideal for training, leisure or as a stylish statement at the next Malle party.",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71iZQTDR8xL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71UHiQNZ%2BcL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+  ],
+  "videos": [],
+  "price": {
+    "value": 27,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0G44TBJTG",
+      "options": {
+        "Size": "XL"
+      },
+      "price": 27
+    },
+    {
+      "sourceSkuId": "B0G44SBP69",
+      "options": {
+        "Size": "L"
+      },
+      "price": 27
+    },
+    {
+      "sourceSkuId": "B0G44MQSXN",
+      "options": {
+        "Size": "M"
+      },
+      "price": 27,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71iZQTDR8xL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    },
+    {
+      "sourceSkuId": "B0G44ML32C",
+      "options": {
+        "Size": "XXL"
+      },
+      "price": 27
+    }
+  ],
+  "attributes": {
+    "Item Weight ": "250 g",
+    "Date First Available ": "26 Nov 2025",
+    "Manufacturer ": "MAMUN",
+    "ASIN ": "B0G44P96QZ",
+    "Item model number ": "MAMUN_Soccer-RU50VV",
+    "Department ": "Unisex",
+    "Best Sellers Rank": "314,408 in Fashion (See Top 100 in Fashion) 231 in Men's Football Training Shirts",
+    "Customer reviews": "3.5 3.5 out of 5 stars (3) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+  },
+  "store": {
+    "name": "Brand: MAMUN",
+    "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=MAMUN"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/419nEFxJAJL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71iZQTDR8xL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41BRzt7eOJL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71UHiQNZ+cL._AC_SL1500_.jpg"
+    },
+    "variantCount": 4,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "1896578035813324"
+}

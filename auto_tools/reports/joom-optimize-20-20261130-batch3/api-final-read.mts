@@ -1,0 +1,25 @@
+import { JoomAdapter } from '../../server/src/marketplaces/joom/adapter.ts';
+import { readFile, writeFile } from 'node:fs/promises';
+const read=async(name:string)=>JSON.parse(await readFile(new URL('./'+name,import.meta.url),'utf8'));
+const plans=await read('plans.json');
+const clean=[...await read('image-cleanup-verification.json'),...await read('image-cleanup-verification-2.json')];
+const adapter=new JoomAdapter();
+const norm=(s:any)=>(s||'').replace(/\s+/g,' ').trim();
+const imageUrls=(p:any)=>(p.extraImages||[]).map((x:any)=>x.origUrl);
+const variants=(p:any)=>(p.variants||[]).map((v:any)=>Object.fromEntries(['id','sku','mainImage','price','msrPrice','currency','colors','size','shippingWeight','shippingLength','shippingWidth','shippingHeight','committedFulfillmentDays','enabled','inventory','shippingPrice'].map(k=>[k,v[k]]))).sort((a:any,b:any)=>a.id.localeCompare(b.id));
+const results:any[]=[];
+let next=0;
+async function worker(){while(next<plans.length){const plan=plans[next++];
+ const snapshot=await read(plan.id+'-api-before.json');
+ const earlier=await read(plan.id+'-api-after.json');
+ const cleaned=clean.find((c:any)=>c.id===plan.id);
+ const expectedImages=cleaned?await read(plan.id+'-api-final-images.json'):earlier;
+ const p:any=await adapter.clientForShop(snapshot.shopId).request('GET','/products?id='+encodeURIComponent(plan.id));
+ await writeFile(new URL('./'+plan.id+'-api-final.json',import.meta.url),JSON.stringify(p,null,2));
+ const result={id:plan.id,index:plan.index,name:p.name,saved:p.name===plan.title&&norm(p.description)===norm(plan.description),shopId:snapshot.shopId,state:p.state,isPublishedVersion:p.isPublishedVersion,hasActiveVersion:p.hasActiveVersion,variantCount:p.variants?.length,variantsUnchanged:JSON.stringify(variants(snapshot.raw))===JSON.stringify(variants(p)),mainUnchanged:JSON.stringify(snapshot.raw.mainImage)===JSON.stringify(p.mainImage),galleryMatches:JSON.stringify(imageUrls(expectedImages))===JSON.stringify(imageUrls(p)),galleryCount:p.extraImages?.length,richContent:p.richContent,enabledUnchanged:p.enabled===snapshot.raw.enabled,storeUnchanged:p.storeId===snapshot.raw.storeId,problems:p.problems,at:new Date().toISOString()};
+ results.push(result);console.log(JSON.stringify({id:result.id,saved:result.saved,state:result.state,published:result.isPublishedVersion,variantsUnchanged:result.variantsUnchanged,galleryMatches:result.galleryMatches}));
+}}
+await Promise.all([worker(),worker(),worker()]);
+results.sort((a,b)=>a.index-b.index);
+await writeFile(new URL('./api-final-verification.json',import.meta.url),JSON.stringify(results,null,2));
+console.log(JSON.stringify({total:results.length,saved:results.filter(x=>x.saved).length,published:results.filter(x=>x.isPublishedVersion).length,states:results.reduce((a,x)=>(a[x.state]=(a[x.state]||0)+1,a),{}),variants:results.reduce((a,x)=>a+x.variantCount,0),allChecksPass:results.every(x=>x.saved&&x.variantsUnchanged&&x.mainUnchanged&&x.galleryMatches&&x.enabledUnchanged&&x.storeUnchanged)}));

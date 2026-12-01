@@ -1,0 +1,96 @@
+{
+  "id": "037ca0e2-ebec-4666-8732-07f5bae08f4c",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B00W3SXRSO",
+    "sourceProductId": "B00W3SXRSO",
+    "title": "Joma 100001.600 Men's Short-Sleeved Jersey",
+    "description": "Short Sleeve T-Shirt",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51I64dvegZL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 9.08,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B00NS6B4Y4",
+        "options": {
+          "Size": "M",
+          "Color": "Multicoloured (Rojo Blanco)"
+        },
+        "price": 9.08
+      },
+      {
+        "sourceSkuId": "B00UCFU1PC",
+        "options": {
+          "Size": "XXS",
+          "Color": "Multicoloured (Rojo Blanco)"
+        },
+        "price": 9.08
+      },
+      {
+        "sourceSkuId": "B00W3SXRSO",
+        "options": {
+          "Size": "4XS-3XS",
+          "Color": "Multicoloured (Rojo Blanco)"
+        },
+        "price": 9.08,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51I64dvegZL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B00NS6B47Q",
+        "options": {
+          "Size": "S",
+          "Color": "Multicoloured (Rojo Blanco)"
+        },
+        "price": 9.08
+      },
+      {
+        "sourceSkuId": "B00ZRG7HTY",
+        "options": {
+          "Size": "XS",
+          "Color": "Yellow"
+        },
+        "price": 9.08
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "15 Sep 2014",
+      "Manufacturer ": "Joma",
+      "ASIN ": "B01FRJ0314",
+      "Item model number ": "9995096644435",
+      "Department ": "Men's"
+    },
+    "store": {
+      "name": "Joma",
+      "url": "https://www.amazon.de/-/en/stores/Joma/page/D853ACB1-2DF9-44D4-A563-6B7533611CB9?lp_asin=B00W3SXRSO&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/41FlW-KTSmL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51I64dvegZL._AC_SL1500_.jpg"
+      },
+      "variantCount": 5,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "5710845419520876"
+  },
+  "grouping": {
+    "groupId": "men-short",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-30T05:47:01.448Z",
+  "updatedAt": "2026-11-30T05:47:01.448Z",
+  "joomListings": []
+}

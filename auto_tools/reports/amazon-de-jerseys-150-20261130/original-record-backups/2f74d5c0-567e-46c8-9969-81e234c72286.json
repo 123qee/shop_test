@@ -1,0 +1,99 @@
+{
+  "id": "2f74d5c0-567e-46c8-9969-81e234c72286",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B079C8DW44",
+    "sourceProductId": "B079C8DW44",
+    "title": "Lansdowne Grün Performance Rugby Shirt mit Irland Shamrock Design T-Shirt mit Kurzarm für Männer, Grün",
+    "description": "Mit diesem Green Ireland Shamrock Crest Jersey haben Sie alles Glück, das Sie brauchen! Dieses Stück ist ein Drylans Performance-Top aus 100% Polyester, das langlebig und atmungsaktiv ist und sich perfekt für alles eignet, egal ob Sie sich ein Rugby-Match ansehen oder selbst in einem spielen! Es kommt auch in einer satten grünen Farbe, die ein festliches irisches Flair erzeugt, das durch ein weißes Wappen aus drei grünen Kleeblattblumen über dem linken Herzen und das Wort \"IRLAND\" ergänzt wird, das in weißen Blockbuchstaben auf der Brust angezeigt wird. Gegenüber dem Shamrock-Wappen befindet sich ein weißes Lansdowne-Logo, das über das rechte Herz gestickt ist und diesem Trikot authentische Sportlichkeit verleiht. Dieses Trikot mit einem erhöhten weißen Kragen lässt Sie auf und neben dem Feld großartig aussehen!",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51SyJGFIlaL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/61vMlJBDdWL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/610FaHZ46HL._AC_SL1500_.jpg",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61r0xsk5duL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/61MIelwxTRL._AC_SL1500_.jpg",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91PHSq9PcSL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 52.75,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B079C9D4DF",
+        "options": {
+          "Color": "Green",
+          "Size": "M"
+        },
+        "price": 52.75
+      },
+      {
+        "sourceSkuId": "B079C8DW44",
+        "options": {
+          "Color": "Green",
+          "Size": "XL"
+        },
+        "price": 52.75,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51SyJGFIlaL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B079C7VRCT",
+        "options": {
+          "Color": "Green",
+          "Size": "XXL"
+        },
+        "price": 52.75
+      },
+      {
+        "sourceSkuId": "B079C7VKRY",
+        "options": {
+          "Color": "Green",
+          "Size": "L"
+        },
+        "price": 52.75
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "21 Aug 2025",
+      "Manufacturer ": "Traditional Craft Ltd",
+      "ASIN ": "B0FN7BLLQL",
+      "Department ": "Herren",
+      "Best Sellers Rank": "774,996 in Fashion (See Top 100 in Fashion) 22 in Men's Rugby Training Shirts",
+      "Customer reviews": "4.6 4.6 out of 5 stars (17) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+    },
+    "store": {
+      "name": "Brand: Lansdowne",
+      "url": "https://www.amazon.de/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Lansdowne"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/31dLmi2ETKL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51SyJGFIlaL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/419SWT7zHbL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61vMlJBDdWL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51XpAZBdUfL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/610FaHZ46HL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41v5WGMlMNL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61r0xsk5duL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/519LUWgGN0L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61MIelwxTRL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51d9FRU24uL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/91PHSq9PcSL._AC_SL1500_.jpg"
+      },
+      "variantCount": 4,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "8751335599207368"
+  },
+  "grouping": {
+    "groupId": "short",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-30T05:33:14.878Z",
+  "updatedAt": "2026-11-30T05:33:14.878Z",
+  "joomListings": []
+}

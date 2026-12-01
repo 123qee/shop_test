@@ -1,0 +1,48 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B00ZRF3HI0",
+  "sourceProductId": "B00ZRF3HI0",
+  "title": "Joma 100159.700 Men's Short-Sleeved Jersey",
+  "description": "Maillot football Joma Standard Blue Royal Conçu for the pratique régulière du sport, ce maillot au design soigné et facile d entretien est directement inspiré du maillot du club belge du Standard. It can be used both in the summer and in the evening. Composition : 100% polyester",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51%2BUSGe08AL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+  ],
+  "videos": [],
+  "price": {
+    "value": 22.5,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B00ZRF3HI0",
+      "options": {
+        "Size": "L",
+        "Color": "Blue (Royal)"
+      },
+      "price": 22.5,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51%2BUSGe08AL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "22 Jan 2016",
+    "Manufacturer ": "Joma",
+    "ASIN ": "B01FRJ0NXC",
+    "Item model number ": "9995631344507",
+    "Department ": "Men's"
+  },
+  "store": {
+    "name": "Joma",
+    "url": "https://www.amazon.de/-/en/stores/Joma/page/D853ACB1-2DF9-44D4-A563-6B7533611CB9?lp_asin=B00ZRF3HI0&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/41mee0YPL+L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51+USGe08AL._AC_SL1500_.jpg"
+    },
+    "variantCount": 1,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "5674809379070869"
+}

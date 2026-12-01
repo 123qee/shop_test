@@ -1,0 +1,85 @@
+{
+  "id": "4e63a42c-deee-4301-a51e-9f3ec266919a",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0DPGNZ2CZ",
+    "sourceProductId": "B0DPGNZ2CZ",
+    "title": "Jurassic Park Jurassic World Boys' Hoodie and Jogger Set for Teenagers Boys Sizes 4-7",
+    "description": "Get your little adventurer ready for action with this Jurassic World hoodie and jogger set for boys. Designed for sizes 4-7, this cozy outfit features a vibrant hoodie with the iconic Jurassic World logo to make your dinofan stand out in style. The jogging bottoms feature a variety of detailed dinosaur prints that stimulate imagination and bring prehistoric fun to everyday life. Made from soft, durable fabric, this set is perfect for playing, lounging or exciting adventures. It's the ultimate combination of comfort and excitement for any young dinosaur enthusiast",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61jxTjTzyoL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F717CP4pjXgL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/51v5KlmTbbL._AC_SL1500_.jpg",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71ouQeefggL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71keJ3D3d-L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/81l9VXhAEYL._AC_SL1500_.jpg",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71a7TtZVZDL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71vGgE3gcOL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 37.46,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0DPGNPFC9",
+        "options": {
+          "Size": "4",
+          "Color": "Black (phantom black)"
+        },
+        "price": 37.46
+      },
+      {
+        "sourceSkuId": "B0DPGNZ2CZ",
+        "options": {
+          "Size": "5-6",
+          "Color": "Black (phantom black)"
+        },
+        "price": 37.46,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61jxTjTzyoL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "24 May 2025",
+      "ASIN ": "B0F9TXCNSZ",
+      "Department ": "Boy's",
+      "Best Sellers Rank": "2,475,527 in Fashion (See Top 100 in Fashion) 1,005 in Boys' Outfits & Clothing Sets",
+      "Customer reviews": "4.0 4.0 out of 5 stars (16) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+    },
+    "store": {
+      "name": "Brand: Jurassic Park",
+      "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Jurassic+Park"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/31IWrAxAMNL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61jxTjTzyoL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41Za5Sq67oL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/717CP4pjXgL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41e3IUhFZ3L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71ouQeefggL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31d7l5L97sL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71keJ3D3d-L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41wyGBtwkAL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81l9VXhAEYL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31ZxOPFAx3L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71a7TtZVZDL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31+kuHawTdL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71vGgE3gcOL._AC_SL1500_.jpg"
+      },
+      "variantCount": 2,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "1361501759461972"
+  },
+  "grouping": {
+    "groupId": "kids-sweat",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1788610975396_1",
+  "createdAt": "2026-11-30T13:22:44.076Z",
+  "updatedAt": "2026-11-30T13:22:44.076Z",
+  "joomListings": []
+}

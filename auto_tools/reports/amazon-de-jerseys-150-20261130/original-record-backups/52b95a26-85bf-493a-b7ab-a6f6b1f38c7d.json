@@ -1,0 +1,63 @@
+{
+  "id": "52b95a26-85bf-493a-b7ab-a6f6b1f38c7d",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0GWMJ71X6",
+    "sourceProductId": "B0GWMJ71X6",
+    "title": "adidas DFB Germany pre-match jersey",
+    "description": "Adidas DFB Germany pre-match jersey",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61VpgKMdhML._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61DWz-mAknL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 52.24,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0GWMJ71X6",
+        "options": {
+          "Size": "L",
+          "Color": "Aqua"
+        },
+        "price": 52.24,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61VpgKMdhML._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "9 April 2026",
+      "Manufacturer ": "Adidas",
+      "ASIN ": "B0GWMJ4ZVQ",
+      "Department ": "Unisex",
+      "Best Sellers Rank": "507,960 in Fashion (See Top 100 in Fashion) 375 in Men's Football Training Shirts",
+      "Customer reviews": "4.4 4.4 out of 5 stars (3) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/31GyzTuaomL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61VpgKMdhML._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/314H1fqnOkL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61DWz-mAknL._AC_SL1500_.jpg"
+      },
+      "variantCount": 1,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "4422660876334635"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "原商品信息不足，请手动确认分组"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-30T05:27:33.125Z",
+  "updatedAt": "2026-11-30T05:27:33.125Z",
+  "joomListings": []
+}

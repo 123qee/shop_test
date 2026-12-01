@@ -1,0 +1,72 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0HKZFYFL3",
+  "sourceProductId": "B0HKZFYFL3",
+  "title": "JELEX Men's Germany Jersey DFB",
+  "description": "DFB Germany men's jersey",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51xfPPMf%2BlL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F515xwNXEPNL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51wMtJL3sBL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+  ],
+  "videos": [],
+  "price": {
+    "value": 39.95,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0HKZFYFL3",
+      "options": {
+        "Size": "XXL"
+      },
+      "price": 39.95,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51xfPPMf%2BlL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    },
+    {
+      "sourceSkuId": "B0HKZG8XFV",
+      "options": {
+        "Size": "L"
+      },
+      "price": 39.95
+    },
+    {
+      "sourceSkuId": "B0HKZ998VJ",
+      "options": {
+        "Size": "M"
+      },
+      "price": 39.95
+    },
+    {
+      "sourceSkuId": "B0HKZLKW6S",
+      "options": {
+        "Size": "XL"
+      },
+      "price": 39.95
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "25 Sep 2026",
+    "Manufacturer ": "JELEX",
+    "ASIN ": "B0HKZMJP11",
+    "Department ": "Men's",
+    "Best Sellers Rank": "498,150 in Fashion (See Top 100 in Fashion) 368 in Men's Football Training Shirts"
+  },
+  "store": {
+    "name": "JELEX",
+    "url": "https://www.amazon.de/-/en/stores/JELEX/page/08AACDA2-6E04-4A2C-807C-2952CB808E36?lp_asin=B0HKZFYFL3&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/21pC8aD3Z0L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51xfPPMf+lL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31lo5lfs0TL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/515xwNXEPNL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/21B0Eg3VYxL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51wMtJL3sBL._AC_SL1500_.jpg"
+    },
+    "variantCount": 4,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "7318377998856650"
+}

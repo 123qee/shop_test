@@ -1,0 +1,80 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B00KLBS6UO",
+  "sourceProductId": "B00KLBS6UO",
+  "title": "MC-TREND Ladies Germany Football Jersey Black Short Sleeve Regular Fit XXL",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F613owR0rZvL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41wtv2-yFaL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71bY1oYO2aL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31avd1IEg0L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://m.media-amazon.com/images/I/71NsPyXo5kL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71bWNz2IDGL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71HaD3YkcCL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71rI3SWgtBL._AC_SL1500_.jpg",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51ojJTzFc6L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://m.media-amazon.com/images/I/81wuMkj2RBL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 16.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B00KLBS6UO",
+      "options": {
+        "Size": "S",
+        "Color": "White"
+      },
+      "price": 16.99,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F613owR0rZvL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    },
+    {
+      "sourceSkuId": "B00KLBSB1S",
+      "options": {
+        "Size": "M",
+        "Color": "White"
+      },
+      "price": 16.99
+    },
+    {
+      "sourceSkuId": "B00KLC9KNA",
+      "options": {
+        "Size": "XS",
+        "Color": "White"
+      },
+      "price": 16.99
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "4 May 2021",
+    "Manufacturer ": "MC-TREND",
+    "ASIN ": "B0945GNM8K",
+    "Best Sellers Rank": "98,675 in Fashion (See Top 100 in Fashion) 13 in Women's Football Training Shirts",
+    "Customer reviews": "3.6 3.6 out of 5 stars (162) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function "
+  },
+  "store": {
+    "name": "MC-Trend",
+    "url": "https://www.amazon.de/-/en/stores/Frauenfu%C3%9Fball-Shop/page/D0EE2116-C421-40B6-8D6D-E8EFAC087234?lp_asin=B00KLBS6UO&ref_=ast_bln"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/31Yps6EF4cL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/613owR0rZvL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/21QPJoj89iL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/41wtv2-yFaL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/418r9IdACiL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71bY1oYO2aL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51tx13hBL2L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71NsPyXo5kL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51AXeJwtVVL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71bWNz2IDGL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51pudftl1YL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71HaD3YkcCL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/518pVM4i11L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71rI3SWgtBL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31zar3UBwpL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51ojJTzFc6L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51elnk0Fr4L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81wuMkj2RBL._AC_SL1500_.jpg"
+    },
+    "variantCount": 3,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "5470364523943035"
+}

@@ -1,0 +1,94 @@
+{
+  "id": "b7fc6ebd-9776-4b66-abf8-f70b15c0d10a",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0GZV87S39",
+    "sourceProductId": "B0GZV87S39",
+    "title": "adidas DFB Germany Home Jersey",
+    "description": "adidas Germany home jersey",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61sMLIuJtXL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51fm4Aw87JL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71fFaXdx6mL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71NYZZMByWL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 64.9,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0GZV2NS4W",
+        "options": {
+          "Size": "XL"
+        },
+        "price": 64.9
+      },
+      {
+        "sourceSkuId": "B0G397GWBH",
+        "options": {
+          "Size": "XXL"
+        },
+        "price": 64.9
+      },
+      {
+        "sourceSkuId": "B0H26LWP4N",
+        "options": {
+          "Size": "M"
+        },
+        "price": 64.9
+      },
+      {
+        "sourceSkuId": "B0GZV87S39",
+        "options": {
+          "Size": "L"
+        },
+        "price": 64.9,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61sMLIuJtXL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B0G3971XRZ",
+        "options": {
+          "Size": "S"
+        },
+        "price": 64.9
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "21 Nov 2025",
+      "Manufacturer ": "adidas",
+      "ASIN ": "B0G39788BX",
+      "Department ": "Unisex",
+      "Best Sellers Rank": "7,338 in Sports & Outdoors (See Top 100 in Sports & Outdoors) 3 in Men's Sports Fan Jerseys",
+      "Customer reviews": "4.5 4.5 out of 5 stars (88) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/41S06s5ZJOL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61sMLIuJtXL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31FyIdaxFWL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51fm4Aw87JL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41KvrnWYU8L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71fFaXdx6mL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31brmaDFqVL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71NYZZMByWL._AC_SL1500_.jpg"
+      },
+      "variantCount": 5,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "3539939277798693"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "原商品信息不足，请手动确认分组"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-30T05:18:03.336Z",
+  "updatedAt": "2026-11-30T05:18:03.336Z",
+  "joomListings": []
+}

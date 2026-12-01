@@ -1,0 +1,71 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B075C45JRT",
+  "sourceProductId": "B075C45JRT",
+  "title": "adidas Children's German National Team Football Replica Home Jersey",
+  "description": "DFB replica home jersey from adidas for boys was inspired by a legendary design from the 90s. The current DFB home jersey 2018 is made of moisture-wicking material and is cut slightly wider than the authentic version. The woven DFB logo is located on the chest, while the graphic in German national colours on the back of the collar inside. How to measure correctly? 1. To determine the exact height, measure from heel to parting. 2. Place a tape measure around the widest part of the chest. Keep the tape measure straight. 3. Measure at the narrowest part of the waist. Keep the tape measure straight. 4. Measure at the widest part of the hips. Make sure that the feet are close together and you keep the tape measure straight. 5. Measure from step to foot.",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91l9DB3Ci9L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81AUQy2JpYL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71N4rN0U4PL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81PXyjKq5oL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91vCInDAG%2BL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://m.media-amazon.com/images/I/91TJ04vSc6L._AC_SL1500_.jpg",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71FFGI3AIZL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+  ],
+  "videos": [],
+  "price": {
+    "value": 60,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B075CGPT5L",
+      "options": {
+        "Size": "L"
+      },
+      "price": 60
+    },
+    {
+      "sourceSkuId": "B075C45JRT",
+      "options": {
+        "Size": "M"
+      },
+      "price": 60,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91l9DB3Ci9L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    },
+    {
+      "sourceSkuId": "B075CG6DZG",
+      "options": {
+        "Size": "XL"
+      },
+      "price": 60
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "1 Jun 2014",
+    "Manufacturer ": "Adidas",
+    "ASIN ": "B0798GY4GM",
+    "Item model number ": "BQ8460",
+    "Department ": "Boy's",
+    "Best Sellers Rank": "167,177 in Sports & Outdoors (See Top 100 in Sports & Outdoors) 459 in Men's Football Training Shirts 889 in Sports Fan T-Shirts",
+    "Customer reviews": "4.6 4.6 out of 5 stars (2,093) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, functio"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/51Epfc0ihwL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/91l9DB3Ci9L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41xNVJO0ORL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81AUQy2JpYL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/418pjHfsDZL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71N4rN0U4PL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41XHtBSfWOL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81PXyjKq5oL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51UJHtzvVJL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/91vCInDAG+L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/515ywwXlLnL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/91TJ04vSc6L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/418O+kjrZqL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71FFGI3AIZL._AC_SL1500_.jpg"
+    },
+    "variantCount": 3,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "7856045040669054"
+}

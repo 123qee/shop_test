@@ -1,0 +1,3573 @@
+{
+  "id": "6abf0b167d861e01f7d81740",
+  "shopId": "shop_6a8c4690b1e1819ed91f9baa",
+  "shopName": "蒋红一店",
+  "state": "warning",
+  "updateTimestamp": "2026-11-30T15:14:12Z",
+  "hasActiveVersion": true,
+  "name": "Kids' Black Cat Graphic Hoodie, Long Sleeve Pullover",
+  "sku": "1005010730961686",
+  "inventory": 55944,
+  "issues": "地区限制：当地法规。：This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.；尺码表属性缺失：高度。：Add the \"Height\" measurement to the size table — it is recommended for the Hoodies & Sweatshirts (kids unisex) category. Read how to create size chart.；Category requirements violated",
+  "issueDetails": [
+    {
+      "code": "J1172",
+      "title": "地区限制：当地法规。",
+      "message": "地区限制：当地法规。：This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+      "kind": "critical",
+      "regions": [
+        "DK"
+      ],
+      "permanent": false
+    },
+    {
+      "code": "J1173",
+      "title": "尺码表属性缺失：高度。",
+      "message": "尺码表属性缺失：高度。：Add the \"Height\" measurement to the size table — it is recommended for the Hoodies & Sweatshirts (kids unisex) category. Read how to create size chart.",
+      "kind": "warning",
+      "regions": [],
+      "permanent": false
+    },
+    {
+      "code": "J1172",
+      "message": "Category requirements violated",
+      "kind": "critical",
+      "permanent": false
+    },
+    {
+      "code": "J1173",
+      "message": "Category requirements violated",
+      "kind": "warning",
+      "permanent": false
+    }
+  ],
+  "raw": {
+    "id": "6abf0b167d861e01f7d81740",
+    "sku": "1005010730961686",
+    "storeId": "6a8c4690b1e1819ed91f9baa",
+    "name": "Kids' Black Cat Graphic Hoodie, Long Sleeve Pullover",
+    "description": "Kids' pullover hoodie with a black cat graphic printed on the back.\nPackage includes: 1 hoodie.\nProduct Type: Kids Hoodie\nNeckline: Hooded\nClosure Type: Pullover\nSleeve Length: Long Sleeve\nMaterial: Cotton\nManufacture Country: China\nLabel: Yes\nWashing Care: Do Not Tumble Dry\n\nSize chart (cm), garment measurements:\nSize: 100, Length 42 cm, Bust 60 cm, Shoulder 28 cm, Sleeve 39 cm\nSize: 110, Length 45 cm, Bust 66 cm, Shoulder 30 cm, Sleeve 41 cm\nSize: 120, Length 48 cm, Bust 72 cm, Shoulder 32 cm, Sleeve 43 cm\nSize: 130, Length 51 cm, Bust 78 cm, Shoulder 34 cm, Sleeve 45 cm\nSize: 140, Length 54 cm, Bust 84 cm, Shoulder 36 cm, Sleeve 47 cm\nSize: 150, Length 57 cm, Bust 90 cm, Shoulder 38 cm, Sleeve 49 cm\nSize: 160, Length 60 cm, Bust 96 cm, Shoulder 40 cm, Sleeve 51 cm\n\nCompare these garment measurements with a similar hoodie that fits. Allow 2–3 cm for manual measurement. Colors may vary slightly with lighting and screen settings.",
+    "category": {
+      "id": "1605614754933037318-196-2-62735-1604558435",
+      "name": "Hoodies & Sweatshirts (kids unisex)",
+      "path": "Baby & Kids > Kids Clothing > Unisex Clothing > Unisex (over 4 y.o.) > Top > Hoodies & Sweatshirts (kids unisex)",
+      "parentId": "1474913408980840009-68-2-118-3180157843"
+    },
+    "categoryByJoom": {
+      "id": "1605614754933037318-196-2-62735-1604558435",
+      "name": "Hoodies & Sweatshirts (kids unisex)",
+      "path": "Baby & Kids > Kids Clothing > Unisex Clothing > Unisex (over 4 y.o.) > Top > Hoodies & Sweatshirts (kids unisex)",
+      "parentId": "1474913408980840009-68-2-118-3180157843"
+    },
+    "mainImage": {
+      "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc27d2ad31bc47798f8d7e5ce7e21f52F.jpg_220x220q75.jpg_.avif",
+      "imageState": "processed",
+      "processed": [
+        {
+          "width": 100,
+          "height": 100,
+          "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_100_100.jpeg"
+        },
+        {
+          "width": 200,
+          "height": 200,
+          "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_200_200.jpeg"
+        },
+        {
+          "width": 220,
+          "height": 220,
+          "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_original.jpeg"
+        }
+      ]
+    },
+    "extraImages": [
+      {
+        "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S9d81f40a92074b9487c34723241b584fs.jpg_220x220q75.jpg_.avif",
+        "imageState": "processed",
+        "processed": [
+          {
+            "width": 100,
+            "height": 100,
+            "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_100_100.jpeg"
+          },
+          {
+            "width": 200,
+            "height": 200,
+            "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_200_200.jpeg"
+          },
+          {
+            "width": 220,
+            "height": 220,
+            "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_original.jpeg"
+          }
+        ]
+      },
+      {
+        "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S02629d068ca4454db97ce8ffbe74cb17J.jpg_220x220q75.jpg_.avif",
+        "imageState": "processed",
+        "processed": [
+          {
+            "width": 75,
+            "height": 100,
+            "url": "https://img.joomcdn.net/8105fb0ef497d980384998cd6f29588e48fee994_75_100.jpeg"
+          },
+          {
+            "width": 150,
+            "height": 200,
+            "url": "https://img.joomcdn.net/8105fb0ef497d980384998cd6f29588e48fee994_150_200.jpeg"
+          },
+          {
+            "width": 165,
+            "height": 220,
+            "url": "https://img.joomcdn.net/8105fb0ef497d980384998cd6f29588e48fee994_original.jpeg"
+          }
+        ]
+      },
+      {
+        "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Sf652919ee9484242a6d679864ba73182O.jpg_220x220q75.jpg_.avif",
+        "imageState": "processed",
+        "processed": [
+          {
+            "width": 75,
+            "height": 100,
+            "url": "https://img.joomcdn.net/07a2ac998462138d6488baaed79b7ac95db0c63b_75_100.jpeg"
+          },
+          {
+            "width": 150,
+            "height": 200,
+            "url": "https://img.joomcdn.net/07a2ac998462138d6488baaed79b7ac95db0c63b_150_200.jpeg"
+          },
+          {
+            "width": 165,
+            "height": 220,
+            "url": "https://img.joomcdn.net/07a2ac998462138d6488baaed79b7ac95db0c63b_original.jpeg"
+          }
+        ]
+      },
+      {
+        "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S7545349f536240028dfacec7ac8c828aV.jpg_220x220q75.jpg_.avif",
+        "imageState": "processed",
+        "processed": [
+          {
+            "width": 75,
+            "height": 100,
+            "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_75_100.jpeg"
+          },
+          {
+            "width": 150,
+            "height": 200,
+            "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_150_200.jpeg"
+          },
+          {
+            "width": 165,
+            "height": 220,
+            "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_original.jpeg"
+          }
+        ]
+      },
+      {
+        "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S2eff0b31812a4701a5572f0428f0e1d3x.jpg_220x220q75.jpg_.avif",
+        "imageState": "processed",
+        "processed": [
+          {
+            "width": 100,
+            "height": 100,
+            "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_100_100.jpeg"
+          },
+          {
+            "width": 200,
+            "height": 200,
+            "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_200_200.jpeg"
+          },
+          {
+            "width": 220,
+            "height": 220,
+            "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_original.jpeg"
+          }
+        ]
+      },
+      {
+        "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S748e81149dac442c9bbd9b4fe98b70d1d.jpg_220x220q75.jpg_.avif",
+        "imageState": "processed",
+        "processed": [
+          {
+            "width": 75,
+            "height": 100,
+            "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_75_100.jpeg"
+          },
+          {
+            "width": 150,
+            "height": 200,
+            "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_150_200.jpeg"
+          },
+          {
+            "width": 165,
+            "height": 220,
+            "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_original.jpeg"
+          }
+        ]
+      },
+      {
+        "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Saf628918bce3474ea1144bbb5d48c471c.jpg_220x220q75.jpg_.avif",
+        "imageState": "processed",
+        "processed": [
+          {
+            "width": 75,
+            "height": 100,
+            "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_75_100.jpeg"
+          },
+          {
+            "width": 150,
+            "height": 200,
+            "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_150_200.jpeg"
+          },
+          {
+            "width": 165,
+            "height": 220,
+            "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_original.jpeg"
+          }
+        ]
+      }
+    ],
+    "tags": [],
+    "labels": [],
+    "dangerInfo": {
+      "isDangerous": false
+    },
+    "takeRate": 15,
+    "takeRates": {
+      "default": 15,
+      "fbj": 12,
+      "increased": 18
+    },
+    "detailedSizeTables": {
+      "tables": [
+        {
+          "sizes": {
+            "100": {
+              "measures": {
+                "shoulders": {
+                  "value": 28,
+                  "unit": "cm",
+                  "alternative": null
+                },
+                "sleeve": {
+                  "value": 39,
+                  "unit": "cm",
+                  "alternative": null
+                },
+                "bust": {
+                  "value": 60,
+                  "unit": "cm",
+                  "alternative": null
+                },
+                "length": {
+                  "value": 42,
+                  "unit": "cm",
+                  "alternative": null
+                }
+              }
+            },
+            "110": {
+              "measures": {
+                "length": {
+                  "value": 45,
+                  "unit": "cm",
+                  "alternative": null
+                },
+                "shoulders": {
+                  "value": 30,
+                  "unit": "cm",
+                  "alternative": null
+                },
+                "sleeve": {
+                  "value": 41,
+                  "unit": "cm",
+                  "alternative": null
+                },
+                "bust": {
+                  "value": 66,
+                  "unit": "cm",
+                  "alternative": null
+                }
+              }
+            },
+            "120": {
+              "measures": {
+                "bust": {
+                  "value": 72,
+                  "unit": "cm",
+                  "alternative": null
+                },
+                "length": {
+                  "value": 48,
+                  "unit": "cm",
+                  "alternative": null
+                },
+                "shoulders": {
+                  "value": 32,
+                  "unit": "cm",
+                  "alternative": null
+                },
+                "sleeve": {
+                  "value": 43,
+                  "unit": "cm",
+                  "alternative": null
+                }
+              }
+            },
+            "130": {
+              "measures": {
+                "shoulders": {
+                  "value": 34,
+                  "unit": "cm",
+                  "alternative": null
+                },
+                "sleeve": {
+                  "value": 45,
+                  "unit": "cm",
+                  "alternative": null
+                },
+                "bust": {
+                  "value": 78,
+                  "unit": "cm",
+                  "alternative": null
+                },
+                "length": {
+                  "value": 51,
+                  "unit": "cm",
+                  "alternative": null
+                }
+              }
+            },
+            "140": {
+              "measures": {
+                "length": {
+                  "value": 54,
+                  "unit": "cm",
+                  "alternative": null
+                },
+                "shoulders": {
+                  "value": 36,
+                  "unit": "cm",
+                  "alternative": null
+                },
+                "sleeve": {
+                  "value": 47,
+                  "unit": "cm",
+                  "alternative": null
+                },
+                "bust": {
+                  "value": 84,
+                  "unit": "cm",
+                  "alternative": null
+                }
+              }
+            },
+            "150": {
+              "measures": {
+                "bust": {
+                  "value": 90,
+                  "unit": "cm",
+                  "alternative": null
+                },
+                "length": {
+                  "value": 57,
+                  "unit": "cm",
+                  "alternative": null
+                },
+                "shoulders": {
+                  "value": 38,
+                  "unit": "cm",
+                  "alternative": null
+                },
+                "sleeve": {
+                  "value": 49,
+                  "unit": "cm",
+                  "alternative": null
+                }
+              }
+            },
+            "160": {
+              "measures": {
+                "length": {
+                  "value": 60,
+                  "unit": "cm",
+                  "alternative": null
+                },
+                "shoulders": {
+                  "value": 40,
+                  "unit": "cm",
+                  "alternative": null
+                },
+                "sleeve": {
+                  "value": 51,
+                  "unit": "cm",
+                  "alternative": null
+                },
+                "bust": {
+                  "value": 96,
+                  "unit": "cm",
+                  "alternative": null
+                }
+              }
+            }
+          },
+          "sizesOrder": [
+            "100",
+            "110",
+            "120",
+            "130",
+            "140",
+            "150",
+            "160"
+          ],
+          "measuresOrder": [
+            "length",
+            "bust",
+            "shoulders",
+            "sleeve"
+          ],
+          "source": 1,
+          "confidence": 1
+        }
+      ]
+    },
+    "attributes": [
+      {
+        "key": "material",
+        "value": "Cotton"
+      }
+    ],
+    "parsedAttributes": [
+      {
+        "id": "material:clothingMaterial",
+        "key": "Material",
+        "values": [
+          {
+            "text": "cotton"
+          }
+        ]
+      },
+      {
+        "id": "sleeveLength:sleeveLength",
+        "key": "Sleeve Length",
+        "values": [
+          {
+            "text": "long sleeve"
+          }
+        ]
+      },
+      {
+        "id": "material:clothingMaterial",
+        "key": "Material",
+        "values": [
+          {
+            "text": "cotton"
+          }
+        ]
+      },
+      {
+        "id": "manufactureCountry:country",
+        "key": "Country of Manufacture",
+        "values": [
+          {
+            "text": "China"
+          }
+        ]
+      },
+      {
+        "id": "label:yesOrNo",
+        "key": "Label",
+        "values": [
+          {
+            "text": "yes"
+          }
+        ]
+      },
+      {
+        "id": "washing:clothingWashingInstructions",
+        "key": "Washing Care",
+        "values": [
+          {
+            "text": "Do not tumble dry"
+          }
+        ]
+      }
+    ],
+    "price": {
+      "min": "10",
+      "max": "10"
+    },
+    "averageSalesPrice": {
+      "min": "5.84417",
+      "max": "5.84417"
+    },
+    "salesPrice": {
+      "min": "4.5",
+      "max": "4.5"
+    },
+    "dangerKind": "notDangerous",
+    "uploadTimestamp": "2026-10-02T01:38:30Z",
+    "updateTimestamp": "2026-11-30T15:14:12Z",
+    "enabled": true,
+    "state": "warning",
+    "hasActiveVersion": true,
+    "merchantCategory": {
+      "id": "1474913408999209670-73-2-118-1571556385",
+      "name": "T-Shirts (kids unisex)",
+      "path": "Baby & Kids > Kids Clothing > Unisex Clothing > Unisex (over 4 y.o.) > Top > T-Shirts (kids unisex)",
+      "parentId": "1474913408980840009-68-2-118-3180157843"
+    },
+    "metrics": {
+      "asOfDate": "2026-11-29",
+      "sold": 0,
+      "favorites": 0,
+      "weekFavoritesDelta": 0,
+      "monthFavoritesDelta": 0,
+      "orders": 0,
+      "impressions": 115,
+      "refunds": 0,
+      "cartCount4w": 0
+    },
+    "rating": {
+      "average": 0,
+      "count": 0
+    },
+    "tier": "unknown",
+    "contentScore": "fair",
+    "committedFulfillmentInfo": {
+      "range": {
+        "min": 3,
+        "max": 3
+      },
+      "allVariantsSet": true
+    },
+    "priceIndexInfo": {
+      "overpriceIssues": [
+        "riskOfSuddenPriceIncrease"
+      ],
+      "priceStatus": "overpriced",
+      "salePrice": {
+        "min": "4.5",
+        "max": "4.5"
+      },
+      "targetPrice": {
+        "min": "0",
+        "max": "0"
+      }
+    },
+    "review": {
+      "infractions": [
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "titleTranslations": {
+            "en": "Regional restrictions: local regulation.",
+            "zh-CN": "地区限制：当地法规。"
+          },
+          "titleCrowdinKey": "merchantapp.infraction.title.d110db5875019d5f7c23fb013a2dae19",
+          "noteForMerchants": {
+            "key": "merchantapp.infraction.note.f66c0d49f4d93aff0316cc5b8ecc2192",
+            "text": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support."
+          },
+          "description": "Category requirements violated",
+          "kind": "critical",
+          "isPermanent": false,
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "noteSource": "rule",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "titleTranslations": {
+            "zh-CN": "地区限制：当地法规。",
+            "en": "Regional restrictions: local regulation."
+          },
+          "titleCrowdinKey": "merchantapp.infraction.title.d110db5875019d5f7c23fb013a2dae19",
+          "noteForMerchants": {
+            "key": "merchantapp.infraction.note.f66c0d49f4d93aff0316cc5b8ecc2192",
+            "text": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support."
+          },
+          "description": "Category requirements violated",
+          "kind": "critical",
+          "isPermanent": false,
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "noteSource": "rule",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "titleTranslations": {
+            "en": "Size table attribute missing: Height Measurement.",
+            "zh-CN": "尺码表属性缺失：高度。"
+          },
+          "titleCrowdinKey": "merchantapp.infraction.title.683e362dcd64c9879ce8ed523c5225e8",
+          "noteForMerchants": {
+            "key": "merchantapp.infraction.note.7b7795b95501f93daede827e5c6f4c57",
+            "text": "Add the \"Height\" measurement to the size table — it is recommended for the <category>{categoryName}</category> category. Read <sizeTableGuide>how to create size chart</sizeTableGuide>.",
+            "params": [
+              {
+                "slot": "category",
+                "type": "categoryRequirements",
+                "value": "1605614754933037318-196-2-62735-1604558435"
+              },
+              {
+                "slot": "sizeTableGuide",
+                "type": "helpCenter",
+                "value": "667711250a35380881b436ba"
+              },
+              {
+                "slot": "categoryName",
+                "type": "textPlaceholder",
+                "value": "Hoodies & Sweatshirts (kids unisex)"
+              }
+            ]
+          },
+          "description": "Category requirements violated",
+          "kind": "warning",
+          "isPermanent": false,
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the Hoodies & Sweatshirts (kids unisex) category. Read how to create size chart.",
+          "noteSource": "rule"
+        }
+      ],
+      "reasons": [
+        {
+          "code": "J1172",
+          "title": "Regional restrictions: local regulation.",
+          "titleTranslations": {
+            "en": "Regional restrictions: local regulation.",
+            "zh-CN": "地区限制：当地法规。"
+          },
+          "titleCrowdinKey": "merchantapp.infraction.title.d110db5875019d5f7c23fb013a2dae19",
+          "noteForMerchants": {
+            "key": "merchantapp.infraction.note.f66c0d49f4d93aff0316cc5b8ecc2192",
+            "text": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support."
+          },
+          "kind": "critical",
+          "isPermanent": false,
+          "note": "This product is restricted for sale in certain regions due to local regulations. If you believe this is a mistake, please contact support.",
+          "content": [
+            {},
+            {}
+          ],
+          "noteSource": "rule",
+          "regions": [
+            "DK"
+          ]
+        },
+        {
+          "code": "J1173",
+          "title": "Size table attribute missing: Height Measurement.",
+          "titleTranslations": {
+            "en": "Size table attribute missing: Height Measurement.",
+            "zh-CN": "尺码表属性缺失：高度。"
+          },
+          "titleCrowdinKey": "merchantapp.infraction.title.683e362dcd64c9879ce8ed523c5225e8",
+          "noteForMerchants": {
+            "key": "merchantapp.infraction.note.7b7795b95501f93daede827e5c6f4c57",
+            "text": "Add the \"Height\" measurement to the size table — it is recommended for the <category>{categoryName}</category> category. Read <sizeTableGuide>how to create size chart</sizeTableGuide>.",
+            "params": [
+              {
+                "slot": "category",
+                "type": "categoryRequirements",
+                "value": "1605614754933037318-196-2-62735-1604558435"
+              },
+              {
+                "slot": "sizeTableGuide",
+                "type": "helpCenter",
+                "value": "667711250a35380881b436ba"
+              },
+              {
+                "slot": "categoryName",
+                "type": "textPlaceholder",
+                "value": "Hoodies & Sweatshirts (kids unisex)"
+              }
+            ]
+          },
+          "kind": "warning",
+          "isPermanent": false,
+          "note": "Add the \"Height\" measurement to the size table — it is recommended for the Hoodies & Sweatshirts (kids unisex) category. Read how to create size chart.",
+          "content": [
+            {}
+          ],
+          "noteSource": "rule"
+        }
+      ]
+    },
+    "variants": [
+      {
+        "id": "6abf0b167d861eb2f7d81742",
+        "sku": "1005010730961686-black-100",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S7545349f536240028dfacec7ac8c828aV.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 75,
+              "height": 100,
+              "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_75_100.jpeg"
+            },
+            {
+              "width": 150,
+              "height": 200,
+              "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_150_200.jpeg"
+            },
+            {
+              "width": 165,
+              "height": 220,
+              "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "black",
+        "size": "100",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81743",
+        "sku": "1005010730961686-black-110",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S7545349f536240028dfacec7ac8c828aV.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 75,
+              "height": 100,
+              "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_75_100.jpeg"
+            },
+            {
+              "width": 150,
+              "height": 200,
+              "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_150_200.jpeg"
+            },
+            {
+              "width": 165,
+              "height": 220,
+              "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "black",
+        "size": "110",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81744",
+        "sku": "1005010730961686-black-120",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S7545349f536240028dfacec7ac8c828aV.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 75,
+              "height": 100,
+              "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_75_100.jpeg"
+            },
+            {
+              "width": 150,
+              "height": 200,
+              "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_150_200.jpeg"
+            },
+            {
+              "width": 165,
+              "height": 220,
+              "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "black",
+        "size": "120",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81745",
+        "sku": "1005010730961686-black-130",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S7545349f536240028dfacec7ac8c828aV.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 75,
+              "height": 100,
+              "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_75_100.jpeg"
+            },
+            {
+              "width": 150,
+              "height": 200,
+              "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_150_200.jpeg"
+            },
+            {
+              "width": 165,
+              "height": 220,
+              "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "black",
+        "size": "130",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81746",
+        "sku": "1005010730961686-black-140",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S7545349f536240028dfacec7ac8c828aV.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 75,
+              "height": 100,
+              "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_75_100.jpeg"
+            },
+            {
+              "width": 150,
+              "height": 200,
+              "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_150_200.jpeg"
+            },
+            {
+              "width": 165,
+              "height": 220,
+              "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "black",
+        "size": "140",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81747",
+        "sku": "1005010730961686-black-150",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S7545349f536240028dfacec7ac8c828aV.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 75,
+              "height": 100,
+              "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_75_100.jpeg"
+            },
+            {
+              "width": 150,
+              "height": 200,
+              "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_150_200.jpeg"
+            },
+            {
+              "width": 165,
+              "height": 220,
+              "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "black",
+        "size": "150",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81748",
+        "sku": "1005010730961686-black-160",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S7545349f536240028dfacec7ac8c828aV.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 75,
+              "height": 100,
+              "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_75_100.jpeg"
+            },
+            {
+              "width": 150,
+              "height": 200,
+              "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_150_200.jpeg"
+            },
+            {
+              "width": 165,
+              "height": 220,
+              "url": "https://img.joomcdn.net/830141ddfd34eabf3d0aa64c53dc16296fc10532_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "black",
+        "size": "160",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81749",
+        "sku": "1005010730961686-white-100",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc27d2ad31bc47798f8d7e5ce7e21f52F.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "white",
+        "size": "100",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d8174a",
+        "sku": "1005010730961686-white-110",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc27d2ad31bc47798f8d7e5ce7e21f52F.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "white",
+        "size": "110",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d8174b",
+        "sku": "1005010730961686-white-120",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc27d2ad31bc47798f8d7e5ce7e21f52F.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "white",
+        "size": "120",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d8174c",
+        "sku": "1005010730961686-white-130",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc27d2ad31bc47798f8d7e5ce7e21f52F.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "white",
+        "size": "130",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d8174d",
+        "sku": "1005010730961686-white-140",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc27d2ad31bc47798f8d7e5ce7e21f52F.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "white",
+        "size": "140",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d8174e",
+        "sku": "1005010730961686-white-150",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc27d2ad31bc47798f8d7e5ce7e21f52F.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "white",
+        "size": "150",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d8174f",
+        "sku": "1005010730961686-white-160",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc27d2ad31bc47798f8d7e5ce7e21f52F.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/d07dc81e455f29ab221e78091104ea9b57f47887_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "white",
+        "size": "160",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81750",
+        "sku": "1005010730961686-red-100",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Se09996a89910454a9d56f11cbd537008z.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/c8334f4c3a02f4ea7c2a6b36fac7eaaecd1ab547_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/c8334f4c3a02f4ea7c2a6b36fac7eaaecd1ab547_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/c8334f4c3a02f4ea7c2a6b36fac7eaaecd1ab547_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "red",
+        "size": "100",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81751",
+        "sku": "1005010730961686-red-110",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Se09996a89910454a9d56f11cbd537008z.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/c8334f4c3a02f4ea7c2a6b36fac7eaaecd1ab547_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/c8334f4c3a02f4ea7c2a6b36fac7eaaecd1ab547_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/c8334f4c3a02f4ea7c2a6b36fac7eaaecd1ab547_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "red",
+        "size": "110",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81752",
+        "sku": "1005010730961686-red-120",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Se09996a89910454a9d56f11cbd537008z.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/c8334f4c3a02f4ea7c2a6b36fac7eaaecd1ab547_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/c8334f4c3a02f4ea7c2a6b36fac7eaaecd1ab547_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/c8334f4c3a02f4ea7c2a6b36fac7eaaecd1ab547_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "red",
+        "size": "120",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81753",
+        "sku": "1005010730961686-red-130",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Se09996a89910454a9d56f11cbd537008z.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/c8334f4c3a02f4ea7c2a6b36fac7eaaecd1ab547_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/c8334f4c3a02f4ea7c2a6b36fac7eaaecd1ab547_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/c8334f4c3a02f4ea7c2a6b36fac7eaaecd1ab547_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "red",
+        "size": "130",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81754",
+        "sku": "1005010730961686-red-140",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Se09996a89910454a9d56f11cbd537008z.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/c8334f4c3a02f4ea7c2a6b36fac7eaaecd1ab547_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/c8334f4c3a02f4ea7c2a6b36fac7eaaecd1ab547_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/c8334f4c3a02f4ea7c2a6b36fac7eaaecd1ab547_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "red",
+        "size": "140",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81755",
+        "sku": "1005010730961686-red-150",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Se09996a89910454a9d56f11cbd537008z.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/c8334f4c3a02f4ea7c2a6b36fac7eaaecd1ab547_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/c8334f4c3a02f4ea7c2a6b36fac7eaaecd1ab547_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/c8334f4c3a02f4ea7c2a6b36fac7eaaecd1ab547_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "red",
+        "size": "150",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81756",
+        "sku": "1005010730961686-red-160",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Se09996a89910454a9d56f11cbd537008z.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/c8334f4c3a02f4ea7c2a6b36fac7eaaecd1ab547_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/c8334f4c3a02f4ea7c2a6b36fac7eaaecd1ab547_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/c8334f4c3a02f4ea7c2a6b36fac7eaaecd1ab547_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "red",
+        "size": "160",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81757",
+        "sku": "1005010730961686-blue-100",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S2eff0b31812a4701a5572f0428f0e1d3x.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "blue",
+        "size": "100",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81758",
+        "sku": "1005010730961686-blue-110",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S2eff0b31812a4701a5572f0428f0e1d3x.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "blue",
+        "size": "110",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81759",
+        "sku": "1005010730961686-blue-120",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S2eff0b31812a4701a5572f0428f0e1d3x.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "blue",
+        "size": "120",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d8175a",
+        "sku": "1005010730961686-blue-130",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S2eff0b31812a4701a5572f0428f0e1d3x.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "blue",
+        "size": "130",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d8175b",
+        "sku": "1005010730961686-blue-140",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S2eff0b31812a4701a5572f0428f0e1d3x.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "blue",
+        "size": "140",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d8175c",
+        "sku": "1005010730961686-blue-150",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S2eff0b31812a4701a5572f0428f0e1d3x.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "blue",
+        "size": "150",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d8175d",
+        "sku": "1005010730961686-blue-160",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S2eff0b31812a4701a5572f0428f0e1d3x.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/5ea3c05b68f138178cd5492a6b4146d2326e4957_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "blue",
+        "size": "160",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d8175e",
+        "sku": "1005010730961686-green-100",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S748e81149dac442c9bbd9b4fe98b70d1d.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 75,
+              "height": 100,
+              "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_75_100.jpeg"
+            },
+            {
+              "width": 150,
+              "height": 200,
+              "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_150_200.jpeg"
+            },
+            {
+              "width": 165,
+              "height": 220,
+              "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "green",
+        "size": "100",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d8175f",
+        "sku": "1005010730961686-green-110",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S748e81149dac442c9bbd9b4fe98b70d1d.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 75,
+              "height": 100,
+              "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_75_100.jpeg"
+            },
+            {
+              "width": 150,
+              "height": 200,
+              "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_150_200.jpeg"
+            },
+            {
+              "width": 165,
+              "height": 220,
+              "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "green",
+        "size": "110",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81760",
+        "sku": "1005010730961686-green-120",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S748e81149dac442c9bbd9b4fe98b70d1d.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 75,
+              "height": 100,
+              "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_75_100.jpeg"
+            },
+            {
+              "width": 150,
+              "height": 200,
+              "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_150_200.jpeg"
+            },
+            {
+              "width": 165,
+              "height": 220,
+              "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "green",
+        "size": "120",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81761",
+        "sku": "1005010730961686-green-130",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S748e81149dac442c9bbd9b4fe98b70d1d.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 75,
+              "height": 100,
+              "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_75_100.jpeg"
+            },
+            {
+              "width": 150,
+              "height": 200,
+              "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_150_200.jpeg"
+            },
+            {
+              "width": 165,
+              "height": 220,
+              "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "green",
+        "size": "130",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81762",
+        "sku": "1005010730961686-green-140",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S748e81149dac442c9bbd9b4fe98b70d1d.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 75,
+              "height": 100,
+              "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_75_100.jpeg"
+            },
+            {
+              "width": 150,
+              "height": 200,
+              "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_150_200.jpeg"
+            },
+            {
+              "width": 165,
+              "height": 220,
+              "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "green",
+        "size": "140",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81763",
+        "sku": "1005010730961686-green-150",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S748e81149dac442c9bbd9b4fe98b70d1d.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 75,
+              "height": 100,
+              "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_75_100.jpeg"
+            },
+            {
+              "width": 150,
+              "height": 200,
+              "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_150_200.jpeg"
+            },
+            {
+              "width": 165,
+              "height": 220,
+              "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "green",
+        "size": "150",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81764",
+        "sku": "1005010730961686-green-160",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S748e81149dac442c9bbd9b4fe98b70d1d.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 75,
+              "height": 100,
+              "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_75_100.jpeg"
+            },
+            {
+              "width": 150,
+              "height": 200,
+              "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_150_200.jpeg"
+            },
+            {
+              "width": 165,
+              "height": 220,
+              "url": "https://img.joomcdn.net/0e6ae3fb6fbd9eb736d3774b7a277258575fc3c8_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "green",
+        "size": "160",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81765",
+        "sku": "1005010730961686-yellow-100",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Saf628918bce3474ea1144bbb5d48c471c.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 75,
+              "height": 100,
+              "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_75_100.jpeg"
+            },
+            {
+              "width": 150,
+              "height": 200,
+              "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_150_200.jpeg"
+            },
+            {
+              "width": 165,
+              "height": 220,
+              "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "yellow",
+        "size": "100",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81766",
+        "sku": "1005010730961686-yellow-110",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Saf628918bce3474ea1144bbb5d48c471c.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 75,
+              "height": 100,
+              "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_75_100.jpeg"
+            },
+            {
+              "width": 150,
+              "height": 200,
+              "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_150_200.jpeg"
+            },
+            {
+              "width": 165,
+              "height": 220,
+              "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "yellow",
+        "size": "110",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81767",
+        "sku": "1005010730961686-yellow-120",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Saf628918bce3474ea1144bbb5d48c471c.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 75,
+              "height": 100,
+              "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_75_100.jpeg"
+            },
+            {
+              "width": 150,
+              "height": 200,
+              "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_150_200.jpeg"
+            },
+            {
+              "width": 165,
+              "height": 220,
+              "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "yellow",
+        "size": "120",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81768",
+        "sku": "1005010730961686-yellow-130",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Saf628918bce3474ea1144bbb5d48c471c.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 75,
+              "height": 100,
+              "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_75_100.jpeg"
+            },
+            {
+              "width": 150,
+              "height": 200,
+              "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_150_200.jpeg"
+            },
+            {
+              "width": 165,
+              "height": 220,
+              "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "yellow",
+        "size": "130",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81769",
+        "sku": "1005010730961686-yellow-140",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Saf628918bce3474ea1144bbb5d48c471c.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 75,
+              "height": 100,
+              "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_75_100.jpeg"
+            },
+            {
+              "width": 150,
+              "height": 200,
+              "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_150_200.jpeg"
+            },
+            {
+              "width": 165,
+              "height": 220,
+              "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "yellow",
+        "size": "140",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d8176a",
+        "sku": "1005010730961686-yellow-150",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Saf628918bce3474ea1144bbb5d48c471c.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 75,
+              "height": 100,
+              "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_75_100.jpeg"
+            },
+            {
+              "width": 150,
+              "height": 200,
+              "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_150_200.jpeg"
+            },
+            {
+              "width": 165,
+              "height": 220,
+              "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "yellow",
+        "size": "150",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d8176b",
+        "sku": "1005010730961686-yellow-160",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Saf628918bce3474ea1144bbb5d48c471c.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 75,
+              "height": 100,
+              "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_75_100.jpeg"
+            },
+            {
+              "width": 150,
+              "height": 200,
+              "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_150_200.jpeg"
+            },
+            {
+              "width": 165,
+              "height": 220,
+              "url": "https://img.joomcdn.net/372238b626abcb026677f830fb870e9258802f30_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "yellow",
+        "size": "160",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d8176c",
+        "sku": "1005010730961686-pink-100",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S24a039edb3254939a7b85550b02da05fr.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/fa8ce684bdbdde9ffdb407a96adb224b73676b79_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/fa8ce684bdbdde9ffdb407a96adb224b73676b79_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/fa8ce684bdbdde9ffdb407a96adb224b73676b79_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "pink",
+        "size": "100",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d8176d",
+        "sku": "1005010730961686-pink-110",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S24a039edb3254939a7b85550b02da05fr.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/fa8ce684bdbdde9ffdb407a96adb224b73676b79_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/fa8ce684bdbdde9ffdb407a96adb224b73676b79_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/fa8ce684bdbdde9ffdb407a96adb224b73676b79_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "pink",
+        "size": "110",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d8176e",
+        "sku": "1005010730961686-pink-120",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S24a039edb3254939a7b85550b02da05fr.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/fa8ce684bdbdde9ffdb407a96adb224b73676b79_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/fa8ce684bdbdde9ffdb407a96adb224b73676b79_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/fa8ce684bdbdde9ffdb407a96adb224b73676b79_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "pink",
+        "size": "120",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d8176f",
+        "sku": "1005010730961686-pink-130",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S24a039edb3254939a7b85550b02da05fr.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/fa8ce684bdbdde9ffdb407a96adb224b73676b79_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/fa8ce684bdbdde9ffdb407a96adb224b73676b79_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/fa8ce684bdbdde9ffdb407a96adb224b73676b79_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "pink",
+        "size": "130",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81770",
+        "sku": "1005010730961686-pink-140",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S24a039edb3254939a7b85550b02da05fr.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/fa8ce684bdbdde9ffdb407a96adb224b73676b79_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/fa8ce684bdbdde9ffdb407a96adb224b73676b79_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/fa8ce684bdbdde9ffdb407a96adb224b73676b79_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "pink",
+        "size": "140",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81771",
+        "sku": "1005010730961686-pink-150",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S24a039edb3254939a7b85550b02da05fr.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/fa8ce684bdbdde9ffdb407a96adb224b73676b79_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/fa8ce684bdbdde9ffdb407a96adb224b73676b79_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/fa8ce684bdbdde9ffdb407a96adb224b73676b79_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "pink",
+        "size": "150",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81772",
+        "sku": "1005010730961686-pink-160",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S24a039edb3254939a7b85550b02da05fr.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/fa8ce684bdbdde9ffdb407a96adb224b73676b79_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/fa8ce684bdbdde9ffdb407a96adb224b73676b79_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/fa8ce684bdbdde9ffdb407a96adb224b73676b79_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "pink",
+        "size": "160",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81773",
+        "sku": "1005010730961686-purple-100",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S9d81f40a92074b9487c34723241b584fs.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "purple",
+        "size": "100",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81774",
+        "sku": "1005010730961686-purple-110",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S9d81f40a92074b9487c34723241b584fs.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "purple",
+        "size": "110",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81775",
+        "sku": "1005010730961686-purple-120",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S9d81f40a92074b9487c34723241b584fs.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "purple",
+        "size": "120",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81776",
+        "sku": "1005010730961686-purple-130",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S9d81f40a92074b9487c34723241b584fs.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "purple",
+        "size": "130",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81777",
+        "sku": "1005010730961686-purple-140",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S9d81f40a92074b9487c34723241b584fs.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "purple",
+        "size": "140",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81778",
+        "sku": "1005010730961686-purple-150",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S9d81f40a92074b9487c34723241b584fs.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "purple",
+        "size": "150",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      },
+      {
+        "id": "6abf0b167d861eb2f7d81779",
+        "sku": "1005010730961686-purple-160",
+        "productId": "6abf0b167d861e01f7d81740",
+        "mainImage": {
+          "origUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S9d81f40a92074b9487c34723241b584fs.jpg_220x220q75.jpg_.avif",
+          "imageState": "processed",
+          "processed": [
+            {
+              "width": 100,
+              "height": 100,
+              "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_100_100.jpeg"
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_200_200.jpeg"
+            },
+            {
+              "width": 220,
+              "height": 220,
+              "url": "https://img.joomcdn.net/72fd0c84384fa11f09d1f85384d4aa3345540023_original.jpeg"
+            }
+          ]
+        },
+        "price": "10",
+        "salesPrice": "4.5",
+        "averageSalesPrice": "5.84417",
+        "currency": "USD",
+        "colors": "purple",
+        "size": "160",
+        "shippingWeight": 0.2,
+        "shippingLength": 25,
+        "shippingWidth": 18,
+        "shippingHeight": 3,
+        "effectiveTnvedCodeCalculating": true,
+        "committedFulfillmentDays": 3,
+        "enabled": true,
+        "inventory": 999,
+        "shippingPrice": "0",
+        "effectiveStock": 999,
+        "priceIndexInfo": {
+          "overpriceIssues": [
+            "riskOfSuddenPriceIncrease"
+          ],
+          "priceStatus": "overpriced",
+          "salePrice": "4.5",
+          "publishedAveragePriceComparison": 0.555552,
+          "currentAveragePriceComparison": -0.300002
+        }
+      }
+    ],
+    "isPromoted": false,
+    "isPublishedVersion": true,
+    "warehouseDestinationsPerVariantEnabled": true,
+    "aiAttributes": {
+      "attributes": []
+    },
+    "useAutoTnvedCode": true,
+    "autoTnvedCode": {
+      "status": "calculating"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "6aa277bc33883401e843f38d",
+    "removedImage": {
+      "origUrl": "https://wsrv.nl/?url=https%3A%2F%2Fae-pic-a1.aliexpress-media.com%2Fkf%2FS176bcc3258c74a3495dfab4cf41c6c0e7.jpg&w=550&h=550&fit=cover&output=jpg&q=90",
+      "imageState": "processed",
+      "processed": [
+        {
+          "width": 100,
+          "height": 100,
+          "url": "https://img.joomcdn.net/d474428767f4ee9e63f01277c3aa466f1beaa4c1_100_100.jpeg"
+        },
+        {
+          "width": 200,
+          "height": 200,
+          "url": "https://img.joomcdn.net/d474428767f4ee9e63f01277c3aa466f1beaa4c1_200_200.jpeg"
+        },
+        {
+          "width": 400,
+          "height": 400,
+          "url": "https://img.joomcdn.net/d474428767f4ee9e63f01277c3aa466f1beaa4c1_400_400.jpeg"
+        },
+        {
+          "width": 550,
+          "height": 550,
+          "url": "https://img.joomcdn.net/d474428767f4ee9e63f01277c3aa466f1beaa4c1_original.jpeg"
+        }
+      ]
+    },
+    "keptImageCount": 5,
+    "expectedGallery": true,
+    "mainUnchanged": true,
+    "variantsUnchanged": true,
+    "contentUnchanged": true,
+    "state": "pending",
+    "at": "2026-11-30T15:40:45.749Z"
+  },
+  {
+    "id": "6aa9fdb534c05f0151de5d98",
+    "removedImage": {
+      "origUrl": "https://wsrv.nl/?url=https%3A%2F%2Fae-pic-a1.aliexpress-media.com%2Fkf%2FS5179bbfd2bfc4e74a32282f498d39bcfE.jpg&w=550&h=550&fit=cover&output=jpg&q=90",
+      "imageState": "processed",
+      "processed": [
+        {
+          "width": 100,
+          "height": 100,
+          "url": "https://img.joomcdn.net/f690c37e375422aa0d4e38b58e370b60520efcfc_100_100.jpeg"
+        },
+        {
+          "width": 200,
+          "height": 200,
+          "url": "https://img.joomcdn.net/f690c37e375422aa0d4e38b58e370b60520efcfc_200_200.jpeg"
+        },
+        {
+          "width": 400,
+          "height": 400,
+          "url": "https://img.joomcdn.net/f690c37e375422aa0d4e38b58e370b60520efcfc_400_400.jpeg"
+        },
+        {
+          "width": 550,
+          "height": 550,
+          "url": "https://img.joomcdn.net/f690c37e375422aa0d4e38b58e370b60520efcfc_original.jpeg"
+        }
+      ]
+    },
+    "keptImageCount": 5,
+    "expectedGallery": true,
+    "mainUnchanged": true,
+    "variantsUnchanged": true,
+    "contentUnchanged": true,
+    "state": "pending",
+    "at": "2026-11-30T15:40:47.639Z"
+  }
+]

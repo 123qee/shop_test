@@ -1,0 +1,77 @@
+{
+  "id": "94c79ad1-57a1-4df7-a71b-b2f9790725a9",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0B5F97HSH",
+    "sourceProductId": "B0B5F97HSH",
+    "title": "Pokemon Jogging Suit Kids Boys 2 Piece Set Hoodie and Tracksuit Bottoms for Kids Teenagers from 5-14 Years",
+    "description": "pokemon boys tracksuit With the Pokemon children's sports suit for boys, your child gets a cool and comfortable outfit for every day. This 2-piece tracksuit set consists of a hoodie and tracksuit bottoms and is an absolute must-have for all little Pokemon fans aged 5 to 14 years. Whether your child is at school, sports or just for playing, the Pokemon children's boys tracksuit is the ideal choice for all occasions. It not only offers high wearing comfort, but also shows the passion for the popular Pokemon characters. The boys sports outfit is available in different sizes, so you can choose the right size for your child. So your little Pokemon fan can wear this great outfit for many years and enjoy it. Pamper your child with this comfortable and stylish Pokemon tracksuit consisting of hoodie and tracksuit bottoms. Order it today and give your little Pokemon trainer a huge joy!",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71yf9VycFEL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/91O2kZY0sgL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/816dMScZ9OL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81jKRPEjdPL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71vZUS0g0KL._AC_SL1500_.jpg"
+    ],
+    "videos": [
+      {
+        "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-eu-west-1-prod/b1b17264-fe77-42a0-aa1a-40a8f0e3b3c0/default.jobtemplate.mp4.480.mp4",
+        "poster": "https://m.media-amazon.com/images/I/51vSKltUg7L.SX522_.jpg",
+        "localAssetId": "34b16639-4dee-4c83-b98b-5777eb501f61.mp4",
+        "mimeType": "video/mp4",
+        "size": 9025025
+      }
+    ],
+    "price": {
+      "value": 35.59,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0B5F97HSH",
+        "options": {
+          "Size": "13-14 Jahre",
+          "Color": "black"
+        },
+        "price": 35.59,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71yf9VycFEL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "9 July 2024",
+      "Manufacturer ": "Cerda",
+      "ASIN ": "B0D94833GC",
+      "Department ": "Boy's",
+      "Best Sellers Rank": "442,835 in Fashion (See Top 100 in Fashion) 244 in Boys' Tracksuits",
+      "Customer reviews": "4.6 4.6 out of 5 stars (395) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function "
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/410UZK69OjL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71yf9VycFEL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51nXdDwUKuL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/91O2kZY0sgL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/5170fIEWbPL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/816dMScZ9OL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/512PRjSr3hL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81jKRPEjdPL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51+uuhMi1BL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71vZUS0g0KL._AC_SL1500_.jpg"
+      },
+      "variantCount": 1,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "7441239754665683"
+  },
+  "grouping": {
+    "groupId": "kids-sweat",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1788610975396_1",
+  "createdAt": "2026-11-30T13:25:04.605Z",
+  "updatedAt": "2026-11-30T13:25:04.605Z",
+  "joomListings": []
+}

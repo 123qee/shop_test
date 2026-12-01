@@ -1,0 +1,79 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0HN5PJYTP",
+  "sourceProductId": "B0HN5PJYTP",
+  "title": "MiSie Barcelona Children's Jogging Suit, Two-Piece Hoodie and Jogging Bottoms, Brushed Inside, Leisure Suit with Hood and Pockets, Black",
+  "description": "MiSie Barcelona Children's Tracksuit – Two Piece Set Black hoodie and matching jogging bottoms in the selected size. Motif prints on the front and back of the hoodie as well as on the trousers. Material and features: 60% cotton, 40% polyester, 290 g/m². Brushed inside. Hoodie with loose oversized cut, double-layer hood and kangaroo pocket. Jogging bottoms with elastic waistband, side pockets and cuffs at the leg ends. Size chart in cm. Specifications: hoodie width/length; trousers waistband width flat/length. 3XS / 98: 33/40; 28/40. 2XS / 110: 36/43; 30/52. XS / 122: 39/46; 33/60. S / 128: 42/53; 35/68. M / 134: 46/58; 37/75. L / 146: 50/61; 39/85. Please compare the measurements with suitable clothing. The size details are based on the body size. Box contents and care A hoodie and jogging bottoms in black, in the selected size. Shoes and other accessories are not included. Please follow the care instructions on the textile label. Note on product photos The club crests are only soft drawn on the product photos. They are not soft drawn on the supplied jogging suit.",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51Qe108ZhhL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+  ],
+  "videos": [],
+  "price": {
+    "value": 69.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0HN619HBT",
+      "options": {
+        "Size": "98",
+        "Color": "black"
+      },
+      "price": 69.99
+    },
+    {
+      "sourceSkuId": "B0HN5PJYTP",
+      "options": {
+        "Size": "134",
+        "Color": "black"
+      },
+      "price": 69.99,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51Qe108ZhhL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    },
+    {
+      "sourceSkuId": "B0HN5SJ4BF",
+      "options": {
+        "Size": "122",
+        "Color": "black"
+      },
+      "price": 69.99
+    },
+    {
+      "sourceSkuId": "B0HN5CZM7X",
+      "options": {
+        "Size": "128",
+        "Color": "black"
+      },
+      "price": 69.99
+    },
+    {
+      "sourceSkuId": "B0HN5TFRMM",
+      "options": {
+        "Size": "146",
+        "Color": "black"
+      },
+      "price": 69.99
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "29 Nov 2026",
+    "Manufacturer ": "MiSie",
+    "ASIN ": "B0HN63212K",
+    "Department ": "Unisex Kids"
+  },
+  "store": {
+    "name": "Brand: MiSie",
+    "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=MiSie"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/31IpwSh7JuL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51Qe108ZhhL._AC_SL1500_.jpg"
+    },
+    "variantCount": 5,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "5792877761763333"
+}

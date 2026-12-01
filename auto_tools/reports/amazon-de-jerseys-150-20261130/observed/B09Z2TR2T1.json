@@ -1,0 +1,62 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B09Z2TR2T1",
+  "sourceProductId": "B09Z2TR2T1",
+  "title": "Karl Kani Serif Pinstripe Baseball Jersey",
+  "description": "Karl Kani Serif pinstripe baseball jersey",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71gcaG18dXL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71Nq76MifoL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://m.media-amazon.com/images/I/71NbQzK3nWL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 39,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B09Z2TR2T1",
+      "options": {
+        "Size": "M",
+        "Color": "Black"
+      },
+      "price": 39,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71gcaG18dXL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    },
+    {
+      "sourceSkuId": "B09Z2XQW38",
+      "options": {
+        "Size": "S",
+        "Color": "Black"
+      },
+      "price": 39
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "30 x 20 x 3 cm; 1 kg",
+    "Date First Available ": "8 Jun 2021",
+    "Manufacturer ": "Karl Kani",
+    "ASIN ": "B09YDDG8RR",
+    "Department ": "Men's",
+    "Best Sellers Rank": "866,872 in Fashion (See Top 100 in Fashion) 28 in Men's Baseball Training Jerseys",
+    "Customer reviews": "4.4 4.4 out of 5 stars (26) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "store": {
+    "name": "Karl Kani",
+    "url": "https://www.amazon.de/-/en/stores/KarlKani/page/AF27DA98-5AEB-4799-B46E-64D4AAA7C65E?lp_asin=B09Z2TR2T1&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/51Ha+Xc1mCL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71gcaG18dXL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41sm6I1RGWL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71Nq76MifoL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51Vxeo2BZBL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71NbQzK3nWL._AC_SL1500_.jpg"
+    },
+    "variantCount": 2,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "8448259138348428"
+}

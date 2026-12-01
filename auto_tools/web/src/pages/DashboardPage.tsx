@@ -1,7 +1,10 @@
 import { useEffect, useState } from 'react';
-import type { DashboardStats, JoomStatus } from '@shared/types';
+import type { AuditLogEntry, DashboardStats, JoomStatus } from '@shared/types';
 import { Link, useOutletContext } from 'react-router-dom';
+import { formatChinaDateTime } from '@shared/orders';
 import { api } from '../api';
+import { relativeTime } from './orders/order-ui';
+import { activityCountText, groupActivity } from './dashboard-model';
 import { lastSorterBatch, readSorterProgress, sorterSourceName } from '../sorter-progress';
 import { PlannerIcon } from './planner/PlannerIcon';
 import { JOOM_BUCKET_META, PRIMARY_JOOM_BUCKETS } from '@shared/joom-listing';
@@ -78,7 +81,8 @@ function DashboardOverview({ data }: { data: DashboardStats }) {
         <div className="dashboard-status-list">
           {PRIMARY_JOOM_BUCKETS.map((bucket) => (
             <Link key={bucket} to={`/joom?listing=${bucket}`} title={JOOM_BUCKET_META[bucket].hint}>
-              <span className={`dashboard-status-dot ${bucket}`} />
+              {/* 分桶 id 里有 error，直接当类名会套上全局 .error 提示框样式，所以加前缀 */}
+              <span className={`dashboard-status-dot bucket-${bucket}`} />
               <span>{JOOM_BUCKET_META[bucket].label}</span>
               <strong>{data.byListing?.[bucket] ?? 0}</strong>
             </Link>
@@ -92,11 +96,34 @@ function DashboardOverview({ data }: { data: DashboardStats }) {
         {data.unsyncedPublished > 0 && <Link className="dashboard-sync-note" to="/joom?listing=unsynced">还有 {data.unsyncedPublished} 个商品未同步店铺状态 →</Link>}
       </section>
       <section className="section dashboard-compact-section">
-        <div className="section-head"><h3>最近任务</h3><Link to="/joom">进入商品浏览 →</Link></div>
-        {data.recentActivity.length ? <div className="activity-list dashboard-activity-list">{data.recentActivity.slice(0, 5).map((a) => <div className="activity-item" key={a.id}><span className="activity-icon">{a.action.includes('sync') ? '↻' : a.action.includes('publish') ? '↑' : '✦'}</span><span><strong>{a.summary}</strong><small>{new Date(a.createdAt).toLocaleString()}</small></span></div>)}</div> : <div className="empty-state">还没有操作记录。</div>}
+        <div className="section-head"><h3>最近操作</h3></div>
+        <RecentActivity entries={data.recentActivity} />
       </section>
     </div>
   </>;
+}
+
+function RecentActivity({ entries }: { entries: AuditLogEntry[] }) {
+  if (!entries.length) return <div className="empty-state">还没有操作记录。</div>;
+  return <div className="activity-list dashboard-activity-list">
+    {groupActivity(entries).slice(0, 5).map((group) => {
+      const { entry, count, earliest } = group;
+      const icon = entry.action.includes('sync') ? '↻' : entry.action.includes('publish') ? '↑' : '✦';
+      const range = count > 1 ? `${formatChinaDateTime(earliest)} – ${formatChinaDateTime(entry.createdAt)}` : formatChinaDateTime(entry.createdAt);
+      const meta = [relativeTime(entry.createdAt), activityCountText(group)].filter(Boolean).join(' · ');
+      const body = <>
+        <span className="activity-icon">{icon}</span>
+        <span>
+          <strong>{entry.summary}</strong>
+          <small title={range}>{meta}</small>
+        </span>
+      </>;
+      // 单条且关联商品时可直接打开；合并后的多条记录不跳转，避免只打开其中一件造成误解。
+      return entry.productId && count === 1
+        ? <Link className="activity-item" key={entry.id} to={`/products/${entry.productId}`}>{body}</Link>
+        : <div className="activity-item" key={entry.id}>{body}</div>;
+    })}
+  </div>;
 }
 
 function Metric({ label, value, suffix, tone, to }: { label: string; value: number; suffix?: string; tone: string; to?: string }) {

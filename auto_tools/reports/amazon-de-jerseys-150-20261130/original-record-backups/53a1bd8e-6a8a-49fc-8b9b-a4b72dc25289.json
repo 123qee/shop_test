@@ -1,0 +1,136 @@
+{
+  "id": "53a1bd8e-6a8a-49fc-8b9b-a4b72dc25289",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0DLKY6TST",
+    "sourceProductId": "B0DLKY6TST",
+    "title": "PUMA Men's Borussia Dortmund Warm-Up Jersey",
+    "description": "Worn by the players in season 25/26 Fit: slim. Main material: piqué. Neckline: crew neck. Short sleeves Length: Regular Club and PUMA branding details",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71Mv2Ys3bGL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F710UzlolcqL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71JMi9vRWYL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/81qkR0UrN+L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61zsuNPjUhL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71ve-E2AqTL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81D1t9ujU6L._AC_SL1500_.jpg"
+    ],
+    "videos": [],
+    "price": {
+      "value": 38.42,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0FP4HTMX5",
+        "options": {
+          "Size": "XL",
+          "Color": "Black Yellow Sizzle"
+        },
+        "price": 38.42
+      },
+      {
+        "sourceSkuId": "B0FLTGHDCT",
+        "options": {
+          "Size": "XXL",
+          "Color": "2-Faster Yellow Black"
+        },
+        "price": 38.42
+      },
+      {
+        "sourceSkuId": "B0DLKYPYWM",
+        "options": {
+          "Size": "L",
+          "Color": "Faster Yellow Black"
+        },
+        "price": 38.42
+      },
+      {
+        "sourceSkuId": "B0FP4J858F",
+        "options": {
+          "Size": "S",
+          "Color": "Black Yellow Sizzle"
+        },
+        "price": 38.42
+      },
+      {
+        "sourceSkuId": "B0DLKY6TST",
+        "options": {
+          "Size": "S",
+          "Color": "Faster Yellow Black"
+        },
+        "price": 38.42,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71Mv2Ys3bGL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B0FP4K1TNB",
+        "options": {
+          "Size": "3XL",
+          "Color": "Black Yellow Sizzle"
+        },
+        "price": 38.42
+      },
+      {
+        "sourceSkuId": "B0DLL167CL",
+        "options": {
+          "Size": "XL",
+          "Color": "Faster Yellow Black"
+        },
+        "price": 38.42
+      },
+      {
+        "sourceSkuId": "B0DLKYYQJD",
+        "options": {
+          "Size": "M",
+          "Color": "Faster Yellow Black"
+        },
+        "price": 38.42
+      }
+    ],
+    "attributes": {
+      "Package Dimensions ": "25 x 20 x 4 cm; 300 g",
+      "Date First Available ": "9 Aug 2025",
+      "Manufacturer ": "PUMA SE",
+      "Amazon.de Return Policy": ": Regardless of your statutory right of withdrawal, you enjoy a 30-day right of return for many products. For exceptions and conditions, see Return details.",
+      "ASIN ": "B0FLTCVV7Y",
+      "Item model number ": "781685",
+      "Department ": "Men's",
+      "Best Sellers Rank": "272,656 in Sports & Outdoors (See Top 100 in Sports & Outdoors) 1,768 in Sports Fan T-Shirts",
+      "Customer reviews": "5.0 5.0 out of 5 stars (3) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+    },
+    "store": {
+      "name": "PUMA",
+      "url": "https://www.amazon.de/-/en/stores/PUMASchuheKleidungAccessoires/page/93F31D11-0CCD-4246-B0C3-406A6874ED29?lp_asin=B0DLKY6TST&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/41BjSbPrKuL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71Mv2Ys3bGL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41AKFZL0LZL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/710UzlolcqL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31taRg2bG8L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71JMi9vRWYL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51IsWv38SAL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81qkR0UrN+L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31QFdDynBFL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61zsuNPjUhL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41bnFnyHHxL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71ve-E2AqTL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51cYKMLXrGL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81D1t9ujU6L._AC_SL1500_.jpg"
+      },
+      "variantCount": 8,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "4888759411857790"
+  },
+  "grouping": {
+    "groupId": "men-short",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品描述分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-30T05:30:53.396Z",
+  "updatedAt": "2026-11-30T05:30:53.396Z",
+  "joomListings": []
+}

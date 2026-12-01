@@ -1,0 +1,108 @@
+{
+  "capturedAt": "2026-11-30T15:45:34.779Z",
+  "items": [
+    {
+      "id": "6ac7a394b6061c0190319133",
+      "imageAction": "原图含成人模特和水印；不生成替代实物图，需供应商提供无水印童装单品正反面。"
+    },
+    {
+      "id": "6abf0b167d861e01f7d81740",
+      "imageAction": "主图原始可用分辨率偏低；仅改文案，需高清实物正反面图。"
+    },
+    {
+      "id": "6aba58ae5ef7d901763977ca",
+      "imageAction": "新增1张灰色款拉链、口袋、袖口局部详情图；原6张产品图保留。"
+    },
+    {
+      "id": "6a996e59f657fc0187194e75",
+      "imageAction": "原图已含4种颜色及单色展示；强调每单1件，暂不重复补图。"
+    },
+    {
+      "id": "6af45a7cb5349b015f317cba",
+      "imageAction": "现有狗/驯鹿图案选项；标题覆盖两者。材质描述与属性冲突，暂停生成面料图。"
+    },
+    {
+      "id": "6a9d36afad688a01ff600b2f",
+      "imageAction": "原图已清楚展示67爱心图案；移除末尾尺码表图；不承诺真实亮片或发光。"
+    },
+    {
+      "id": "6aaa9d21df1875012fb9cf09",
+      "imageAction": "现有图可确认圆领上衣+长裤；缺裤装实测及真实背面图，不生成不可见背面。"
+    },
+    {
+      "id": "6ab9d77779dde3011d0c3f5e",
+      "imageAction": "现有两件套展示清楚；原图含供应商标识，需原始无水印图后再制作局部特写。"
+    },
+    {
+      "id": "6ab9d7b079dde3011d0c4cb1",
+      "imageAction": "现有模特图含水印，需无水印正面单品图；不凭背面图生成正面图案。"
+    },
+    {
+      "id": "6aa277616e5bd0017fdad960",
+      "imageAction": "现有图可见银河、猫和披萨等图案；不宣称发光或激光效果，暂不加重复图。"
+    },
+    {
+      "id": "6aa9fbaf37b38d01195a3a42",
+      "imageAction": "多动物印花选项；主图已清楚，具体细节以变型图为准，不扩绘未知背面。"
+    },
+    {
+      "id": "6aa277bc33883401e843f38d",
+      "imageAction": "移除末尾违规且与文字尺码不一致的表格图；保留其他5张。真实实测仍待核对。"
+    },
+    {
+      "id": "6acc82b689df750143429f23",
+      "imageAction": "已有正反面条纹及Prisoner印花展示；无需生成重复图。"
+    },
+    {
+      "id": "6acc429e545d2a01306ab956",
+      "imageAction": "已有穿着展示；文案说明西装、领带为印花；不生成实物领带/西装配件。"
+    },
+    {
+      "id": "6a8cd6c91e0e6d01e485dead",
+      "imageAction": "已有吉他印花穿着展示；未见背面依据，不生成背面。"
+    },
+    {
+      "id": "6a8c47568f3b2901f210891a",
+      "imageAction": "现有波浪正面展示清楚，但含供应商标识；需授权原图，不自动擦除标识。"
+    },
+    {
+      "id": "6aa9fdb534c05f0151de5d98",
+      "imageAction": "移除末尾童装/成人混合且与文字尺寸冲突的表格图；保留其他5张，尺寸待实测核对。"
+    },
+    {
+      "id": "6a8cd6cec9ba4101fc3e04fb",
+      "imageAction": "已有羽毛和几何图案单品展示；说明均为印花，不生成立体羽毛/串珠。"
+    },
+    {
+      "id": "6a8cd7221e0e6d01e485e069",
+      "imageAction": "已有羽冠人物穿着图，含供应商标识；需无水印原图再补细节。"
+    },
+    {
+      "id": "6aa11656ed97a90165b9110f",
+      "imageAction": "已有正反面展示；移除末尾违规且与文字成衣尺寸不一致的表格图，不重造尺寸。"
+    }
+  ],
+  "generatedImage": {
+    "local": "/Users/didi/Desktop/s_test/shop_test/auto_tools/reports/joom-optimize-20-20261130-batch3/images/67-zip-pocket-cuff-detail.png",
+    "prompt": "Use case: precise-object-edit. Edit ONLY the supplied original product photograph. Make a tightly cropped square ecommerce detail photo of the RIGHT-HAND FRONT HOODIE'S LOWER RIGHT SECTION. The frame must begin just ABOVE the front pocket and show ONLY the lower portion of the closed zipper along the LEFT EDGE of the frame, the existing curved diagonal pocket opening, and the diagonal sleeve with ribbed cuff already visible at bottom-right. The upper chest, entire 67 print, collar, hood, neck label, zipper pull at neck, and other back-facing garment MUST ALL BE OUTSIDE THE CROP. Preserve the source's geometry, existing seam lines, exact light heather grey, pocket opening shape, sleeve orientation, cuff and folds. This must behave like a photographic crop with minimal cleanup; do not redesign or restage the garment. Do not include the invisible left pocket. Do not add stitching, hardware, backing, fleece detail, tags, logo, text or any other new product feature. Plain light background where already visible. Sharp enough for ecommerce but avoid fabricated ultra-detailed fabric texture.",
+    "uploaded": true,
+    "error": null,
+    "module": "English rich content",
+    "uploadedUrl": "https://upload.joomcdn.net/6e80501faf0174260a81571fc41423fce0f1f5df_original.jpeg",
+    "sourceLocal": "/Users/didi/Desktop/s_test/shop_test/auto_tools/reports/joom-optimize-20-20261130-batch3/images/67-original.jpeg",
+    "sourceUrl": "https://img.joomcdn.net/c60750bfa3bbbf0f447731c33a1f6656ca0f997a_original.jpeg",
+    "processedUrl": "https://img.joomcdn.net/2c5966d0fde0dddcb5379101141cf5c7b264c681_original.jpeg",
+    "width": 1254,
+    "height": 1254,
+    "tool": "image_gen.imagegen",
+    "validation": "Visually reviewed crop against original; discarded earlier unsuitable generation; final image processed in Joom English rich content and isPublishedVersion=true."
+  },
+  "checks": {
+    "saved": 20,
+    "published": 10,
+    "pending": 10,
+    "variants": 1683,
+    "allChecksPass": true,
+    "removedChartsAbsent": 4
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "recommendation_id": "joom-neymar-gallery-6a8e23a397c06c01c9e13f08",
+  "recorded_at": "2026-11-30T08:47:54.501482+08:00",
+  "event_type": "user_requested_joom_readonly_followup",
+  "priority": "P2",
+  "status": "观察中",
+  "business_changes": false,
+  "before": {
+    "gallery_count": 5,
+    "active_published": "2026-11-29"
+  },
+  "after": {
+    "gallery_count": 5,
+    "active_published": "2026-11-29",
+    "rolling7_purchases": 1
+  },
+  "suggestion": "维持相册，不重复优化；滚动7天1购买不能证明由修复造成。",
+  "review_condition": "12/2看3日，12/6看7日及售后",
+  "rule_ids": [
+    "S04",
+    "S06",
+    "S12"
+  ],
+  "rule_verified_on": "2026-11-26",
+  "rule_scope": "Joom中国卖家服装；逐商品及目的国适用",
+  "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-30/084754-Joom复查.json"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "b2dc4a57-b80f-4428-8682-d8c70eea5fdd",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0FNDKTR8P",
+    "sourceProductId": "B0FNDKTR8P",
+    "title": "Nike Men's Turkey National Team Dri-fit Stadium Home T-Shirt (Pack of 1)",
+    "description": "The Nike Turkey home jersey 2026 for men shows the traditional look of the Turkish national team with a clear red base colour and distinctive red design elements. An eye-catching red chest band with graphic structure and Turkish flag gives the jersey a strong national character. Red details on the shoulders and side panels complement the design and provide a sporty contrast. The breathable Nike Dri-FIT material supports effective moisture management and helps wick sweat away from the skin. This keeps the jersey pleasantly dry and comfortable even during intensive activities. The Turkey Home Fan Jersey 2026 combines authentic national team design with modern Nike functionality - ideal for fans, training or leisure.",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51YWVl5Im-L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41fHcdCr9VL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41tBkba5pVL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41fYta7tHZL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41g%2B41CFFYL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41WHecYWgyL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51Qmegs8HJL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 79.99,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0FNDK3Z2G",
+        "options": {
+          "Size": "M",
+          "Color": "Sport Red"
+        },
+        "price": 79.99
+      },
+      {
+        "sourceSkuId": "B0FNDM24G2",
+        "options": {
+          "Size": "XXL",
+          "Color": "Sport Red"
+        },
+        "price": 79.99
+      },
+      {
+        "sourceSkuId": "B0FND3RP2P",
+        "options": {
+          "Size": "XL",
+          "Color": "Sport Red"
+        },
+        "price": 79.99
+      },
+      {
+        "sourceSkuId": "B0FNDKTR8P",
+        "options": {
+          "Size": "L",
+          "Color": "Sport Red"
+        },
+        "price": 79.99,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51YWVl5Im-L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B0FNDKWDJP",
+        "options": {
+          "Size": "S",
+          "Color": "Sport Red"
+        },
+        "price": 79.99
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "28 Oct 2025",
+      "Manufacturer ": "Nike",
+      "ASIN ": "B0FY322Q5D",
+      "Item model number ": "4102234",
+      "Department ": "Men's",
+      "Best Sellers Rank": "47,413 in Sports & Outdoors (See Top 100 in Sports & Outdoors) 132 in Sports Fan T-Shirts",
+      "Customer reviews": "4.6 4.6 out of 5 stars (41) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+    },
+    "store": {
+      "name": "NIKE",
+      "url": "https://www.amazon.de/-/en/stores/Nike/page/D2812EE0-9907-4D79-BD56-932D6EF25D65?lp_asin=B0FNDKTR8P&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/312xCzPN2rL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51YWVl5Im-L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/21NTuRrjdoL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/41tBkba5pVL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/21VSg1dmamL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/41fYta7tHZL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31OLGMkU8QL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/41g+41CFFYL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31i0Ow-gfRL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/41WHecYWgyL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31XgyKJizML._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51Qmegs8HJL._AC_SL1500_.jpg"
+      },
+      "variantCount": 5,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "2465441975498171"
+  },
+  "grouping": {
+    "groupId": "men-short",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-30T05:25:20.085Z",
+  "updatedAt": "2026-11-30T05:25:20.085Z",
+  "joomListings": []
+}

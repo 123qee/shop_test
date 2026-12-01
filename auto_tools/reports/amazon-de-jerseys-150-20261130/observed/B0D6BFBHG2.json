@@ -1,0 +1,84 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0D6BFBHG2",
+  "sourceProductId": "B0D6BFBHG2",
+  "title": "Erima Unisex Deutschland Trikot (1er Pack)",
+  "description": "So kommt EM Stimmung auf! Mit dem ERIMA Deutschland Trikot bist du bereit für die EM im eigenen Land. Es kommt mit einer großen ERIMA Schwinge und ERIMA Logo im Deutschland Design auf der Vorderseite. Ein weiterer Blickfang ist das ERIMA 3 Wings Design auf den Schultern – ebenfalls in Schwarz, Rot, Gold. Der „Gemeinsam Gewinnen“ Schriftzug im Nacken macht das Trikot komplett. Dank dem lockeren Unisex Schnitt sitzt es bei Damen und Herren perfekt. Das Deutschland Trikot ist aus einem funktionellen Polyestermaterial gefertigt, das für einen hohen Tragekomfort sorgt.",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61Ekzn2lyHL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81gLmYZvrlL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51XGM2MbPsL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81qnYlfcnlL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71rgTbDRyRL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81qQ%2B7O3A0L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71R58SyFUmL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81Q7fIka2jL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81PAMbkfYxL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81I9aDrXtML._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+  ],
+  "videos": [],
+  "price": {
+    "value": 14.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0D6BCVMP1",
+      "options": {
+        "Size": "XL",
+        "Color": "White"
+      },
+      "price": 14.99
+    },
+    {
+      "sourceSkuId": "B0D6BFBHG2",
+      "options": {
+        "Size": "L",
+        "Color": "White"
+      },
+      "price": 14.99,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61Ekzn2lyHL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    },
+    {
+      "sourceSkuId": "B0D6BDRJZR",
+      "options": {
+        "Size": "XXL",
+        "Color": "White"
+      },
+      "price": 14.99
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "19 Dec 2025",
+    "Manufacturer ": "Erima",
+    "ASIN ": "B0G945GB2R",
+    "Item model number ": "SMU00065",
+    "Department ": "Unisex",
+    "Best Sellers Rank": "536,760 in Fashion (See Top 100 in Fashion) 404 in Men's Football Training Shirts",
+    "Customer reviews": "4.3 4.3 out of 5 stars (24) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "store": {
+    "name": "Erima",
+    "url": "https://www.amazon.de/-/en/stores/ERIMA/page/505669F0-38E2-4E7B-9F61-5BBB158A5044?lp_asin=B0D6BFBHG2&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/31uhtiP6tGL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61Ekzn2lyHL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41+P2haN2EL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81gLmYZvrlL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/21IPZusOVDL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51XGM2MbPsL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/412i0IqepzL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81qnYlfcnlL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41gkVj+kxiL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71rgTbDRyRL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41Jj1o7rokL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81qQ+7O3A0L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41PJD8VLqvL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71R58SyFUmL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41QCbEVCr8L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81Q7fIka2jL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41toTF0Sy8L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81PAMbkfYxL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41M37bIHk7L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81I9aDrXtML._AC_SL1500_.jpg"
+    },
+    "variantCount": 3,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "3649016275178169"
+}

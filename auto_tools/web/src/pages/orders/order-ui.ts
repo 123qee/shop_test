@@ -42,6 +42,7 @@ export function errorMessage(error: unknown): string {
   return error instanceof Error ? error.message : String(error);
 }
 
+/** 「刚刚 / N 分钟前 / N 小时前 / N 天前」，一周以上显示日期；完整时间放在悬停提示里。 */
 export function relativeTime(iso: string | undefined, now = Date.now()): string {
   if (!iso) return '从未同步';
   const diff = now - Date.parse(iso);
@@ -49,7 +50,21 @@ export function relativeTime(iso: string | undefined, now = Date.now()): string 
   if (diff < 60_000) return '刚刚';
   if (diff < 3_600_000) return `${Math.floor(diff / 60_000)} 分钟前`;
   if (diff < 86_400_000) return `${Math.floor(diff / 3_600_000)} 小时前`;
-  return formatChinaDateTime(iso);
+  if (diff < 7 * 86_400_000) return `${Math.floor(diff / 86_400_000)} 天前`;
+  return formatChinaDateTime(iso).slice(0, 10);
+}
+
+/** 一周内的相对时间（「3 天前」）；更早的返回空字符串，免得和旁边的完整日期重复。 */
+export function recentTime(iso: string, now = Date.now()): string {
+  return now - Date.parse(iso) < 7 * 86_400_000 ? relativeTime(iso, now) : '';
+}
+
+/** 订单同步超过这么久就提醒一下，免得导出前忘了拉新订单。 */
+export const STALE_SYNC_HOURS = 12;
+export function isStaleSync(iso: string | undefined, now = Date.now(), hours = STALE_SYNC_HOURS): boolean {
+  if (!iso) return false;
+  const time = Date.parse(iso);
+  return !Number.isNaN(time) && now - time > hours * 3_600_000;
 }
 
 /** 列表里用的短时间（北京时间）：今年的省略年份，显示 MM-DD HH:mm。 */

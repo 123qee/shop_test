@@ -1,0 +1,53 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0CP9S245Y",
+  "sourceProductId": "B0CP9S245Y",
+  "title": "NO 7 Football Jersey Tracksuits Training Casual 2-Piece Boys Outfits 3-13 Years",
+  "description": "Note: Asian size, maybe smaller than EU size. 1 cm. Please check the size chart, choose the size according to your child's height and body type. Size:3-4 Years Label Size:120 Height:105-115cm Length:49cm Size:5-6 Years Label Size:130 Height:115-125cm Length:52cm Size:7-8 Years Label Size:140 Height:125-135cm Length:56cm Size:9-10 Years Label Size:150 Height:135-145cm Length:60cm Size:11-12 Years Label Size:160 Height:145-155cm Length:63cm Size:12-13 Years Label Size:170 Height:155-165cm Length:66cm",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61QXx9KLCFL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F618jWZeCxHL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://m.media-amazon.com/images/I/61jkXvi2oFS._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51hQMnmbWuS._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41yKYvUiyQS._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71CyIyjgGDS._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "sourceSkuId": "B0CP9S245Y",
+      "options": {
+        "Size": "9-10 Jahre",
+        "Color": "navy"
+      },
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61QXx9KLCFL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "11 Dec 2023",
+    "Manufacturer ": "Forlcool",
+    "ASIN ": "B0CPY4NDQL",
+    "Department ": "Boy's",
+    "Best Sellers Rank": "506,375 in Fashion (See Top 100 in Fashion) 279 in Boys' Tracksuits",
+    "Customer reviews": "3.9 3.9 out of 5 stars (117) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function "
+  },
+  "store": {
+    "name": "Brand: Forlcool",
+    "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Forlcool"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/41Q8lFAEL4L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61QXx9KLCFL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41qula7OD1L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/618jWZeCxHL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51eA3uMY9eS._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61jkXvi2oFS._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41LF5zPMhDS._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51hQMnmbWuS._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31+7vvzOugS._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/41yKYvUiyQS._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51wkpK1CKXS._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71CyIyjgGDS._AC_SL1500_.jpg"
+    },
+    "variantCount": 1,
+    "variantPriceSource": "landing-asin"
+  },
+  "generatedSku": "2542623518203976"
+}

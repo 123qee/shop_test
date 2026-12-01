@@ -1,0 +1,72 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0FTGSL9W7",
+  "sourceProductId": "B0FTGSL9W7",
+  "title": "NEXT Jungen Set mit Kapuzensweatshirt und Jogginghose 62-122",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71-mKxWeqZL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71vyjySXbDL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91yZ%2BNLSlqL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91LC4H3o85L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71oc87-LCnL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71M7l22qptL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81uBcneapeL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81ptw3AAl4L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+  ],
+  "videos": [],
+  "price": {
+    "value": 13,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0FTHDHXF5",
+      "options": {
+        "Size": "86-92",
+        "Color": "Red/navy blue appliqué transport"
+      },
+      "price": 13
+    },
+    {
+      "sourceSkuId": "B0FTGSL9W7",
+      "options": {
+        "Size": "62",
+        "Color": "Red/navy blue appliqué transport"
+      },
+      "price": 13,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71-mKxWeqZL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "37.5 x 21.5 x 5 cm; 420 g",
+    "Date First Available ": "27 Nov 2026",
+    "Manufacturer ": "Next",
+    "ASIN ": "B0G59GJK4Q",
+    "Manufacturer reference ": "F60093",
+    "Department ": "Jungen",
+    "Best Sellers Rank": "348,437 in Fashion (See Top 100 in Fashion) 116 in Boys' Outfits & Clothing Sets",
+    "Customer reviews": "4.6 4.6 out of 5 stars (4) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+  },
+  "store": {
+    "name": "NEXT",
+    "url": "https://www.amazon.de/-/en/stores/NEXT/page/874FD574-6714-443E-B42F-E0BF9FEFABAA?lp_asin=B0FTGSL9W7&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/31EYWSaU7OL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71-mKxWeqZL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31r79jlMJqL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71vyjySXbDL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/418AU6BSU-L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/91yZ+NLSlqL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41AdMewr-iL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/91LC4H3o85L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/314ZcgkfxPL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71oc87-LCnL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31IeU8bRFAL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71M7l22qptL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41UNhyRX7mL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81uBcneapeL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41Thx6X6yZL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81ptw3AAl4L._AC_SL1500_.jpg"
+    },
+    "variantCount": 2,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "7515390651884200"
+}

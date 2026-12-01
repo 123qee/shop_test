@@ -1,0 +1,174 @@
+{
+  "date": "2026-11-30",
+  "campaign": "CPM_50\u5546\u54c1_06",
+  "campaign_id": "6afb186418ef9e0007cf39da",
+  "action": "read-only; no bid, budget, product changes",
+  "period7": "2026-11-23 to 2026-11-29",
+  "period28": "2026-11-02 to 2026-11-29",
+  "updated_at_displayed": "2026-11-30 04:26:43",
+  "campaign7": {
+    "spend": 1.89,
+    "pogs": 4.5,
+    "purchases": 1,
+    "acos_pct": 42
+  },
+  "campaign28": {
+    "spend": 3.38,
+    "pogs": 18,
+    "purchases": 4,
+    "acos_pct": 18.78
+  },
+  "products_reviewed": 50,
+  "zero_impression_products_7d": 18,
+  "focused_products": [
+    {
+      "id": "6a99171e7879dc01b481f2d3",
+      "name": "Jujutsu Kaisen Gojo graphic T-shirt",
+      "current_bid": 0.65,
+      "metrics7": {
+        "impressions": 258,
+        "clicks": 1,
+        "carts": 0,
+        "purchases": 0,
+        "spend": 0.15,
+        "ctr_pct": 0.39
+      },
+      "metrics28": {
+        "impressions": 505,
+        "clicks": 3,
+        "carts": 1,
+        "purchases": 0,
+        "spend": 0.28,
+        "ctr_pct": 0.59
+      },
+      "listing": {
+        "enabled_variants": 8,
+        "sizes": "2XS to 3XL",
+        "inventory_each": 999,
+        "weight_g": 200,
+        "processing_days": 3,
+        "price": 4,
+        "material": "cotton",
+        "description": "generic keyword-heavy listing; main image viewed"
+      },
+      "recommendation": "First selective cost-containment candidate: bid 0.65 to 0.55 as a small test, not a proven loser. Do not remove solely on three clicks. Observe new impressions/CTR; no actual change executed."
+    },
+    {
+      "id": "6a8ea4c5f788ec01b9bdd504",
+      "name": "Jude Bellingham Portrait Graphic Cotton T-Shirt",
+      "current_bid": 0.65,
+      "metrics7": {
+        "impressions": 653,
+        "clicks": 10,
+        "carts": 2,
+        "purchases": 0,
+        "spend": 0.34
+      },
+      "metrics28": {
+        "impressions": 1175,
+        "clicks": 29,
+        "carts": 2,
+        "purchases": 0,
+        "spend": 0.61
+      },
+      "listing": {
+        "active_version_published": "2026-11-29",
+        "enabled_variants": 8,
+        "sizes": "2XS to 3XL",
+        "inventory_min": 987,
+        "inventory_max": 990,
+        "weight_g": 200,
+        "processing_days": 2,
+        "price": 4.5,
+        "material": "cotton",
+        "label": "yes",
+        "description_size_chart_consistent": true
+      },
+      "recommendation": "Prioritize observation of the revised listing. Hold 0.65 initially, track 48-72 hours of post-change data or next 20 new clicks; if still no new carts/purchases, consider 0.60. Threshold is a practical review rule, not statistical proof."
+    },
+    {
+      "id": "6a8e93db439ebe0137e1f261",
+      "name": "The Neighborhood NBHD Graphic Cotton T-Shirt",
+      "current_bid": 0.65,
+      "metrics7": {
+        "impressions": 1688,
+        "clicks": 15,
+        "carts": 2,
+        "purchases": 1,
+        "spend": 0.97,
+        "pogs": 4.5,
+        "acos_displayed_pct": 21.49
+      },
+      "metrics28": {
+        "impressions": 2883,
+        "clicks": 29,
+        "carts": 7,
+        "purchases": 3,
+        "spend": 1.64,
+        "pogs": 13.5,
+        "acos_displayed_pct": 12.13
+      },
+      "listing": {
+        "enabled_variants": 8,
+        "sizes": "2XS to 3XL",
+        "inventory_min": 982,
+        "inventory_max": 990,
+        "weight_g": 200,
+        "processing_days": 2,
+        "price": 4.5
+      },
+      "recommendation": "Retain at 0.65 and observe. Largest recent spend, but repeated historical purchases. No increase for now."
+    },
+    {
+      "id": "6a980514f3bf72019f23b034",
+      "name": "DEUS Letter Graphic Cotton T-Shirt",
+      "current_bid": 0.65,
+      "metrics7": {
+        "impressions": 252,
+        "clicks": 1,
+        "carts": 0,
+        "purchases": 0,
+        "spend": 0.16
+      },
+      "metrics28": {
+        "impressions": 513,
+        "clicks": 10,
+        "carts": 2,
+        "purchases": 1,
+        "spend": 0.32,
+        "pogs": 4.5,
+        "acos_displayed_pct": 7.15
+      },
+      "listing": {
+        "enabled_variants": 96,
+        "colors": 12,
+        "sizes": "2XS to 3XL",
+        "inventory_min": 988,
+        "inventory_max": 990,
+        "weight_g": 250,
+        "processing_days": 2,
+        "price": 4.5
+      },
+      "recommendation": "Retain. Do not stop based on 7d one click when 28d has attributed purchase at 7.15% ACOS."
+    }
+  ],
+  "logistics_check": {
+    "product_id": "6a8ea4c5f788ec01b9bdd504",
+    "countries_confirmed_enabled": [
+      "France",
+      "Russia",
+      "Ukraine"
+    ],
+    "offline_shipping_usd": 0,
+    "displayed_guaranteed_delivery_days": 75,
+    "buyer_checkout_shipping_fee": "unverified: retail product page did not load content",
+    "notes": "Offline shipping zero does not mean free shipping to buyer. Guaranteed 75 days is not actual delivery estimate. No delivery fee causality established."
+  },
+  "review_rules": [
+    "Do not change whole campaign budget (currently 10 USD/day).",
+    "Assess next-period incremental spend, CTR, carts, attributed purchases and POGS.",
+    "Low spend and clicks are not sufficient evidence for broad removal.",
+    "Both converting products retained.",
+    "No automatic follow-up created or bid changes executed."
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "9ff1ecb8-e6e5-4cf8-a2f0-a670feee499f",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0H3TVQ419",
+    "sourceProductId": "B0H3TVQ419",
+    "title": "Netherlands Strike Nike Football Dri-FIT Short Sleeve Shirt (Men), IB4977",
+    "description": "Netherlands Strike Men's Nike Football Dri-FIT Short Sleeve Shirt This strike top with sweat-wicking technology and a slim fit helps keep you cool and focused while playing – so you can keep improving your skills. 100% Polyester Machine Wash Imported",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71vpwqwDTBL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/61oTcxjaVqL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81O0hvdGYmL._AC_SL1500_.jpg"
+    ],
+    "videos": [],
+    "price": {
+      "value": 54.99,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0H3TVFPPS",
+        "options": {
+          "Size": "M",
+          "Color": "Black/Hyper Crimson/Hyper Crimson"
+        },
+        "price": 54.99
+      },
+      {
+        "sourceSkuId": "B0H3TVQ419",
+        "options": {
+          "Size": "S",
+          "Color": "Black/Hyper Crimson/Hyper Crimson"
+        },
+        "price": 54.99,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71vpwqwDTBL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B0H3V39VSJ",
+        "options": {
+          "Size": "XS",
+          "Color": "Black/Hyper Crimson/Hyper Crimson"
+        },
+        "price": 54.99
+      },
+      {
+        "sourceSkuId": "B0H3TVQWG9",
+        "options": {
+          "Size": "XXL",
+          "Color": "Black/Hyper Crimson/Hyper Crimson"
+        },
+        "price": 54.99
+      },
+      {
+        "sourceSkuId": "B0H3TS5HNH",
+        "options": {
+          "Size": "L",
+          "Color": "Black/Hyper Crimson/Hyper Crimson"
+        },
+        "price": 54.99
+      },
+      {
+        "sourceSkuId": "B0H3TP6GK8",
+        "options": {
+          "Size": "XL",
+          "Color": "Black/Hyper Crimson/Hyper Crimson"
+        },
+        "price": 54.99
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "2 Jun 2026",
+      "Manufacturer ": "Nike",
+      "ASIN ": "B0H3Q6VZGC",
+      "Item model number ": "IB4977",
+      "Department ": "Men's",
+      "Best Sellers Rank": "629,025 in Fashion (See Top 100 in Fashion) 1,682 in Men's Activewear T-Shirts",
+      "Customer reviews": "3.5 3.5 out of 5 stars (3) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+    },
+    "store": {
+      "name": "NIKE",
+      "url": "https://www.amazon.de/-/en/stores/Nike/page/D2812EE0-9907-4D79-BD56-932D6EF25D65?lp_asin=B0H3TVQ419&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/410YpihC+RL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71vpwqwDTBL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31lh5E0oCiL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61oTcxjaVqL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/4164BH8y0yL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81O0hvdGYmL._AC_SL1500_.jpg"
+      },
+      "variantCount": 6,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "2739749354444458"
+  },
+  "grouping": {
+    "groupId": "men-short",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-30T05:22:51.452Z",
+  "updatedAt": "2026-11-30T05:22:51.452Z",
+  "joomListings": []
+}

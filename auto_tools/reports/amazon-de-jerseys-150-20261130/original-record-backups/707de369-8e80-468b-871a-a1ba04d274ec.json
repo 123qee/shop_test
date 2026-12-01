@@ -1,0 +1,67 @@
+{
+  "id": "707de369-8e80-468b-871a-a1ba04d274ec",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0GH295GLC",
+    "sourceProductId": "B0GH295GLC",
+    "title": "uhlsport Equipe 29 Short Sleeve Football Jersey Sports T-Shirt Men's Cut Breathable Football Jersey",
+    "description": "Functional football shirt for training and teamwear: this breathable sports t-shirt impresses with side mesh inserts for optimal ventilation during training, game and team sports. The lightweight functional material with crew neck and elastic ribbed collar offers high wearing comfort and full freedom of movement. The sporty design with logo print makes the shirt ideal as teamwear for clubs and teams. Sustainably thought - for the planet.",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61iShwLM%2BRL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81Us8zZ2d-L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81hSrLvA9QL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61K%2Byjk3NbL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81eZBorcS9L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41%2B1N6QySDL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 16.95,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0GH295GLC",
+        "options": {},
+        "price": 16.95,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61iShwLM%2BRL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      }
+    ],
+    "attributes": {
+      "Package Dimensions ": "39 x 30 x 22 cm; 280 g",
+      "Date First Available ": "15 Jan 2026",
+      "Manufacturer ": "uhlsport",
+      "ASIN ": "B0GH295GLC",
+      "Item model number ": "100237081",
+      "Department ": "Men's"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/31hDOvRmpGL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61iShwLM+RL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41zJX+c-02L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81Us8zZ2d-L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41aG7eUDiVL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81hSrLvA9QL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/318tFzh43IL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61K+yjk3NbL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41P6tR0KQoL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81eZBorcS9L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/21FZ3iVH8ZL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/41+1N6QySDL._AC_SL1500_.jpg"
+      },
+      "variantCount": 0,
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "5810551172049791"
+  },
+  "grouping": {
+    "groupId": "men-short",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-30T05:51:01.785Z",
+  "updatedAt": "2026-11-30T05:51:01.785Z",
+  "joomListings": []
+}

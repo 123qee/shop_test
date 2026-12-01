@@ -1,0 +1,92 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0DF7GJRB6",
+  "sourceProductId": "B0DF7GJRB6",
+  "title": "Puma BMG Third Jersey Replica w - | Trikot",
+  "description": "Du kannst deine Treue und Verbundenheit zu deinem Verein am besten mit dem PUMA Sportshirt in Weiß zeigen. Für wahre Borussia Mönchengladbach-Fans ein Must-Have: das Heim-Sportshirt im Originaldesign, wie es die Spieler in der 1. Bundesliga tragen. Es ist atmungsaktiv, super bequem und leicht. Obendrein bietet es dir eine hohe Strapazierfähigkeit. Es besticht optisch mit einem Vereinswappen auf der Brust. Mit diesem Trikot bist du für die nächste Einheit perfekt ausgestattet. Produktdetails: Kurzärmelig Eigenschaften: leicht, atmungsaktiv, schweißableitend Strapazierfähig Material: 100% Polyester",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51IsaKT%2B4DL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://m.media-amazon.com/images/I/61wRQsdSjEL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/6115Fzbx-DL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51FMRLJioOL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/612ZCRnmR2L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/715+0SzUoaL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71OaACsa-tL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51mlLUhQzvL._AC_SL1500_.jpg"
+  ],
+  "videos": [
+    {
+      "url": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-eu-west-1-prod/1573c129-f94f-424a-a2fd-4954fa690ed1/default.jobtemplate.mp4.480.mp4",
+      "poster": "https://m.media-amazon.com/images/I/61EpK5DoRJL.SX522_.jpg",
+      "localAssetId": "c2904ded-a068-4a09-b4d2-4dcc73f2930e.mp4",
+      "mimeType": "video/mp4",
+      "size": 18526150
+    }
+  ],
+  "price": {
+    "value": 30,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0DF7GJRB6",
+      "options": {
+        "Size": "3XL"
+      },
+      "price": 30,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51IsaKT%2B4DL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    },
+    {
+      "sourceSkuId": "B0DD7LP3P6",
+      "options": {
+        "Size": "XL"
+      },
+      "price": 30
+    },
+    {
+      "sourceSkuId": "B0DD7L2H3Z",
+      "options": {
+        "Size": "XXL"
+      },
+      "price": 30
+    },
+    {
+      "sourceSkuId": "B0DD7HH61W",
+      "options": {
+        "Size": "M"
+      },
+      "price": 30
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "13 Nov 2026",
+    "Manufacturer ": "PUMA",
+    "ASIN ": "B0HRNW1GKW",
+    "Item model number ": "946081",
+    "Department ": "Unisex",
+    "Best Sellers Rank": "540,285 in Fashion (See Top 100 in Fashion) 408 in Men's Football Training Shirts",
+    "Customer reviews": "4.8 4.8 out of 5 stars (22) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "store": {
+    "name": "PUMA",
+    "url": "https://www.amazon.de/-/en/stores/PUMASchuheKleidungAccessoires/page/93F31D11-0CCD-4246-B0C3-406A6874ED29?lp_asin=B0DF7GJRB6&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/31QZQ3RKiGL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51IsaKT+4DL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41ToAbZsGJL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61wRQsdSjEL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41AZPkQLmlL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/6115Fzbx-DL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31FysHn7oGL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51FMRLJioOL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/418e+Yy7KwL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/612ZCRnmR2L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41+GOQ5gylL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/715+0SzUoaL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/417gSpI334L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71OaACsa-tL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31t5RbxmAUL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51mlLUhQzvL._AC_SL1500_.jpg"
+    },
+    "variantCount": 4,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "5677329295729016"
+}

@@ -3,6 +3,8 @@
 /* ---- 页面框架 ---- */
 
 .orders-page { display: grid; gap: 16px; padding-bottom: 40px; }
+/* 网格子项默认不会比内容窄：860px 宽的商品表格会把整页撑出横向滚动。允许收窄后，宽表格只在自己的滚动框里横向滚动。 */
+.orders-page > *, .orders-export > *, .orders-settings > * { min-width: 0; }
 .orders-page .error { margin-bottom: 0; }
 .orders-export[hidden] { display: none; }
 
@@ -71,7 +73,6 @@ button.ghost.orders-danger:not(:disabled):hover { border-color: #fecaca; backgro
 .orders-title { overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; color: #262626; line-height: 1.4; overflow-wrap: anywhere; }
 .orders-sub { margin-top: 2px; color: #8a8a8a; font-size: 11.5px; line-height: 1.45; }
 .orders-sub.mono { font-size: 11px; }
-.orders-tag { display: inline-block; margin-left: 6px; padding: 0 6px; border-radius: 999px; background: #fef3c7; color: #92400e; font-size: 11px; vertical-align: 1px; }
 
 .orders-link-button {
   display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 8px;
@@ -86,11 +87,22 @@ button.ghost.orders-danger:not(:disabled):hover { border-color: #fecaca; backgro
 .orders-export { display: grid; gap: 16px; }
 .orders-export > .error { margin: 0; }
 
-.orders-shop-groups { display: flex; flex-direction: column; align-items: stretch; gap: 8px; }
-.orders-shop-group { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-.orders-platform { min-width: 88px; color: #737373; font-size: 12px; font-weight: 600; }
+/* 导出条件：两行，左边是行名；第一行右边是同步按钮和云端标记状态 */
+.orders-filters { display: grid; gap: 10px; padding-block: 14px; }
+.orders-filter-row { display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; align-items: start; gap: 8px 14px; }
+.orders-filter-row + .orders-filter-row { padding-top: 11px; border-top: 1px solid #f2f2f2; }
+.orders-filter-label { padding-top: 7px; color: #8a8a8a; font-size: 12px; font-weight: 600; }
+.orders-filter-row > .orders-conditions { grid-column: 2 / -1; }
+.orders-conditions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; }
+.orders-condition { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+.orders-condition-name { color: #525252; font-size: 12.5px; font-weight: 600; }
+.orders-condition .orders-select { min-width: 132px; height: 32px; }
+
+.orders-shop-groups { display: flex; flex-direction: column; align-items: stretch; gap: 7px; min-width: 0; }
+.orders-shop-group { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+.orders-platform { min-width: 80px; color: #737373; font-size: 12px; font-weight: 600; }
 .orders-shop {
-  display: inline-flex; align-items: center; gap: 7px; padding: 6px 10px; border: 1px solid var(--border); border-radius: 9px;
+  display: inline-flex; align-items: center; gap: 7px; padding: 5px 10px; border: 1px solid var(--border); border-radius: 9px;
   background: #fff; font-size: 13px; cursor: pointer; transition: border-color .12s, background .12s;
 }
 .orders-shop:hover { border-color: #cfcfcf; }
@@ -99,19 +111,19 @@ button.ghost.orders-danger:not(:disabled):hover { border-color: #fecaca; backgro
 .orders-shop.off .orders-shop-name { color: #8a8a8a; }
 .orders-shop input { margin: 0; accent-color: var(--brand); }
 .orders-shop-name { color: #262626; font-weight: 600; }
-.orders-shop small { color: #8a8a8a; font-size: 11px; }
-.orders-shop.warn small { color: #b45309; }
+.orders-shop small { color: #8a8a8a; font-size: 11.5px; }
+.orders-shop.warn small, .orders-shop.stale small { color: #b45309; }
 .orders-shop-link { color: #2563eb; font-size: 12px; text-decoration: underline; }
 
 .orders-dates { display: inline-flex; align-items: center; gap: 6px; color: #737373; font-size: 12px; }
 .orders-dates input { height: 32px; padding: 0 8px; border: 1px solid var(--border); border-radius: 8px; background: #fff; color: #1f2937; font: inherit; font-size: 13px; }
 
-/* 筛选卡片：左边选店铺，右边是同步订单按钮和云端标记状态 */
-.orders-filters { display: grid; gap: 12px; padding-block: 14px; }
-.orders-filters-main { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 12px 24px; }
-.orders-filters-main > .orders-shop-groups { flex: 1 1 560px; min-width: 0; }
-.orders-filters-side { display: grid; justify-items: end; gap: 6px; max-width: 320px; text-align: right; }
-.orders-cloud-line { display: inline-flex; flex-wrap: wrap; align-items: baseline; justify-content: flex-end; gap: 6px; color: var(--muted); font-size: 12px; }
+.orders-filters-side { display: grid; justify-items: end; gap: 6px; max-width: 300px; text-align: right; }
+.orders-sync-button { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 14px; border-radius: 9px; font-size: 13px; }
+.orders-spin { display: inline-flex; animation: orders-spin 1s linear infinite; }
+.orders-cloud-line { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 6px; color: var(--muted); font-size: 12px; }
+.orders-cloud-line > i { width: 6px; height: 6px; flex: none; border-radius: 50%; background: #d4d4d4; }
+.orders-cloud-line > i[data-on] { background: #22a06b; }
 .orders-cloud-notice { margin: 0; }
 button.orders-text-button { padding: 0; border: 0; border-radius: 4px; background: none; color: #2563eb; font-size: 12px; font-weight: 500; }
 button.orders-text-button:not(:disabled):hover { text-decoration: underline; }
@@ -123,7 +135,7 @@ button.orders-text-button:not(:disabled):active { transform: none; box-shadow: n
 .orders-cloud-alert p { margin: 2px 0; color: #7c2d12; font-size: 12.5px; line-height: 1.5; }
 .orders-cloud-alert button { flex: none; }
 
-.orders-sync { display: grid; gap: 6px; margin-top: 12px; padding: 10px 12px; border: 1px solid #f0f0f0; border-radius: 10px; background: #fafafa; font-size: 12.5px; }
+.orders-sync { display: grid; gap: 6px; margin-top: 2px; padding: 10px 12px; border: 1px solid #f0f0f0; border-radius: 10px; background: #fafafa; font-size: 12.5px; }
 .orders-sync-row { display: flex; align-items: center; gap: 8px; color: #525252; }
 .orders-sync-row.failed { color: #991b1b; }
 .orders-sync-shop { min-width: 90px; color: #262626; font-weight: 600; }
@@ -132,37 +144,27 @@ button.orders-text-button:not(:disabled):active { transform: none; box-shadow: n
 .orders-sync-row.succeeded .orders-sync-dot { background: #22c55e; }
 .orders-sync-row.failed .orders-sync-dot { background: #ef4444; }
 @keyframes orders-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+@keyframes orders-spin { to { transform: rotate(360deg); } }
 
-.orders-preview { transition: opacity .15s ease; }
-.orders-preview.refreshing .orders-buckets, .orders-preview.refreshing .orders-lines { opacity: .6; }
-.orders-warnings { margin: 0 0 12px; padding: 8px 12px 8px 26px; border: 1px solid #fde68a; border-radius: 9px; background: #fffbeb; color: #92400e; font-size: 12px; line-height: 1.6; }
+.orders-warnings { margin: 0 0 12px; padding: 8px 12px 8px 26px; border: 1px solid #f3e3b5; border-radius: 9px; background: #fffdf5; color: #8a5a00; font-size: 12px; line-height: 1.65; }
 
-.orders-buckets { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin-bottom: 4px; }
-.orders-bucket { display: grid; gap: 4px; min-width: 0; padding: 12px 14px; border: 1px solid var(--border); border-left: 4px solid #cbd5e1; border-radius: 10px; background: #fff; }
-.orders-bucket.cotton { border-left-color: #22c55e; }
-.orders-bucket.polyester { border-left-color: #3b82f6; }
-.orders-bucket.blend { border-left-color: #8b5cf6; }
-.orders-bucket.other { border-left-color: #94a3b8; }
-.orders-bucket.unknown { border-left-color: #f59e0b; background: #fffdf7; }
-.orders-bucket.empty { opacity: .6; }
-.orders-bucket-label { color: #737373; font-size: 12px; font-weight: 600; }
-.orders-bucket-count { color: #404040; font-size: 13px; }
-.orders-bucket-count strong { margin-right: 2px; color: #1f2937; font-size: 20px; }
-.orders-bucket-file { overflow: hidden; color: #8a8a8a; font-size: 11.5px; text-overflow: ellipsis; white-space: nowrap; }
+/* 导出前必须处理的事：点一下只看对应的行 */
+.orders-todo {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: 0 0 12px; padding: 9px 12px;
+  border: 1px solid #fde4b8; border-radius: 10px; background: #fffaf0; color: #8a4b0b; font-size: 12.5px;
+}
+.orders-todo > strong { margin-right: 2px; font-size: 12.5px; }
+.orders-todo-item {
+  display: inline-flex; align-items: center; gap: 5px; height: 28px; padding: 0 11px; border: 1px solid #f5d39a; border-radius: 999px;
+  background: #fff; color: #7a3f06; font-size: 12.5px; font-weight: 500;
+}
+.orders-todo-item b { font-weight: 700; }
+.orders-todo-item span { color: #a16207; font-size: 12px; }
+.orders-todo-item:hover { border-color: #e9b15a; background: #fffdf8; }
 
-.orders-lines { margin-top: 10px; overflow: hidden; border: 1px solid #eeeeee; border-radius: 10px; }
-.orders-lines > summary { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 10px 14px; background: #fafafa; font-size: 13px; cursor: pointer; list-style: none; }
-.orders-lines > summary::-webkit-details-marker { display: none; }
-.orders-lines > summary::before { content: '▸'; color: #9a9a9a; font-size: 11px; transition: transform .15s ease; }
-.orders-lines[open] > summary::before { transform: rotate(90deg); }
-.orders-lines > summary > span { color: #737373; font-size: 12px; }
-.orders-lines.unknown > summary { background: #fffbeb; }
-
-.orders-product { display: flex; min-width: 240px; max-width: 420px; align-items: flex-start; gap: 10px; }
-.orders-product img, .orders-noimg { flex: none; width: 40px; height: 40px; border: 1px solid #eeeeee; border-radius: 6px; background: #f3f3f3; object-fit: cover; }
-.orders-noimg { display: grid; place-items: center; color: #b0b0b0; }
-.orders-evidence { max-width: 180px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.orders-noimg { display: grid; flex: none; place-items: center; width: 40px; height: 40px; border: 1px solid #eeeeee; border-radius: 6px; background: #f3f3f3; color: #b0b0b0; font-size: 11px; }
 .orders-more { display: block; margin: 8px auto 10px; }
+.orders-empty .orders-text-button { margin-left: 8px; }
 
 /* 导出栏贴在预览卡片底部（卡片内边距 18px 20px），长列表滚动时也能看到 */
 .orders-export-bar {
@@ -172,10 +174,14 @@ button.orders-text-button:not(:disabled):active { transform: none; box-shadow: n
 }
 .orders-export-files { display: grid; gap: 1px; min-width: 0; color: #737373; font-size: 12px; line-height: 1.5; overflow-wrap: anywhere; }
 .orders-export-files strong { color: #1f2937; font-size: 14px; }
+.orders-refreshing { color: #a3a3a3; font-size: 12px; font-weight: 500; }
+.orders-export-button { display: inline-flex; flex: none; align-items: center; gap: 7px; height: 38px; padding: 0 18px; border-radius: 9px; font-size: 13.5px; }
+.orders-export-button.attention { background: #b45309; }
 
 .orders-result { border-color: #bbf7d0; background: linear-gradient(#f7fef9, #fff 60%); }
 .orders-result-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
 .orders-result-head > div { flex: 1; min-width: 0; }
+.orders-result-head > a { flex: none; }
 .orders-result-head h3 { margin-bottom: 2px; }
 .orders-result-icon { display: grid; flex: none; width: 30px; height: 30px; place-items: center; border-radius: 50%; background: #22c55e; color: #fff; font-weight: 700; }
 .orders-files { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
@@ -184,14 +190,21 @@ button.orders-text-button:not(:disabled):active { transform: none; box-shadow: n
 
 /* ---- 导出记录 ---- */
 
-.orders-history-note { margin: 0 0 10px; }
+.orders-history-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; margin-bottom: 10px; }
+.orders-history-head h3 { display: flex; align-items: baseline; gap: 8px; }
+.orders-history-head h3 > span { color: #a3a3a3; font-size: 12px; font-weight: 400; }
+.orders-history-head p { margin: 0; }
+.orders-history-head a { color: #2563eb; text-decoration: underline; }
+.orders-history-time { color: #262626; font-variant-numeric: tabular-nums; }
+.orders-history-total { margin-bottom: 5px; color: #262626; font-weight: 600; }
 .orders-summary-chips { display: flex; flex-wrap: wrap; gap: 4px; }
 .orders-summary-chip { padding: 1px 8px; border-radius: 999px; background: #f3f4f6; color: #404040; font-size: 11.5px; white-space: nowrap; }
-.orders-summary-chip.skipped { border: 1px dashed #e5e5e5; background: #fff; color: #a3a3a3; text-decoration: line-through; }
-.orders-history-files { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; }
-.orders-history-files a { color: #2563eb; font-size: 12.5px; overflow-wrap: anywhere; }
-.orders-history-files a:hover { text-decoration: underline; }
-.orders-zip-link { font-weight: 600; }
+.orders-history-files { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.orders-history-files a { display: inline-flex; align-items: baseline; gap: 6px; color: #2563eb; font-size: 12.5px; overflow-wrap: anywhere; }
+.orders-history-files a small { color: #a3a3a3; font-size: 11px; }
+.orders-history-files a:hover span { text-decoration: underline; }
+.orders-history-files a.orders-zip-link { align-items: center; gap: 4px; margin-top: 3px; color: #262626; font-weight: 600; }
+.orders-history-files a.orders-zip-link:hover { text-decoration: underline; }
 
 /* ---- 方案与材质 ---- */
 
@@ -319,19 +332,9 @@ button.orders-text-button:not(:disabled):active { transform: none; box-shadow: n
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .orders-sync-row.running .orders-sync-dot { animation: none; }
-  .orders-lines > summary::before, .orders-advanced > summary::before { transition: none; }
+  .orders-sync-row.running .orders-sync-dot, .orders-spin { animation: none; }
 }
 
-/* 「更多条件」折叠时在标题后显示当前方案、时间和订单状态 */
-.orders-advanced { padding-top: 10px; border-top: 1px solid #f0f0f0; }
-.orders-advanced > summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; color: #404040; font-size: 13px; font-weight: 500; cursor: pointer; list-style: none; }
-.orders-advanced > summary::-webkit-details-marker { display: none; }
-.orders-advanced > summary::before { content: '▸'; color: #9a9a9a; font-size: 11px; transition: transform .15s ease; }
-.orders-advanced[open] > summary::before { transform: rotate(90deg); }
-.orders-advanced > summary > span { color: var(--muted); font-size: 12px; font-weight: 400; }
-.orders-advanced[open] > summary { margin-bottom: 8px; }
-.orders-garment-section h4 { margin: 20px 0 12px; font-size: 14px; }
 .orders-garments { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr)); gap: 16px; align-items: start; }
 .orders-garment { min-width: 0; border: 1px solid #e5e5e5; border-radius: 12px; overflow: hidden; }
 .orders-garment.pending { border-color: #e5c78f; }
@@ -378,9 +381,13 @@ button.orders-text-button:not(:disabled):active { transform: none; box-shadow: n
 .orders-item-thumb { display: grid; justify-items: start; gap: 4px; }
 .orders-item-product { display: grid; gap: 4px; min-width: 150px; max-width: 240px; overflow-wrap: anywhere; }
 .orders-item-title { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-weight: 500; }
-.orders-item-product small, .orders-item-order { color: #737373; font-size: 11px; }
-.orders-item-shop { margin-bottom: 3px; }
-.orders-item-order { display: block; max-width: 150px; overflow-wrap: anywhere; }
+.orders-item-product small { color: #737373; font-size: 11px; }
+/* 列表的「商品」列：缩略图 + 标题 + 店铺 · 订单号 */
+.orders-item-main { display: flex; align-items: flex-start; gap: 10px; min-width: 250px; max-width: 380px; }
+.orders-item-info { display: grid; gap: 3px; min-width: 0; padding-top: 2px; }
+.orders-items-table .orders-item-title { color: #262626; font-size: 12.5px; line-height: 1.45; overflow-wrap: anywhere; }
+.orders-item-order { display: block; color: #8a8a8a; font-size: 11.5px; overflow-wrap: anywhere; }
+.orders-item-shop { color: #525252; }
 .orders-item-color { max-width: 180px; margin-bottom: 2px; overflow-wrap: anywhere; }
 .orders-item-size { color: #525252; white-space: nowrap; }
 .orders-item-size strong { color: #111827; }
@@ -405,7 +412,14 @@ button.orders-text-button:not(:disabled):active { transform: none; box-shadow: n
 .orders-export-badge.exported { background: #e6f4ed; color: #176b53; }
 .orders-items-table tr.exported, .orders-garment.exported { background: #f7faf8; }
 .orders-bulk-polyester button:focus-visible, .orders-line-export-status a:focus-visible { outline: 2px solid #176b53; outline-offset: 3px; }
+@media (max-width: 860px) {
+  .orders-filter-row { grid-template-columns: 52px minmax(0, 1fr); }
+  .orders-filters-side { grid-column: 2; justify-items: start; text-align: left; }
+  .orders-cloud-line { justify-content: flex-start; }
+}
 @media (max-width: 640px) {
   .orders-cloud-alert { align-items: flex-start; flex-direction: column; }
-  .orders-filters-side { justify-items: start; text-align: left; }
+  .orders-filter-row { grid-template-columns: 1fr; }
+  .orders-filter-label { padding-top: 0; }
+  .orders-filters-side, .orders-filter-row > .orders-conditions { grid-column: 1; }
 }

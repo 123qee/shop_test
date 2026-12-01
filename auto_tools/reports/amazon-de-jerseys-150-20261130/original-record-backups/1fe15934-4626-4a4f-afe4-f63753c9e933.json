@@ -1,0 +1,935 @@
+{
+  "id": "1fe15934-4626-4a4f-afe4-f63753c9e933",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0F3NN2R1H",
+    "sourceProductId": "B0F3NN2R1H",
+    "title": "adidas Women's Entrada26 Jersey",
+    "description": "Sport keeps us fit. Keeps you mindful. Brings us together. Through sports, we have the power to change lives. Be it through stories of inspiring athletes. Helping you to get up and get moving. Sporting goods with the latest technologies to boost your performance. Beat your personal best. adidas offers the runner, basketball player, football child and fitness enthusiast a home. The weekend hiker who loves to escape the city. The yoga teacher that spreads the movements. The 3 stripes can be seen in the music scene. On stage, at festivals. Our sportswear keeps you focused before the whistle blows. During the race. And at the finish line. adidas is about more than sportswear and workout clothing. We work with the best in the industry to create together. In this way, we offer our fans the sportswear and style that meets their sporting needs. We are here to support creators. Improve your game. Create change. And we think about the impact we have on our world.",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71sKtm5HRVL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61YmwqrrbwL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71HHW3w1n-L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71bzYaaMiSL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F910zkpRD4QL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 10.95,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0F3NMGVR5",
+        "options": {
+          "Size": "S",
+          "Color": "White / Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NFK8D2",
+        "options": {
+          "Size": "XXL",
+          "Color": "Team Light Blue / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NNM1KF",
+        "options": {
+          "Size": "XXS",
+          "Color": "Team Orange/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N8Q1FB",
+        "options": {
+          "Size": "L extra tall",
+          "Color": "Team Yellow/Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NJBXX7",
+        "options": {
+          "Size": "S",
+          "Color": "Team Yellow/Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NSDDQC",
+        "options": {
+          "Size": "XL",
+          "Color": "White / Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NNQMNH",
+        "options": {
+          "Size": "XXS",
+          "Color": "Solar Pink / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NHK72G",
+        "options": {
+          "Size": "L",
+          "Color": "White / Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NSPTF3",
+        "options": {
+          "Size": "XL",
+          "Color": "Solar Pink / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F4TFHCD6",
+        "options": {
+          "Size": "M",
+          "Color": "2-Team Dark Green/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NMXJWW",
+        "options": {
+          "Size": "L Tall",
+          "Color": "Team Yellow/Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NSSXMD",
+        "options": {
+          "Size": "L extra tall",
+          "Color": "White / Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NM15RM",
+        "options": {
+          "Size": "XL",
+          "Color": "Team Green/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F4SV7DV8",
+        "options": {
+          "Size": "L",
+          "Color": "2-Team Dark Green/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NPQ6R5",
+        "options": {
+          "Size": "XS",
+          "Color": "Team Orange/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N9C38V",
+        "options": {
+          "Size": "L Tall",
+          "Color": "White / Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F4TYDRWZ",
+        "options": {
+          "Size": "XS",
+          "Color": "White/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N9CRNT",
+        "options": {
+          "Size": "S tall",
+          "Color": "Team Orange/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NCMRKH",
+        "options": {
+          "Size": "M extra tall",
+          "Color": "Team Yellow/Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NLZKFP",
+        "options": {
+          "Size": "XXL",
+          "Color": "White / Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NWC3BR",
+        "options": {
+          "Size": "XXL tall",
+          "Color": "Team Yellow/Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F4TC27NL",
+        "options": {
+          "Size": "XS",
+          "Color": "2-Team Dark Green/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NCVXLY",
+        "options": {
+          "Size": "L extra tall",
+          "Color": "Team Power Red 2/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N94K4H",
+        "options": {
+          "Size": "M",
+          "Color": "Team Light Blue / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N3KZDP",
+        "options": {
+          "Size": "XL",
+          "Color": "Team Orange/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NNHR8X",
+        "options": {
+          "Size": "XL extra tall",
+          "Color": "Team Power Red 2/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NLV4GT",
+        "options": {
+          "Size": "XXL tall",
+          "Color": "Team Orange/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N9JZS1",
+        "options": {
+          "Size": "L",
+          "Color": "Solar Pink / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NHCH9C",
+        "options": {
+          "Size": "XXL",
+          "Color": "Team Orange/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NQSRN9",
+        "options": {
+          "Size": "XS",
+          "Color": "Team Green/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NVS68H",
+        "options": {
+          "Size": "L",
+          "Color": "Royal Blue / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N7DPCP",
+        "options": {
+          "Size": "M extra tall",
+          "Color": "White / Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NDHF8P",
+        "options": {
+          "Size": "M",
+          "Color": "Team Yellow/Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NSDR1W",
+        "options": {
+          "Size": "M",
+          "Color": "Black / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N7DNH4",
+        "options": {
+          "Size": "XS",
+          "Color": "White / Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NQYYJK",
+        "options": {
+          "Size": "XS",
+          "Color": "Black / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N7H87H",
+        "options": {
+          "Size": "S tall",
+          "Color": "Team Yellow/Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NDS4DS",
+        "options": {
+          "Size": "S",
+          "Color": "Team Navy Blue 2 / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NCQT64",
+        "options": {
+          "Size": "M",
+          "Color": "Team Orange/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NMGKFB",
+        "options": {
+          "Size": "XXL tall",
+          "Color": "Team Power Red 2/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NHLW54",
+        "options": {
+          "Size": "XXS",
+          "Color": "Black / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NNXV22",
+        "options": {
+          "Size": "XXS",
+          "Color": "White / Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NGSC32",
+        "options": {
+          "Size": "M",
+          "Color": "Royal Blue / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NFC3XZ",
+        "options": {
+          "Size": "XL",
+          "Color": "Team Power Red 2/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NMFW74",
+        "options": {
+          "Size": "XXS",
+          "Color": "Team Yellow/Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NMCTS6",
+        "options": {
+          "Size": "XXL tall",
+          "Color": "White / Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N6PQDH",
+        "options": {
+          "Size": "S Extra Tall",
+          "Color": "Team Green/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3ND326H",
+        "options": {
+          "Size": "XXL",
+          "Color": "Royal Blue / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NH2975",
+        "options": {
+          "Size": "XXS",
+          "Color": "Team Power Red 2/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NLZ4KB",
+        "options": {
+          "Size": "XL",
+          "Color": "Team Navy Blue 2 / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N9ZVD1",
+        "options": {
+          "Size": "XL",
+          "Color": "Team Yellow/Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N7QXKN",
+        "options": {
+          "Size": "M",
+          "Color": "Team Green/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N8Q19Q",
+        "options": {
+          "Size": "XXL",
+          "Color": "Team Power Red 2/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NNHCMY",
+        "options": {
+          "Size": "L Tall",
+          "Color": "Team Power Red 2/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NJ9XMT",
+        "options": {
+          "Size": "XXS",
+          "Color": "Team Green/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NWDFSG",
+        "options": {
+          "Size": "S Extra Tall",
+          "Color": "White / Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NCQSNC",
+        "options": {
+          "Size": "L",
+          "Color": "Team Green/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NLV4RB",
+        "options": {
+          "Size": "Medium tall",
+          "Color": "Team Power Red 2/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NQ9YNJ",
+        "options": {
+          "Size": "Medium tall",
+          "Color": "Team Yellow/Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NPP3CB",
+        "options": {
+          "Size": "XXL",
+          "Color": "Team Green/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NLL1QZ",
+        "options": {
+          "Size": "XS",
+          "Color": "Team Yellow/Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N7K1XM",
+        "options": {
+          "Size": "XL",
+          "Color": "Black / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NGZYZ1",
+        "options": {
+          "Size": "XS",
+          "Color": "Team Navy Blue 2 / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3P3XFRZ",
+        "options": {
+          "Size": "XL extra tall",
+          "Color": "Team Yellow/Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N7GYQQ",
+        "options": {
+          "Size": "XS",
+          "Color": "Royal Blue / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NQH19X",
+        "options": {
+          "Size": "S tall",
+          "Color": "White / Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NHJJ5D",
+        "options": {
+          "Size": "XL",
+          "Color": "Team Light Blue / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NMB6LK",
+        "options": {
+          "Size": "XXL",
+          "Color": "Team Yellow/Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NH9RYZ",
+        "options": {
+          "Size": "XL",
+          "Color": "Royal Blue / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NJ6BZB",
+        "options": {
+          "Size": "L extra tall",
+          "Color": "Team Orange/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NFBSHY",
+        "options": {
+          "Size": "XS",
+          "Color": "Solar Pink / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N3VG1P",
+        "options": {
+          "Size": "XXL",
+          "Color": "Solar Pink / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NW7DD8",
+        "options": {
+          "Size": "Medium tall",
+          "Color": "Team Orange/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N6C7FK",
+        "options": {
+          "Size": "L Tall",
+          "Color": "Team Orange/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NDCKKC",
+        "options": {
+          "Size": "L",
+          "Color": "Team Power Red 2/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NGRZBF",
+        "options": {
+          "Size": "S Extra Tall",
+          "Color": "Team Yellow/Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NM9WQ2",
+        "options": {
+          "Size": "S",
+          "Color": "Team Green/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N6DHT2",
+        "options": {
+          "Size": "XS",
+          "Color": "Team Light Blue / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NN2R1H",
+        "options": {
+          "Size": "L",
+          "Color": "Team Navy Blue 2 / White"
+        },
+        "price": 10.95,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71sKtm5HRVL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B0F3NMDRQ5",
+        "options": {
+          "Size": "XXS",
+          "Color": "Team Light Blue / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N7DNCR",
+        "options": {
+          "Size": "S",
+          "Color": "Black / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NCRRKC",
+        "options": {
+          "Size": "XXL",
+          "Color": "Black / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NSQH8J",
+        "options": {
+          "Size": "M extra tall",
+          "Color": "Team Orange/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F4TTXXYQ",
+        "options": {
+          "Size": "S",
+          "Color": "2-Team Dark Green/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N99HMT",
+        "options": {
+          "Size": "S",
+          "Color": "Team Light Blue / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NSFD9L",
+        "options": {
+          "Size": "S Extra Tall",
+          "Color": "Team Orange/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NJVJG6",
+        "options": {
+          "Size": "XXL",
+          "Color": "Team Navy Blue 2 / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NFC4F3",
+        "options": {
+          "Size": "S",
+          "Color": "Royal Blue / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N96CM7",
+        "options": {
+          "Size": "L",
+          "Color": "Black / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N3X3JL",
+        "options": {
+          "Size": "XXS",
+          "Color": "Royal Blue / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NJT8R5",
+        "options": {
+          "Size": "M",
+          "Color": "Team Power Red 2/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N966K5",
+        "options": {
+          "Size": "L",
+          "Color": "Team Orange/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F4TRRDRG",
+        "options": {
+          "Size": "L",
+          "Color": "White/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NLN2XW",
+        "options": {
+          "Size": "XL extra tall",
+          "Color": "Team Orange/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NQ9Z57",
+        "options": {
+          "Size": "XXS",
+          "Color": "Team Navy Blue 2 / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F4TL5VHK",
+        "options": {
+          "Size": "XXL",
+          "Color": "2-Team Dark Green/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NS85XX",
+        "options": {
+          "Size": "S",
+          "Color": "Team Orange/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NM168D",
+        "options": {
+          "Size": "M",
+          "Color": "White / Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NQH1Q7",
+        "options": {
+          "Size": "S",
+          "Color": "Solar Pink / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NCQ65H",
+        "options": {
+          "Size": "M",
+          "Color": "Solar Pink / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NQB91J",
+        "options": {
+          "Size": "XS",
+          "Color": "Team Power Red 2/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NFGB5L",
+        "options": {
+          "Size": "Medium tall",
+          "Color": "White / Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N6D66W",
+        "options": {
+          "Size": "Medium tall",
+          "Color": "Team Green/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NHN2R3",
+        "options": {
+          "Size": "L",
+          "Color": "Team Yellow/Black"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NGZYVW",
+        "options": {
+          "Size": "S tall",
+          "Color": "Team Green/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NHVB8R",
+        "options": {
+          "Size": "S",
+          "Color": "Team Power Red 2/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3N9JNP3",
+        "options": {
+          "Size": "M",
+          "Color": "Team Navy Blue 2 / White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NJ12WJ",
+        "options": {
+          "Size": "S Extra Tall",
+          "Color": "Team Power Red 2/White"
+        },
+        "price": 10.95
+      },
+      {
+        "sourceSkuId": "B0F3NJZG5H",
+        "options": {
+          "Size": "L",
+          "Color": "Team Light Blue / White"
+        },
+        "price": 10.95
+      }
+    ],
+    "attributes": {
+      "Package Dimensions ": "25 x 20 x 4 cm; 300 g",
+      "Date First Available ": "4 April 2025",
+      "Manufacturer ": "adidas",
+      "ASIN ": "B0F3P2B6FM",
+      "Item model number ": "SU360",
+      "Department ": "Women's",
+      "Best Sellers Rank": "19,940 in Fashion (See Top 100 in Fashion) 2 in Women's Football Training Shirts",
+      "Customer reviews": "4.5 4.5 out of 5 stars (239) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function "
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/31mBTcqo6KL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71sKtm5HRVL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31QjEESmJsL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61YmwqrrbwL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31MBI8V4CfL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71HHW3w1n-L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31jj6QrLcUL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71bzYaaMiSL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41egHwSyx2L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/910zkpRD4QL._AC_SL1500_.jpg"
+      },
+      "variantCount": 109,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "4605399372140290"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "原商品信息不足，请手动确认分组"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-30T05:40:33.826Z",
+  "updatedAt": "2026-11-30T05:40:33.826Z",
+  "joomListings": []
+}

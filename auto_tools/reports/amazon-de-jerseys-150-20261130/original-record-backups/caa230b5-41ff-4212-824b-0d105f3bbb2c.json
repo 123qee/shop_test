@@ -1,0 +1,719 @@
+{
+  "id": "caa230b5-41ff-4212-824b-0d105f3bbb2c",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B09SJV8YK5",
+    "sourceProductId": "B09SJV8YK5",
+    "title": "JAKO Primera KA Men's Jersey",
+    "description": "Jako Ka Primera Ka 4212-300 Men's Football Jerseys, Citro, XL",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F510q0yf7cUL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81sTlhK0VEL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41VphNctQ7L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 9.99,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B09SJ6YRDL",
+        "options": {
+          "Size": "128",
+          "Color": "Lilac"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ5NVDK",
+        "options": {
+          "Size": "M",
+          "Color": "Lilac"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ5L4SX",
+        "options": {
+          "Size": "116",
+          "Color": "Flame/Navy"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJVBBVQ",
+        "options": {
+          "Size": "116",
+          "Color": "Sports Green"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ55F2C",
+        "options": {
+          "Size": "116",
+          "Color": "Lilac"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ52N35",
+        "options": {
+          "Size": "S",
+          "Color": "Sports Green"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJSDQPS",
+        "options": {
+          "Size": "L",
+          "Color": "Sports Green"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ65M58",
+        "options": {
+          "Size": "164",
+          "Color": "Sportroyal"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ62R83",
+        "options": {
+          "Size": "116",
+          "Color": "Black"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJHY6V1",
+        "options": {
+          "Size": "XL",
+          "Color": "Black"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJKJCGJ",
+        "options": {
+          "Size": "164",
+          "Color": "Flame/Navy"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ6MHDP",
+        "options": {
+          "Size": "128",
+          "Color": "Soft Grey/Stone Grey"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJZFD3P",
+        "options": {
+          "Size": "XXL",
+          "Color": "White"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJVHPXB",
+        "options": {
+          "Size": "XXL",
+          "Color": "Black"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJW3M7J",
+        "options": {
+          "Size": "164",
+          "Color": "Sports Green"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJHYTSV",
+        "options": {
+          "Size": "XXL",
+          "Color": "Sports Green"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ5BZ6P",
+        "options": {
+          "Size": "S",
+          "Color": "Sportred"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ65LD1",
+        "options": {
+          "Size": "140",
+          "Color": "Sportroyal"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ7F8V6",
+        "options": {
+          "Size": "S",
+          "Color": "White"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SK2DJJL",
+        "options": {
+          "Size": "M",
+          "Color": "Sportred"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ7QFPF",
+        "options": {
+          "Size": "116",
+          "Color": "Lemon"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJVJJ9S",
+        "options": {
+          "Size": "152",
+          "Color": "Flame/Navy"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ6V6ML",
+        "options": {
+          "Size": "M",
+          "Color": "Sports Green"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ7LGLX",
+        "options": {
+          "Size": "S",
+          "Color": "Sportroyal"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ77JYC",
+        "options": {
+          "Size": "116",
+          "Color": "Navy/Indigo"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ77JYF",
+        "options": {
+          "Size": "164",
+          "Color": "Sportred"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJMJ85Q",
+        "options": {
+          "Size": "S",
+          "Color": "White / Sports Red"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ5H5RF",
+        "options": {
+          "Size": "S",
+          "Color": "Soft Grey/Stone Grey"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ751F3",
+        "options": {
+          "Size": "140",
+          "Color": "Sportred"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ6J2M1",
+        "options": {
+          "Size": "XL",
+          "Color": "Sportroyal"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJZPFDX",
+        "options": {
+          "Size": "XXL",
+          "Color": "Sportred"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ3XCS1",
+        "options": {
+          "Size": "152",
+          "Color": "Navy/Indigo"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJVMC5L",
+        "options": {
+          "Size": "152",
+          "Color": "Sports Green"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ5FYS7",
+        "options": {
+          "Size": "140",
+          "Color": "Black"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ4Y7GD",
+        "options": {
+          "Size": "128",
+          "Color": "Sky Blue"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJW4829",
+        "options": {
+          "Size": "128",
+          "Color": "White / Sports Red"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ78NYQ",
+        "options": {
+          "Size": "XL",
+          "Color": "Sportred"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJP2N2R",
+        "options": {
+          "Size": "XL",
+          "Color": "Soft Grey/Stone Grey"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ4SCPX",
+        "options": {
+          "Size": "116",
+          "Color": "Sportroyal"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ66XCF",
+        "options": {
+          "Size": "L",
+          "Color": "White / Sports Red"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJKJVND",
+        "options": {
+          "Size": "L",
+          "Color": "Sportroyal"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ4SCPY",
+        "options": {
+          "Size": "152",
+          "Color": "Lilac"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJV1D7H",
+        "options": {
+          "Size": "128",
+          "Color": "Lemon"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ4V7R6",
+        "options": {
+          "Size": "116",
+          "Color": "White"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJSF8WY",
+        "options": {
+          "Size": "128",
+          "Color": "Sportred"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ6557H",
+        "options": {
+          "Size": "XL",
+          "Color": "Lilac"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ76V1N",
+        "options": {
+          "Size": "XL",
+          "Color": "White / Sports Red"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJP8LSH",
+        "options": {
+          "Size": "XXL",
+          "Color": "Lilac"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ3R7LX",
+        "options": {
+          "Size": "140",
+          "Color": "Lilac"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJV716W",
+        "options": {
+          "Size": "M",
+          "Color": "Navy/Indigo"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJQQMWS",
+        "options": {
+          "Size": "116",
+          "Color": "White / Sports Red"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SK15NPB",
+        "options": {
+          "Size": "140",
+          "Color": "Flame/Navy"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ6M3PX",
+        "options": {
+          "Size": "164",
+          "Color": "Soft Grey/Stone Grey"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ6157K",
+        "options": {
+          "Size": "M",
+          "Color": "Sportroyal"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ58TP8",
+        "options": {
+          "Size": "140",
+          "Color": "Sky Blue"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ6L3LN",
+        "options": {
+          "Size": "140",
+          "Color": "Lemon"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJSGC25",
+        "options": {
+          "Size": "128",
+          "Color": "Navy/Indigo"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ542PB",
+        "options": {
+          "Size": "L",
+          "Color": "Sportred"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJPCH5N",
+        "options": {
+          "Size": "M",
+          "Color": "White / Sports Red"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJSV55Z",
+        "options": {
+          "Size": "140",
+          "Color": "Sports Green"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ4T16V",
+        "options": {
+          "Size": "116",
+          "Color": "Soft Grey/Stone Grey"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJQN478",
+        "options": {
+          "Size": "152",
+          "Color": "White"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJMJYNB",
+        "options": {
+          "Size": "XXL",
+          "Color": "Soft Grey/Stone Grey"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ4SD38",
+        "options": {
+          "Size": "XXL",
+          "Color": "White / Sports Red"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ59TN9",
+        "options": {
+          "Size": "XL",
+          "Color": "Navy/Indigo"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJPCW8Q",
+        "options": {
+          "Size": "128",
+          "Color": "Flame/Navy"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJV6Y7M",
+        "options": {
+          "Size": "S",
+          "Color": "Navy/Indigo"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJR6YNW",
+        "options": {
+          "Size": "152",
+          "Color": "Sportred"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJWBGYT",
+        "options": {
+          "Size": "128",
+          "Color": "Black"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJWN86F",
+        "options": {
+          "Size": "152",
+          "Color": "Sportroyal"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ4JMDR",
+        "options": {
+          "Size": "116",
+          "Color": "Sky Blue"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ6CQ4K",
+        "options": {
+          "Size": "164",
+          "Color": "Lilac"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJR4RJX",
+        "options": {
+          "Size": "M",
+          "Color": "Soft Grey/Stone Grey"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJW2CPK",
+        "options": {
+          "Size": "116",
+          "Color": "Sportred"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ75MNG",
+        "options": {
+          "Size": "140",
+          "Color": "Soft Grey/Stone Grey"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJV8YK5",
+        "options": {
+          "Size": "L",
+          "Color": "Navy/Indigo"
+        },
+        "price": 9.99,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F510q0yf7cUL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B09SJ5PPQ3",
+        "options": {
+          "Size": "140",
+          "Color": "White"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJWMSWR",
+        "options": {
+          "Size": "128",
+          "Color": "Sports Green"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ5YJ61",
+        "options": {
+          "Size": "XXL",
+          "Color": "Sportroyal"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ85LGS",
+        "options": {
+          "Size": "XL",
+          "Color": "Sports Green"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ75MNL",
+        "options": {
+          "Size": "L",
+          "Color": "Lilac"
+        },
+        "price": 9.99
+      },
+      {
+        "sourceSkuId": "B09SJ5HQBM",
+        "options": {
+          "Size": "164",
+          "Color": "Lemon"
+        },
+        "price": 9.99
+      }
+    ],
+    "attributes": {
+      "Package Dimensions ": "25 x 20 x 4 cm; 300 g",
+      "Date First Available ": "15 Feb 2022",
+      "Manufacturer ": "JAKO",
+      "ASIN ": "B0B7GCY619",
+      "Item model number ": "4212",
+      "Department ": "Men's",
+      "Best Sellers Rank": "108,376 in Fashion (See Top 100 in Fashion) 79 in Men's Football Training Shirts",
+      "Customer reviews": "4.5 4.5 out of 5 stars (120) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function "
+    },
+    "store": {
+      "name": "JAKO",
+      "url": "https://www.amazon.de/-/en/stores/JAKO/page/3FD4D31C-1D86-4691-9671-C6446B7178DF?lp_asin=B09SJV8YK5&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/31r8ytDfreL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/510q0yf7cUL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31fvlCPuFlL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81sTlhK0VEL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31-IphsQBrL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/41VphNctQ7L._AC_SL1500_.jpg"
+      },
+      "variantCount": 82,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "4113927432905915"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "原商品信息不足，请手动确认分组"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-30T05:12:53.324Z",
+  "updatedAt": "2026-11-30T05:12:53.324Z",
+  "joomListings": []
+}

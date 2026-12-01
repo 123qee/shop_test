@@ -1,0 +1,85 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0C5RYT3YW",
+  "sourceProductId": "B0C5RYT3YW",
+  "title": "Sonic The Hedgehog Boys' Hoodie Jogger Tracksuit Bottoms Hoodie",
+  "description": "PERSONALISED OPTION: You can choose to have this item personalised with a name! Add a personalised name in the \"Customized Now\" field and we will print the name on the item. The personalised name is true to scale and may vary in size due to the length of the name. Personalised Pajamas Return Policy If you have decided to have the item personalized, if there is no manufacturing problem with the product or personalized name, returns cannot be accepted. Kids will stand out from the crowd with this fantastic Sonic The Hedgehog Hoodie & Jogger Set. These sonic tracksuits for kids are designed for both comfort and leisure, whether they are playing or lounging, they will look super cool! The Sonic hoodie has long sleeves and a hood. The Sonic set is finished off with matching jogging bottoms with elastic waistband. Featuring a colorful image of Sonic on the front of the hoodie and joggers. These boys Sonic The Hedgehog character tracksuits are perfect for play, loungewear, Birthday, Christmas and gifts! Sizes: 4-5 Years, 5-6 Years, 7-8 Years, 9-10 Years",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F617GMTSDqOL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71DF01IW4xL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71%2BpwXVbYQL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71cx7yyc6yL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71hB7ez35wL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71sPRxNNuNL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71kUlHh-E6L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+  ],
+  "videos": [],
+  "price": {
+    "value": 27.97,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0C5S1R1TN",
+      "options": {
+        "Size": "9-10 Jahre",
+        "Color": "Sonic"
+      },
+      "price": 27.97
+    },
+    {
+      "sourceSkuId": "B0C5RYT3YW",
+      "options": {
+        "Size": "4 - 5 years",
+        "Color": "Sonic"
+      },
+      "price": 27.97,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F617GMTSDqOL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    },
+    {
+      "sourceSkuId": "B0C5S265DB",
+      "options": {
+        "Size": "5-6 Jahre",
+        "Color": "Sonic"
+      },
+      "price": 27.97
+    },
+    {
+      "sourceSkuId": "B0C5S2DXCG",
+      "options": {
+        "Size": "7-8 Jahre",
+        "Color": "Sonic"
+      },
+      "price": 27.97
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "2 May 2025",
+    "Manufacturer ": "Cooneen Group",
+    "ASIN ": "B0F79SCQ5N",
+    "Department ": "Boy's",
+    "Best Sellers Rank": "120,245 in Fashion (See Top 100 in Fashion) 75 in Boys' Tracksuits",
+    "Customer reviews": "4.5 4.5 out of 5 stars (24) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "store": {
+    "name": "Brand: Sonic The Hedgehog",
+    "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Sonic+The+Hedgehog"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/412ADeEUMsL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/617GMTSDqOL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41f70o8tNTL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71DF01IW4xL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41nrA+LoksL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71+pwXVbYQL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31rM5DikSXL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71cx7yyc6yL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41va9QQybwL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71hB7ez35wL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/415VBu4B0fL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71sPRxNNuNL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41seUZ6x9OL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71kUlHh-E6L._AC_SL1500_.jpg"
+    },
+    "variantCount": 4,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "3381014815667519"
+}

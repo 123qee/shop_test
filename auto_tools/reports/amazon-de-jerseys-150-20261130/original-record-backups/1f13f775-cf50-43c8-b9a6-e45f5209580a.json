@@ -1,0 +1,110 @@
+{
+  "id": "1f13f775-cf50-43c8-b9a6-e45f5209580a",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0FNRPYTBD",
+    "sourceProductId": "B0FNRPYTBD",
+    "title": "Nike Men's PSG Dri-fit SS Stadium Home T-Shirt (Pack of 1)",
+    "description": "PSG M NK DF JSY SS STAD HM",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71x4qM2pbkL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/71Pug35TzKL._AC_SL1500_.jpg",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61mQANAKvtL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/71nbVuGb7PL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/91LNIpoe5yL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81QK33ujvNL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81KY0i4Wz2L._AC_SL1500_.jpg"
+    ],
+    "videos": [],
+    "price": {
+      "value": 49.2,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0FNRP2J2Q",
+        "options": {
+          "Size": "S",
+          "Color": "Old Royal/White/University Red"
+        },
+        "price": 49.2
+      },
+      {
+        "sourceSkuId": "B0FNRPFXBB",
+        "options": {
+          "Size": "L",
+          "Color": "Old Royal/White/University Red"
+        },
+        "price": 49.2
+      },
+      {
+        "sourceSkuId": "B0FNQWL5DS",
+        "options": {
+          "Size": "XL",
+          "Color": "Old Royal/White/University Red"
+        },
+        "price": 49.2
+      },
+      {
+        "sourceSkuId": "B0FNRPYTBD",
+        "options": {
+          "Size": "M",
+          "Color": "Old Royal/White/University Red"
+        },
+        "price": 49.2,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71x4qM2pbkL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B0FNRMVWY8",
+        "options": {
+          "Size": "XXL",
+          "Color": "Old Royal/White/University Red"
+        },
+        "price": 49.2
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "30 Oct 2025",
+      "Manufacturer ": "Nike",
+      "ASIN ": "B0FYFLCD2P",
+      "Item model number ": "II1885",
+      "Department ": "Men's",
+      "Best Sellers Rank": "76,179 in Fashion (See Top 100 in Fashion) 51 in Men's Football Training Shirts",
+      "Customer reviews": "5.0 5.0 out of 5 stars (10) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+    },
+    "store": {
+      "name": "NIKE",
+      "url": "https://www.amazon.de/-/en/stores/Nike/page/D2812EE0-9907-4D79-BD56-932D6EF25D65?lp_asin=B0FNRPYTBD&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/41ACWNMBpIL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71x4qM2pbkL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31Xt2+G-diL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71Pug35TzKL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31P++yFG2qL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61mQANAKvtL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31SFpZCaaLL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71nbVuGb7PL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51t-YwTd9-L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/91LNIpoe5yL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41HFS7nifyL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81QK33ujvNL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41ROquyVtHL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81KY0i4Wz2L._AC_SL1500_.jpg"
+      },
+      "variantCount": 5,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "9624645537741028"
+  },
+  "grouping": {
+    "groupId": "men-short",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-30T05:22:20.213Z",
+  "updatedAt": "2026-11-30T05:22:20.213Z",
+  "joomListings": []
+}

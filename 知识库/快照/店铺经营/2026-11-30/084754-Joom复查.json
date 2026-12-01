@@ -1,0 +1,1474 @@
+{
+  "schema_version": 2,
+  "request": "用户要求只查看Joom，本轮不看美客多，不改定时任务",
+  "generated_at": "2026-11-30T08:47:54.501482+08:00",
+  "report_timezone": "Asia/Shanghai",
+  "capture_interval_utc": [
+    "2026-11-30T00:16:02Z",
+    "2026-11-30T00:19:38Z"
+  ],
+  "business_changes": false,
+  "coverage": {
+    "stores": [
+      "Nineteen Wear",
+      "jwh second",
+      "jh"
+    ],
+    "campaign_rows_each_window": 70,
+    "product_rank_unique": 886,
+    "fulfillment_rows": 100,
+    "mercadolibre": "用户本次排除，未访问"
+  },
+  "sales": {
+    "days28": {
+      "source": "https://merchant.joom.com/panel/analytics/orders",
+      "window_start": "2026-11-01",
+      "window_end": "2026-11-28",
+      "platform_timezone": "UTC+03:00",
+      "captured_at": "2026-11-30T00:16:02.237Z",
+      "data_updated_at": "2026-11-29T12:59:00+03:00",
+      "currency": "USD",
+      "completeness": "三店全量汇总及等长前期；仅按页面日期标签，未独立核导出边界",
+      "previous_window_start": "2026-10-04",
+      "previous_window_end": "2026-10-31",
+      "stores": [
+        {
+          "store": "jwh second",
+          "current": {
+            "purchases": 146,
+            "gmv_usd": 1059.89,
+            "impressions": 46805,
+            "clicks": 3030,
+            "ctr": 0.0647366734323256,
+            "cvr": 0.048184818481848184
+          },
+          "previous": {
+            "purchases": 17,
+            "gmv_usd": 132.93,
+            "impressions": 13571,
+            "clicks": 821,
+            "ctr": 0.06049664726254513,
+            "cvr": 0.020706455542021926
+          }
+        },
+        {
+          "store": "Nineteen Wear",
+          "current": {
+            "purchases": 230,
+            "gmv_usd": 1173.47,
+            "impressions": 147762,
+            "clicks": 5015,
+            "ctr": 0.033939713864187,
+            "cvr": 0.045862412761714856
+          },
+          "previous": {
+            "purchases": 211,
+            "gmv_usd": 1007.96,
+            "impressions": 112283,
+            "clicks": 4977,
+            "ctr": 0.04432549896244311,
+            "cvr": 0.04239501707856138
+          }
+        },
+        {
+          "store": "jh",
+          "current": {
+            "purchases": 21,
+            "gmv_usd": 266,
+            "impressions": 24594,
+            "clicks": 1070,
+            "ctr": 0.043506546312108645,
+            "cvr": 0.019626168224299065
+          },
+          "previous": {
+            "purchases": 7,
+            "gmv_usd": 63,
+            "impressions": 9974,
+            "clicks": 453,
+            "ctr": 0.045418087026268296,
+            "cvr": 0.01545253863134658
+          }
+        }
+      ],
+      "account": {
+        "current": {
+          "purchases": 397,
+          "gmv_usd": 2499.36,
+          "impressions": 219161,
+          "clicks": 9115,
+          "ctr": 0.04159042895405661,
+          "cvr": 0.043554580362040594
+        },
+        "previous": {
+          "purchases": 235,
+          "gmv_usd": 1203.89,
+          "impressions": 135828,
+          "clicks": 6251,
+          "ctr": 0.04602143887858173,
+          "cvr": 0.03759398496240601
+        }
+      }
+    },
+    "days7": {
+      "source": "https://merchant.joom.com/panel/analytics/orders",
+      "window_start": "2026-11-22",
+      "window_end": "2026-11-28",
+      "platform_timezone": "UTC+03:00",
+      "captured_at": "2026-11-30T00:16:09.828Z",
+      "data_updated_at": "2026-11-29T12:59:00+03:00",
+      "currency": "USD",
+      "completeness": "三店全量汇总及等长前期；仅按页面日期标签，未独立核导出边界",
+      "previous_window_start": "2026-11-15",
+      "previous_window_end": "2026-11-21",
+      "stores": [
+        {
+          "store": "jwh second",
+          "current": {
+            "purchases": 63,
+            "gmv_usd": 442.27,
+            "impressions": 16757,
+            "clicks": 1080,
+            "ctr": 0.06445067732887748,
+            "cvr": 0.058333333333333334
+          },
+          "previous": {
+            "purchases": 45,
+            "gmv_usd": 347.78,
+            "impressions": 13562,
+            "clicks": 958,
+            "ctr": 0.0706385488865949,
+            "cvr": 0.04697286012526096
+          }
+        },
+        {
+          "store": "jh",
+          "current": {
+            "purchases": 8,
+            "gmv_usd": 109,
+            "impressions": 8093,
+            "clicks": 271,
+            "ctr": 0.03348572840726554,
+            "cvr": 0.02952029520295203
+          },
+          "previous": {
+            "purchases": 5,
+            "gmv_usd": 69,
+            "impressions": 7374,
+            "clicks": 285,
+            "ctr": 0.038649308380797394,
+            "cvr": 0.017543859649122806
+          }
+        },
+        {
+          "store": "Nineteen Wear",
+          "current": {
+            "purchases": 91,
+            "gmv_usd": 456.95,
+            "impressions": 40593,
+            "clicks": 1457,
+            "ctr": 0.0358928879363437,
+            "cvr": 0.06245710363761153
+          },
+          "previous": {
+            "purchases": 60,
+            "gmv_usd": 317.01,
+            "impressions": 46225,
+            "clicks": 1340,
+            "ctr": 0.028988642509464577,
+            "cvr": 0.04477611940298507
+          }
+        }
+      ],
+      "account": {
+        "current": {
+          "purchases": 162,
+          "gmv_usd": 1008.22,
+          "impressions": 65443,
+          "clicks": 2808,
+          "ctr": 0.042907568418318234,
+          "cvr": 0.057692307692307696
+        },
+        "previous": {
+          "purchases": 110,
+          "gmv_usd": 733.79,
+          "impressions": 67161,
+          "clicks": 2583,
+          "ctr": 0.038459820431500424,
+          "cvr": 0.04258614014711576
+        }
+      }
+    },
+    "latest_day": {
+      "source": "https://merchant.joom.com/panel/analytics/orders",
+      "window_start": "2026-11-28",
+      "window_end": "2026-11-28",
+      "platform_timezone": "UTC+03:00",
+      "captured_at": "2026-11-30T00:16:37.259Z",
+      "data_updated_at": "2026-11-29T12:59:00+03:00",
+      "currency": "USD",
+      "completeness": "三店全量汇总及等长前期；仅按页面日期标签，未独立核导出边界",
+      "previous_window_start": "2026-11-27",
+      "previous_window_end": "2026-11-27",
+      "stores": [
+        {
+          "store": "jwh second",
+          "current": {
+            "purchases": 18,
+            "gmv_usd": 137.93,
+            "impressions": 2820,
+            "clicks": 161,
+            "ctr": 0.05709219858156028,
+            "cvr": 0.11180124223602485
+          },
+          "previous": {
+            "purchases": 11,
+            "gmv_usd": 69.97,
+            "impressions": 2398,
+            "clicks": 154,
+            "ctr": 0.06422018348623854,
+            "cvr": 0.07142857142857142
+          }
+        },
+        {
+          "store": "jh",
+          "current": {
+            "purchases": 0,
+            "gmv_usd": 0,
+            "impressions": 1206,
+            "clicks": 35,
+            "ctr": 0.02902155887230514,
+            "cvr": 0.0
+          },
+          "previous": {
+            "purchases": 1,
+            "gmv_usd": 5,
+            "impressions": 1422,
+            "clicks": 42,
+            "ctr": 0.029535864978902954,
+            "cvr": 0.023809523809523808
+          }
+        },
+        {
+          "store": "Nineteen Wear",
+          "current": {
+            "purchases": 19,
+            "gmv_usd": 101.47,
+            "impressions": 5850,
+            "clicks": 254,
+            "ctr": 0.04341880341880342,
+            "cvr": 0.07480314960629922
+          },
+          "previous": {
+            "purchases": 12,
+            "gmv_usd": 67.88,
+            "impressions": 7492,
+            "clicks": 192,
+            "ctr": 0.02562733582487987,
+            "cvr": 0.0625
+          }
+        }
+      ],
+      "account": {
+        "current": {
+          "purchases": 37,
+          "gmv_usd": 239.4,
+          "impressions": 9876,
+          "clicks": 450,
+          "ctr": 0.04556500607533415,
+          "cvr": 0.08222222222222222
+        },
+        "previous": {
+          "purchases": 24,
+          "gmv_usd": 142.85,
+          "impressions": 11312,
+          "clicks": 388,
+          "ctr": 0.0342998585572843,
+          "cvr": 0.061855670103092786
+        }
+      }
+    }
+  },
+  "countries": {
+    "source": "https://merchant.joom.com/panel/analytics/orders/countries",
+    "window_start": "2026-11-22",
+    "window_end": "2026-11-28",
+    "platform_timezone": "UTC+03:00",
+    "captured_at": "2026-11-30T00:16:46.214Z",
+    "data_updated_at": "2026-11-29T12:39:22+03:00",
+    "currency": "USD",
+    "completeness": "3店展开42行，39条国家子行；子行未覆盖账户总数；没有国家加购，缺失国家不置0",
+    "rows": [
+      {
+        "country": "英国",
+        "purchases": 44,
+        "gmv_usd": 229.41,
+        "impressions": 4928,
+        "clicks": 289,
+        "ctr": 0.05864448051948052,
+        "cvr": 0.1522491349480969,
+        "carts": null
+      },
+      {
+        "country": "德国",
+        "purchases": 18,
+        "gmv_usd": 99.4,
+        "impressions": 6459,
+        "clicks": 322,
+        "ctr": 0.049852918408422355,
+        "cvr": 0.055900621118012424,
+        "carts": null
+      },
+      {
+        "country": "瑞典",
+        "purchases": 10,
+        "gmv_usd": 57.51,
+        "impressions": 3072,
+        "clicks": 179,
+        "ctr": 0.058268229166666664,
+        "cvr": 0.055865921787709494,
+        "carts": null
+      },
+      {
+        "country": "法国",
+        "purchases": 10,
+        "gmv_usd": 87.49,
+        "impressions": 5023,
+        "clicks": 179,
+        "ctr": 0.035636074059327096,
+        "cvr": 0.055865921787709494,
+        "carts": null
+      },
+      {
+        "country": "荷兰",
+        "purchases": 9,
+        "gmv_usd": 64.44,
+        "impressions": 2329,
+        "clicks": 133,
+        "ctr": 0.05710605410047231,
+        "cvr": 0.06766917293233082,
+        "carts": null
+      },
+      {
+        "country": "西班牙",
+        "purchases": 7,
+        "gmv_usd": 37.02,
+        "impressions": 3305,
+        "clicks": 163,
+        "ctr": 0.04931921331316188,
+        "cvr": 0.04294478527607362,
+        "carts": null
+      },
+      {
+        "country": "意大利",
+        "purchases": 6,
+        "gmv_usd": 50.97,
+        "impressions": 1521,
+        "clicks": 92,
+        "ctr": 0.060486522024983565,
+        "cvr": 0.06521739130434782,
+        "carts": null
+      },
+      {
+        "country": "波兰",
+        "purchases": 6,
+        "gmv_usd": 36.92,
+        "impressions": 3063,
+        "clicks": 134,
+        "ctr": 0.04374795951681358,
+        "cvr": 0.04477611940298507,
+        "carts": null
+      },
+      {
+        "country": "挪威",
+        "purchases": 6,
+        "gmv_usd": 42.97,
+        "impressions": 962,
+        "clicks": 81,
+        "ctr": 0.0841995841995842,
+        "cvr": 0.07407407407407407,
+        "carts": null
+      },
+      {
+        "country": "捷克",
+        "purchases": 6,
+        "gmv_usd": 46.46,
+        "impressions": 3477,
+        "clicks": 145,
+        "ctr": 0.04170261719873454,
+        "cvr": 0.041379310344827586,
+        "carts": null
+      },
+      {
+        "country": "匈牙利",
+        "purchases": 4,
+        "gmv_usd": 34.47,
+        "impressions": 2235,
+        "clicks": 133,
+        "ctr": 0.059507829977628636,
+        "cvr": 0.03007518796992481,
+        "carts": null
+      },
+      {
+        "country": "乌兹别克斯坦",
+        "purchases": 0,
+        "gmv_usd": 0,
+        "impressions": 3515,
+        "clicks": 105,
+        "ctr": 0.029871977240398292,
+        "cvr": 0.0,
+        "carts": null
+      },
+      {
+        "country": "俄罗斯",
+        "purchases": 0,
+        "gmv_usd": 0,
+        "impressions": 8156,
+        "clicks": 165,
+        "ctr": 0.02023050514958313,
+        "cvr": 0.0,
+        "carts": null
+      }
+    ],
+    "visible_totals": {
+      "purchases": 126,
+      "gmv_usd": 787.06,
+      "impressions": 48045,
+      "clicks": 2120
+    }
+  },
+  "products": {
+    "source": "https://merchant.joom.com/panel/analytics/products",
+    "window_start": "2026-11-23",
+    "window_end": "2026-11-29",
+    "platform_timezone": "UTC+03:00",
+    "captured_at": "2026-11-30T00:17:50.245Z",
+    "data_updated_at": null,
+    "currency": "USD",
+    "completeness": "购买排序500行、曝光降序500行，886个不同产品，保留15款重点；并非逐件内容审核",
+    "unique_observed": 886,
+    "purchase_sort_rows": 500,
+    "exposure_sort_rows": 500,
+    "rows": [
+      {
+        "product_id": "6ad07a3a303ef201d397d0cc",
+        "name": "Carhartt WIP T恤",
+        "purchases": 8,
+        "sales_units": 8,
+        "impressions": 207,
+        "clicks": 22,
+        "carts": 15,
+        "ctr": 0.10628019323671498,
+        "cvr": 0.36363636363636365,
+        "source": "https://merchant.joom.com/panel/products/6ad07a3a303ef201d397d0cc"
+      },
+      {
+        "product_id": "6aefde971b779d01d3d01111",
+        "name": "AllSaints Underground T恤",
+        "purchases": 6,
+        "sales_units": 6,
+        "impressions": 169,
+        "clicks": 35,
+        "carts": 13,
+        "ctr": 0.20710059171597633,
+        "cvr": 0.17142857142857143,
+        "source": "https://merchant.joom.com/panel/products/6aefde971b779d01d3d01111"
+      },
+      {
+        "product_id": "6aaa83a2fb5605019bbfb9c9",
+        "name": "CR7童装两件套",
+        "purchases": 6,
+        "sales_units": 6,
+        "impressions": 1258,
+        "clicks": 140,
+        "carts": 37,
+        "ctr": 0.11128775834658187,
+        "cvr": 0.04285714285714286,
+        "source": "https://merchant.joom.com/panel/products/6aaa83a2fb5605019bbfb9c9"
+      },
+      {
+        "product_id": "6a8e93db439ebe0137e1f261",
+        "name": "NBHD T恤",
+        "purchases": 6,
+        "sales_units": 7,
+        "impressions": 2100,
+        "clicks": 59,
+        "carts": 16,
+        "ctr": 0.028095238095238097,
+        "cvr": 0.1016949152542373,
+        "source": "https://merchant.joom.com/panel/products/6a8e93db439ebe0137e1f261"
+      },
+      {
+        "product_id": "6a8e23aef788ec01b9b32142",
+        "name": "Paul Frank T恤",
+        "purchases": 6,
+        "sales_units": 6,
+        "impressions": 1148,
+        "clicks": 99,
+        "carts": 35,
+        "ctr": 0.08623693379790941,
+        "cvr": 0.06060606060606061,
+        "source": "https://merchant.joom.com/panel/products/6a8e23aef788ec01b9b32142"
+      },
+      {
+        "product_id": "6a87c67efa1f4801e8bb33b3",
+        "name": "Deftones T恤",
+        "purchases": 6,
+        "sales_units": 6,
+        "impressions": 1154,
+        "clicks": 45,
+        "carts": 8,
+        "ctr": 0.0389948006932409,
+        "cvr": 0.13333333333333333,
+        "source": "https://merchant.joom.com/panel/products/6a87c67efa1f4801e8bb33b3"
+      },
+      {
+        "product_id": "6ac4e7d566bc81018cd91fa2",
+        "name": "童装字母两件套",
+        "purchases": 4,
+        "sales_units": 4,
+        "impressions": 2303,
+        "clicks": 151,
+        "carts": 19,
+        "ctr": 0.06556665219279201,
+        "cvr": 0.026490066225165563,
+        "source": "https://merchant.joom.com/panel/products/6ac4e7d566bc81018cd91fa2"
+      },
+      {
+        "product_id": "6aad547abaf5a401f56aeddf",
+        "name": "童装短袖eddf",
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 229,
+        "clicks": 30,
+        "carts": 2,
+        "ctr": 0.13100436681222707,
+        "cvr": 0.03333333333333333,
+        "source": "https://merchant.joom.com/panel/products/6aad547abaf5a401f56aeddf"
+      },
+      {
+        "product_id": "6a8e23a397c06c01c9e13f08",
+        "name": "Neymar T恤",
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 1207,
+        "clicks": 42,
+        "carts": 8,
+        "ctr": 0.0347970173985087,
+        "cvr": 0.023809523809523808,
+        "source": "https://merchant.joom.com/panel/products/6a8e23a397c06c01c9e13f08"
+      },
+      {
+        "product_id": "6a868a318809ae01f99f4373",
+        "name": "Alvin T恤4373",
+        "purchases": 1,
+        "sales_units": 1,
+        "impressions": 5416,
+        "clicks": 23,
+        "carts": 5,
+        "ctr": 0.004246676514032497,
+        "cvr": 0.043478260869565216,
+        "source": "https://merchant.joom.com/panel/products/6a868a318809ae01f99f4373"
+      },
+      {
+        "product_id": "6af2725f91f35a019a244aea",
+        "name": "KATSEYE童装拉链卫衣",
+        "purchases": 0,
+        "sales_units": 0,
+        "impressions": 39,
+        "clicks": 9,
+        "carts": 4,
+        "ctr": 0.23076923076923078,
+        "cvr": 0.0,
+        "source": "https://merchant.joom.com/panel/products/6af2725f91f35a019a244aea"
+      },
+      {
+        "product_id": "6af26eae91f35a019a24246a",
+        "name": "Huntrix童装卫衣",
+        "purchases": 0,
+        "sales_units": 0,
+        "impressions": 245,
+        "clicks": 18,
+        "carts": 6,
+        "ctr": 0.07346938775510205,
+        "cvr": 0.0,
+        "source": "https://merchant.joom.com/panel/products/6af26eae91f35a019a24246a"
+      },
+      {
+        "product_id": "6a8ea4c5f788ec01b9bdd504",
+        "name": "Bellingham T恤",
+        "purchases": 0,
+        "sales_units": 0,
+        "impressions": 934,
+        "clicks": 34,
+        "carts": 8,
+        "ctr": 0.03640256959314775,
+        "cvr": 0.0,
+        "source": "https://merchant.joom.com/panel/products/6a8ea4c5f788ec01b9bdd504"
+      },
+      {
+        "product_id": "6aca4f1773f58001bf6ce79c",
+        "name": "童装字母套头卫衣",
+        "purchases": 0,
+        "sales_units": 0,
+        "impressions": 161,
+        "clicks": 37,
+        "carts": 7,
+        "ctr": 0.22981366459627328,
+        "cvr": 0.0,
+        "source": "https://merchant.joom.com/panel/products/6aca4f1773f58001bf6ce79c"
+      },
+      {
+        "product_id": "6aa94a9728d88701d18e029f",
+        "name": "Blue Lock童装T恤",
+        "purchases": 0,
+        "sales_units": 0,
+        "impressions": 40,
+        "clicks": 8,
+        "carts": 5,
+        "ctr": 0.2,
+        "cvr": 0.0,
+        "source": "https://merchant.joom.com/panel/products/6aa94a9728d88701d18e029f"
+      }
+    ]
+  },
+  "advertising": {
+    "days28": {
+      "source": "https://merchant.joom.com/panel/ads/campaigns?limit=100&orderBy=acos&order=asc",
+      "window_start": "2026-11-02",
+      "window_end": "2026-11-29",
+      "platform_timezone": "UTC+03:00",
+      "captured_at": "2026-11-30T00:16:02.336Z",
+      "data_updated_at": "2026-11-29T03:37:44+03:00",
+      "currency": "USD",
+      "completeness": "全70行加载；标签包含11/29但单日全零，统计更新滞后；不认定11/29真实无消耗。此前广告导出边界异常尚未解决，本轮未重新下载核边界",
+      "displayed_metrics": {
+        "impressions": 130492,
+        "clicks": 3161,
+        "carts": 584,
+        "purchases": 159,
+        "pogs_usd": 987.3,
+        "spend_usd": 159.83,
+        "acos": 0.1618859515851312
+      },
+      "effective_complete_metrics": null,
+      "incomplete_reason": "窗口包含11/29，该单日仍显示全零且统计更新时间滞后，汇总仅为页面显示值。"
+    },
+    "days7": {
+      "source": "https://merchant.joom.com/panel/ads/campaigns?limit=100&orderBy=acos&order=asc",
+      "window_start": "2026-11-23",
+      "window_end": "2026-11-29",
+      "platform_timezone": "UTC+03:00",
+      "captured_at": "2026-11-30T00:16:26.577Z",
+      "data_updated_at": "2026-11-29T03:37:44+03:00",
+      "currency": "USD",
+      "completeness": "全70行加载；标签包含11/29但单日全零，统计更新滞后；不认定11/29真实无消耗。此前广告导出边界异常尚未解决，本轮未重新下载核边界",
+      "displayed_metrics": {
+        "impressions": 40112,
+        "clicks": 968,
+        "carts": 162,
+        "purchases": 58,
+        "pogs_usd": 345.58,
+        "spend_usd": 38.76,
+        "acos": 0.11215926847618496
+      },
+      "effective_complete_metrics": null,
+      "incomplete_reason": "窗口包含11/29，该单日仍显示全零且统计更新时间滞后，汇总仅为页面显示值。"
+    },
+    "label_1128": {
+      "source": "https://merchant.joom.com/panel/ads/campaigns?limit=100&orderBy=acos&order=asc",
+      "window_start": "2026-11-28",
+      "window_end": "2026-11-28",
+      "platform_timezone": "UTC+03:00",
+      "captured_at": "2026-11-30T00:17:50.226Z",
+      "data_updated_at": "2026-11-29T03:37:44+03:00",
+      "currency": "USD",
+      "completeness": "全70行加载；标签包含11/29但单日全零，统计更新滞后；不认定11/29真实无消耗。此前广告导出边界异常尚未解决，本轮未重新下载核边界",
+      "displayed_metrics": {
+        "impressions": 7066,
+        "clicks": 146,
+        "carts": 32,
+        "purchases": 4,
+        "pogs_usd": 17.47,
+        "spend_usd": 4.27,
+        "acos": 0.24441900400686892
+      },
+      "effective_complete_metrics": {
+        "impressions": 7066,
+        "clicks": 146,
+        "carts": 32,
+        "purchases": 4,
+        "pogs_usd": 17.47,
+        "spend_usd": 4.27,
+        "acos": 0.24441900400686892
+      }
+    },
+    "label_1129": {
+      "source": "https://merchant.joom.com/panel/ads/campaigns?limit=100&orderBy=acos&order=asc",
+      "window_start": "2026-11-29",
+      "window_end": "2026-11-29",
+      "platform_timezone": "UTC+03:00",
+      "captured_at": "2026-11-30T00:17:20.717Z",
+      "data_updated_at": "2026-11-29T03:37:44+03:00",
+      "currency": "USD",
+      "completeness": "全70行加载；标签包含11/29但单日全零，统计更新滞后；不认定11/29真实无消耗。此前广告导出边界异常尚未解决，本轮未重新下载核边界",
+      "displayed_metrics": {
+        "impressions": 0,
+        "clicks": 0,
+        "carts": 0,
+        "purchases": 0,
+        "pogs_usd": 0,
+        "spend_usd": 0,
+        "acos": null
+      },
+      "effective_complete_metrics": null
+    },
+    "focus_campaigns": [
+      {
+        "id": "6b08f2327e92ec00074ee71c",
+        "name": "CPM替代_热销产品_1127",
+        "daily_budget_usd": 5,
+        "products": 1,
+        "enabled": true,
+        "impressions": 0,
+        "clicks": 0,
+        "carts": 0,
+        "purchases": 0,
+        "pogs_usd": 0,
+        "spend_usd": 0,
+        "acos": null,
+        "source": "https://merchant.joom.com/panel/ads/campaigns/6b08f2327e92ec00074ee71c"
+      },
+      {
+        "id": "6b08f77290b25a0007fdbda8",
+        "name": "CPM替代_折扣活动_1127",
+        "daily_budget_usd": 5,
+        "products": 156,
+        "enabled": true,
+        "impressions": 0,
+        "clicks": 0,
+        "carts": 0,
+        "purchases": 0,
+        "pogs_usd": 0,
+        "spend_usd": 0,
+        "acos": null,
+        "source": "https://merchant.joom.com/panel/ads/campaigns/6b08f77290b25a0007fdbda8"
+      },
+      {
+        "id": "6b08f4c2822a8100076cb377",
+        "name": "CPM替代_童装卫衣15pct_1127",
+        "daily_budget_usd": 5,
+        "products": 148,
+        "enabled": true,
+        "impressions": 441,
+        "clicks": 13,
+        "carts": 2,
+        "purchases": 0,
+        "pogs_usd": 0,
+        "spend_usd": 0.28,
+        "acos": null,
+        "source": "https://merchant.joom.com/panel/ads/campaigns/6b08f4c2822a8100076cb377"
+      },
+      {
+        "id": "6b08f574822a8100076cb37a",
+        "name": "CPM替代_蒋卫华二店_1127",
+        "daily_budget_usd": 5,
+        "products": 455,
+        "enabled": true,
+        "impressions": 1284,
+        "clicks": 19,
+        "carts": 1,
+        "purchases": 0,
+        "pogs_usd": 0,
+        "spend_usd": 0.81,
+        "acos": null,
+        "source": "https://merchant.joom.com/panel/ads/campaigns/6b08f574822a8100076cb37a"
+      },
+      {
+        "id": "6b08f5d090b25a0007fdbda6",
+        "name": "CPM替代_童装卫衣_1127",
+        "daily_budget_usd": 5,
+        "products": 137,
+        "enabled": true,
+        "impressions": 180,
+        "clicks": 1,
+        "carts": 0,
+        "purchases": 0,
+        "pogs_usd": 0,
+        "spend_usd": 0.11,
+        "acos": null,
+        "source": "https://merchant.joom.com/panel/ads/campaigns/6b08f5d090b25a0007fdbda6"
+      },
+      {
+        "id": "6b08f6bd0c1d570007035c4c",
+        "name": "CPM替代_原活动1_1127",
+        "daily_budget_usd": 5,
+        "products": 378,
+        "enabled": true,
+        "impressions": 3160,
+        "clicks": 24,
+        "carts": 0,
+        "purchases": 0,
+        "pogs_usd": 0,
+        "spend_usd": 1.34,
+        "acos": null,
+        "source": "https://merchant.joom.com/panel/ads/campaigns/6b08f6bd0c1d570007035c4c"
+      },
+      {
+        "id": "6af7c37f0f93510007f57abc",
+        "name": "cpm5",
+        "daily_budget_usd": 10,
+        "products": 49,
+        "enabled": true,
+        "impressions": 943,
+        "clicks": 36,
+        "carts": 11,
+        "purchases": 4,
+        "pogs_usd": 15.96,
+        "spend_usd": 0.51,
+        "acos": 0.03195488721804511,
+        "source": "https://merchant.joom.com/panel/ads/campaigns/6af7c37f0f93510007f57abc"
+      },
+      {
+        "id": "6b03f1779a6f27000701c40c",
+        "name": "拆分_尝试2_01_1123",
+        "daily_budget_usd": 5,
+        "products": 50,
+        "enabled": true,
+        "impressions": 1517,
+        "clicks": 55,
+        "carts": 12,
+        "purchases": 4,
+        "pogs_usd": 20,
+        "spend_usd": 0.96,
+        "acos": 0.048,
+        "source": "https://merchant.joom.com/panel/ads/campaigns/6b03f1779a6f27000701c40c"
+      },
+      {
+        "id": "6afb168119acb0000753ec7d",
+        "name": "CPM_50商品_04",
+        "daily_budget_usd": 10,
+        "products": 50,
+        "enabled": true,
+        "impressions": 1629,
+        "clicks": 29,
+        "carts": 11,
+        "purchases": 3,
+        "pogs_usd": 11.97,
+        "spend_usd": 1,
+        "acos": 0.0835421888053467,
+        "source": "https://merchant.joom.com/panel/ads/campaigns/6afb168119acb0000753ec7d"
+      },
+      {
+        "id": "6b03f035deaaaf0007e18f8a",
+        "name": "拆分_尝试1_01_1123",
+        "daily_budget_usd": 5,
+        "products": 50,
+        "enabled": true,
+        "impressions": 2791,
+        "clicks": 71,
+        "carts": 9,
+        "purchases": 2,
+        "pogs_usd": 15,
+        "spend_usd": 1.78,
+        "acos": 0.11866666666666667,
+        "source": "https://merchant.joom.com/panel/ads/campaigns/6b03f035deaaaf0007e18f8a"
+      },
+      {
+        "id": "6af7c2a5822a8100076caff6",
+        "name": "cpm2",
+        "daily_budget_usd": 10,
+        "products": 49,
+        "enabled": true,
+        "impressions": 7269,
+        "clicks": 141,
+        "carts": 28,
+        "purchases": 8,
+        "pogs_usd": 31.89,
+        "spend_usd": 3.94,
+        "acos": 0.12354970210097209,
+        "source": "https://merchant.joom.com/panel/ads/campaigns/6af7c2a5822a8100076caff6"
+      },
+      {
+        "id": "6afb186418ef9e0007cf39da",
+        "name": "CPM_50商品_06",
+        "daily_budget_usd": 10,
+        "products": 50,
+        "enabled": true,
+        "impressions": 2874,
+        "clicks": 40,
+        "carts": 4,
+        "purchases": 1,
+        "pogs_usd": 4.5,
+        "spend_usd": 1.63,
+        "acos": 0.3622222222222222,
+        "source": "https://merchant.joom.com/panel/ads/campaigns/6afb186418ef9e0007cf39da"
+      }
+    ],
+    "groups": {
+      "active_count": 61,
+      "disabled_count": 9,
+      "split29": {
+        "impressions": 7946,
+        "clicks": 179,
+        "carts": 32,
+        "purchases": 9,
+        "pogs_usd": 59.99,
+        "spend_usd": 4.83,
+        "acos": 0.08051341890315053
+      },
+      "new_cpm6": {
+        "impressions": 5065,
+        "clicks": 57,
+        "carts": 3,
+        "purchases": 0,
+        "pogs_usd": 0,
+        "spend_usd": 2.54,
+        "acos": null
+      },
+      "currently_enabled7": {
+        "impressions": 35023,
+        "clicks": 779,
+        "carts": 130,
+        "purchases": 39,
+        "pogs_usd": 201.17,
+        "spend_usd": 19.74,
+        "acos": 0.09812596311577272
+      },
+      "currently_disabled_history7": {
+        "impressions": 5089,
+        "clicks": 189,
+        "carts": 32,
+        "purchases": 19,
+        "pogs_usd": 144.41,
+        "spend_usd": 19.02,
+        "acos": 0.1317083304480299
+      },
+      "note": "按当前开关拆分历史窗口，不能当切换前后效果对照；关闭活动仍有历史归因和费用"
+    },
+    "focus_products": [
+      {
+        "product_id": "6aaa83a2fb5605019bbfb9c9",
+        "campaign_id": "6b08f574822a8100076cb37a",
+        "bid_cpm_usd": 0.65,
+        "window_start": "2026-11-02",
+        "window_end": "2026-11-29",
+        "captured_at": null,
+        "data_updated_at": "2026-11-29T04:14:45+03:00",
+        "source": "https://merchant.joom.com/panel/ads/campaigns/6b08f574822a8100076cb37a",
+        "platform_timezone": "UTC+03:00",
+        "currency": "USD",
+        "completeness": "全量明细455/378条；指标仍与昨天一致，不能评价11/29修复后表现",
+        "impressions": 116,
+        "clicks": 2,
+        "carts": 1,
+        "purchases": 0,
+        "pogs_usd": 0,
+        "spend_usd": 0.07,
+        "acos": null,
+        "capture_interval_utc": [
+          "2026-11-30T00:17:50Z",
+          "2026-11-30T00:18:48Z"
+        ]
+      },
+      {
+        "product_id": "6a868a318809ae01f99f4373",
+        "campaign_id": "6b08f6bd0c1d570007035c4c",
+        "bid_cpm_usd": 0.65,
+        "window_start": "2026-11-02",
+        "window_end": "2026-11-29",
+        "captured_at": null,
+        "data_updated_at": "2026-11-29T04:14:45+03:00",
+        "source": "https://merchant.joom.com/panel/ads/campaigns/6b08f6bd0c1d570007035c4c",
+        "platform_timezone": "UTC+03:00",
+        "currency": "USD",
+        "completeness": "全量明细455/378条；指标仍与昨天一致，不能评价11/29修复后表现",
+        "impressions": 2487,
+        "clicks": 16,
+        "carts": 0,
+        "purchases": 0,
+        "pogs_usd": 0,
+        "spend_usd": 0.93,
+        "acos": null,
+        "capture_interval_utc": [
+          "2026-11-30T00:17:50Z",
+          "2026-11-30T00:18:48Z"
+        ]
+      }
+    ]
+  },
+  "fulfillment": {
+    "source": "https://merchant.joom.com/panel/orders",
+    "window_start": null,
+    "window_end": null,
+    "platform_timezone": "UTC+03:00",
+    "captured_at": "2026-11-30T00:17:20.734Z",
+    "data_updated_at": null,
+    "currency": "USD",
+    "completeness": "100条待上网全部读取；34待处理+66已创建面单；即将取消1为账户提示，未取得逐行风险标识",
+    "pending": 34,
+    "label_created": 66,
+    "awaiting_tracking": 100,
+    "near_cancellation": 1,
+    "rolling7_orders": 176,
+    "previous7_orders": 117,
+    "rolling7_cancelled": 2,
+    "previous7_cancelled": 0,
+    "oldest": [
+      {
+        "order_id": "26LW5963",
+        "country": "英国",
+        "remaining_hours": 56,
+        "status": "已创建面单",
+        "source": "https://merchant.joom.com/panel/orders/26LW5963"
+      },
+      {
+        "order_id": "9DP855YD",
+        "country": "希腊",
+        "remaining_hours": 74,
+        "status": "已创建面单",
+        "source": "https://merchant.joom.com/panel/orders/9DP855YD"
+      },
+      {
+        "order_id": "7X4G3E5Q",
+        "country": "挪威",
+        "remaining_hours": 121,
+        "status": "已创建面单",
+        "source": "https://merchant.joom.com/panel/orders/7X4G3E5Q"
+      },
+      {
+        "order_id": "7X4G7P4Q",
+        "country": "英国",
+        "remaining_hours": 126,
+        "status": "已创建面单",
+        "source": "https://merchant.joom.com/panel/orders/7X4G7P4Q"
+      },
+      {
+        "order_id": "7X4G5GJ5",
+        "country": "英国",
+        "remaining_hours": 127,
+        "status": "已创建面单",
+        "source": "https://merchant.joom.com/panel/orders/7X4G5GJ5"
+      }
+    ],
+    "detail_evidence": {
+      "order_id": "26LW5963",
+      "source": "https://merchant.joom.com/panel/orders/26LW5963",
+      "remaining_text": "56小时",
+      "promise": "2天",
+      "shop": "jwh second",
+      "note": "未自动标记发货；需核实真实交运和扫描。不能只凭账户即将取消1把它认定为该订单的逐行标签。"
+    }
+  },
+  "catalog": {
+    "source": "https://merchant.joom.com/panel/",
+    "window_start": null,
+    "window_end": null,
+    "platform_timezone": "UTC+03:00",
+    "captured_at": "2026-11-30T00:19:05.154Z",
+    "data_updated_at": null,
+    "currency": "USD",
+    "completeness": "主页计数；限制及待优化不互斥，不相加",
+    "active_products": 3515,
+    "restricted_products": 2751,
+    "needs_improvement": 2347,
+    "out_of_stock_products": 0
+  },
+  "refunds": {
+    "source": "https://merchant.joom.com/panel/analytics/refunds",
+    "window_start": "2026-10-04",
+    "window_end": "2026-11-28",
+    "platform_timezone": "UTC+03:00",
+    "captured_at": null,
+    "data_updated_at": "2026-11-29T13:01:56+03:00",
+    "currency": "USD",
+    "completeness": "本轮重新读取滚动56天；非官方质量问题指标；时间为采集区间近似值，见capture_interval_utc",
+    "capture_interval_utc": [
+      "2026-11-30T00:18:47Z",
+      "2026-11-30T00:19:05Z"
+    ],
+    "stores": [
+      {
+        "store": "Nineteen Wear",
+        "approved": 441,
+        "approved_gmv_usd": 2181.43,
+        "refunded": 18,
+        "refunded_gmv_usd": 84.86,
+        "refund_rate": 0.04081632653061224
+      },
+      {
+        "store": "jwh second",
+        "approved": 163,
+        "approved_gmv_usd": 1192.82,
+        "refunded": 5,
+        "refunded_gmv_usd": 39.98,
+        "refund_rate": 0.03067484662576687
+      },
+      {
+        "store": "jh",
+        "approved": 28,
+        "approved_gmv_usd": 329,
+        "refunded": 1,
+        "refunded_gmv_usd": 10,
+        "refund_rate": 0.03571428571428571
+      }
+    ]
+  },
+  "live_verification": [
+    {
+      "product_id": "6aaa83a2fb5605019bbfb9c9",
+      "captured_at": "2026-11-30T00:18:32.486Z",
+      "active_published": "2026-11-29",
+      "variant_count": 210,
+      "price_usd": 20,
+      "weight_kg": 0.5,
+      "source": "https://merchant.joom.com/panel/products/6aaa83a2fb5605019bbfb9c9/active"
+    },
+    {
+      "product_id": "6a8e23a397c06c01c9e13f08",
+      "captured_at": "2026-11-30T00:18:47.960Z",
+      "active_published": "2026-11-29",
+      "gallery_count": 5,
+      "source": "https://merchant.joom.com/panel/products/6a8e23a397c06c01c9e13f08/active"
+    },
+    {
+      "product_id": "6a8ea4c5f788ec01b9bdd504",
+      "captured_at": "2026-11-30T00:18:48.022Z",
+      "active_published": "2026-11-29",
+      "washing_care": "Do not tumble dry; Machine wash at temperatures below 30°C",
+      "source": "https://merchant.joom.com/panel/products/6a8ea4c5f788ec01b9bdd504/active"
+    },
+    {
+      "product_id": "6aad547abaf5a401f56aeddf",
+      "captured_at": "2026-11-30T00:19:24.954Z",
+      "edit_diagnosis": [
+        "照片无效，所有国家",
+        "丹麦本地法规限制"
+      ],
+      "final_category": "Hoodies & Sweatshirts (kids unisex)",
+      "recommended_category": "T-Shirts (kids unisex)",
+      "active_published": "2026-11-26",
+      "active_valid_until": "2026-12-28",
+      "active_capture_interval_utc": [
+        "2026-11-30T00:19:24Z",
+        "2026-11-30T00:19:38Z"
+      ],
+      "source": "https://merchant.joom.com/panel/products/6aad547abaf5a401f56aeddf"
+    }
+  ],
+  "recommendations": [
+    {
+      "recommendation_id": "joom-fulfillment-20261127",
+      "recorded_at": "2026-11-30T08:47:54.501482+08:00",
+      "event_type": "user_requested_joom_readonly_followup",
+      "priority": "P1",
+      "status": "待确认",
+      "business_changes": false,
+      "before": {
+        "awaiting_tracking": 67,
+        "label_created": 33,
+        "near_cancel": 0,
+        "oldest_hours": 77
+      },
+      "after": {
+        "awaiting_tracking": 100,
+        "label_created": 66,
+        "near_cancel": 1,
+        "oldest_hours": 56
+      },
+      "suggestion": "今天先确认26LW5963、9DP855YD真实交运与物流扫描，按剩余小时处理其余订单；不要仅打印面单即视作上网。",
+      "review_condition": "今日核查；下一次比较具体订单状态而非只看总量",
+      "rule_ids": [
+        "S28",
+        "S33",
+        "S34"
+      ],
+      "rule_verified_on": "2026-11-26",
+      "rule_scope": "Joom中国卖家服装；逐商品及目的国适用",
+      "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-30/084754-Joom复查.json"
+    },
+    {
+      "recommendation_id": "joom-cr7-price-weight-20261129",
+      "recorded_at": "2026-11-30T08:47:54.501482+08:00",
+      "event_type": "user_requested_joom_readonly_followup",
+      "priority": "P2",
+      "status": "观察中",
+      "business_changes": false,
+      "before": {
+        "price_usd": 20,
+        "weight_kg": 0.5
+      },
+      "after": {
+        "price_usd": 20,
+        "weight_kg": 0.5,
+        "verified_variants": 210
+      },
+      "suggestion": "保持价格重量及广告竞价0.65/活动预算5美元，核重点国家真实结账价与配送；不将滚动6购买认定为20美元新价成绩。",
+      "review_condition": "12/2检查3完整日、12/6检查7日；有新价订单后按实际折扣/佣金核贡献利润",
+      "rule_ids": [
+        "S10",
+        "S20",
+        "S23"
+      ],
+      "rule_verified_on": "2026-11-26",
+      "rule_scope": "Joom中国卖家服装；逐商品及目的国适用",
+      "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-30/084754-Joom复查.json"
+    },
+    {
+      "recommendation_id": "joom-neymar-gallery-6a8e23a397c06c01c9e13f08",
+      "recorded_at": "2026-11-30T08:47:54.501482+08:00",
+      "event_type": "user_requested_joom_readonly_followup",
+      "priority": "P2",
+      "status": "观察中",
+      "business_changes": false,
+      "before": {
+        "gallery_count": 5,
+        "active_published": "2026-11-29"
+      },
+      "after": {
+        "gallery_count": 5,
+        "active_published": "2026-11-29",
+        "rolling7_purchases": 1
+      },
+      "suggestion": "维持相册，不重复优化；滚动7天1购买不能证明由修复造成。",
+      "review_condition": "12/2看3日，12/6看7日及售后",
+      "rule_ids": [
+        "S04",
+        "S06",
+        "S12"
+      ],
+      "rule_verified_on": "2026-11-26",
+      "rule_scope": "Joom中国卖家服装；逐商品及目的国适用",
+      "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-30/084754-Joom复查.json"
+    },
+    {
+      "recommendation_id": "joom-bellingham-care-conflict-6a8ea4c5f788ec01b9bdd504",
+      "recorded_at": "2026-11-30T08:47:54.501482+08:00",
+      "event_type": "user_requested_joom_readonly_followup",
+      "priority": "P2",
+      "status": "观察中",
+      "business_changes": false,
+      "before": {
+        "rolling7_clicks": 32,
+        "rolling7_carts": 9,
+        "purchases": 0
+      },
+      "after": {
+        "rolling7_clicks": 34,
+        "rolling7_carts": 8,
+        "purchases": 0,
+        "care_verified": true
+      },
+      "suggestion": "保留已修洗护说明和现有投放；当前两窗口不同，不能相减得新增点击或丢失加购。",
+      "review_condition": "12/2和12/6复查生效后窗口；归因成熟且修复后再20新点击无购买再讨论降竞价",
+      "rule_ids": [
+        "S03",
+        "S06",
+        "S20"
+      ],
+      "rule_verified_on": "2026-11-26",
+      "rule_scope": "Joom中国卖家服装；逐商品及目的国适用",
+      "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-30/084754-Joom复查.json"
+    },
+    {
+      "recommendation_id": "joom-tee-category-6aad547abaf5a401f56aeddf",
+      "recorded_at": "2026-11-30T08:47:54.501482+08:00",
+      "event_type": "user_requested_joom_readonly_followup",
+      "priority": "P1",
+      "status": "待确认",
+      "business_changes": false,
+      "before": null,
+      "after": {
+        "edit_photo_error": "all countries",
+        "active_valid_until": "2026-12-28"
+      },
+      "suggestion": "等待真实短袖原图或可验证供应链接后再修图并提交正确类目；不能把编辑错误概括为全球停售。",
+      "review_condition": "收到真实素材后处理；审核及在售生效分别核实",
+      "rule_ids": [
+        "S02",
+        "S03",
+        "S04",
+        "S10",
+        "S12"
+      ],
+      "rule_verified_on": "2026-11-26",
+      "rule_scope": "Joom中国卖家服装；逐商品及目的国适用",
+      "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-30/084754-Joom复查.json"
+    },
+    {
+      "recommendation_id": "joom-cart-new-candidates-20261129",
+      "recorded_at": "2026-11-30T08:47:54.501482+08:00",
+      "event_type": "user_requested_joom_readonly_followup",
+      "priority": "P2",
+      "status": "待确认",
+      "business_changes": false,
+      "before": null,
+      "after": {
+        "letter_hoodie": [
+          37,
+          7,
+          0
+        ],
+        "huntrix": [
+          18,
+          6,
+          0
+        ],
+        "bellingham": [
+          34,
+          8,
+          0
+        ]
+      },
+      "suggestion": "优先检查字母童装卫衣、Huntrix的实测尺码、变型图、到手运费与时效；高销量Carhartt、AllSaints、NBHD、Paul Frank、Deftones先保持。",
+      "review_condition": "先查明确问题，不重复改刚生效款；未知面料和尺寸不猜填",
+      "rule_ids": [
+        "S03",
+        "S04",
+        "S06",
+        "S16"
+      ],
+      "rule_verified_on": "2026-11-26",
+      "rule_scope": "Joom中国卖家服装；逐商品及目的国适用",
+      "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-30/084754-Joom复查.json"
+    },
+    {
+      "recommendation_id": "joom-country-fr-ru-20261127",
+      "recorded_at": "2026-11-30T08:47:54.501482+08:00",
+      "event_type": "user_requested_joom_readonly_followup",
+      "priority": "P2",
+      "status": "待确认",
+      "business_changes": false,
+      "before": null,
+      "after": {
+        "UK": [
+          289,
+          44
+        ],
+        "FR": [
+          179,
+          10
+        ],
+        "RU": [
+          165,
+          0
+        ],
+        "UZ": [
+          105,
+          0
+        ]
+      },
+      "suggestion": "优先保障英国已有成交SKU的供给和履约；法国、德国、荷兰继续观察。俄罗斯、乌兹别克斯坦先核结账与可售，不判审美。",
+      "review_condition": "国家子行不完整，没有国家加购；7日同窗口复查",
+      "rule_ids": [
+        "S03",
+        "S06",
+        "S16",
+        "S21"
+      ],
+      "rule_verified_on": "2026-11-26",
+      "rule_scope": "Joom中国卖家服装；逐商品及目的国适用",
+      "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-30/084754-Joom复查.json"
+    },
+    {
+      "recommendation_id": "joom-split-groups-observe-20261123",
+      "recorded_at": "2026-11-30T08:47:54.501482+08:00",
+      "event_type": "user_requested_joom_readonly_followup",
+      "priority": "P2",
+      "status": "观察中",
+      "business_changes": false,
+      "before": {
+        "daily_budget_each_usd": 5
+      },
+      "after": {
+        "daily_budget_each_usd": 5,
+        "groups": 29,
+        "acos": 0.08051341890315053
+      },
+      "suggestion": "29组维持每组5美元；06活动不加预算、不整组暂停；两组零曝光先查可售和资格。",
+      "review_condition": "统计完整更新后复查；单日4购买ACOS24.44%不足以整店停投",
+      "rule_ids": [
+        "S18",
+        "S19",
+        "S20",
+        "S21"
+      ],
+      "rule_verified_on": "2026-11-26",
+      "rule_scope": "Joom中国卖家服装；逐商品及目的国适用",
+      "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-30/084754-Joom复查.json"
+    },
+    {
+      "recommendation_id": "joom-new-original1-4373-observe-20261129",
+      "recorded_at": "2026-11-30T08:47:54.501482+08:00",
+      "event_type": "user_requested_joom_readonly_followup",
+      "priority": "P2",
+      "status": "观察中",
+      "business_changes": false,
+      "before": {
+        "bid_cpm_usd": 0.65
+      },
+      "after": {
+        "bid_cpm_usd": 0.65,
+        "detail_clicks": 16,
+        "detail_carts": 0,
+        "detail_purchases": 0
+      },
+      "suggestion": "不根据尚未更新的修复前明细立即降价；保持0.65，不重复从cpm2移出。",
+      "review_condition": "12/1及数据更新后看修复后新增20点击、归因成熟再讨论0.60",
+      "rule_ids": [
+        "S19",
+        "S20"
+      ],
+      "rule_verified_on": "2026-11-26",
+      "rule_scope": "Joom中国卖家服装；逐商品及目的国适用",
+      "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-30/084754-Joom复查.json"
+    },
+    {
+      "recommendation_id": "joom-refunds-review-20261127",
+      "recorded_at": "2026-11-30T08:47:54.501482+08:00",
+      "event_type": "user_requested_joom_readonly_followup",
+      "priority": "P2",
+      "status": "待确认",
+      "business_changes": false,
+      "before": null,
+      "after": {
+        "main": [
+          18,
+          441
+        ],
+        "second": [
+          5,
+          163
+        ],
+        "jh": [
+          1,
+          28
+        ]
+      },
+      "suggestion": "按订单核退款和评价原因；滚动退款数下降可能来自窗口移出，不宣布质量改善。",
+      "review_condition": "1–3日核原因与账单；不跨期冲减广告POGS",
+      "rule_ids": [
+        "S27",
+        "S28",
+        "S29"
+      ],
+      "rule_verified_on": "2026-11-26",
+      "rule_scope": "Joom中国卖家服装；逐商品及目的国适用",
+      "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-30/084754-Joom复查.json"
+    }
+  ],
+  "missing": [
+    "11/29完整有效广告表现；11/30实时表现",
+    "国家加购和完整国家子行",
+    "目的国真实结账运费/税费及配送报价",
+    "新价20美元订单实收与实际额外扣款",
+    "全部历史优化商品逐件审核及优化后完整3/7日效果",
+    "店铺评分/官方健康详情本轮未重读，未将昨日值当新值"
+  ],
+  "notes": [
+    "广告明细与账户统计更新时间不同，不直接相减作当天新增量",
+    "商品11/23–29、店铺11/22–28及实时订单窗口不同",
+    "所有零归因销售ACOS为null；总ACOS按金额加总计算",
+    "本轮没有净利润或新保本ACOS结论；不改用户已确认成本、广告开关、预算和竞价",
+    "昨日5款Label/3款洗护执行保留历史事实；本轮未逐一重核，不因待优化计数增加推断该修复失败"
+  ]
+}

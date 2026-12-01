@@ -1,0 +1,81 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0HQ7DB3GC",
+  "sourceProductId": "B0HQ7DB3GC",
+  "title": "adidas Spain 26 Away Winners Football Shirt for Men and Women, Cream White",
+  "description": "The adidas Spain 26 Away Winners football shirt for men and women is a tribute to the cultural heritage and literary tradition of the country. Show your support on and off the court. The jersey made of 100% polyester interlock has a crew neck and a slim fit. adidas Climacool technology wicks away moisture and helps you stay cool and dry during intense play. The Trefoil logo completes the model. It weighs 0.14 kg.",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41ckwGQsS%2BL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F318BjtLI-3L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+  ],
+  "videos": [],
+  "price": {
+    "value": 169.92,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0HQ7H7YZN",
+      "options": {
+        "Size": "XS"
+      },
+      "price": 169.92
+    },
+    {
+      "sourceSkuId": "B0HQ7GHWV1",
+      "options": {
+        "Size": "XL"
+      },
+      "price": 169.92
+    },
+    {
+      "sourceSkuId": "B0HQ7FB7JQ",
+      "options": {
+        "Size": "XXL"
+      },
+      "price": 169.92
+    },
+    {
+      "sourceSkuId": "B0HQ7DB3GC",
+      "options": {
+        "Size": "M"
+      },
+      "price": 169.92,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41ckwGQsS%2BL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    },
+    {
+      "sourceSkuId": "B0HQ7LZWB8",
+      "options": {
+        "Size": "L"
+      },
+      "price": 169.92
+    },
+    {
+      "sourceSkuId": "B0HQ7HKRY5",
+      "options": {
+        "Size": "S"
+      },
+      "price": 169.92
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "3 Nov 2026",
+    "Manufacturer ": "adidas",
+    "ASIN ": "B0HQK6C4XG",
+    "Item model number ": "KF4413",
+    "Department ": "Unisex",
+    "Best Sellers Rank": "33,216 in Sports & Outdoors (See Top 100 in Sports & Outdoors) 21 in Men's Sports Fan Jerseys"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/31nF9BtaEpL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/41ckwGQsS+L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/217jYD73rtL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/318BjtLI-3L._AC_SL1500_.jpg"
+    },
+    "variantCount": 6,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "3074178963464095"
+}

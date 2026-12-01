@@ -1,0 +1,60 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B07DG3DB32",
+  "sourceProductId": "B07DG3DB32",
+  "title": "Puma Children's BVB Stadium Graphic Jersey Jr with Sponsor Logo",
+  "description": "Leidenschaft hautnah! Im bequemen und schicken PUMA BVB Stadium Jersey Jr zeigst du, für wen dein Herz schlägt. Das Produkt wird von den Profis vor dem Anpfiff getragen und ist für Höchstleistungen auf dem Spielfeld genauso wie für Höchstleistungen in Style-Fragen entwickelt worden. Die PUMA dryCELL Technologie und die Einsätze zur verbesserten Luftzirkulation sorgen immer für ein angenehm trockenes und kühles Tragegefühl.",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2FA14gHsCdXPL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91ZrlRoAm6L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+  ],
+  "videos": [],
+  "price": {
+    "value": 29.09,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B07DG3DJ27",
+      "options": {
+        "Size": "164",
+        "Color": "Cyber Yellow-cyber Yellow"
+      },
+      "price": 29.09
+    },
+    {
+      "sourceSkuId": "B07DG3DB32",
+      "options": {
+        "Size": "140",
+        "Color": "Cyber Yellow-cyber Yellow"
+      },
+      "price": 29.09,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2FA14gHsCdXPL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "17 Oct 2018",
+    "Manufacturer ": "PUMA",
+    "ASIN ": "B07JHL9W27",
+    "Item model number ": "754542",
+    "Department ": "Unisex Kids",
+    "Best Sellers Rank": "74,547 in Fashion (See Top 100 in Fashion) 99 in Boys' Football Training Shirts",
+    "Customer reviews": "4.6 4.6 out of 5 stars (15) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "store": {
+    "name": "PUMA",
+    "url": "https://www.amazon.de/-/en/stores/PUMASchuheKleidungAccessoires/page/93F31D11-0CCD-4246-B0C3-406A6874ED29?lp_asin=B07DG3DB32&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/51ZTJVzYJoL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/A14gHsCdXPL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51dQpwpCOVL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/91ZrlRoAm6L._AC_SL1500_.jpg"
+    },
+    "variantCount": 2,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "8843248311602332"
+}

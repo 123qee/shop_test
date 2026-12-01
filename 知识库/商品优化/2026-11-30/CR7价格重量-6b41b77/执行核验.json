@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Asia/Shanghai",
+  "product_id": "6aaa9da23f35da0146b41b77",
+  "product_sku": "1005012279287661",
+  "title": "Kids' CR7 Graphic Hoodie and Pants Set, 2 Pieces",
+  "store": "jwh second",
+  "changes": {
+    "price_usd_without_vat": {
+      "before": 9.99,
+      "after": 20
+    },
+    "shipping_weight_kg": {
+      "before": 0.28,
+      "after": 0.5
+    }
+  },
+  "method": "Joom官方批量编辑CSV，仅Product SKU、Variant SKU、Price (without VAT)、Shipping Weight (kg)四列",
+  "job_id": "6b0cde35e0e936fa363c5690",
+  "job_result": "已成功上传203个记录",
+  "verification": {
+    "before_variants": 203,
+    "edit_variants": 203,
+    "active_variants": 203,
+    "active_price_20_count": 203,
+    "active_weight_500g_count": 203,
+    "sku_set_unchanged": true,
+    "inventory_999_count": 203,
+    "dimensions_10x10x2cm_count": 203
+  },
+  "active_url": "https://merchant.joom.com/panel/products/6aaa9da23f35da0146b41b77/active",
+  "status": "全部203个规格修改成功且在售版本已核验"
+}

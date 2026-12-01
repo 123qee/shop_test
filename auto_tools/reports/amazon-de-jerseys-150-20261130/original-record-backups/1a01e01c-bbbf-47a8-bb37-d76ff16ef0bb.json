@@ -1,0 +1,596 @@
+{
+  "id": "1a01e01c-bbbf-47a8-bb37-d76ff16ef0bb",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B08YRKSC1W",
+    "sourceProductId": "B08YRKSC1W",
+    "title": "Joma Men's Toletum III Vest",
+    "description": "Joma Toletum III T-Shirt for Men",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61X6axFNt-L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41QSjVpNxGL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41H6plVeVaL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71ZbCqwUEyL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71rkCkAmvDL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41Fe-VofPHL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31JzTP8S1XL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41FQF0EnoIL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31vWpuMXS1L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 16.54,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B08YR98NCR",
+        "options": {
+          "Size": "L",
+          "Color": "Royal"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRHPLKB",
+        "options": {
+          "Size": "4XS",
+          "Color": "Navy"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRCRT2F",
+        "options": {
+          "Size": "4XS",
+          "Color": "Red"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRF3Q1B",
+        "options": {
+          "Size": "S",
+          "Color": "Black"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRSHSV2",
+        "options": {
+          "Size": "XL",
+          "Color": "Royal"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YR6XDY2",
+        "options": {
+          "Size": "XXL",
+          "Color": "Black"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YR1NF7D",
+        "options": {
+          "Size": "L",
+          "Color": "Navy"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YR1KYJH",
+        "options": {
+          "Size": "XL",
+          "Color": "Black"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YR1WRM4",
+        "options": {
+          "Size": "S",
+          "Color": "Yellow"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRG6KZ6",
+        "options": {
+          "Size": "M",
+          "Color": "White"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRDZZKT",
+        "options": {
+          "Size": "XS",
+          "Color": "Green"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRD965R",
+        "options": {
+          "Size": "XXL",
+          "Color": "Royal"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YR7C317",
+        "options": {
+          "Size": "M",
+          "Color": "Red"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRDQX5Z",
+        "options": {
+          "Size": "6XS",
+          "Color": "Navy"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YR9S7KF",
+        "options": {
+          "Size": "XS",
+          "Color": "Orange"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YR6MLPF",
+        "options": {
+          "Size": "XL",
+          "Color": "Green"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRNF47N",
+        "options": {
+          "Size": "S",
+          "Color": "Royal"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YR773PD",
+        "options": {
+          "Size": "XXL",
+          "Color": "Burgundy Red"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRKSC1W",
+        "options": {
+          "Size": "L",
+          "Color": "Black"
+        },
+        "price": 16.54,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61X6axFNt-L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B08YR81CNX",
+        "options": {
+          "Size": "6XS",
+          "Color": "Red"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRKRNFZ",
+        "options": {
+          "Size": "M",
+          "Color": "Dark Purple"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRQG2WR",
+        "options": {
+          "Size": "XL",
+          "Color": "Orange"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YR9JBD8",
+        "options": {
+          "Size": "L",
+          "Color": "Dark Purple"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRT6VSV",
+        "options": {
+          "Size": "L",
+          "Color": "Red"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YR9K9ST",
+        "options": {
+          "Size": "XL",
+          "Color": "Red"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRKXTN8",
+        "options": {
+          "Size": "L",
+          "Color": "Yellow"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YR4XYRR",
+        "options": {
+          "Size": "XS",
+          "Color": "Navy"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YR2C65B",
+        "options": {
+          "Size": "6XS",
+          "Color": "Black"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRN1XHK",
+        "options": {
+          "Size": "XXL",
+          "Color": "Navy"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YR54CVP",
+        "options": {
+          "Size": "XS",
+          "Color": "Red"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRDCQ5K",
+        "options": {
+          "Size": "M",
+          "Color": "Burgundy Red"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRD9P5F",
+        "options": {
+          "Size": "XS",
+          "Color": "White"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRB1D5Z",
+        "options": {
+          "Size": "L",
+          "Color": "Orange"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRRY2CF",
+        "options": {
+          "Size": "M",
+          "Color": "Orange"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRM9B36",
+        "options": {
+          "Size": "XS",
+          "Color": "Black"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRHM9DQ",
+        "options": {
+          "Size": "M",
+          "Color": "Royal"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRFCD72",
+        "options": {
+          "Size": "M",
+          "Color": "Black"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRCRCXD",
+        "options": {
+          "Size": "S",
+          "Color": "Red"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRFFX12",
+        "options": {
+          "Size": "S",
+          "Color": "Dark Purple"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YR9LBGR",
+        "options": {
+          "Size": "XL",
+          "Color": "White"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRGL5D4",
+        "options": {
+          "Size": "XL",
+          "Color": "Yellow"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YR59FJB",
+        "options": {
+          "Size": "S",
+          "Color": "Navy"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRB3GZT",
+        "options": {
+          "Size": "S",
+          "Color": "Orange"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YR6RLX6",
+        "options": {
+          "Size": "XXS",
+          "Color": "White"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YR6G3G6",
+        "options": {
+          "Size": "L",
+          "Color": "Green"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRGDYVZ",
+        "options": {
+          "Size": "4XS",
+          "Color": "Royal"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRTJKG8",
+        "options": {
+          "Size": "XXL",
+          "Color": "White"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRBT4TV",
+        "options": {
+          "Size": "XS",
+          "Color": "Royal"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRFCKXL",
+        "options": {
+          "Size": "S",
+          "Color": "Burgundy Red"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRLV46L",
+        "options": {
+          "Size": "M",
+          "Color": "Navy"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRLF7KQ",
+        "options": {
+          "Size": "XL",
+          "Color": "Navy"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRFK2G2",
+        "options": {
+          "Size": "XXL",
+          "Color": "Red"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRNJSNT",
+        "options": {
+          "Size": "M",
+          "Color": "Yellow"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRMPDC7",
+        "options": {
+          "Size": "XXS",
+          "Color": "Red"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRFCM6N",
+        "options": {
+          "Size": "M",
+          "Color": "Green"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YR72BGR",
+        "options": {
+          "Size": "6XS",
+          "Color": "White"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRFKN9B",
+        "options": {
+          "Size": "L",
+          "Color": "Burgundy Red"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRJ8LTW",
+        "options": {
+          "Size": "XL",
+          "Color": "Dark Purple"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRBRCPP",
+        "options": {
+          "Size": "S",
+          "Color": "Green"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YR82WQ4",
+        "options": {
+          "Size": "4XS",
+          "Color": "White"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YR8XQKB",
+        "options": {
+          "Size": "XXS",
+          "Color": "Royal"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRPZ9JR",
+        "options": {
+          "Size": "L",
+          "Color": "White"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YR8N9F1",
+        "options": {
+          "Size": "XL",
+          "Color": "Burgundy Red"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YR1J46M",
+        "options": {
+          "Size": "6XS",
+          "Color": "Royal"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YR9TZPJ",
+        "options": {
+          "Size": "S",
+          "Color": "White"
+        },
+        "price": 16.54
+      },
+      {
+        "sourceSkuId": "B08YRS6C7P",
+        "options": {
+          "Size": "XXS",
+          "Color": "Navy"
+        },
+        "price": 16.54
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "10 May 2022",
+      "Manufacturer ": "Joma",
+      "ASIN ": "B0BTB6BF44",
+      "Item model number ": "101870450",
+      "Department ": "Men's",
+      "Best Sellers Rank": "1,470,985 in Fashion (See Top 100 in Fashion) 8,226 in Men's Activewear Shirts & Tees 46,628 in Men's T-Shirts",
+      "Customer reviews": "4.5 4.5 out of 5 stars (57) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+    },
+    "store": {
+      "name": "Joma",
+      "url": "https://www.amazon.de/-/en/stores/Joma/page/D853ACB1-2DF9-44D4-A563-6B7533611CB9?lp_asin=B08YRKSC1W&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/31+sooZoWqL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61X6axFNt-L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41kgT8jvQML._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71ZbCqwUEyL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41g7aw9Ii+L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71rkCkAmvDL._AC_SL1500_.jpg"
+      },
+      "variantCount": 66,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "2207992283990371"
+  },
+  "grouping": {
+    "groupId": "men-short",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品描述分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-30T05:47:42.226Z",
+  "updatedAt": "2026-11-30T05:47:42.226Z",
+  "joomListings": []
+}

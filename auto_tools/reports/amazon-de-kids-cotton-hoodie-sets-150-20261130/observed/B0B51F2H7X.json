@@ -1,0 +1,61 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0B51F2H7X",
+  "sourceProductId": "B0B51F2H7X",
+  "title": "Sonic Jogging Suit Children's Tracksuit Boys Girls Hoodie and Trousers Set School Nursery Travel Sports Suit 4-12 Years",
+  "description": "Sonic the Hedgehog Boys' Tracksuit Treat your little gamer to stylish comfort with these cool Sonic kids tracksuit sets featuring a vibrant sonic design and blue speckled pants These sets feature long sleeves and cuffed pants to keep the warmth, handy trouser pockets, and an elastic waistband with drawstring for adjustable comfort Improve their comfort wherever they are, this boys tracksuit bottoms and hoodie set is perfect for wearing on the go, playing sports or relaxing at home at the game Looking for boys gifts? These tracksuit sets are ideal as a gift for your son, grandson or nephew for Christmas, birthday or special occasion!",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81UfpflZUZL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://m.media-amazon.com/images/I/91sac-1LUyL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91IjxHm+lCL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91GsJ89DRBL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91B-Sbe5B-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81Huv7jaVLL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 23.19,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0B51F2H7X",
+      "options": {
+        "Size": "9-10 Jahre",
+        "Color": "blue"
+      },
+      "price": 23.19,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81UfpflZUZL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    }
+  ],
+  "attributes": {
+    "Package Dimensions ": "31 x 22 x 6 cm; 513 g",
+    "Date First Available ": "25 Nov 2022",
+    "Manufacturer ": "Cerda",
+    "ASIN ": "B0BNBY5M36",
+    "Item model number ": "1399",
+    "Department ": "Boy's",
+    "Best Sellers Rank": "329,762 in Fashion (See Top 100 in Fashion) 195 in Boys' Tracksuits",
+    "Customer reviews": "4.6 4.6 out of 5 stars (267) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function "
+  },
+  "store": {
+    "name": "Brand: Sonic The Hedgehog",
+    "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Sonic+The+Hedgehog"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/41FlSnxL1BL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81UfpflZUZL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51S+fe8FXfL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/91sac-1LUyL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51ohdtOdqbL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/91IjxHm+lCL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/5159aqRDWIL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/91GsJ89DRBL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51Q9++ohDdL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/91B-Sbe5B-L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51ouhAa7EGL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81Huv7jaVLL._AC_SL1500_.jpg"
+    },
+    "variantCount": 1,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "9550388133829487"
+}

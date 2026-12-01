@@ -1,0 +1,39 @@
+{
+  "workspaceId": "6969cbb6-d8d6-819a-acca-0003570570a2",
+  "parentPageId": "4289cbb6-d8d6-80ba-b757-d1c9c1f1d5b3",
+  "parentPageUrl": "https://app.notion.com/p/4289cbb6d8d680bab757d1c9c1f1d5b3",
+  "databaseId": "4289cbb6-d8d6-8108-978f-cdff22dc9ddc",
+  "dataSourceId": "4289cbb6-d8d6-813a-908b-000b4c30ae05",
+  "dataSourceUrl": "collection://4289cbb6-d8d6-813a-908b-000b4c30ae05",
+  "workflowPageId": "4289cbb6-d8d6-810d-86dc-c8096d0dcb12",
+  "workflowKnowledgeKey": "shop-knowledge-workflow",
+  "migration": {
+    "date": "2026-11-30",
+    "archivePageId": "4289cbb6-d8d6-8108-ac13-cc4ba3f3bfc4",
+    "archivePageUrl": "https://app.notion.com/p/4289cbb6d8d68108ac13cc4ba3f3bfc4",
+    "pageMapPath": "auto_tools/notion-migration/2026-11-30/final-payloads.json",
+    "status": "verified",
+    "sourceFileCount": 2604,
+    "knowledgePageCount": 176,
+    "archiveCount": 17,
+    "cloudIndexFilename": "cloud-migration-index.json",
+    "displayRedactedPages": 3
+  },
+  "knowledgeEntryPoints": {
+    "home": {
+      "sourcePath": "README.md",
+      "pageId": "4289cbb6-d8d6-810c-810c-c051a471fa91",
+      "pageUrl": "https://app.notion.com/p/4289cbb6d8d6810c810cc051a471fa91?pvs=204"
+    },
+    "operatingRules": {
+      "sourcePath": "经营规则.json",
+      "pageId": "4289cbb6-d8d6-817d-86b1-e661b46e6d41",
+      "pageUrl": "https://app.notion.com/p/4289cbb6d8d6817d86b1e661b46e6d41?pvs=204"
+    },
+    "analysisMethod": {
+      "sourcePath": "分析方法.md",
+      "pageId": "4289cbb6-d8d6-811b-96c6-c9ee00a111bf",
+      "pageUrl": "https://app.notion.com/p/4289cbb6d8d6811b96c6c9ee00a111bf?pvs=204"
+    }
+  }
+}

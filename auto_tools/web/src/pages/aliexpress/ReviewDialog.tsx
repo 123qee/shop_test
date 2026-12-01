@@ -6,6 +6,7 @@ import { libraryApi } from './library-api';
 import { LibraryModal, LibraryNotice, dateTime } from './LibraryUi';
 import { charCount } from './library-state';
 import { fieldName, type Material } from './LibraryCards';
+import { brandMatchText } from './infringement-model';
 
 /**
  * 核查即详情：大图逐张查看，全部看过后才能确认；确认后可直接创建。
@@ -90,10 +91,10 @@ export function ReviewDialog({ material, titleMax, createBlock, onClose, onEdit,
         {!approved && total > 0 && <p className={`ax-review-progress${allViewed ? ' done' : ''}`}>{allViewed ? `✓ 已逐张查看全部 ${total} 张` : `已查看 ${viewed.size}/${total} 张 · 可用 ← → 键切换`}</p>}
       </section>
       <aside className="ax-review-side">
-        {matches.length > 0 && <div className="ax-notice error ax-review-matches">
+        {matches.length > 0 && <div className="ax-notice ax-review-matches" data-tone="bad">
           <strong>命中品牌库：</strong>
-          <ul>{matches.map(match => <li key={`${match.brandId}-${match.field}`}>{fieldName(match.field)}：{match.name}（{match.term}）· {match.status === 'blocked' ? '禁用' : '待确认'}</li>)}</ul>
-          <div className="ax-small-actions"><button type="button" className="ax-button warn" onClick={onEdit}>修改素材</button><Link className="ax-text-button" to="/aliexpress/infringement">查看侵权管理 ↗</Link></div>
+          <ul>{matches.map(match => <li key={`${match.brandId}-${match.field}`}>{fieldName(match.field)}：{brandMatchText(match)} ·{match.status === 'blocked' ? '禁用' : '待确认'}</li>)}</ul>
+          <div className="ax-inline-actions"><button type="button" className="ax-button warn small" onClick={onEdit}>修改素材</button><Link className="ax-link" to={`/aliexpress/infringement?brand=${encodeURIComponent(matches[0].brandId)}`}>查看品牌记录 ↗</Link></div>
         </div>}
         <div>
           <h4>逐张检查这些内容</h4>

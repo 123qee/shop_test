@@ -1,0 +1,30 @@
+{
+  "recommendation_id": "joom-fulfillment-20261127",
+  "recorded_at": "2026-11-30T08:47:54.501482+08:00",
+  "event_type": "user_requested_joom_readonly_followup",
+  "priority": "P1",
+  "status": "待确认",
+  "business_changes": false,
+  "before": {
+    "awaiting_tracking": 67,
+    "label_created": 33,
+    "near_cancel": 0,
+    "oldest_hours": 77
+  },
+  "after": {
+    "awaiting_tracking": 100,
+    "label_created": 66,
+    "near_cancel": 1,
+    "oldest_hours": 56
+  },
+  "suggestion": "今天先确认26LW5963、9DP855YD真实交运与物流扫描，按剩余小时处理其余订单；不要仅打印面单即视作上网。",
+  "review_condition": "今日核查；下一次比较具体订单状态而非只看总量",
+  "rule_ids": [
+    "S28",
+    "S33",
+    "S34"
+  ],
+  "rule_verified_on": "2026-11-26",
+  "rule_scope": "Joom中国卖家服装；逐商品及目的国适用",
+  "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-30/084754-Joom复查.json"
+}

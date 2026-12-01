@@ -10,6 +10,7 @@ import {
 } from './product-action-lists';
 import { APP_FEEDBACK_EVENT, type FeedbackDetail } from './feedback';
 import { PlannerIcon } from './pages/planner/PlannerIcon';
+import { useStickyOffset } from './use-sticky-offset';
 
 const SIDEBAR_COLLAPSED_KEY = 'auto_tools.sidebarCollapsed';
 
@@ -34,7 +35,7 @@ function pageMeta(pathname: string) {
   if (pathname === '/joom/publish-list') return ['发布清单', '发布前集中检查，确认后提交到 Joom'];
   if (pathname === '/joom/delete-list') return ['删除清单', '集中复核待删除商品，避免误操作'];
   if (pathname.startsWith('/products/')) return ['编辑商品', '完善商品信息并检查发布准备度'];
-  if (pathname === '/settings') return ['Joom 设置', '店铺、模板和发布配置'];
+  if (pathname === '/settings') return ['Joom 设置', '采集模板、店铺账号、AI 与图床'];
   if (pathname.startsWith('/orders')) return ['订单导出', '多店铺订单按材质拆分，导出 Excel'];
   if (pathname === '/mercadolibre/settings') return ['美客多设置', '应用、卖家账号与刊登模板'];
   if (pathname === '/aliexpress/auto-fill') return ['速卖通自动填充', '查看并维护扩展自动填写的字段和值'];
@@ -51,8 +52,24 @@ export function App() {
   const [sidebarCollapsed, setSidebarCollapsed] = useState(readSidebarCollapsed);
   const [menuOpen, setMenuOpen] = useState(false);
   const menuToggle = useRef<HTMLButtonElement>(null);
+  const navRef = useRef<HTMLElement>(null);
+  const [header, setHeader] = useState<HTMLElement | null>(null);
   const location = useLocation();
   useEffect(() => { setMenuOpen(false); }, [location.key]);
+  // 页面里的吸顶工具栏排在顶部栏下方，不被它挡住。
+  useStickyOffset(header, '--app-header-bottom', 'bottom');
+  // 菜单较长、窗口较矮时，把当前页面的入口滚进菜单可见区域；只滚菜单本身，不动页面。
+  useEffect(() => {
+    const nav = navRef.current;
+    const link = nav?.querySelector<HTMLElement>('.sidebar-link.on');
+    if (!nav || !link) return;
+    const navBox = nav.getBoundingClientRect();
+    const linkBox = link.getBoundingClientRect();
+    if (linkBox.top < navBox.top) nav.scrollTop -= navBox.top - linkBox.top + 12;
+    else if (linkBox.bottom > navBox.bottom) nav.scrollTop += linkBox.bottom - navBox.bottom + 12;
+    if (linkBox.left < navBox.left) nav.scrollLeft -= navBox.left - linkBox.left + 12;
+    else if (linkBox.right > navBox.right) nav.scrollLeft += linkBox.right - navBox.right + 12;
+  }, [location.pathname, sidebarCollapsed]);
   const inMercadoLibre = location.pathname.startsWith('/mercadolibre') || location.pathname.startsWith('/miaoshou');
   // 订单导出按页面里勾选的店铺工作，与「当前店铺」无关，不显示店铺切换器以免误会
   const inOrders = location.pathname.startsWith('/orders');
@@ -145,7 +162,7 @@ export function App() {
           aria-controls="workspace-navigation" aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}>
           {menuOpen ? '收起菜单' : '全部功能'}
         </button>
-        <nav id="workspace-navigation" className="sidebar-nav" aria-label="主导航">
+        <nav id="workspace-navigation" className="sidebar-nav" aria-label="主导航" ref={navRef}>
           <span className="sidebar-group-label">概览</span>
           <NavLink to="/" end title="工作台" className={({ isActive }) => `sidebar-link${isActive ? ' on' : ''}`}>
             <span className="sidebar-link-icon"><PlannerIcon name="grid" size={17}/></span><span className="sidebar-link-label">工作台</span>
@@ -215,7 +232,7 @@ export function App() {
       </aside>
 
       <div className="app-workspace">
-        <header className="app-header">
+        <header className="app-header" ref={setHeader}>
           <div className="app-header-copy">
             <h1>{compactPersonal && <PlannerIcon name={inTasks ? "tasks" : "folder"} size={17}/>} {title}</h1>
             {!compactPersonal && <p>{subtitle}</p>}
@@ -310,7 +327,7 @@ function JoomChip({ status, onChange }: { status: JoomStatus | null; onChange: (
       <div className="joom-chip">
         {shopSelect}
         <span className="muted">
-          未配置凭证，<Link to="/settings">去设置填写</Link>
+          未配置凭证，<Link to="/settings?tab=shops">去设置填写</Link>
         </span>
       </div>
     );

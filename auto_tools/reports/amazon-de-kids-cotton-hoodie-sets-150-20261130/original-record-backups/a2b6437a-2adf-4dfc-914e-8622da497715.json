@@ -1,0 +1,144 @@
+{
+  "id": "a2b6437a-2adf-4dfc-914e-8622da497715",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B07ZPT2JKQ",
+    "sourceProductId": "B07ZPT2JKQ",
+    "title": "Baby Boys Girls Black Cotton Hoodie and Pants Outfit Outfit for Kids Teens",
+    "description": "Product Features: ✔ Exquisite patterns make your child look cute. ✔ With high-quality materials that are elastic and skin-friendly, so your child will feel comfortable in clothes. ✔ Popular cartoon characters design is perfect if you are looking for a little birthday gift for fans of cartoon characters. The front has a cute pattern. ✔ HIGH QUALITY PRODUCT FROM A POPULAR BRAND - Rest assured you will not be disappointed. 100% premium quality for all details.",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51xX2bxFIaL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 30.29,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B07ZPT2JKN",
+        "options": {
+          "Color": "rose",
+          "Size": "5-6 Jahre"
+        },
+        "price": 30.29
+      },
+      {
+        "sourceSkuId": "B07ZPT2LTV",
+        "options": {
+          "Color": "blue",
+          "Size": "110"
+        },
+        "price": 30.29
+      },
+      {
+        "sourceSkuId": "B07ZPT2JKQ",
+        "options": {
+          "Color": "black",
+          "Size": "7-8 Jahre"
+        },
+        "price": 30.29,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51xX2bxFIaL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B07ZPTM634",
+        "options": {
+          "Color": "black",
+          "Size": "3-4 Jahre"
+        },
+        "price": 30.29
+      },
+      {
+        "sourceSkuId": "B07ZPT6GC3",
+        "options": {
+          "Color": "Red",
+          "Size": "9 - 10 years"
+        },
+        "price": 30.29
+      },
+      {
+        "sourceSkuId": "B07ZPV155N",
+        "options": {
+          "Color": "Purple",
+          "Size": "4 - 5 years"
+        },
+        "price": 30.29
+      },
+      {
+        "sourceSkuId": "B07ZPSPML4",
+        "options": {
+          "Color": "blue",
+          "Size": "98"
+        },
+        "price": 30.29
+      },
+      {
+        "sourceSkuId": "B07ZPRGXT7",
+        "options": {
+          "Color": "rose",
+          "Size": "4 - 5 years"
+        },
+        "price": 30.29
+      },
+      {
+        "sourceSkuId": "B07ZPTXSYT",
+        "options": {
+          "Color": "black",
+          "Size": "4 - 5 years"
+        },
+        "price": 30.29
+      },
+      {
+        "sourceSkuId": "B07ZPTGRT5",
+        "options": {
+          "Color": "Purple",
+          "Size": "3-4 Jahre"
+        },
+        "price": 30.29
+      },
+      {
+        "sourceSkuId": "B07ZPTWW8B",
+        "options": {
+          "Color": "blue",
+          "Size": "104"
+        },
+        "price": 30.29
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "29 Oct 2019",
+      "ASIN ": "B07ZQRZYR4",
+      "Department ": "Boy's",
+      "Best Sellers Rank": "256,056 in Fashion (See Top 100 in Fashion) 87 in Boys' Outfits & Clothing Sets",
+      "Customer reviews": "4.3 4.3 out of 5 stars (389) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function "
+    },
+    "store": {
+      "name": "Brand: ALAMing",
+      "url": "https://www.amazon.de/-/en/ALAMing/b/ref=bl_sl_s_ap_web_20472365031?ie=UTF8&node=20472365031&field-lbr_brands_browse-bin=ALAMing"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/41yaN3A+-5L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51xX2bxFIaL._AC_SL1500_.jpg"
+      },
+      "variantCount": 11,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "8385392087280370"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "cotton",
+    "source": "auto",
+    "reason": "原商品标题包含多种商品类型，请确认"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1788612705598_0",
+  "createdAt": "2026-11-30T16:26:56.371Z",
+  "updatedAt": "2026-11-30T16:26:56.371Z",
+  "joomListings": []
+}

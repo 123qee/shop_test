@@ -3,9 +3,13 @@ import { Link, useParams, useSearchParams } from 'react-router-dom';
 import type { MercadoLibreAttribute, MercadoLibreListingDraft, MercadoLibreValidationResponse } from '@shared/types';
 import { api } from '../api';
 import { useNativePrompt } from '../components/NativePromptProvider';
+import { useStickyOffset } from '../use-sticky-offset';
 
 export function MercadoLibreProductEditor() {
   const nativePrompt = useNativePrompt();
+  // 顶部操作栏吸顶在顶部栏下方；右侧准备度卡片按它的高度接在下面。
+  const [editorBar, setEditorBar] = useState<HTMLDivElement | null>(null);
+  useStickyOffset(editorBar, '--editor-bar-height', 'height');
   const { productId } = useParams();
   const [params] = useSearchParams();
   const [listings, setListings] = useState<MercadoLibreListingDraft[]>([]);
@@ -221,7 +225,7 @@ export function MercadoLibreProductEditor() {
   const filledRequiredAttributes = categoryAttributes.filter((item) => item.required && (attributeValue(item) || attributeId(item))).length;
 
   return <div className="ml-editor-page">
-    <div className="ed-bar ml-editor-bar"><Link className="back-link" to="/mercadolibre">← 返回刊登中心</Link><div className="editor-title"><strong>编辑美客多商品</strong><span className={`save-state ${dirty ? 'dirty' : ''}`}>{dirty ? '有未保存修改' : savedAt ? '刚刚已保存' : '草稿已同步'}</span></div><span className="site-tag site-tag-large">{currentForm.siteId}<small>{siteName(currentForm.siteId)}</small></span><div style={{ flex: 1 }} /><button className="button secondary" onClick={() => void sync()} disabled={!currentForm.remote || Boolean(busyAction)}>{busyAction === 'sync' ? '同步中…' : '同步状态'}</button><button className="button secondary" onClick={() => void validate()} disabled={Boolean(busyAction)}>{busyAction === 'validate' ? '检查中…' : '发布检查'}</button><button className="button primary" onClick={() => void publish()} disabled={Boolean(busyAction) || readinessPercent < 100}>{busyAction === 'publish' ? '提交中…' : currentForm.status === 'published' ? '保存并更新' : '保存并发布'}</button></div>
+    <div className="ed-bar ml-editor-bar" ref={setEditorBar}><Link className="back-link" to="/mercadolibre">← 返回刊登中心</Link><div className="editor-title"><strong>编辑美客多商品</strong><span className={`save-state ${dirty ? 'dirty' : ''}`}>{dirty ? '有未保存修改' : savedAt ? '刚刚已保存' : '草稿已同步'}</span></div><span className="site-tag site-tag-large">{currentForm.siteId}<small>{siteName(currentForm.siteId)}</small></span><div style={{ flex: 1 }} /><button className="button secondary" onClick={() => void sync()} disabled={!currentForm.remote || Boolean(busyAction)}>{busyAction === 'sync' ? '同步中…' : '同步状态'}</button><button className="button secondary" onClick={() => void validate()} disabled={Boolean(busyAction)}>{busyAction === 'validate' ? '检查中…' : '发布检查'}</button><button className="button primary" onClick={() => void publish()} disabled={Boolean(busyAction) || readinessPercent < 100}>{busyAction === 'publish' ? '提交中…' : currentForm.status === 'published' ? '保存并更新' : '保存并发布'}</button></div>
     {message && <div className="ok ml-alert">{message}</div>}{error && <div className="error ml-alert">{error}</div>}
     {currentForm.lastError && <div className="ml-publish-error"><strong>上次发布失败</strong><span>{currentForm.lastError}</span><button type="button" onClick={() => void validate()}>重新检查</button></div>}
 

@@ -1,0 +1,114 @@
+{
+  "id": "e12c5674-938a-4618-8ceb-d67f8f7a566e",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0HFKLBGVL",
+    "sourceProductId": "B0HFKLBGVL",
+    "title": "Marvel Boys Spiderman Comic Hoodie and Jogger Set Brand New Day",
+    "description": "Get action-packed superhero style with this great Marvel Spiderman hoodie and jogging bottoms set. The two-piece set has been designed for young heroes and consists of a striking red hoodie with a large Spider-Man motif in comic style on the front. The print is complemented by the lettering \"Spider-Man\" and \"Brand New Day\" in eye-catching colours. Black, white and blue details complete the design and capture the typical look of the popular superhero. The matching black jogging bottoms complete the look with Spider-Man mask motifs and an eye-catching red spider logo that stretches along one leg. This creates a perfectly coordinated outfit that is ideal for everyday wear, relaxing or playing. The hoodie children's combination and jogging bottoms are made from 100% cotton and offer particularly soft wearing comfort, while the easy-care material and high-quality workmanship of official Marvel merchandise are practical for parents. Whether your offspring is an avid Spider-Man fan or simply loves everything about Marvel this hoodie and jogging bottoms set combines superhero style with pleasant comfort. Perfect as part of a boy's tracksuit or as a complete outfit for every day, it is a great choice for young Marvel fans",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71Qh8yen5YL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/81IwvB4dSlL._AC_SL1500_.jpg",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81foqRIrvdL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/81xXoCgRM+L._AC_SL1500_.jpg",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91zPB%2BLIz6L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71EvfW1dfKL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71O-Pe49ddL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/81LFNrBGKoL._AC_SL1500_.jpg",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61eBlvflzbL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 34.99,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0HFJWLSF6",
+        "options": {
+          "Size": "104"
+        },
+        "price": 34.99
+      },
+      {
+        "sourceSkuId": "B0HFJKWZW6",
+        "options": {
+          "Size": "98"
+        },
+        "price": 34.99
+      },
+      {
+        "sourceSkuId": "B0HFJQ96S9",
+        "options": {
+          "Size": "116"
+        },
+        "price": 34.99
+      },
+      {
+        "sourceSkuId": "B0HFJZSSYF",
+        "options": {
+          "Size": "122 (numeric_122)"
+        },
+        "price": 34.99
+      },
+      {
+        "sourceSkuId": "B0HFK27696",
+        "options": {
+          "Size": "110 (numeric_110)"
+        },
+        "price": 34.99
+      },
+      {
+        "sourceSkuId": "B0HFKLBGVL",
+        "options": {
+          "Size": "128"
+        },
+        "price": 34.99,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71Qh8yen5YL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "17 Aug 2026",
+      "Manufacturer ": "Erve",
+      "ASIN ": "B0HFJYN5CL",
+      "Best Sellers Rank": "81,976 in Fashion (See Top 100 in Fashion) 19 in Boys' Outfits & Clothing Sets",
+      "Customer reviews": "4.5 4.5 out of 5 stars (27) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+    },
+    "store": {
+      "name": "Marvel",
+      "url": "https://www.amazon.de/-/en/stores/MARVEL/page/A2F20140-D263-4640-8AE2-CE07B4536B2D?lp_asin=B0HFKLBGVL&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/418Mr8cIIdL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71Qh8yen5YL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51EQ7bmblUL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81IwvB4dSlL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51Eqq0oBn6L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81foqRIrvdL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51e1SHd5FYL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81xXoCgRM+L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51o90NE03SL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/91zPB+LIz6L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31Zkbb0SByL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71EvfW1dfKL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/311L336Qt4L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71O-Pe49ddL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41TZLTvLX0L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81LFNrBGKoL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31zd7wu-nJL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61eBlvflzbL._AC_SL1500_.jpg"
+      },
+      "variantCount": 6,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "6342542507364532"
+  },
+  "grouping": {
+    "groupId": "kids-sweat",
+    "material": "cotton",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1788610975396_1",
+  "createdAt": "2026-11-30T14:52:20.691Z",
+  "updatedAt": "2026-11-30T14:52:20.691Z",
+  "joomListings": []
+}

@@ -1,0 +1,56 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B00GNFF196",
+  "sourceProductId": "B00GNFF196",
+  "title": "Adidas DFB Home Men's World Cup",
+  "description": "It's an undeniable football fact: no national team has scored more goals or won more games in the history of the championship than Germany. She is one of the most successful teams in the world with a long tradition of best performances and will prove this in Brazil in 2014. A replica of home gear, this men's football shirt has Cimacool® ventilation that keeps you cool and dry when \"The Team\" makes the field glow.",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71tJixC3VhL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81GrSVVrSkL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F618ubxFJDxL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91RiRK-jqzL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81ZeSS4UHML._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+  ],
+  "videos": [],
+  "price": {
+    "value": 109.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B00GNFF196",
+      "options": {
+        "Size": "XXL",
+        "Color": "White / Black / Victory Red / Matte Silver"
+      },
+      "price": 109.99,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71tJixC3VhL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    }
+  ],
+  "attributes": {
+    "Is Discontinued By Manufacturer ": "No",
+    "Product Dimensions ": "5 x 5 x 5 cm; 500 g",
+    "Date First Available ": "26 Aug 2012",
+    "Manufacturer ": "Adidas",
+    "ASIN ": "B00H0CJQTW",
+    "Item model number ": "G87445607",
+    "Department ": "Men's",
+    "Best Sellers Rank": "222,677 in Sports & Outdoors (See Top 100 in Sports & Outdoors) 670 in Men's Football Training Shirts 1,292 in Sports Fan T-Shirts",
+    "Customer reviews": "4.4 4.4 out of 5 stars (375) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function "
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/41Bv615zTjL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71tJixC3VhL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51xgx5pGpKL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81GrSVVrSkL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41zAhUthG2L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/618ubxFJDxL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61-DJwRnO+L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/91RiRK-jqzL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51dvMhVve8L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81ZeSS4UHML._AC_SL1500_.jpg"
+    },
+    "variantCount": 1,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "9487350777440372"
+}

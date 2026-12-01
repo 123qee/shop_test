@@ -169,7 +169,7 @@ export function MercadoLibreSettingsPage() {
         {config?.configured ? <button onClick={() => (location.href = '/api/mercadolibre/auth')}>＋ 连接卖家</button> : null}
       </div>
 
-      <div className="settings-progress"><div className={config?.configured ? 'done' : 'active'}><i>{config?.configured ? '✓' : '1'}</i><span><strong>配置应用</strong><small>保存开发者凭证与回调地址</small></span></div><b /><div className={config?.connectedAccounts.length ? 'done' : config?.configured ? 'active' : ''}><i>{config?.connectedAccounts.length ? '✓' : '2'}</i><span><strong>授权卖家</strong><small>连接要发布商品的账号</small></span></div><b /><div className={config?.connectedAccounts.length ? 'active' : ''}><i>3</i><span><strong>创建模板</strong><small>预设站点、价格与物流规则</small></span></div></div>
+      <div className="settings-progress"><div className={config?.configured ? 'done' : 'active'}><i>{config?.configured ? '✓' : '1'}</i><span><strong>配置应用</strong><small>保存开发者凭证与回调地址</small></span></div><b /><div className={config?.connectedAccounts.length ? 'done' : config?.configured ? 'active' : ''}><i>{config?.connectedAccounts.length ? '✓' : '2'}</i><span><strong>授权卖家</strong><small>连接要发布商品的账号</small></span></div><b /><div className={templates.length ? 'done' : config?.connectedAccounts.length ? 'active' : ''}><i>{templates.length ? '✓' : '3'}</i><span><strong>创建模板</strong><small>预设站点、价格与物流规则</small></span></div></div>
 
       <section className="section" id="ml-app-settings">
         <div className="section-head"><div><span className="section-step">步骤 1</span><h3 style={{ margin: 0 }}>应用与 OAuth</h3><p className="section-subtitle">凭证仅保存在本机服务端，不会显示完整 Secret。</p></div><span className={`badge ${config?.configured ? 'published' : 'collected'}`}>{config?.configured ? '配置完成' : '等待配置'}</span></div>
@@ -190,7 +190,15 @@ export function MercadoLibreSettingsPage() {
         {!config?.connectedAccounts.length && <div className="empty-state">尚未授权卖家。先保存配置，再点击顶部「连接卖家」。</div>}
         {config?.connectedAccounts.map((account) => <div className="activity-item" key={account.id}>
           <div><strong>{account.nickname || account.userId}</strong><small>{sellerModelLabel(account.model)} · 用户 ID {account.userId}</small></div>
-          <div className="account-sites">{account.sites.map((site, index) => <span className={`chip ${site.enabled ? 'site-enabled' : ''}`} key={`${site.siteId}-${site.userId || index}`}>{site.siteId} · {siteName(site.siteId)}</span>)}</div>
+          <div className="account-sites">{account.sites.map((site, index) => {
+            // 同一站点可能有多个子账号（如墨西哥的跨境直发与 Full 仓），标出物流方式以免看起来重复。
+            const repeated = account.sites.filter((item) => item.siteId === site.siteId).length > 1;
+            const logistics = site.logisticTypes?.join(' / ');
+            return <span className={`chip ${site.enabled ? 'site-enabled' : ''}`} key={`${site.siteId}-${site.userId || index}`}
+              title={[`站点用户 ID ${site.userId || '未知'}`, logistics && `物流方式 ${logistics}`].filter(Boolean).join(' · ')}>
+              {site.siteId} · {siteName(site.siteId)}{repeated && logistics ? ` · ${logistics}` : ''}
+            </span>;
+          })}</div>
           <div className="account-actions"><button className="ghost" onClick={() => void refreshAccount(account.id)} disabled={Boolean(accountAction)}>{accountAction === `refresh:${account.id}` ? '刷新中…' : '刷新'}</button><button className="ghost danger-ghost" onClick={() => void disconnectAccount(account.id, account.nickname || account.userId)} disabled={Boolean(accountAction)}>{accountAction === `disconnect:${account.id}` ? '断开中…' : '断开'}</button></div>
         </div>)}
       </section>
@@ -245,7 +253,7 @@ export function MercadoLibreSettingsPage() {
         </div>
         <div className="inline-add"><button onClick={() => void saveTemplate()} disabled={!template.siteIds.length}>保存模板</button><button className="ghost" onClick={() => setTemplate(newTemplate())}>新建模板</button>{!template.siteIds.length && <span className="hint">至少选择一个适用站点</span>}</div>
         <div className="template-list-head"><div><strong>已保存模板</strong><span className="hint">共 {templates.length} 个</span></div><input className="template-search" value={templateQuery} onChange={(e) => setTemplateQuery(e.target.value)} placeholder="搜索模板名称、站点或类目" /></div>
-        {visibleTemplates.length ? visibleTemplates.map((item) => <div className="activity-item template-list-item" key={item.id}><div><strong>{item.name}</strong><small>{item.siteIds.join('、')} · {item.categoryId || '未绑定类目'} · {item.priceMode} · {item.descriptionTemplate ? '含描述模板' : '沿用采集描述'}</small></div><div className="template-actions"><button className="ghost" onClick={() => editTemplate(item)}>编辑</button><button className="ghost" onClick={() => copyTemplate(item)}>复制</button><button className="ghost danger-ghost" onClick={() => void removeTemplate(item.id)}>删除</button></div></div>) : <div className="template-empty">{templates.length ? '没有匹配的模板' : '还没有保存的美客多模板，填写上方表单后点击“保存模板”。'}</div>}
+        {visibleTemplates.length ? visibleTemplates.map((item) => <div className="activity-item template-list-item" key={item.id}><div><strong>{item.name}</strong><small>{item.siteIds.join('、')} · {item.categoryId || '未绑定类目'} · {PRICE_MODE_LABELS[item.priceMode] ?? item.priceMode} ·{item.descriptionTemplate ? '含描述模板' : '沿用采集描述'}</small></div><div className="template-actions"><button className="ghost" onClick={() => editTemplate(item)}>编辑</button><button className="ghost" onClick={() => copyTemplate(item)}>复制</button><button className="ghost danger-ghost" onClick={() => void removeTemplate(item.id)}>删除</button></div></div>) : <div className="template-empty">{templates.length ? '没有匹配的模板' : '还没有保存的美客多模板，填写上方表单后点击“保存模板”。'}</div>}
       </section>
     </main>
   </div>;
@@ -299,6 +307,9 @@ function newTemplate(): MercadoLibreTemplate {
 function newTemplateId() {
   return `ml_tpl_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
 }
+
+/** 与模板表单「价格规则」下拉的文字一致。 */
+const PRICE_MODE_LABELS: Record<string, string> = { set: '固定价格', multiply: '采集价格×倍率', net_proceeds: '净收益' };
 
 function siteName(site: string) {
   return site === 'MLC' ? '智利' : site === 'MLM' ? '墨西哥' : site === 'MCO' ? '哥伦比亚' : site;

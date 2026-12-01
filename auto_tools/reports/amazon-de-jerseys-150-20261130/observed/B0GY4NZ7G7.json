@@ -1,0 +1,77 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0GY4NZ7G7",
+  "sourceProductId": "B0GY4NZ7G7",
+  "title": "adidas Germany 1994 Men's Jersey White",
+  "description": "Score big on style with this adidas Football Jersey, a striking blend of retro cool and modern performance. The classic polo collar and V-neck design give it a timeless appeal, while the bold, geometric pattern across the shoulders and chest adds an undeniable dynamic edge. These intricate graphic details create a textured look that's both eye-catching and sophisticated. With a subtle embroidered adidas logo and team crest on the chest, this jersey is a perfect fusion of on-pitch heritage and off-pitch street cred.",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51Ru9vTEGEL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51a-Td6ZDkL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F417aTP%2BWi1L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41ayPg9Q6IL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41fhKKdG--L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F417t%2B4AQ7AL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "sourceSkuId": "B0GY4JG7X3",
+      "options": {
+        "Size": "XL",
+        "Color": "White"
+      }
+    },
+    {
+      "sourceSkuId": "B0GY4CYNG8",
+      "options": {
+        "Size": "S",
+        "Color": "White"
+      }
+    },
+    {
+      "sourceSkuId": "B0GY4R6WB2",
+      "options": {
+        "Size": "M",
+        "Color": "White"
+      }
+    },
+    {
+      "sourceSkuId": "B0GY4NZ7G7",
+      "options": {
+        "Size": "XXL",
+        "Color": "White"
+      },
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51Ru9vTEGEL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    },
+    {
+      "sourceSkuId": "B0GY4DCS6G",
+      "options": {
+        "Size": "L",
+        "Color": "White"
+      }
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "25 Aug 2026",
+    "Manufacturer ": "adidas",
+    "ASIN ": "B0HGHH2HW8",
+    "Item model number ": "JN3705",
+    "Department ": "Men's",
+    "Best Sellers Rank": "606,975 in Fashion (See Top 100 in Fashion) 467 in Men's Football Training Shirts"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/31shHVEqt3L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51Ru9vTEGEL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/312aF7xnqyL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51a-Td6ZDkL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31UyAov99lL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/417aTP+Wi1L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/21vCTFFcsnL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/41ayPg9Q6IL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/21pOyJFgswL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/41fhKKdG--L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31aNuOp5PiL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/417t+4AQ7AL._AC_SL1500_.jpg"
+    },
+    "variantCount": 5,
+    "variantPriceSource": "landing-asin"
+  },
+  "generatedSku": "9363830320337221"
+}

@@ -1,0 +1,91 @@
+{
+  "id": "204a9e13-0e80-4e23-98ad-2b319f054a23",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0GZNXHFBL",
+    "sourceProductId": "B0GZNXHFBL",
+    "title": "adidas DFB Germany Deutschland 1990 Retro Away Trikot Jersey",
+    "description": "adidas DFB Germany Deutschland 1990 Retro Away Trikot Jersey",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71geatHmLnL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F713HvG9CuuL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81O04vFAX9L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81GB635kdML._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 75.9,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0GZP4KBS1",
+        "options": {
+          "Size": "XXL",
+          "Color": "Green"
+        },
+        "price": 75.9
+      },
+      {
+        "sourceSkuId": "B0GZNYFC9N",
+        "options": {
+          "Size": "L",
+          "Color": "Green"
+        },
+        "price": 75.9
+      },
+      {
+        "sourceSkuId": "B0GZNZ75NL",
+        "options": {
+          "Size": "M",
+          "Color": "Green"
+        },
+        "price": 75.9
+      },
+      {
+        "sourceSkuId": "B0GZNXHFBL",
+        "options": {
+          "Size": "XL",
+          "Color": "Green"
+        },
+        "price": 75.9,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71geatHmLnL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "25 Nov 2026",
+      "Manufacturer ": "adidas",
+      "ASIN ": "B0HNN7CQSY",
+      "Department ": "Unisex",
+      "Best Sellers Rank": "416,258 in Fashion (See Top 100 in Fashion) 301 in Men's Football Training Shirts",
+      "Customer reviews": "4.3 4.3 out of 5 stars (11) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/415mMhRmpmL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71geatHmLnL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51pTIrG-zgL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/713HvG9CuuL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51JiAD+BpWL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81O04vFAX9L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51yb8jSecxL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81GB635kdML._AC_SL1500_.jpg"
+      },
+      "variantCount": 4,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "7493125697242129"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "原商品信息不足，请手动确认分组"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-30T05:27:41.088Z",
+  "updatedAt": "2026-11-30T05:27:41.088Z",
+  "joomListings": []
+}

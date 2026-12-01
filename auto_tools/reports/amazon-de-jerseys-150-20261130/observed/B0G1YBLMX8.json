@@ -1,0 +1,63 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0G1YBLMX8",
+  "sourceProductId": "B0G1YBLMX8",
+  "title": "adidas DFB Germany Training Jersey",
+  "description": "Adidas DFB Germany training jersey",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61kul79lVgL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51TuMHqXU9L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+  ],
+  "videos": [],
+  "price": {
+    "value": 39,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0G1YJ1WKL",
+      "options": {
+        "Size": "L",
+        "Color": "White"
+      },
+      "price": 39
+    },
+    {
+      "sourceSkuId": "B0G1YH223W",
+      "options": {
+        "Size": "XL",
+        "Color": "White"
+      },
+      "price": 39
+    },
+    {
+      "sourceSkuId": "B0G1YBLMX8",
+      "options": {
+        "Size": "M",
+        "Color": "White"
+      },
+      "price": 39,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61kul79lVgL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "7 Nov 2025",
+    "Manufacturer ": "Adidas",
+    "ASIN ": "B0G1BW5QZ8",
+    "Department ": "Unisex",
+    "Best Sellers Rank": "653,120 in Fashion (See Top 100 in Fashion) 501 in Men's Football Training Shirts",
+    "Customer reviews": "4.4 4.4 out of 5 stars (6) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/31Oy-8NgC0L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61kul79lVgL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31RSjdPY2GL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51TuMHqXU9L._AC_SL1500_.jpg"
+    },
+    "variantCount": 3,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "5007338770305773"
+}

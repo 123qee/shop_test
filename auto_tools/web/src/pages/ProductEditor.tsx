@@ -30,6 +30,7 @@ import { QUALITY_GRADE_META, scoreProduct } from '@shared/quality';
 import { summarizeJoomIssues } from '@shared/joom-review';
 import { compareProductQueue, isUnpublished, productSku } from '../product-queue';
 import { showFeedback } from '../feedback';
+import { useStickyOffset } from '../use-sticky-offset';
 
 const STATUS_LABEL: Record<string, string> = {
   collected: '已采集',
@@ -109,6 +110,9 @@ export function ProductEditor() {
   const [msg, setMsg] = useState('');
   const [busy, setBusy] = useState(false);
   const [publishJobId, setPublishJobId] = useState('');
+  // 顶部操作栏吸顶在顶部栏下方；它换行变高时，右侧栏跟着下移，不被它压住。
+  const [editorBar, setEditorBar] = useState<HTMLDivElement | null>(null);
+  useStickyOffset(editorBar, '--editor-bar-height', 'height');
 
   const [categories, setCategories] = useState<CatOption[]>([]);
   const [colors, setColors] = useState<string[]>([]);
@@ -695,7 +699,7 @@ export function ProductEditor() {
   const totalInventory = form.variants.reduce((s, v) => s + (v.inventory || 0), 0);
   return (
     <>
-      <div className="ed-bar" id="editor-top">
+      <div className="ed-bar editor-action-bar" id="editor-top" ref={setEditorBar}>
         <button className="ghost" onClick={() => navigate('/joom')}>
           ← 返回
         </button>

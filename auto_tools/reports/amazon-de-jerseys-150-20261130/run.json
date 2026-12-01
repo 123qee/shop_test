@@ -1,0 +1,22 @@
+{
+  "target": 150,
+  "started_at": "2026-11-30T03:46:53.082400+00:00",
+  "source": "Amazon.de",
+  "requirements": {
+    "shortSleeve": true,
+    "cottonPercent": 0,
+    "footballPreferred": true,
+    "otherBallSportsAllowed": true,
+    "audience": "adults and kids",
+    "publish": false
+  },
+  "baselineAmazon": 833,
+  "status": "complete",
+  "completed_at": "2026-11-30T06:02:42.583951+00:00",
+  "qualified": 150,
+  "excluded": 25,
+  "candidateRecords": 175,
+  "manifest": "qualified-150-manifest.json",
+  "audit": "quality-audit.json",
+  "notionKnowledgeUrl": "https://app.notion.com/p/4289cbb6d8d6814a8621da58ccecb419"
+}

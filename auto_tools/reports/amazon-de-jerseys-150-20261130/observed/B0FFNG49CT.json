@@ -1,0 +1,101 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0FFNG49CT",
+  "sourceProductId": "B0FFNG49CT",
+  "title": "PUMA Herren Fpf Home Jersey Replica Trikots",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71R8dPnw%2BSL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71LzJ%2BrZ9YL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71EoabPeg7L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://m.media-amazon.com/images/I/81QbRnm9AFL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61FmDJRmnbL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/710HQKo3QIL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91JPqyLHo5L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "price": {
+    "value": 76.99,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0FFNGX1WG",
+      "options": {
+        "Size": "3XL",
+        "Color": "Club Red-green Lagoon"
+      },
+      "price": 76.99
+    },
+    {
+      "sourceSkuId": "B0FFNG49CT",
+      "options": {
+        "Size": "XL",
+        "Color": "Club Red-green Lagoon"
+      },
+      "price": 76.99,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71R8dPnw%2BSL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    },
+    {
+      "sourceSkuId": "B0FFND8GVT",
+      "options": {
+        "Size": "XXL",
+        "Color": "Club Red-green Lagoon"
+      },
+      "price": 76.99
+    },
+    {
+      "sourceSkuId": "B0FFNJN72V",
+      "options": {
+        "Size": "S",
+        "Color": "Club Red-green Lagoon"
+      },
+      "price": 76.99
+    },
+    {
+      "sourceSkuId": "B0FFNFN5FX",
+      "options": {
+        "Size": "M",
+        "Color": "Club Red-green Lagoon"
+      },
+      "price": 76.99
+    },
+    {
+      "sourceSkuId": "B0FFNFLF62",
+      "options": {
+        "Size": "L",
+        "Color": "Club Red-green Lagoon"
+      },
+      "price": 76.99
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "20 Nov 2026",
+    "Manufacturer ": "PUMA",
+    "ASIN ": "B0HSC8QS7B",
+    "Item model number ": "783278",
+    "Department ": "Herren",
+    "Best Sellers Rank": "295,196 in Fashion (See Top 100 in Fashion) 214 in Men's Football Training Shirts",
+    "Customer reviews": "4.7 4.7 out of 5 stars (49) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "store": {
+    "name": "PUMA",
+    "url": "https://www.amazon.de/-/en/stores/PUMASchuheKleidungAccessoires/page/93F31D11-0CCD-4246-B0C3-406A6874ED29?lp_asin=B0FFNG49CT&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/41KKsrgzmxL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71R8dPnw+SL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41LLy6OadHL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71LzJ+rZ9YL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41EM5P6W7DL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71EoabPeg7L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41tp74lWWEL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81QbRnm9AFL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31lKIU2iwCL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61FmDJRmnbL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41S6rrWvGwL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/710HQKo3QIL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41P7Lfh65qL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/91JPqyLHo5L._AC_SL1500_.jpg"
+    },
+    "variantCount": 6,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "9230323182062733"
+}

@@ -13,17 +13,6 @@
             "priceMultiplier": 0.075,
             "fixedPrice": 5,
             "inventory": 990,
-            "shippingWeight": 0.25,
-            "shippingLength": 10,
-            "shippingWidth": 10,
-            "shippingHeight": 2,
-            "committedFulfillmentDays": 2,
-            "categoryId": "1473502947697243574-128-2-118-2775194205",
-            "sizeMap": {
-              "XXL": "2XL",
-              "XXS": "2XS",
-              "XXXL": "3XL"
-            },
             "targetSizes": [
               "2XS",
               "XS",
@@ -34,10 +23,21 @@
               "2XL",
               "3XL"
             ],
-            "description": "Product Type: t shirt\nManufacture Country: China\nApplicable scene: daily\nstyle: Casual\nApplicable season: summer\nNeckline: round\nTops closure type: pullover\nClothing decoration: no decoration\nLeather Label: no\nSleeve length (cm): Short Sleeve\nSex: Unisex\nAge: Ages 18-45 Years Old\nPattern: print\nMaterial: cotton\nLabel: Yes\nWashing care:do not tumble drying\n\nSize chart (cm):\nSize: XXS, Length: 60cm, Bust: 88cm, Shoulder: 41cm, Sleeve: 18cm\nSize: XS, Length: 66cm, Bust: 96cm, Shoulder: 45cm, Sleeve: 19cm\nSize: S, Length: 68cm, Bust: 100cm, Shoulder: 47cm, Sleeve: 19cm\nSize: M, Length: 70cm, Bust: 104cm, Shoulder: 49cm, Sleeve: 20cm\nSize: L, Length: 72cm, Bust: 108cm, Shoulder: 51cm, Sleeve: 20cm\nSize: XL, Length: 74cm, Bust: 112cm, Shoulder: 53cm, Sleeve: 21cm\nSize: 2XL, Length: 76cm, Bust: 116cm, Shoulder: 55cm, Sleeve: 21cm\nSize: 3XL, Length: 78cm, Bust: 120cm, Shoulder: 57cm, Sleeve: 22cm\nNote:\n1. Please carefully measure yourself according to the chart before purchasing, thank you!\n2. Due to manual measurement, please allow an error of 2-3 cm.\n3. Due to the difference of light and screen, the real color of the picture may be slightly different, please understand.\n4. All our products are advertised in size, study the size chart before buying.",
+            "categoryId": "1473502947697243574-128-2-118-2775194205",
+            "shippingLength": 10,
+            "shippingWidth": 10,
+            "shippingHeight": 2,
             "dangerInfo": {
               "isDangerous": false
             },
+            "shippingWeight": 0.25,
+            "committedFulfillmentDays": 2,
+            "sizeMap": {
+              "XXL": "2XL",
+              "XXS": "2XS",
+              "XXXL": "3XL"
+            },
+            "description": "Product Type: t shirt\nManufacture Country: China\nApplicable scene: daily\nstyle: Casual\nApplicable season: summer\nNeckline: round\nTops closure type: pullover\nClothing decoration: no decoration\nLeather Label: no\nSleeve length (cm): Short Sleeve\nSex: Unisex\nAge: Ages 18-45 Years Old\nPattern: print\nMaterial: cotton\nLabel: Yes\nWashing care:do not tumble drying\n\nSize chart (cm):\nSize: XXS, Length: 60cm, Bust: 88cm, Shoulder: 41cm, Sleeve: 18cm\nSize: XS, Length: 66cm, Bust: 96cm, Shoulder: 45cm, Sleeve: 19cm\nSize: S, Length: 68cm, Bust: 100cm, Shoulder: 47cm, Sleeve: 19cm\nSize: M, Length: 70cm, Bust: 104cm, Shoulder: 49cm, Sleeve: 20cm\nSize: L, Length: 72cm, Bust: 108cm, Shoulder: 51cm, Sleeve: 20cm\nSize: XL, Length: 74cm, Bust: 112cm, Shoulder: 53cm, Sleeve: 21cm\nSize: 2XL, Length: 76cm, Bust: 116cm, Shoulder: 55cm, Sleeve: 21cm\nSize: 3XL, Length: 78cm, Bust: 120cm, Shoulder: 57cm, Sleeve: 22cm\nNote:\n1. Please carefully measure yourself according to the chart before purchasing, thank you!\n2. Due to manual measurement, please allow an error of 2-3 cm.\n3. Due to the difference of light and screen, the real color of the picture may be slightly different, please understand.\n4. All our products are advertised in size, study the size chart before buying.",
             "attributes": {
               "material": "Cotton"
             }
@@ -52,13 +52,6 @@
             "priceMultiplier": 1,
             "fixedPrice": 5,
             "inventory": 999,
-            "msrPrice": 7,
-            "shippingWeight": 0.22,
-            "shippingLength": 20,
-            "shippingWidth": 20,
-            "shippingHeight": 2,
-            "committedFulfillmentDays": 2,
-            "categoryId": "1474913408999209670-73-2-118-1571556385",
             "targetSizes": [
               "100",
               "110",
@@ -68,10 +61,17 @@
               "150",
               "160"
             ],
-            "description": "Product Type: Kids’ T-Shirt\nManufacture Country: China\nApplicable Scene: Daily Wear\nStyle: Casual\nApplicable Season: Summer\nNeckline: Round Neck\nClosure Type: Pullover\nClothing Decoration: No Decoration\nLeather Label: No\nSleeve Length: Short Sleeve\nGender: Unisex\nAge Group: Kids\nPattern: Printed\nMaterial: Cotton\nLabel: Yes\nWashing Care: Do Not Tumble Dry  \nSize Chart:\nSize 100: Length 42 cm, Bust 60 cm, Shoulder 28 cm, Sleeve 39 cm.\nSize 110: Length 45 cm, Bust 66 cm, Shoulder 30 cm, Sleeve 41 cm.\nSize 120: Length 48 cm, Bust 72 cm, Shoulder 32 cm, Sleeve 43 cm.\nSize 130: Length 51 cm, Bust 78 cm, Shoulder 34 cm, Sleeve 45 cm.\nSize 140: Length 54 cm, Bust 84 cm, Shoulder 36 cm, Sleeve 47 cm.\nSize 150: Length 57 cm, Bust 90 cm, Shoulder 38 cm, Sleeve 49 cm.\nSize 160: Length 60 cm, Bust 96 cm, Shoulder 40 cm, Sleeve 51 cm.\nPlease carefully measure your child and compare the measurements with the size chart before purchasing.\nDue to manual measurement, please allow a 2–3 cm deviation.\nThe actual color may vary slightly due to lighting and different screen settings.\nPlease choose the size according to your child’s actual measurements.",
+            "categoryId": "1474913408999209670-73-2-118-1571556385",
+            "shippingLength": 20,
+            "shippingWidth": 20,
+            "shippingHeight": 2,
             "dangerInfo": {
               "isDangerous": false
             },
+            "msrPrice": 7,
+            "shippingWeight": 0.22,
+            "committedFulfillmentDays": 2,
+            "description": "Product Type: Kids’ T-Shirt\nManufacture Country: China\nApplicable Scene: Daily Wear\nStyle: Casual\nApplicable Season: Summer\nNeckline: Round Neck\nClosure Type: Pullover\nClothing Decoration: No Decoration\nLeather Label: No\nSleeve Length: Short Sleeve\nGender: Unisex\nAge Group: Kids\nPattern: Printed\nMaterial: Cotton\nLabel: Yes\nWashing Care: Do Not Tumble Dry  \nSize Chart:\nSize 100: Length 42 cm, Bust 60 cm, Shoulder 28 cm, Sleeve 39 cm.\nSize 110: Length 45 cm, Bust 66 cm, Shoulder 30 cm, Sleeve 41 cm.\nSize 120: Length 48 cm, Bust 72 cm, Shoulder 32 cm, Sleeve 43 cm.\nSize 130: Length 51 cm, Bust 78 cm, Shoulder 34 cm, Sleeve 45 cm.\nSize 140: Length 54 cm, Bust 84 cm, Shoulder 36 cm, Sleeve 47 cm.\nSize 150: Length 57 cm, Bust 90 cm, Shoulder 38 cm, Sleeve 49 cm.\nSize 160: Length 60 cm, Bust 96 cm, Shoulder 40 cm, Sleeve 51 cm.\nPlease carefully measure your child and compare the measurements with the size chart before purchasing.\nDue to manual measurement, please allow a 2–3 cm deviation.\nThe actual color may vary slightly due to lighting and different screen settings.\nPlease choose the size according to your child’s actual measurements.",
             "attributes": {
               "material": "Cotton"
             }
@@ -86,13 +86,6 @@
             "priceMultiplier": 1,
             "fixedPrice": 4.5,
             "inventory": 999,
-            "msrPrice": 7,
-            "shippingWeight": 0.2,
-            "shippingLength": 10,
-            "shippingWidth": 10,
-            "shippingHeight": 2,
-            "committedFulfillmentDays": 2,
-            "categoryId": "1473502947697243574-128-2-118-2775194205",
             "targetSizes": [
               "2XS",
               "XS",
@@ -106,10 +99,17 @@
               "5XL",
               "6XL"
             ],
-            "description": "Product Type: T-Shirt\nMaterial: Polyester\nManufacture Country: China\nApplicable Scene: Daily\nStyle: Casual\nApplicable Season: Summer\nNeckline: Round Neck\nClosure Type: Pullover\nClothing Decoration: No Decoration\nLeather Label: No\nSleeve Length: Short Sleeve\nSex: Unisex\nAge: 18–45 Years Old\nPattern: Print\nLabel: Yes\nWashing Care: Do Not Tumble Dry  \nSize Chart (cm):\n2XS: Shoulder 40 cm, Bust 88 cm, Sleeve 18 cm, Length 62 cm.\nXS: Shoulder 42 cm, Bust 92 cm, Sleeve 18 cm, Length 64 cm.\nS: Shoulder 44 cm, Bust 96 cm, Sleeve 19 cm, Length 66 cm.\nM: Shoulder 46 cm, Bust 100 cm, Sleeve 19 cm, Length 68 cm.\nL: Shoulder 50 cm, Bust 104 cm, Sleeve 20 cm, Length 70 cm.\nXL: Shoulder 52 cm, Bust 108 cm, Sleeve 20 cm, Length 72 cm.\n2XL: Shoulder 54 cm, Bust 114 cm, Sleeve 21 cm, Length 74 cm.\n3XL: Shoulder 57 cm, Bust 120 cm, Sleeve 22 cm, Length 76 cm.\n4XL: Shoulder 60 cm, Bust 126 cm, Sleeve 23 cm, Length 78 cm.\n5XL: Shoulder 62 cm, Bust 132 cm, Sleeve 24 cm, Length 80 cm.\n6XL: Shoulder 64 cm, Bust 138 cm, Sleeve 25 cm, Length 82 cm.  \nNotes: Please carefully check the size chart before purchasing. Due to manual measurement, please allow a 2–3 cm difference. The actual color may vary slightly due to lighting and screen settings.",
+            "categoryId": "1473502947697243574-128-2-118-2775194205",
+            "shippingLength": 10,
+            "shippingWidth": 10,
+            "shippingHeight": 2,
             "dangerInfo": {
               "isDangerous": false
             },
+            "msrPrice": 7,
+            "shippingWeight": 0.2,
+            "committedFulfillmentDays": 2,
+            "description": "Product Type: T-Shirt\nMaterial: Polyester\nManufacture Country: China\nApplicable Scene: Daily\nStyle: Casual\nApplicable Season: Summer\nNeckline: Round Neck\nClosure Type: Pullover\nClothing Decoration: No Decoration\nLeather Label: No\nSleeve Length: Short Sleeve\nSex: Unisex\nAge: 18–45 Years Old\nPattern: Print\nLabel: Yes\nWashing Care: Do Not Tumble Dry  \nSize Chart (cm):\n2XS: Shoulder 40 cm, Bust 88 cm, Sleeve 18 cm, Length 62 cm.\nXS: Shoulder 42 cm, Bust 92 cm, Sleeve 18 cm, Length 64 cm.\nS: Shoulder 44 cm, Bust 96 cm, Sleeve 19 cm, Length 66 cm.\nM: Shoulder 46 cm, Bust 100 cm, Sleeve 19 cm, Length 68 cm.\nL: Shoulder 50 cm, Bust 104 cm, Sleeve 20 cm, Length 70 cm.\nXL: Shoulder 52 cm, Bust 108 cm, Sleeve 20 cm, Length 72 cm.\n2XL: Shoulder 54 cm, Bust 114 cm, Sleeve 21 cm, Length 74 cm.\n3XL: Shoulder 57 cm, Bust 120 cm, Sleeve 22 cm, Length 76 cm.\n4XL: Shoulder 60 cm, Bust 126 cm, Sleeve 23 cm, Length 78 cm.\n5XL: Shoulder 62 cm, Bust 132 cm, Sleeve 24 cm, Length 80 cm.\n6XL: Shoulder 64 cm, Bust 138 cm, Sleeve 25 cm, Length 82 cm.  \nNotes: Please carefully check the size chart before purchasing. Due to manual measurement, please allow a 2–3 cm difference. The actual color may vary slightly due to lighting and screen settings.",
             "attributes": {
               "material": "Polyster"
             }
@@ -124,13 +124,6 @@
             "priceMultiplier": 1,
             "fixedPrice": 18,
             "inventory": 999,
-            "msrPrice": 40,
-            "shippingWeight": 0.5,
-            "shippingLength": 10,
-            "shippingWidth": 10,
-            "shippingHeight": 2,
-            "committedFulfillmentDays": 2,
-            "categoryId": "1474913408903469243-42-2-118-2583827489",
             "targetSizes": [
               "100",
               "110",
@@ -140,10 +133,17 @@
               "150",
               "160"
             ],
-            "description": "Product type: 2-piece set of children's hoodies and pants\nApplicable season: Autumn and Winter\nApplicable scenarios: General\nManufacture Country: China\nPattern type: Printing\nOuter length: Long\nAge: Ages 3-14 Years Old\nLabel: no\nPants closure type: elastic waist circumference\nMaterial composition: 100% cotton\nCollar: Round neck\nDecoration: None\nStyle: Casual\nSleeve Length: Long Sleeve\nClosure type: None\nOrigin: Chinese Mainland\nWaistline Type: Middle Waistline\nGender: Child\nTag: Yes\nWashing Care: Machine wash at 30C, do not tumble drying\nSize\n100:  bust 60cm, Top length 41cm, waist 42cm, pant length 55cm, hip 68cm \n110:  bust 66cm, Top length 45cm, waist 48cm, pant length 60cm, hip 72cm \n120:  bust 72cm, Top length 48cm, waist 50cm, pant length 67cm, hip 76cm \n130:  bust 78cm, Top length 51cm, waist 52cm, pant length 72cm, hip 82cm\n140:  bust 84cm, Top length 54cm, waist 55cm, pant length 78cm, hip 88cm \n150:  bust 90cm, Top length 58cm, waist 58cm, pant length 85cm, hip 93cm\n160:  bust 96cm, Top length 61cm, waist 62cm, pant length 94cm, hip 97cm \nnote:\n1. Please carefully measure yourself according to the chart before purchasing, thank you!\n2. Due to manual measurement, please allow an error of 2-3 cm.\n3. Due to the difference of light and screen, the real color of the picture may be slightly different, please understand.\n4.All our products are advertised in size ,  study the size chart before buying.",
+            "categoryId": "1474913408903469243-42-2-118-2583827489",
+            "shippingLength": 10,
+            "shippingWidth": 10,
+            "shippingHeight": 2,
             "dangerInfo": {
               "isDangerous": false
             },
+            "msrPrice": 40,
+            "shippingWeight": 0.5,
+            "committedFulfillmentDays": 2,
+            "description": "Product type: 2-piece set of children's hoodies and pants\nApplicable season: Autumn and Winter\nApplicable scenarios: General\nManufacture Country: China\nPattern type: Printing\nOuter length: Long\nAge: Ages 3-14 Years Old\nLabel: no\nPants closure type: elastic waist circumference\nMaterial composition: 100% cotton\nCollar: Round neck\nDecoration: None\nStyle: Casual\nSleeve Length: Long Sleeve\nClosure type: None\nOrigin: Chinese Mainland\nWaistline Type: Middle Waistline\nGender: Child\nTag: Yes\nWashing Care: Machine wash at 30C, do not tumble drying\nSize\n100:  bust 60cm, Top length 41cm, waist 42cm, pant length 55cm, hip 68cm \n110:  bust 66cm, Top length 45cm, waist 48cm, pant length 60cm, hip 72cm \n120:  bust 72cm, Top length 48cm, waist 50cm, pant length 67cm, hip 76cm \n130:  bust 78cm, Top length 51cm, waist 52cm, pant length 72cm, hip 82cm\n140:  bust 84cm, Top length 54cm, waist 55cm, pant length 78cm, hip 88cm \n150:  bust 90cm, Top length 58cm, waist 58cm, pant length 85cm, hip 93cm\n160:  bust 96cm, Top length 61cm, waist 62cm, pant length 94cm, hip 97cm \nnote:\n1. Please carefully measure yourself according to the chart before purchasing, thank you!\n2. Due to manual measurement, please allow an error of 2-3 cm.\n3. Due to the difference of light and screen, the real color of the picture may be slightly different, please understand.\n4.All our products are advertised in size ,  study the size chart before buying.",
             "attributes": {
               "material": "cotton",
               "piecesQuantityPerSet": "2",
@@ -160,12 +160,6 @@
             "priceMultiplier": 1,
             "fixedPrice": 9.99,
             "inventory": 999,
-            "shippingWeight": 0.28,
-            "shippingLength": 20,
-            "shippingWidth": 20,
-            "shippingHeight": 2,
-            "committedFulfillmentDays": 2,
-            "categoryId": "1605614754933037318-196-2-62735-1604558435",
             "targetSizes": [
               "100",
               "110",
@@ -175,10 +169,16 @@
               "150",
               "160"
             ],
-            "description": "Product Type: Hooded Children's Sweater\nManufacture Country: China\nApplicable Scene: Daily Wear\nStyle: Casual\nApplicable Season: Autumn and Winter\nCollar Type: Round Neck\nTop Closure Type: Pullover\nSleeve Length: Long Sleeve\nGender: Children\nAge: Ages 3–12 Years Old\nPattern Type: Printed\nMaterial: 100% Cotton\nLabel: Yes\nWashing Care: Machine Wash at 30°C, Do Not Tumble Dry  \nSize:\n100: Bust 60 cm, Length 42 cm, Shoulder 28 cm, Recommended Height 90–100 cm, Sleeve 39 cm\n110: Bust 66 cm, Length 45 cm, Shoulder 30 cm, Recommended Height 100–110 cm, Sleeve 41 cm\n120: Bust 72 cm, Length 48 cm, Shoulder 32 cm, Recommended Height 110–120 cm, Sleeve 43 cm\n130: Bust 78 cm, Length 51 cm, Shoulder 34 cm, Recommended Height 120–130 cm, Sleeve 45 cm\n140: Bust 84 cm, Length 54 cm, Shoulder 36 cm, Recommended Height 130–140 cm, Sleeve 47 cm\n150: Bust 90 cm, Length 57 cm, Shoulder 38 cm, Recommended Height 140–150 cm, Sleeve 49 cm\n160: Bust 96 cm, Length 60 cm, Shoulder 40 cm, Recommended Height 150–160 cm, Sleeve 51 cm  \nNotes:  \nPlease measure yourself carefully according to the size chart before purchasing, thank you!  \nDue to manual measurement, please allow an error of 2–3 cm.  \nDue to differences in lighting and screen settings, the actual product color may vary slightly.  \nPlease carefully review the size chart before purchasing.\n\n",
+            "categoryId": "1605614754933037318-196-2-62735-1604558435",
+            "shippingLength": 20,
+            "shippingWidth": 20,
+            "shippingHeight": 2,
             "dangerInfo": {
               "isDangerous": false
             },
+            "shippingWeight": 0.28,
+            "committedFulfillmentDays": 2,
+            "description": "Product Type: Hooded Children's Sweater\nManufacture Country: China\nApplicable Scene: Daily Wear\nStyle: Casual\nApplicable Season: Autumn and Winter\nCollar Type: Round Neck\nTop Closure Type: Pullover\nSleeve Length: Long Sleeve\nGender: Children\nAge: Ages 3–12 Years Old\nPattern Type: Printed\nMaterial: 100% Cotton\nLabel: Yes\nWashing Care: Machine Wash at 30°C, Do Not Tumble Dry  \nSize:\n100: Bust 60 cm, Length 42 cm, Shoulder 28 cm, Recommended Height 90–100 cm, Sleeve 39 cm\n110: Bust 66 cm, Length 45 cm, Shoulder 30 cm, Recommended Height 100–110 cm, Sleeve 41 cm\n120: Bust 72 cm, Length 48 cm, Shoulder 32 cm, Recommended Height 110–120 cm, Sleeve 43 cm\n130: Bust 78 cm, Length 51 cm, Shoulder 34 cm, Recommended Height 120–130 cm, Sleeve 45 cm\n140: Bust 84 cm, Length 54 cm, Shoulder 36 cm, Recommended Height 130–140 cm, Sleeve 47 cm\n150: Bust 90 cm, Length 57 cm, Shoulder 38 cm, Recommended Height 140–150 cm, Sleeve 49 cm\n160: Bust 96 cm, Length 60 cm, Shoulder 40 cm, Recommended Height 150–160 cm, Sleeve 51 cm  \nNotes:  \nPlease measure yourself carefully according to the size chart before purchasing, thank you!  \nDue to manual measurement, please allow an error of 2–3 cm.  \nDue to differences in lighting and screen settings, the actual product color may vary slightly.  \nPlease carefully review the size chart before purchasing.\n\n",
             "attributes": {
               "material": "cotton",
               "setsQuantity": "1",
@@ -196,12 +196,6 @@
             "priceMultiplier": 1,
             "fixedPrice": 9.99,
             "inventory": 999,
-            "shippingWeight": 0.28,
-            "shippingLength": 20,
-            "shippingWidth": 20,
-            "shippingHeight": 2,
-            "committedFulfillmentDays": 2,
-            "categoryId": "1473502947691956288-126-2-118-286289588",
             "targetSizes": [
               "100",
               "110",
@@ -211,10 +205,16 @@
               "150",
               "160"
             ],
-            "description": "Product Type: Hooded Children's Sweater\nManufacture Country: China\nApplicable Scene: Daily Wear\nStyle: Casual\nApplicable Season: Autumn and Winter\nCollar Type: Round Neck\nTop Closure Type: Zip-up\nSleeve Length: Long Sleeve\nGender: Children\nAge: Ages 3–12 Years Old\nPattern Type: Printed\nMaterial: 100% Cotton\nLabel: Yes\nWashing Care: Machine Wash at 30°C, Do Not Tumble Dry  \nSize:\n100: Bust 60 cm, Length 42 cm, Shoulder 28 cm, Recommended Height 90–100 cm, Sleeve 39 cm\n110: Bust 66 cm, Length 45 cm, Shoulder 30 cm, Recommended Height 100–110 cm, Sleeve 41 cm\n120: Bust 72 cm, Length 48 cm, Shoulder 32 cm, Recommended Height 110–120 cm, Sleeve 43 cm\n130: Bust 78 cm, Length 51 cm, Shoulder 34 cm, Recommended Height 120–130 cm, Sleeve 45 cm\n140: Bust 84 cm, Length 54 cm, Shoulder 36 cm, Recommended Height 130–140 cm, Sleeve 47 cm\n150: Bust 90 cm, Length 57 cm, Shoulder 38 cm, Recommended Height 140–150 cm, Sleeve 49 cm\n160: Bust 96 cm, Length 60 cm, Shoulder 40 cm, Recommended Height 150–160 cm, Sleeve 51 cm  \nNotes:  \nPlease measure yourself carefully according to the size chart before purchasing, thank you!  \nDue to manual measurement, please allow an error of 2–3 cm.  \nDue to differences in lighting and screen settings, the actual product color may vary slightly.  \nPlease carefully review the size chart before purchasing.\n\n",
+            "categoryId": "1473502947691956288-126-2-118-286289588",
+            "shippingLength": 20,
+            "shippingWidth": 20,
+            "shippingHeight": 2,
             "dangerInfo": {
               "isDangerous": false
             },
+            "shippingWeight": 0.28,
+            "committedFulfillmentDays": 2,
+            "description": "Product Type: Hooded Children's Sweater\nManufacture Country: China\nApplicable Scene: Daily Wear\nStyle: Casual\nApplicable Season: Autumn and Winter\nCollar Type: Round Neck\nTop Closure Type: Zip-up\nSleeve Length: Long Sleeve\nGender: Children\nAge: Ages 3–12 Years Old\nPattern Type: Printed\nMaterial: 100% Cotton\nLabel: Yes\nWashing Care: Machine Wash at 30°C, Do Not Tumble Dry  \nSize:\n100: Bust 60 cm, Length 42 cm, Shoulder 28 cm, Recommended Height 90–100 cm, Sleeve 39 cm\n110: Bust 66 cm, Length 45 cm, Shoulder 30 cm, Recommended Height 100–110 cm, Sleeve 41 cm\n120: Bust 72 cm, Length 48 cm, Shoulder 32 cm, Recommended Height 110–120 cm, Sleeve 43 cm\n130: Bust 78 cm, Length 51 cm, Shoulder 34 cm, Recommended Height 120–130 cm, Sleeve 45 cm\n140: Bust 84 cm, Length 54 cm, Shoulder 36 cm, Recommended Height 130–140 cm, Sleeve 47 cm\n150: Bust 90 cm, Length 57 cm, Shoulder 38 cm, Recommended Height 140–150 cm, Sleeve 49 cm\n160: Bust 96 cm, Length 60 cm, Shoulder 40 cm, Recommended Height 150–160 cm, Sleeve 51 cm  \nNotes:  \nPlease measure yourself carefully according to the size chart before purchasing, thank you!  \nDue to manual measurement, please allow an error of 2–3 cm.  \nDue to differences in lighting and screen settings, the actual product color may vary slightly.  \nPlease carefully review the size chart before purchasing.\n\n",
             "attributes": {
               "material": "cotton",
               "setsQuantity": "1",
@@ -232,13 +232,6 @@
             "priceMultiplier": 1,
             "fixedPrice": 5,
             "inventory": 999,
-            "msrPrice": 7,
-            "shippingWeight": 0.2,
-            "shippingLength": 10,
-            "shippingWidth": 10,
-            "shippingHeight": 2,
-            "committedFulfillmentDays": 2,
-            "categoryId": "1474913408999209670-73-2-118-1571556385",
             "targetSizes": [
               "100",
               "110",
@@ -248,10 +241,17 @@
               "150",
               "160"
             ],
-            "description": "Product Type: Kids’ T-Shirt\nManufacture Country: China\nApplicable Scene: Daily Wear\nStyle: Casual\nApplicable Season: Summer\nNeckline: Round Neck\nClosure Type: Pullover\nClothing Decoration: No Decoration\nLeather Label: No\nSleeve Length: Short Sleeve\nGender: Unisex\nAge Group: Kids\nPattern: Printed\nMaterial:  Polyster\nLabel: Yes\nWashing Care: Do Not Tumble Dry  \nSize Chart:\nSize 100: Length 42 cm, Bust 60 cm, Shoulder 28 cm, Sleeve 39 cm.\nSize 110: Length 45 cm, Bust 66 cm, Shoulder 30 cm, Sleeve 41 cm.\nSize 120: Length 48 cm, Bust 72 cm, Shoulder 32 cm, Sleeve 43 cm.\nSize 130: Length 51 cm, Bust 78 cm, Shoulder 34 cm, Sleeve 45 cm.\nSize 140: Length 54 cm, Bust 84 cm, Shoulder 36 cm, Sleeve 47 cm.\nSize 150: Length 57 cm, Bust 90 cm, Shoulder 38 cm, Sleeve 49 cm.\nSize 160: Length 60 cm, Bust 96 cm, Shoulder 40 cm, Sleeve 51 cm.\nPlease carefully measure your child and compare the measurements with the size chart before purchasing.\nDue to manual measurement, please allow a 2–3 cm deviation.\nThe actual color may vary slightly due to lighting and different screen settings.\nPlease choose the size according to your child’s actual measurements.",
+            "categoryId": "1474913408999209670-73-2-118-1571556385",
+            "shippingLength": 10,
+            "shippingWidth": 10,
+            "shippingHeight": 2,
             "dangerInfo": {
               "isDangerous": false
             },
+            "msrPrice": 7,
+            "shippingWeight": 0.2,
+            "committedFulfillmentDays": 2,
+            "description": "Product Type: Kids’ T-Shirt\nManufacture Country: China\nApplicable Scene: Daily Wear\nStyle: Casual\nApplicable Season: Summer\nNeckline: Round Neck\nClosure Type: Pullover\nClothing Decoration: No Decoration\nLeather Label: No\nSleeve Length: Short Sleeve\nGender: Unisex\nAge Group: Kids\nPattern: Printed\nMaterial:  Polyster\nLabel: Yes\nWashing Care: Do Not Tumble Dry  \nSize Chart:\nSize 100: Length 42 cm, Bust 60 cm, Shoulder 28 cm, Sleeve 39 cm.\nSize 110: Length 45 cm, Bust 66 cm, Shoulder 30 cm, Sleeve 41 cm.\nSize 120: Length 48 cm, Bust 72 cm, Shoulder 32 cm, Sleeve 43 cm.\nSize 130: Length 51 cm, Bust 78 cm, Shoulder 34 cm, Sleeve 45 cm.\nSize 140: Length 54 cm, Bust 84 cm, Shoulder 36 cm, Sleeve 47 cm.\nSize 150: Length 57 cm, Bust 90 cm, Shoulder 38 cm, Sleeve 49 cm.\nSize 160: Length 60 cm, Bust 96 cm, Shoulder 40 cm, Sleeve 51 cm.\nPlease carefully measure your child and compare the measurements with the size chart before purchasing.\nDue to manual measurement, please allow a 2–3 cm deviation.\nThe actual color may vary slightly due to lighting and different screen settings.\nPlease choose the size according to your child’s actual measurements.",
             "attributes": {
               "material": "Polyster"
             }
@@ -266,13 +266,6 @@
             "priceMultiplier": 1,
             "fixedPrice": 10,
             "inventory": 999,
-            "msrPrice": 15,
-            "shippingWeight": 0.42,
-            "shippingLength": 20,
-            "shippingWidth": 20,
-            "shippingHeight": 2,
-            "committedFulfillmentDays": 2,
-            "categoryId": "1473502943153754907-255-2-118-3004891753",
             "targetSizes": [
               "S",
               "M",
@@ -281,10 +274,17 @@
               "2XL",
               "3XL"
             ],
-            "description": "Product Type: Hooded Sweatshirt\nManufacture Country: China\nApplicable Scene: Daily Wear\nStyle: Casual\nApplicable Season: Autumn and Winter\nCollar Type: Round Neck\nTop Closure Type: Pullovers\nSleeve Length: Long Sleeve\nGender: Unisex\nAge: Adults\nPattern Type: Printed\nMaterial: Cotton\nLabel: Yes\nWashing Care: Machine Wash at 30°C, Do Not Tumble Dry  \nSize:\nS: Length 66 cm, Bust 96 cm, Waist Not specified, Shoulder 46 cm\nM: Length 68 cm, Bust 100 cm, Waist Not specified, Shoulder 48 cm\nL: Length 70 cm, Bust 104 cm, Waist Not specified, Shoulder 50 cm\nXL: Length 72 cm, Bust 108 cm, Waist Not specified, Shoulder 52 cm\n2XL: Length 74 cm, Bust 112 cm, Waist Not specified, Shoulder 54 cm\n3XL: Length 76 cm, Bust 116 cm, Waist Not specified, Shoulder 56 cm\n\nNotes:  \nPlease measure yourself carefully according to the size chart before purchasing, thank you!  \nDue to manual measurement, please allow an error of 2–3 cm.  \nDue to differences in lighting and screen settings, the actual product color may vary slightly.  \nPlease carefully review the size chart before purchasing.\n\n",
+            "categoryId": "1473502943153754907-255-2-118-3004891753",
+            "shippingLength": 20,
+            "shippingWidth": 20,
+            "shippingHeight": 2,
             "dangerInfo": {
               "isDangerous": false
             },
+            "msrPrice": 15,
+            "shippingWeight": 0.42,
+            "committedFulfillmentDays": 2,
+            "description": "Product Type: Hooded Sweatshirt\nManufacture Country: China\nApplicable Scene: Daily Wear\nStyle: Casual\nApplicable Season: Autumn and Winter\nCollar Type: Round Neck\nTop Closure Type: Pullovers\nSleeve Length: Long Sleeve\nGender: Unisex\nAge: Adults\nPattern Type: Printed\nMaterial: Cotton\nLabel: Yes\nWashing Care: Machine Wash at 30°C, Do Not Tumble Dry  \nSize:\nS: Length 66 cm, Bust 96 cm, Waist Not specified, Shoulder 46 cm\nM: Length 68 cm, Bust 100 cm, Waist Not specified, Shoulder 48 cm\nL: Length 70 cm, Bust 104 cm, Waist Not specified, Shoulder 50 cm\nXL: Length 72 cm, Bust 108 cm, Waist Not specified, Shoulder 52 cm\n2XL: Length 74 cm, Bust 112 cm, Waist Not specified, Shoulder 54 cm\n3XL: Length 76 cm, Bust 116 cm, Waist Not specified, Shoulder 56 cm\n\nNotes:  \nPlease measure yourself carefully according to the size chart before purchasing, thank you!  \nDue to manual measurement, please allow an error of 2–3 cm.  \nDue to differences in lighting and screen settings, the actual product color may vary slightly.  \nPlease carefully review the size chart before purchasing.\n\n",
             "attributes": {
               "material": "cotton",
               "setsQuantity": "1",
@@ -302,12 +302,6 @@
             "priceMultiplier": 1,
             "fixedPrice": 9.99,
             "inventory": 999,
-            "shippingWeight": 0.42,
-            "shippingLength": 20,
-            "shippingWidth": 20,
-            "shippingHeight": 2,
-            "committedFulfillmentDays": 2,
-            "categoryId": "1473502943153754907-255-2-118-3004891753",
             "targetSizes": [
               "S",
               "M",
@@ -316,10 +310,16 @@
               "2XL",
               "3XL"
             ],
-            "description": "Product Type: Hooded Sweatshirt\nManufacture Country: China\nApplicable Scene: Daily Wear\nStyle: Casual\nApplicable Season: Autumn and Winter\nCollar Type: Round Neck\nTop Closure Type:Zip-up\nSleeve Length: Long Sleeve\nGender: Unisex\nAge: Adults\nPattern Type: Printed\nMaterial: Cotton\nLabel: Yes\nWashing Care: Machine Wash at 30°C, Do Not Tumble Dry  \nSize:\nS: Length 66 cm, Bust 96 cm, Waist Not specified, Shoulder 46 cm\nM: Length 68 cm, Bust 100 cm, Waist Not specified, Shoulder 48 cm\nL: Length 70 cm, Bust 104 cm, Waist Not specified, Shoulder 50 cm\nXL: Length 72 cm, Bust 108 cm, Waist Not specified, Shoulder 52 cm\n2XL: Length 74 cm, Bust 112 cm, Waist Not specified, Shoulder 54 cm\n3XL: Length 76 cm, Bust 116 cm, Waist Not specified, Shoulder 56 cm\n\nNotes:  \nPlease measure yourself carefully according to the size chart before purchasing, thank you!  \nDue to manual measurement, please allow an error of 2–3 cm.  \nDue to differences in lighting and screen settings, the actual product color may vary slightly.  \nPlease carefully review the size chart before purchasing.\n\n",
+            "categoryId": "1473502943153754907-255-2-118-3004891753",
+            "shippingLength": 20,
+            "shippingWidth": 20,
+            "shippingHeight": 2,
             "dangerInfo": {
               "isDangerous": false
             },
+            "shippingWeight": 0.42,
+            "committedFulfillmentDays": 2,
+            "description": "Product Type: Hooded Sweatshirt\nManufacture Country: China\nApplicable Scene: Daily Wear\nStyle: Casual\nApplicable Season: Autumn and Winter\nCollar Type: Round Neck\nTop Closure Type:Zip-up\nSleeve Length: Long Sleeve\nGender: Unisex\nAge: Adults\nPattern Type: Printed\nMaterial: Cotton\nLabel: Yes\nWashing Care: Machine Wash at 30°C, Do Not Tumble Dry  \nSize:\nS: Length 66 cm, Bust 96 cm, Waist Not specified, Shoulder 46 cm\nM: Length 68 cm, Bust 100 cm, Waist Not specified, Shoulder 48 cm\nL: Length 70 cm, Bust 104 cm, Waist Not specified, Shoulder 50 cm\nXL: Length 72 cm, Bust 108 cm, Waist Not specified, Shoulder 52 cm\n2XL: Length 74 cm, Bust 112 cm, Waist Not specified, Shoulder 54 cm\n3XL: Length 76 cm, Bust 116 cm, Waist Not specified, Shoulder 56 cm\n\nNotes:  \nPlease measure yourself carefully according to the size chart before purchasing, thank you!  \nDue to manual measurement, please allow an error of 2–3 cm.  \nDue to differences in lighting and screen settings, the actual product color may vary slightly.  \nPlease carefully review the size chart before purchasing.\n\n",
             "attributes": {
               "material": "cotton",
               "setsQuantity": "1",
@@ -337,13 +337,6 @@
             "priceMultiplier": 1,
             "fixedPrice": 13,
             "inventory": 999,
-            "msrPrice": 20,
-            "shippingWeight": 0.4,
-            "shippingLength": 20,
-            "shippingWidth": 20,
-            "shippingHeight": 2,
-            "committedFulfillmentDays": 2,
-            "categoryId": "1473502943153754907-255-2-118-3004891753",
             "targetSizes": [
               "S",
               "M",
@@ -352,10 +345,17 @@
               "2XL",
               "3XL"
             ],
-            "description": "Product Type: Hooded Sweatshirt\nManufacture Country: China\nApplicable Scene: Daily Wear\nStyle: Casual\nApplicable Season: Autumn and Winter\nCollar Type: Round Neck\nTop Closure Type: Pullovers\nSleeve Length: Long Sleeve\nGender: Unisex\nAge: Adults\nPattern Type: Printed\nMaterial: Cotton\nLabel: Yes\nWashing Care: Machine Wash at 30°C, Do Not Tumble Dry  \nSize:\nS: Length 66 cm, Bust 96 cm, Waist Not specified, Shoulder 46 cm\nM: Length 68 cm, Bust 100 cm, Waist Not specified, Shoulder 48 cm\nL: Length 70 cm, Bust 104 cm, Waist Not specified, Shoulder 50 cm\nXL: Length 72 cm, Bust 108 cm, Waist Not specified, Shoulder 52 cm\n2XL: Length 74 cm, Bust 112 cm, Waist Not specified, Shoulder 54 cm\n3XL: Length 76 cm, Bust 116 cm, Waist Not specified, Shoulder 56 cm\n\nNotes:  \nPlease measure yourself carefully according to the size chart before purchasing, thank you!  \nDue to manual measurement, please allow an error of 2–3 cm.  \nDue to differences in lighting and screen settings, the actual product color may vary slightly.  \nPlease carefully review the size chart before purchasing.\n\n",
+            "categoryId": "1473502943153754907-255-2-118-3004891753",
+            "shippingLength": 20,
+            "shippingWidth": 20,
+            "shippingHeight": 2,
             "dangerInfo": {
               "isDangerous": false
             },
+            "msrPrice": 20,
+            "shippingWeight": 0.4,
+            "committedFulfillmentDays": 2,
+            "description": "Product Type: Hooded Sweatshirt\nManufacture Country: China\nApplicable Scene: Daily Wear\nStyle: Casual\nApplicable Season: Autumn and Winter\nCollar Type: Round Neck\nTop Closure Type: Pullovers\nSleeve Length: Long Sleeve\nGender: Unisex\nAge: Adults\nPattern Type: Printed\nMaterial: Cotton\nLabel: Yes\nWashing Care: Machine Wash at 30°C, Do Not Tumble Dry  \nSize:\nS: Length 66 cm, Bust 96 cm, Waist Not specified, Shoulder 46 cm\nM: Length 68 cm, Bust 100 cm, Waist Not specified, Shoulder 48 cm\nL: Length 70 cm, Bust 104 cm, Waist Not specified, Shoulder 50 cm\nXL: Length 72 cm, Bust 108 cm, Waist Not specified, Shoulder 52 cm\n2XL: Length 74 cm, Bust 112 cm, Waist Not specified, Shoulder 54 cm\n3XL: Length 76 cm, Bust 116 cm, Waist Not specified, Shoulder 56 cm\n\nNotes:  \nPlease measure yourself carefully according to the size chart before purchasing, thank you!  \nDue to manual measurement, please allow an error of 2–3 cm.  \nDue to differences in lighting and screen settings, the actual product color may vary slightly.  \nPlease carefully review the size chart before purchasing.\n\n",
             "attributes": {
               "material": "cotton",
               "setsQuantity": "1",
@@ -373,13 +373,6 @@
             "priceMultiplier": 1,
             "fixedPrice": 9,
             "inventory": 999,
-            "msrPrice": 15,
-            "shippingWeight": 0.42,
-            "shippingLength": 20,
-            "shippingWidth": 20,
-            "shippingHeight": 2,
-            "committedFulfillmentDays": 2,
-            "categoryId": "1473502943153754907-255-2-118-3004891753",
             "targetSizes": [
               "S",
               "M",
@@ -388,10 +381,17 @@
               "2XL",
               "3XL"
             ],
-            "description": "Product Type: Hooded Sweatshirt\nManufacture Country: China\nApplicable Scene: Daily Wear\nStyle: Casual\nApplicable Season: Autumn and Winter\nCollar Type: Round Neck\nTop Closure Type: Pullovers\nSleeve Length: Long Sleeve\nGender: Unisex\nAge: Adults\nPattern Type: Printed\nMaterial: Polyster\nLabel: Yes\nWashing Care: Machine Wash at 30°C, Do Not Tumble Dry  \nSize:\nSize: S, Length: 67cm, Bust: 100cm, Waist: 96cm, Shoulder: 46cm\nSize: M, Length: 69cm, Bust: 104cm, Waist: 100cm, Shoulder: 48cm\nSize: L, Length: 71cm, Bust: 108cm, Waist: 104cm, Shoulder: 50cm\nSize: XL, Length: 73cm, Bust: 112cm, Waist: 108cm, Shoulder: 52cm\nSize: 2XL, Length: 75cm, Bust: 116cm, Waist: 112cm, Shoulder: 54cm\nSize: 3XL, Length: 77cm, Bust: 120cm, Waist: 116cm, Shoulder: 56cm\nSize: 4XL, Length: 79cm, Bust: 124cm, Waist: 120cm, Shoulder: 58cm\nSize: 5XL, Length: 81cm, Bust: 128cm, Waist: 124cm, Shoulder: 60cm\nSize: 6XL, Length: 83cm, Bust: 132cm, Waist: 128cm, Shoulder: 62cm\nNotes:  \nPlease measure yourself carefully according to the size chart before purchasing, thank you!  \nDue to manual measurement, please allow an error of 2–3 cm.  \nDue to differences in lighting and screen settings, the actual product color may vary slightly.  \nPlease carefully review the size chart before purchasing.\n\n",
+            "categoryId": "1473502943153754907-255-2-118-3004891753",
+            "shippingLength": 20,
+            "shippingWidth": 20,
+            "shippingHeight": 2,
             "dangerInfo": {
               "isDangerous": false
             },
+            "msrPrice": 15,
+            "shippingWeight": 0.42,
+            "committedFulfillmentDays": 2,
+            "description": "Product Type: Hooded Sweatshirt\nManufacture Country: China\nApplicable Scene: Daily Wear\nStyle: Casual\nApplicable Season: Autumn and Winter\nCollar Type: Round Neck\nTop Closure Type: Pullovers\nSleeve Length: Long Sleeve\nGender: Unisex\nAge: Adults\nPattern Type: Printed\nMaterial: Polyster\nLabel: Yes\nWashing Care: Machine Wash at 30°C, Do Not Tumble Dry  \nSize:\nSize: S, Length: 67cm, Bust: 100cm, Waist: 96cm, Shoulder: 46cm\nSize: M, Length: 69cm, Bust: 104cm, Waist: 100cm, Shoulder: 48cm\nSize: L, Length: 71cm, Bust: 108cm, Waist: 104cm, Shoulder: 50cm\nSize: XL, Length: 73cm, Bust: 112cm, Waist: 108cm, Shoulder: 52cm\nSize: 2XL, Length: 75cm, Bust: 116cm, Waist: 112cm, Shoulder: 54cm\nSize: 3XL, Length: 77cm, Bust: 120cm, Waist: 116cm, Shoulder: 56cm\nSize: 4XL, Length: 79cm, Bust: 124cm, Waist: 120cm, Shoulder: 58cm\nSize: 5XL, Length: 81cm, Bust: 128cm, Waist: 124cm, Shoulder: 60cm\nSize: 6XL, Length: 83cm, Bust: 132cm, Waist: 128cm, Shoulder: 62cm\nNotes:  \nPlease measure yourself carefully according to the size chart before purchasing, thank you!  \nDue to manual measurement, please allow an error of 2–3 cm.  \nDue to differences in lighting and screen settings, the actual product color may vary slightly.  \nPlease carefully review the size chart before purchasing.\n\n",
             "attributes": {
               "material": "cotton",
               "setsQuantity": "1",
@@ -409,12 +409,6 @@
             "priceMultiplier": 1,
             "fixedPrice": 9.99,
             "inventory": 999,
-            "shippingWeight": 0.28,
-            "shippingLength": 20,
-            "shippingWidth": 20,
-            "shippingHeight": 2,
-            "committedFulfillmentDays": 2,
-            "categoryId": "1605614754933037318-196-2-62735-1604558435",
             "targetSizes": [
               "100",
               "110",
@@ -424,10 +418,16 @@
               "150",
               "160"
             ],
-            "description": "Product Type: Hooded Children's Sweater\nManufacture Country: China\nApplicable Scene: Daily Wear\nStyle: Casual\nApplicable Season: Autumn and Winter\nCollar Type: Round Neck\nTop Closure Type: Pullover\nSleeve Length: Long Sleeve\nGender: Children\nAge: Ages 3–12 Years Old\nPattern Type: Printed\nMaterial: polyster\nLabel: Yes\nWashing Care: Machine Wash at 30°C, Do Not Tumble Dry  \nSize:\nSize: 100cm, Bust: 32cm, Height: 90–105cm, Length: 44cm, Shoulder: 28cm, Sleeve Length: 42cm\nSize: 110cm, Bust: 34cm, Height: 105–115cm, Length: 46cm, Shoulder: 30cm, Sleeve Length: 44cm\nSize: 120cm, Bust: 38cm, Height: 115–125cm, Length: 50cm, Shoulder: 32cm, Sleeve Length: 47cm\nSize: 130cm, Bust: 40cm, Height: 125–135cm, Length: 52cm, Shoulder: 34cm, Sleeve Length: 49cm\nSize: 140cm, Bust: 42cm, Height: 135–145cm, Length: 55cm, Shoulder: 36cm, Sleeve Length: 51cm\nSize: 150cm, Bust: 44cm, Height: 145–155cm, Length: 58cm, Shoulder: 38cm, Sleeve Length: 55cm\nSize: 160cm, Bust: 46cm, Height: 150–160cm, Length: 61cm, Shoulder: 40cm, Sleeve Length: 56cm\nNotes:  \nPlease measure yourself carefully according to the size chart before purchasing, thank you!  \nDue to manual measurement, please allow an error of 2–3 cm.  \nDue to differences in lighting and screen settings, the actual product color may vary slightly.  \nPlease carefully review the size chart before purchasing.\n\n",
+            "categoryId": "1605614754933037318-196-2-62735-1604558435",
+            "shippingLength": 20,
+            "shippingWidth": 20,
+            "shippingHeight": 2,
             "dangerInfo": {
               "isDangerous": false
             },
+            "shippingWeight": 0.28,
+            "committedFulfillmentDays": 2,
+            "description": "Product Type: Hooded Children's Sweater\nManufacture Country: China\nApplicable Scene: Daily Wear\nStyle: Casual\nApplicable Season: Autumn and Winter\nCollar Type: Round Neck\nTop Closure Type: Pullover\nSleeve Length: Long Sleeve\nGender: Children\nAge: Ages 3–12 Years Old\nPattern Type: Printed\nMaterial: polyster\nLabel: Yes\nWashing Care: Machine Wash at 30°C, Do Not Tumble Dry  \nSize:\nSize: 100cm, Bust: 32cm, Height: 90–105cm, Length: 44cm, Shoulder: 28cm, Sleeve Length: 42cm\nSize: 110cm, Bust: 34cm, Height: 105–115cm, Length: 46cm, Shoulder: 30cm, Sleeve Length: 44cm\nSize: 120cm, Bust: 38cm, Height: 115–125cm, Length: 50cm, Shoulder: 32cm, Sleeve Length: 47cm\nSize: 130cm, Bust: 40cm, Height: 125–135cm, Length: 52cm, Shoulder: 34cm, Sleeve Length: 49cm\nSize: 140cm, Bust: 42cm, Height: 135–145cm, Length: 55cm, Shoulder: 36cm, Sleeve Length: 51cm\nSize: 150cm, Bust: 44cm, Height: 145–155cm, Length: 58cm, Shoulder: 38cm, Sleeve Length: 55cm\nSize: 160cm, Bust: 46cm, Height: 150–160cm, Length: 61cm, Shoulder: 40cm, Sleeve Length: 56cm\nNotes:  \nPlease measure yourself carefully according to the size chart before purchasing, thank you!  \nDue to manual measurement, please allow an error of 2–3 cm.  \nDue to differences in lighting and screen settings, the actual product color may vary slightly.  \nPlease carefully review the size chart before purchasing.\n\n",
             "attributes": {
               "material": "cotton",
               "setsQuantity": "1",
@@ -445,13 +445,6 @@
             "priceMultiplier": 1,
             "fixedPrice": 13,
             "inventory": 999,
-            "msrPrice": 15,
-            "shippingWeight": 0.36,
-            "shippingLength": 20,
-            "shippingWidth": 20,
-            "shippingHeight": 2,
-            "committedFulfillmentDays": 2,
-            "categoryId": "1473502943153754907-255-2-118-3004891753",
             "targetSizes": [
               "S",
               "M",
@@ -460,7 +453,49 @@
               "2XL",
               "3XL"
             ],
+            "categoryId": "1473502943153754907-255-2-118-3004891753",
+            "shippingLength": 20,
+            "shippingWidth": 20,
+            "shippingHeight": 2,
+            "dangerInfo": {
+              "isDangerous": false
+            },
+            "msrPrice": 15,
+            "shippingWeight": 0.36,
+            "committedFulfillmentDays": 2,
             "description": "Product Type: Crewneck Sweatshirt\nManufacture Country: China\nApplicable Scene: Daily Wear\nStyle: Casual\nApplicable Season: Autumn and Winter\nCollar Type: Round Neck\nTop Closure Type: Pullovers\nSleeve Length: Long Sleeve\nGender: Unisex\nAge: Adults\nPattern Type: Printed\nMaterial: Polyster\nLabel: Yes\nWashing Care: Machine Wash at 30°C, Do Not Tumble Dry  \nSize:\nSize: M, Length: 64cm, Bust: 48cm, Waist: 46cm, Shoulder: 45cm\nSize: L, Length: 66cm, Bust: 50cm, Waist: 48cm, Shoulder: 47cm\nSize: XL, Length: 68cm, Bust: 52cm, Waist: 50cm, Shoulder: 49cm\nSize: 2XL, Length: 70cm, Bust: 54cm, Waist: 52cm, Shoulder: 51cm\nSize: 3XL, Length: 71.5cm, Bust: 56cm, Waist: 54cm, Shoulder: 53cm\nSize: 4XL, Length: 73cm, Bust: 58cm, Waist: 56cm, Shoulder: 55cm\nSize: 5XL, Length: 74.5cm, Bust: 60cm, Waist: 58cm, Shoulder: 57cm\n\nNotes:  \nPlease measure yourself carefully according to the size chart before purchasing, thank you!  \nDue to manual measurement, please allow an error of 2–3 cm.  \nDue to differences in lighting and screen settings, the actual product color may vary slightly.  \nPlease carefully review the size chart before purchasing.\n\n",
+            "attributes": {
+              "material": "cotton",
+              "setsQuantity": "1",
+              "piecesQuantity": "1",
+              "manufactureCountry": "china"
+            }
+          }
+        },
+        {
+          "id": "tpl_1796030434358_0",
+          "name": "成人长袖棉",
+          "defaults": {
+            "currency": "USD",
+            "priceMode": "fixed",
+            "priceMultiplier": 1,
+            "fixedPrice": 11,
+            "inventory": 999,
+            "msrPrice": 15,
+            "shippingLength": 20,
+            "shippingWidth": 20,
+            "shippingHeight": 2,
+            "committedFulfillmentDays": 2,
+            "categoryId": "1569482104884097085-66-2-643-380132957",
+            "targetSizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "2XL",
+              "3XL"
+            ],
+            "description": "Product Type: Adult Long-Sleeve T-Shirt\nManufacture Country: China\nApplicable Scene: Daily Wear\nStyle: Casual\nApplicable Season: Spring and Autumn; Suitable for Layering in Winter\nCollar Type: Round Neck\nTop Closure Type: Pullover\nSleeve Length: Long Sleeve\nGender: Unisex\nAge: Adults\nPattern Type: Solid Color\nMaterial: 100% Cotton (180 g, as stated in the image)\nLabel: Yes\nWashing Care: Machine Wash at 30°C; Do Not Tumble Dry\nAvailable Colors: White, Dark Gray, Light Gray, Burgundy, Army Green, Navy Blue, Black\n\nSize (Garment Measurements):\nM: Length 65 cm, Chest Width 47 cm, Shoulder 42 cm, Sleeve Length 59 cm; Suggested Height 165–170 cm\nL: Length 67 cm, Chest Width 49 cm, Shoulder 44 cm, Sleeve Length 60 cm; Suggested Height 170–175 cm\nXL: Length 69 cm, Chest Width 51 cm, Shoulder 46 cm, Sleeve Length 61 cm; Suggested Height 175–180 cm\n2XL: Length 71 cm, Chest Width 53 cm, Shoulder 48 cm, Sleeve Length 62 cm; Suggested Height 180–185 cm\n3XL: Length 73 cm, Chest Width 55 cm, Shoulder 50 cm, Sleeve Length 63 cm; Suggested Height 185–190 cm\n4XL: Length 75 cm, Chest Width 57 cm, Shoulder 52 cm, Sleeve Length 64 cm; Suggested Height 190–195 cm\n5XL: Length 77 cm, Chest Width 59 cm, Shoulder 54 cm, Sleeve Length 65 cm; Suggested Height 195–200 cm\nWaist: Not specified\n\nNotes:\nPlease check the size chart and measure carefully before purchasing.\nChest width is measured with the garment laid flat, not around the body.\nPlease allow a 1–2 cm difference due to manual measurement.\nActual colors may vary slightly due to lighting and screen settings.",
             "dangerInfo": {
               "isDangerous": false
             },

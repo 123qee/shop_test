@@ -1,0 +1,115 @@
+{
+  "id": "bbe17db0-b654-46f7-a125-beb4028f5dd4",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0HFMP26T8",
+    "sourceProductId": "B0HFMP26T8",
+    "title": "Puma Unisex Children's Dhb Away Jersey Jr Jerseys (Pack of 1)",
+    "description": "DHB Away Jersey Jr",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71nRjsMCY-L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61HA%2B3nxnHL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 61.42,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0HFMDY89P",
+        "options": {
+          "Size": "176",
+          "Color": "Puma Black-puma White"
+        },
+        "price": 61.42
+      },
+      {
+        "sourceSkuId": "B0HFMQD1HN",
+        "options": {
+          "Size": "122",
+          "Color": "Puma Black-puma White"
+        },
+        "price": 61.42
+      },
+      {
+        "sourceSkuId": "B0HFMP26T8",
+        "options": {
+          "Size": "164",
+          "Color": "Puma Black-puma White"
+        },
+        "price": 61.42,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71nRjsMCY-L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B0HFMMJPGM",
+        "options": {
+          "Size": "140",
+          "Color": "Puma Black-puma White"
+        },
+        "price": 61.42
+      },
+      {
+        "sourceSkuId": "B0HFMN2CSD",
+        "options": {
+          "Size": "152",
+          "Color": "Puma Black-puma White"
+        },
+        "price": 61.42
+      },
+      {
+        "sourceSkuId": "B0HFMQ4WM5",
+        "options": {
+          "Size": "128",
+          "Color": "Puma Black-puma White"
+        },
+        "price": 61.42
+      },
+      {
+        "sourceSkuId": "B0HFMN9523",
+        "options": {
+          "Size": "116",
+          "Color": "Puma Black-puma White"
+        },
+        "price": 61.42
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "19 Aug 2026",
+      "Manufacturer ": "PUMA",
+      "ASIN ": "B0HFTKXT17",
+      "Item model number ": "791388",
+      "Department ": "Unisex Kids",
+      "Best Sellers Rank": "10,746 in Sports & Outdoors (See Top 100 in Sports & Outdoors) 14 in Boys' Sports Fan Jerseys"
+    },
+    "store": {
+      "name": "PUMA",
+      "url": "https://www.amazon.de/-/en/stores/PUMASchuheKleidungAccessoires/page/93F31D11-0CCD-4246-B0C3-406A6874ED29?lp_asin=B0HFMP26T8&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/41BFsUsGu4L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71nRjsMCY-L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31R0JZiqZZL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61HA+3nxnHL._AC_SL1500_.jpg"
+      },
+      "variantCount": 7,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "3086702141580130"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "原商品信息不足，请手动确认分组"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1787322369866_0",
+  "createdAt": "2026-11-30T05:19:45.346Z",
+  "updatedAt": "2026-11-30T05:19:45.346Z",
+  "joomListings": []
+}

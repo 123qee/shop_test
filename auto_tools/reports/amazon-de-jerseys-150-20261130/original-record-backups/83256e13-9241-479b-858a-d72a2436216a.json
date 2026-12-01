@@ -1,0 +1,116 @@
+{
+  "id": "83256e13-9241-479b-858a-d72a2436216a",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0D4VWJX2H",
+    "sourceProductId": "B0D4VWJX2H",
+    "title": "Joma Herren Lion Ii Unterhemd",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71KclYSNHjL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/41qeJCEigrL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51J1fttUxEL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51i4wQkgBPL._AC_SL1500_.jpg"
+    ],
+    "videos": [],
+    "price": {
+      "value": 13.11,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0D4VYTDPV",
+        "options": {
+          "Size": "XXXXXXS",
+          "Color": "Green"
+        },
+        "price": 13.11
+      },
+      {
+        "sourceSkuId": "B0D3FM2F8K",
+        "options": {
+          "Size": "Age 12",
+          "Color": "Blue"
+        },
+        "price": 13.11
+      },
+      {
+        "sourceSkuId": "B0D4VXTKDX",
+        "options": {
+          "Size": "XXXXXXS",
+          "Color": "Royal"
+        },
+        "price": 13.11
+      },
+      {
+        "sourceSkuId": "B0D4VWJX2H",
+        "options": {
+          "Size": "M",
+          "Color": "Royal"
+        },
+        "price": 13.11,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71KclYSNHjL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B0D4VZNT11",
+        "options": {
+          "Size": "XXL",
+          "Color": "Royal"
+        },
+        "price": 13.11
+      },
+      {
+        "sourceSkuId": "B0D4VWN6SW",
+        "options": {
+          "Size": "XL",
+          "Color": "Royal"
+        },
+        "price": 13.11
+      },
+      {
+        "sourceSkuId": "B0D4VTQVNM",
+        "options": {
+          "Size": "L",
+          "Color": "Royal"
+        },
+        "price": 13.11
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "30 Sep 2026",
+      "Manufacturer ": "Joma",
+      "ASIN ": "B0HLN6HQGP",
+      "Item model number ": "103729.700",
+      "Department ": "Herren",
+      "Best Sellers Rank": "741,134 in Fashion (See Top 100 in Fashion) 1,975 in Men's Activewear T-Shirts",
+      "Customer reviews": "4.4 4.4 out of 5 stars (16) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+    },
+    "store": {
+      "name": "Joma",
+      "url": "https://www.amazon.de/-/en/stores/Joma/page/D853ACB1-2DF9-44D4-A563-6B7533611CB9?lp_asin=B0D4VWJX2H&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/418kQuWsbjL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71KclYSNHjL._AC_SL1500_.jpg"
+      },
+      "variantCount": 7,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "4203589385454000"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "原商品信息不足，请手动确认分组"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-30T05:55:03.832Z",
+  "updatedAt": "2026-11-30T05:55:03.832Z",
+  "joomListings": []
+}

@@ -28,19 +28,27 @@ import { retryOrderExportFile, startOrderExport } from './export-task';
 import { materialLabel } from '@shared/product-grouping';
 import { api } from '../../api';
 import { showFeedback } from '../../feedback';
+import { PlannerIcon } from '../planner/PlannerIcon';
 import {
   describeProfile,
   errorMessage,
   fileSize,
+  isStaleSync,
   parseShopKey,
   PROFILE_STORAGE_KEY,
-  rangeText,
   readStored,
   relativeTime,
   shopRefKey,
-  statusText,
   writeStored,
 } from './order-ui';
+import {
+  defaultExportFilter,
+  matchesExportFilter,
+  matchesMaterialFilter,
+  NEED_TYPE_FILTER,
+  previewFacets,
+  type ExportFilter,
+} from './order-view';
 
 const REMEMBER_KEY = 'auto_tools.orders.rememberMaterial';
 const POLL_MS = 800;
@@ -357,14 +365,6 @@ export function OrderExportTab({ profiles, active, exporting, exportedId, onMana
 
   // 云端标记正常时只在筛选卡片里显示一行状态；同步失败或有待确认批次时才单独提醒。
   const cloudAlert = Boolean(cloudSync?.enabled && (cloudSync.error || cloudSync.pendingExports));
-  const rangeSummary = rangePreset === 'all' ? '下单时间不限'
-    : rangePreset === 'custom' ? rangeText(range.from, range.to)
-      : `${ORDER_RANGE_PRESETS.find((item) => item.id === rangePreset)?.label ?? ''}下单`;
-  const conditionSummary = [
-    profile?.name,
-    rangeSummary,
-    statuses.size ? statusText(ORDER_STATUSES.filter((status) => statuses.has(status))) : '未选订单状态',
-  ].filter(Boolean).join(' · ');
 
   return (
     <div className="orders-export" hidden={!active}>
@@ -379,8 +379,9 @@ export function OrderExportTab({ profiles, active, exporting, exportedId, onMana
           <button type="button" className="ghost" disabled={cloudBusy || busy} onClick={() => void syncCloudMarks()}>{cloudBusy ? '正在同步…' : '同步云端标记'}</button>
         </section>
       )}
-      <section className="orders-card orders-filters">
-        <div className="orders-filters-main">
+      <section className="orders-card orders-filters" aria-label="导出条件">
+        <div className="orders-filter-row">
+          <span className="orders-filter-label">店铺</span>
           <div className="orders-shop-groups" role="group" aria-label="店铺">
             {sourcesError && <span className="orders-error-text">{sourcesError}</span>}
             {!sources && !sourcesError && <span className="orders-hint">正在读取店铺…</span>}
@@ -408,10 +409,12 @@ export function OrderExportTab({ profiles, active, exporting, exportedId, onMana
           <div className="orders-filters-side">
             <button
               type="button"
+              className="orders-sync-button"
               disabled={busy || Boolean(invalidReason)}
               title={`从平台拉取最新订单；首次同步回溯 ${sources?.lookbackDays ?? 30} 天，选更早的日期会自动补拉`}
               onClick={() => void syncAndPreview()}
             >
+              <span className={syncing ? 'orders-spin' : undefined} aria-hidden="true"><PlannerIcon name="repeat" size={14} /></span>
               {syncing ? '正在同步…' : '同步订单'}
             </button>
             {invalidReason
@@ -419,77 +422,71 @@ export function OrderExportTab({ profiles, active, exporting, exportedId, onMana
               : !cloudAlert && <CloudStatus status={cloudSync} busy={cloudBusy} disabled={busy} onSync={() => void syncCloudMarks()} />}
           </div>
         </div>
+
+        <div className="orders-filter-row">
+          <span className="orders-filter-label">条件</span>
+          <div className="orders-conditions">
+            <div className="orders-condition">
+              <span className="orders-condition-name" id="orders-profile-label">方案</span>
+              <select
+                className="orders-select"
+                aria-labelledby="orders-profile-label"
+                title={profile ? describeProfile(profile) : undefined}
+                value={profile?.id ?? ''}
+                onChange={(event) => {
+                  setProfileId(event.target.value);
+                  writeStored(PROFILE_STORAGE_KEY, event.target.value);
+                }}
+              >
+                {profiles.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}
+              </select>
+              <button type="button" className="orders-text-button" onClick={onManageProfiles}>管理方案</button>
+            </div>
+            <div className="orders-condition">
+              <span className="orders-condition-name">下单时间</span>
+              <div className="orders-segmented" role="group" aria-label="下单时间">
+                {ORDER_RANGE_PRESETS.map((item) => (
+                  <button
+                    key={item.id}
+                    type="button"
+                    aria-pressed={rangePreset === item.id}
+                    className={rangePreset === item.id ? 'on' : ''}
+                    onClick={() => setRangePreset(item.id)}
+                  >
+                    {item.label}
+                  </button>
+                ))}
+              </div>
+              {rangePreset === 'custom' && (
+                <span className="orders-dates">
+                  <input type="date" value={customFrom} max={customTo || undefined} onChange={(event) => setCustomFrom(event.target.value)} aria-label="开始日期" />
+                  <span>至</span>
+                  <input type="date" value={customTo} min={customFrom || undefined} onChange={(event) => setCustomTo(event.target.value)} aria-label="结束日期" />
+                </span>
+              )}
+              {rangePreset !== 'custom' && range.from && (
+                <span className="orders-hint" title="北京时间">{range.from === range.to ? range.from : `${range.from} 至 ${range.to}`}</span>
+              )}
+            </div>
+            <div className="orders-condition">
+              <span className="orders-condition-name">订单状态</span>
+              <div className="orders-chips" role="group" aria-label="订单状态">
+                {ORDER_STATUSES.map((status) => (
+                  <button
+                    key={status}
+                    type="button"
+                    aria-pressed={statuses.has(status)}
+                    className={`orders-chip${statuses.has(status) ? ' on' : ''}`}
+                    onClick={() => toggleStatus(status)}
+                  >
+                    {ORDER_STATUS_LABELS[status]}
+                  </button>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
         {!cloudAlert && cloudSync?.notice && <p className="orders-hint orders-cloud-notice">{cloudSync.notice}</p>}
-
-        <details className="orders-advanced">
-          <summary>更多条件<span>{conditionSummary}</span></summary>
-        <div className="orders-row">
-          <span className="orders-label">导出方案</span>
-          <div className="orders-control">
-            <select
-              className="orders-select"
-              value={profile?.id ?? ''}
-              onChange={(event) => {
-                setProfileId(event.target.value);
-                writeStored(PROFILE_STORAGE_KEY, event.target.value);
-              }}
-            >
-              {profiles.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}
-            </select>
-            <button type="button" className="ghost orders-small" onClick={onManageProfiles}>管理方案</button>
-            {profile && <span className="orders-hint">{describeProfile(profile)}</span>}
-          </div>
-        </div>
-
-        <div className="orders-row">
-          <span className="orders-label">下单时间</span>
-          <div className="orders-control">
-            <div className="orders-segmented" role="group" aria-label="下单时间">
-              {ORDER_RANGE_PRESETS.map((item) => (
-                <button
-                  key={item.id}
-                  type="button"
-                  aria-pressed={rangePreset === item.id}
-                  className={rangePreset === item.id ? 'on' : ''}
-                  onClick={() => setRangePreset(item.id)}
-                >
-                  {item.label}
-                </button>
-              ))}
-            </div>
-            {rangePreset === 'custom' && (
-              <span className="orders-dates">
-                <input type="date" value={customFrom} max={customTo || undefined} onChange={(event) => setCustomFrom(event.target.value)} aria-label="开始日期" />
-                <span>至</span>
-                <input type="date" value={customTo} min={customFrom || undefined} onChange={(event) => setCustomTo(event.target.value)} aria-label="结束日期" />
-              </span>
-            )}
-            {rangePreset !== 'custom' && range.from && (
-              <span className="orders-hint">{range.from === range.to ? range.from : `${range.from} 至 ${range.to}`}（北京时间）</span>
-            )}
-          </div>
-        </div>
-
-        <div className="orders-row">
-          <span className="orders-label">订单状态</span>
-          <div className="orders-control">
-            <div className="orders-chips">
-              {ORDER_STATUSES.map((status) => (
-                <button
-                  key={status}
-                  type="button"
-                  aria-pressed={statuses.has(status)}
-                  className={`orders-chip${statuses.has(status) ? ' on' : ''}`}
-                  onClick={() => toggleStatus(status)}
-                >
-                  {ORDER_STATUS_LABELS[status]}
-                </button>
-              ))}
-            </div>
-          </div>
-        </div>
-
-        </details>
 
         {syncJob && <SyncProgress job={syncJob} />}
       </section>
@@ -540,22 +537,26 @@ function ShopOption({ shop, checked, disabled, onToggle }: {
   disabled: boolean;
   onToggle: (on: boolean) => void;
 }) {
+  const stale = shop.connected && !shop.lastError && isStaleSync(shop.lastSyncedAt);
   const status = !shop.connected
     ? shop.configured ? '未授权' : '缺凭证'
     : shop.lastError
       ? '上次同步失败'
       : shop.lastSyncedAt
-        ? `${relativeTime(shop.lastSyncedAt)}同步 · ${shop.orderCount} 单`
+        ? `${shop.orderCount} 单 · ${relativeTime(shop.lastSyncedAt)}同步`
         : '还没同步过';
+  const title = shop.lastError
+    ? `上次同步失败：${shop.lastError}`
+    : shop.lastSyncedAt ? `上次同步 ${formatChinaDateTime(shop.lastSyncedAt)}（北京时间）${stale ? '，已经超过 12 小时，导出前建议先同步订单' : ''}` : undefined;
   return (
     <label
-      className={`orders-shop${checked ? ' on' : ''}${shop.connected ? '' : ' off'}${shop.lastError ? ' warn' : ''}`}
-      title={shop.lastError ? `上次同步失败：${shop.lastError}` : undefined}
+      className={`orders-shop${checked ? ' on' : ''}${shop.connected ? '' : ' off'}${shop.lastError ? ' warn' : ''}${stale ? ' stale' : ''}`}
+      title={title}
     >
       <input type="checkbox" checked={checked} disabled={disabled || !shop.connected} onChange={(event) => onToggle(event.target.checked)} />
       <span className="orders-shop-name">{shop.shopName}</span>
       <small>{status}</small>
-      {!shop.connected && <Link className="orders-shop-link" to={shop.platform === 'mercadolibre' ? '/miaoshou/settings' : '/settings'}>去授权</Link>}
+      {!shop.connected && <Link className="orders-shop-link" to={shop.platform === 'mercadolibre' ? '/miaoshou/settings' : '/settings?tab=shops'}>去授权</Link>}
     </label>
   );
 }
@@ -594,9 +595,10 @@ function CloudStatus({ status, busy, disabled, onSync }: {
   return (
     <span
       className="orders-cloud-line"
-      title={`共 ${status.markCount} 条订单商品标记；其他设备导出过的订单会自动跳过。Excel 文件保存在导出时使用的电脑上。`}
+      title={`共 ${status.markCount} 条订单商品标记；其他设备导出过的订单会自动跳过。Excel 文件保存在导出时使用的电脑上。${status.lastSyncedAt ? `\n上次同步 ${formatChinaDateTime(status.lastSyncedAt)}` : ''}`}
     >
-      {status.lastSyncedAt ? `云端导出标记已同步 · ${relativeTime(status.lastSyncedAt)}` : '云端导出标记尚未同步'}
+      <i aria-hidden="true" data-on={status.lastSyncedAt ? '' : undefined} />
+      {status.lastSyncedAt ? `导出标记已同步 · ${relativeTime(status.lastSyncedAt)}` : '导出标记尚未同步'}
       <button type="button" className="orders-text-button" disabled={busy || disabled} onClick={onSync}>{busy ? '同步中…' : '同步'}</button>
     </span>
   );
@@ -628,16 +630,23 @@ function PreviewPanel({ preview, active, refreshing, blockedReason, exporting, r
 }) {
   const [view, setView] = useState<'list' | 'cards'>('list');
   const [materialFilter, setMaterialFilter] = useState('all');
-  const [exportFilter, setExportFilter] = useState<'all' | 'new' | 'exported'>('all');
+  const [exportFilter, setExportFilter] = useState<ExportFilter>(() => defaultExportFilter(onlyNew));
+  const listTop = useRef<HTMLDivElement>(null);
   useEffect(() => { if (active) setView('list'); }, [active]);
+  // 跳过已导出时默认只看还没导出的行；允许重复导出时显示全部。
+  useEffect(() => { setExportFilter(defaultExportFilter(onlyNew)); }, [onlyNew]);
   const items = useMemo(() => preview.buckets.flatMap((bucket) => bucket.lines.map((line) => ({ line, bucket })))
     .sort((a, b) => compareOrderLines(a.line, b.line, sortOrder)), [preview, sortOrder]);
-  const filtered = items.filter(({ bucket, line }) => (materialFilter === 'all' || bucket.key === materialFilter)
-    && (exportFilter === 'all' || (exportFilter === 'exported' ? Boolean(line.exportedAt) : !line.exportedAt)));
+  const facets = useMemo(
+    () => previewFacets(items, preview.buckets, { materialFilter, exportFilter, onlyNew, excluded: excludedLineUids }),
+    [items, preview.buckets, materialFilter, exportFilter, onlyNew, excludedLineUids],
+  );
+  const filtered = items.filter((item) => matchesMaterialFilter(item, materialFilter, onlyNew, excludedLineUids)
+    && matchesExportFilter(item.line, exportFilter));
   const canSelect = ({ bucket, line }: typeof items[number]) => !bucket.excluded && (!onlyNew || !line.exportedAt);
   const eligible = filtered.filter(canSelect).map(({ line }) => line);
   const ready = items.filter(canSelect);
-  const pending = items.filter(({ bucket }) => bucket.excluded).length;
+  const pending = items.filter(({ bucket, line }) => bucket.excluded && (!onlyNew || !line.exportedAt)).length;
   const selected = ready.filter(({ line }) => !excludedLineUids.has(line.uid));
   const missingTypes = selected.filter(({ line }) => line.material === 'polyester' && !line.polyesterType).length;
   const quantity = selected.reduce((sum, { line }) => sum + line.quantity, 0);
@@ -653,26 +662,71 @@ function PreviewPanel({ preview, active, refreshing, blockedReason, exporting, r
   const exportDetail = preview.files.length && selected.length
     ? [
       `将生成 ${preview.files.length} 个 Excel`,
-      pending ? `${pending} 行待确认不导出` : '',
+      pending ? `${pending} 行待确认材质，不导出` : '',
       onlyNew && exportedCount ? `已跳过已导出 ${exportedCount} 行` : '',
       skipped ? `本次跳过 ${skipped} 行` : '',
     ].filter(Boolean).join(' · ')
     : ready.length ? '请勾选需要导出的商品'
       : exportedCount && !pending ? '这些订单已经导出，可到「导出记录」下载原文件'
         : '没有可导出的订单，请先确认材质';
+  const unknownBucket = preview.buckets.find((bucket) => bucket.excluded && bucket.lines.length);
+
+  function showRows(material: string, status: ExportFilter = exportFilter) {
+    setMaterialFilter(material);
+    setExportFilter(status);
+    window.requestAnimationFrame(() => listTop.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+  }
+
   return (
-    <section className="orders-card orders-preview">
+    <section className={`orders-card orders-preview${refreshing ? ' refreshing' : ''}`} aria-label="导出预览">
       {preview.warnings.length > 0 && <ul className="orders-warnings">{preview.warnings.map((warning) => <li key={warning}>{warning}</li>)}</ul>}
-      <div className="orders-item-toolbar">
+      {(pending > 0 || missingTypes > 0) && (
+        <div className="orders-todo" role="status">
+          <strong>导出前还要处理</strong>
+          {pending > 0 && unknownBucket && (
+            <button type="button" className="orders-todo-item" onClick={() => showRows(unknownBucket.key, defaultExportFilter(onlyNew))}>
+              <b>{pending}</b> 行材质待确认 <span>只看这些 →</span>
+            </button>
+          )}
+          {missingTypes > 0 && (
+            <button type="button" className="orders-todo-item" onClick={() => showRows(NEED_TYPE_FILTER, defaultExportFilter(onlyNew))}>
+              <b>{missingTypes}</b> 行聚酯纤维没选平板 / 针眼 <span>只看这些 →</span>
+            </button>
+          )}
+        </div>
+      )}
+      <div className="orders-item-toolbar" ref={listTop}>
         <div className="orders-chips" role="group" aria-label="筛选商品材质">
-          <button type="button" className={`orders-chip${materialFilter === 'all' ? ' on' : ''}`} aria-pressed={materialFilter === 'all'} onClick={() => setMaterialFilter('all')}>全部 {items.length}</button>
-          {preview.buckets.filter((bucket) => bucket.lines.length).map((bucket) => <button type="button" key={bucket.key} className={`orders-chip${materialFilter === bucket.key ? ' on' : ''}`} aria-pressed={materialFilter === bucket.key} onClick={() => setMaterialFilter(bucket.key)}>{bucket.label} {bucket.lines.length}</button>)}
+          <button type="button" className={`orders-chip${materialFilter === 'all' ? ' on' : ''}`} aria-pressed={materialFilter === 'all'} onClick={() => setMaterialFilter('all')}>全部 {facets.all}</button>
+          {facets.materials.filter((facet) => preview.buckets.find((bucket) => bucket.key === facet.key)?.lines.length).map((facet) => (
+            <button
+              type="button"
+              key={facet.key}
+              className={`orders-chip${materialFilter === facet.key ? ' on' : ''}${facet.pending ? ' attention' : ''}`}
+              aria-pressed={materialFilter === facet.key}
+              title={facet.pending ? `${facet.pending} 行要先确认材质才能导出` : undefined}
+              onClick={() => setMaterialFilter(facet.key)}
+            >
+              {facet.label} {facet.count}
+            </button>
+          ))}
+          {(facets.needType > 0 || materialFilter === NEED_TYPE_FILTER) && (
+            <button
+              type="button"
+              className={`orders-chip attention${materialFilter === NEED_TYPE_FILTER ? ' on' : ''}`}
+              aria-pressed={materialFilter === NEED_TYPE_FILTER}
+              title="已勾选的聚酯纤维商品要选平板或针眼才能导出"
+              onClick={() => setMaterialFilter(NEED_TYPE_FILTER)}
+            >
+              缺聚酯类型 {facets.needType}
+            </button>
+          )}
         </div>
         <div className="orders-item-toolbar-controls">
-          <select className="orders-select" aria-label="按导出状态筛选" value={exportFilter} onChange={(event) => setExportFilter(event.target.value as typeof exportFilter)}>
-            <option value="all">全部状态 {items.length}</option>
-            <option value="new">未导出 {items.length - exportedCount}</option>
-            <option value="exported">已导出 {exportedCount}</option>
+          <select className="orders-select" aria-label="按导出状态筛选" value={exportFilter} onChange={(event) => setExportFilter(event.target.value as ExportFilter)}>
+            <option value="all">全部状态 {facets.exportCounts.all}</option>
+            <option value="new">未导出 {facets.exportCounts.new}</option>
+            <option value="exported">已导出 {facets.exportCounts.exported}</option>
           </select>
           <select className="orders-select" aria-label="订单时间排序" value={sortOrder} disabled={disabled} onChange={(event) => onSortChange(event.target.value as OrderSortOrder)}>
             <option value="platform">平台顺序（Joom 批准时间 ↓）</option><option value="oldest">最早下单在前</option><option value="newest">最新下单在前</option>
@@ -706,15 +760,31 @@ function PreviewPanel({ preview, active, refreshing, blockedReason, exporting, r
       </div>
       {!onlyNew && <p className="orders-warn-text" role="status">当前允许重复导出，已导出的商品也会参与勾选。仅需再次下载时，请直接到「导出记录」下载原文件。</p>}
       {filtered.length > 0 && <OrderItems key={`${materialFilter}:${exportFilter}:${view}`} items={filtered} view={view} onlyNew={onlyNew} sortOrder={sortOrder} excludedLineUids={excludedLineUids} selectedImages={selectedImages} onChangeExport={onChangeExport} onChangeMaterial={onChangeMaterial} onChangePolyesterType={onChangePolyesterType} onChangeImages={onChangeImages} disabled={disabled} />}
-      {items.length > 0 && filtered.length === 0 && <div className="orders-empty">当前筛选下没有商品，可以切换到「全部」。</div>}
+      {items.length > 0 && filtered.length === 0 && (
+        <div className="orders-empty">
+          {materialFilter === NEED_TYPE_FILTER ? '已勾选的聚酯商品都选好了平板或针眼。' : '当前筛选下没有商品。'}
+          <button type="button" className="orders-text-button" onClick={() => { setMaterialFilter('all'); setExportFilter(defaultExportFilter(onlyNew)); }}>查看全部</button>
+        </div>
+      )}
       {preview.totals.lines === 0 && <div className="orders-empty">没有符合条件的订单，请检查店铺、日期和订单状态。</div>}
       <div className="orders-export-bar">
         <div className="orders-export-files" role="status">
-          <strong>已选 {orders} 单 · {quantity} 件{refreshing ? ' · 正在更新…' : ''}</strong>
+          <strong>已选 {orders} 单 · {quantity} 件{refreshing ? <span className="orders-refreshing"> · 正在更新…</span> : null}</strong>
           <span title={preview.files.map((file) => file.name).join('\n')}>{exportDetail}</span>
           {blockedReason && <span className="orders-warn-text">{blockedReason}</span>}
         </div>
-        <button type="button" disabled={disabled || exporting || refreshing || Boolean(blockedReason) || Boolean(missingTypes) || !selected.length || !preview.files.length} onClick={onExport}>{exporting ? '正在下载图片并导出…' : missingTypes ? `请先选择 ${missingTypes} 行聚酯类型` : `导出已选商品（${quantity} 件）`}</button>
+        {missingTypes > 0 && !exporting
+          ? (
+            <button type="button" className="orders-export-button attention" disabled={disabled} onClick={() => showRows(NEED_TYPE_FILTER, defaultExportFilter(onlyNew))} title="已勾选的聚酯商品要选平板或针眼才能导出，点这里只看这些行">
+              先选 {missingTypes} 行聚酯类型
+            </button>
+          )
+          : (
+            <button type="button" className="orders-export-button" disabled={disabled || exporting || refreshing || Boolean(blockedReason) || !selected.length || !preview.files.length} onClick={onExport}>
+              <PlannerIcon name="download" size={15} />
+              {exporting ? '正在下载图片并导出…' : `导出已选商品（${quantity} 件）`}
+            </button>
+          )}
       </div>
     </section>
   );
@@ -731,7 +801,11 @@ export function ExportResult({ record, downloading, downloadFailedIds }: { recor
             {formatChinaDateTime(record.createdAt)} · 方案「{record.profileName}」 · 这些订单已标记为导出过
           </span>
         </div>
-
+        {record.files.length > 1 && (
+          <a className="orders-link-button ghost" href={api.orderExportZipUrl(record.id)} download={record.zipName} title="把这次的所有 Excel 打成一个压缩包下载">
+            <PlannerIcon name="download" size={14} />打包下载全部
+          </a>
+        )}
       </div>
       {record.files.some((file) => file.lowResolutionImages) && <p className="orders-hint">部分所选源图不足 240 像素，已保留现有清晰度。可重新同步获取高清图，或另选更清晰的图片后再次导出。</p>}
       <ul className="orders-files">

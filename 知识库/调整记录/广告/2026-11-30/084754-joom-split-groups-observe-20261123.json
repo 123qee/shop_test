@@ -1,0 +1,27 @@
+{
+  "recommendation_id": "joom-split-groups-observe-20261123",
+  "recorded_at": "2026-11-30T08:47:54.501482+08:00",
+  "event_type": "user_requested_joom_readonly_followup",
+  "priority": "P2",
+  "status": "观察中",
+  "business_changes": false,
+  "before": {
+    "daily_budget_each_usd": 5
+  },
+  "after": {
+    "daily_budget_each_usd": 5,
+    "groups": 29,
+    "acos": 0.08051341890315053
+  },
+  "suggestion": "29组维持每组5美元；06活动不加预算、不整组暂停；两组零曝光先查可售和资格。",
+  "review_condition": "统计完整更新后复查；单日4购买ACOS24.44%不足以整店停投",
+  "rule_ids": [
+    "S18",
+    "S19",
+    "S20",
+    "S21"
+  ],
+  "rule_verified_on": "2026-11-26",
+  "rule_scope": "Joom中国卖家服装；逐商品及目的国适用",
+  "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-30/084754-Joom复查.json"
+}

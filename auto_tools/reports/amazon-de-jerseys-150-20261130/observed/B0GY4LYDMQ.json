@@ -1,0 +1,82 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0GY4LYDMQ",
+  "sourceProductId": "B0GY4LYDMQ",
+  "title": "adidas Germany Away 1994 Men's Jersey, Blue",
+  "description": "The adidas Germany Away 1994 jersey for men celebrates the legacy of football. The design is decorated with the DFB and adidas logos for fans who want to relive the great hours of football. Made of 100% polyester, loose fit, short sleeves and V-neck, comfortable, promotes freedom of movement and moisture management. Machine wash cold, do not bleach.",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51Dmo3IiVmL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41uqoaRFLiL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41c1lycTUUL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41eY26VKfWL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41tVCICRAGL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51eWhNwKO3L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+  ],
+  "videos": [],
+  "price": {
+    "value": 162.94,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0GY4LYDMQ",
+      "options": {
+        "Size": "XL"
+      },
+      "price": 162.94,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51Dmo3IiVmL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    },
+    {
+      "sourceSkuId": "B0GY4JF77B",
+      "options": {
+        "Size": "L"
+      },
+      "price": 162.94
+    },
+    {
+      "sourceSkuId": "B0GY4JCMMC",
+      "options": {
+        "Size": "S"
+      },
+      "price": 162.94
+    },
+    {
+      "sourceSkuId": "B0GY4DH7XC",
+      "options": {
+        "Size": "M"
+      },
+      "price": 162.94
+    },
+    {
+      "sourceSkuId": "B0GY4D7MTJ",
+      "options": {
+        "Size": "XXL"
+      },
+      "price": 162.94
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "6 Nov 2026",
+    "Manufacturer ": "adidas",
+    "ASIN ": "B0HQQ1BXDH",
+    "Item model number ": "JZ6941",
+    "Department ": "Men's",
+    "Best Sellers Rank": "1,244,499 in Fashion (See Top 100 in Fashion) 1,066 in Men's Football Training Shirts"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/31ZWwU51ccL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51Dmo3IiVmL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31xqqlUBTjL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/41uqoaRFLiL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31bPjcx7nlL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/41c1lycTUUL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31rS-H4U1XL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/41eY26VKfWL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31k0CS0MfPL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/41tVCICRAGL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31B+ZyUuJIL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51eWhNwKO3L._AC_SL1500_.jpg"
+    },
+    "variantCount": 5,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "5738947028055062"
+}

@@ -1,0 +1,93 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0HDKDFCGP",
+  "sourceProductId": "B0HDKDFCGP",
+  "title": "adidas Men's Football Jersey DFB A Jsy 90 V Neck Slim Fit Power Green",
+  "description": "The adidas DFB A Jsy 90 jersey for men is a bold return to the legendary away jersey of Germany 1990. This iconic design carries the legacy of a generation that has shaped the history of football, offering the opportunity to express themselves for fans intertwined with the culture of the game. The jersey impresses with its power green colour for a perfect look both in game day and in street style. With a snug slim fit (slim fit) and a sharp, exclusive design silhouette, a modern aesthetic is created. The classic V-neck design gives timeless flair and allows the versatile use of the jersey. The double panel knit construction provides long lasting comfort when cheering in the stands or walking with friends. Signature details such as the DFB crest, the adidas brand logo and the iconic 3-band detail give every moment a distinctive energy. Made from 100% recycled polyester, the jersey guarantees durability with its high-quality knitted construction. Machine wash in cold water recommended. Size M is offered in the adult category.",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51-upgPNIsL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51mkiEIcdzL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51OETwlc6dL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61nKJpttskL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61YJA0a0QuL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61aCqcCGHPL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+  ],
+  "videos": [],
+  "price": {
+    "value": 82.79,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0HDK8Q594",
+      "options": {
+        "Size": "M",
+        "Color": "Power Green"
+      },
+      "price": 82.79
+    },
+    {
+      "sourceSkuId": "B0HDKDFCGP",
+      "options": {
+        "Size": "XL",
+        "Color": "Power Green"
+      },
+      "price": 82.79,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51-upgPNIsL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    },
+    {
+      "sourceSkuId": "B0HDKFKY1H",
+      "options": {
+        "Size": "XS",
+        "Color": "Power Green"
+      },
+      "price": 82.79
+    },
+    {
+      "sourceSkuId": "B0HDKFBGTH",
+      "options": {
+        "Size": "S",
+        "Color": "Power Green"
+      },
+      "price": 82.79
+    },
+    {
+      "sourceSkuId": "B0HDK54QC5",
+      "options": {
+        "Size": "L",
+        "Color": "Power Green"
+      },
+      "price": 82.79
+    },
+    {
+      "sourceSkuId": "B0HDKDPYNC",
+      "options": {
+        "Size": "XXL",
+        "Color": "Power Green"
+      },
+      "price": 82.79
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "25 Aug 2026",
+    "ASIN ": "B0HGGZTVMW",
+    "Item model number ": "KD3999",
+    "Best Sellers Rank": "508,127 in Fashion (See Top 100 in Fashion) 376 in Men's Football Training Shirts"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/314WVof2SNL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51-upgPNIsL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31mOFkysHjL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51mkiEIcdzL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/21iWFmuv3ZL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51OETwlc6dL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31Vk0vqT9ZL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61nKJpttskL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31HQSJI4rQL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61YJA0a0QuL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31oPBVZym7L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61aCqcCGHPL._AC_SL1500_.jpg"
+    },
+    "variantCount": 6,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "2879927452628534"
+}

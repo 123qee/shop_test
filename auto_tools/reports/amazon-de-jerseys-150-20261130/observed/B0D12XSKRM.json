@@ -1,0 +1,110 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0D12XSKRM",
+  "sourceProductId": "B0D12XSKRM",
+  "title": "adidas Herren Fortore 23 Trikot",
+  "description": "adidas T-Shirt perfekt für jeden Anlass, um sich mit makellosen Stil abzuheben, ohne auf Komfort zu verzichten. Sie können nicht mehr darauf verzichten.",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61y3Qt-kGRL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51Vpl1foxGL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61RLmqwDBSL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51NWxtYrssL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61j%2Bf5HIOvL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61LPSPxyPrL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61M8UDM%2BraL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51ds7LLqZvL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71ZLbeQcM0L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+  ],
+  "videos": [],
+  "price": {
+    "value": 14,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0CZ3BD17R",
+      "options": {
+        "Size": "L",
+        "Color": "Gray"
+      },
+      "price": 14
+    },
+    {
+      "sourceSkuId": "B0D23539ZJ",
+      "options": {
+        "Size": "XS",
+        "Color": "Black"
+      },
+      "price": 14
+    },
+    {
+      "sourceSkuId": "B0D12XSKRM",
+      "options": {
+        "Size": "XXL",
+        "Color": "Black"
+      },
+      "price": 14,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61y3Qt-kGRL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    },
+    {
+      "sourceSkuId": "B0D12X6FNH",
+      "options": {
+        "Size": "L",
+        "Color": "Black"
+      },
+      "price": 14
+    },
+    {
+      "sourceSkuId": "B0D12XTBJ5",
+      "options": {
+        "Size": "M",
+        "Color": "Black"
+      },
+      "price": 14
+    },
+    {
+      "sourceSkuId": "B0D12Z54ND",
+      "options": {
+        "Size": "XL",
+        "Color": "Black"
+      },
+      "price": 14
+    },
+    {
+      "sourceSkuId": "B0D12W488J",
+      "options": {
+        "Size": "S",
+        "Color": "Black"
+      },
+      "price": 14
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "15 July 2026",
+    "Manufacturer ": "adidas",
+    "ASIN ": "B0H91637M5",
+    "Item model number ": "IT5652",
+    "Department ": "Herren",
+    "Best Sellers Rank": "211,953 in Fashion (See Top 100 in Fashion) 566 in Men's Activewear T-Shirts",
+    "Customer reviews": "4.8 4.8 out of 5 stars (16) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/31YHbi0Qe8L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61y3Qt-kGRL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/319pNikmdRL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51Vpl1foxGL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/319cvwmc7FL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61RLmqwDBSL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31HgLTHrMWL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51NWxtYrssL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/312zLsJfoZL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61j+f5HIOvL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31KSC5ulmCL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61LPSPxyPrL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31dHsvSNV6L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61M8UDM+raL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31K523ItBDL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51ds7LLqZvL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41URYsBTiLL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71ZLbeQcM0L._AC_SL1500_.jpg"
+    },
+    "variantCount": 7,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "1771741596138577"
+}

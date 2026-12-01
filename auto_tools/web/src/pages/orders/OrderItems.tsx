@@ -1,15 +1,13 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { formatChinaDateTime, POLYESTER_TYPES, POLYESTER_TYPE_LABELS, type OrderPreviewBucket, type OrderPreviewLine, type OrderSortOrder, type PolyesterType } from '@shared/orders';
+import { formatChinaDateTime, POLYESTER_TYPES, POLYESTER_TYPE_LABELS, type OrderPreviewLine, type OrderSortOrder, type PolyesterType } from '@shared/orders';
 import type { ProductMaterial } from '@shared/types';
 import { MATERIAL_OPTIONS, shortChinaDateTime } from './order-ui';
+import { lineTooltip, type OrderItem } from './order-view';
+
+export type { OrderItem } from './order-view';
 
 const SIZE_RULE = '平台尺码 → 拿货尺码。聚酯纤维拿货尺码保留原值；其他童装拿货尺码增大一码，160 不变；成人棉质尺码按原规则换算。';
-
-export interface OrderItem {
-  line: OrderPreviewLine;
-  bucket: OrderPreviewBucket;
-}
 
 interface Props {
   items: OrderItem[];
@@ -122,8 +120,7 @@ export function OrderItems({ items, view, onlyNew, sortOrder, excludedLineUids, 
       <table className="orders-items-table">
         <thead><tr>
           <th scope="col" title="取消勾选只跳过本次导出，以后仍可导出">导出</th>
-          <th scope="col">图片</th>
-          <th scope="col">店铺 / 订单号</th>
+          <th scope="col">商品</th>
           <th scope="col" title={SIZE_RULE}>颜色 / 尺码<small>平台 → 拿货</small></th>
           <th scope="col">数量</th>
           <th scope="col">材质</th>
@@ -135,8 +132,13 @@ export function OrderItems({ items, view, onlyNew, sortOrder, excludedLineUids, 
           const skipped = !exported && !bucket.excluded && excludedLineUids.has(line.uid);
           return <tr key={line.uid} className={exported ? 'exported' : bucket.excluded ? 'pending' : skipped ? 'skipped' : ''}>
             <td>{selection(item)}{exportStatus(line)}{skipped && <small className="orders-skip-note">本次跳过</small>}</td>
-            <td><div className="orders-item-thumb">{thumbnail(line)}{images(line, false)}</div></td>
-            <td><div className="orders-item-shop">{line.shopName}</div><small className="orders-item-order">{line.orderId}</small></td>
+            <td><div className="orders-item-main">
+              <div className="orders-item-thumb">{thumbnail(line)}{images(line, false)}</div>
+              <div className="orders-item-info">
+                <span className="orders-item-title" title={lineTooltip(line)}>{line.title || '未命名商品'}{line.isGift ? '（赠品）' : ''}</span>
+                <small className="orders-item-order"><span className="orders-item-shop">{line.shopName}</span> · {line.orderId}</small>
+              </div>
+            </div></td>
             <td><div className="orders-item-color">{line.color || '未标颜色'}</div>{sizes(line)}</td>
             <td className="orders-item-quantity">{line.quantity}</td>
             <td>{material(item)}</td>

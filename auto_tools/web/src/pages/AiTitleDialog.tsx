@@ -94,7 +94,7 @@ export function AiTitleDialog({
           {error && <div className="error">{error}</div>}
           {!configured && (
             <div className="error">
-              还没配置 DeepSeek API Key。<Link to="/settings">去采集预设页填写</Link>
+              还没配置 DeepSeek API Key。<Link to="/settings?tab=ai">去设置页填写</Link>
             </div>
           )}
 

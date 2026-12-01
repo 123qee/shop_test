@@ -1,0 +1,91 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0HFMV3BV5",
+  "sourceProductId": "B0HFMV3BV5",
+  "title": "Puma Unisex Children's Dhb Home Jersey Jr Jerseys (Pack of 1)",
+  "description": "DHB Home Jersey Jr",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61rXsPYYVaL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61dWavHq%2BbL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+  ],
+  "videos": [],
+  "price": {
+    "value": 69.95,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0HFMMSQ8R",
+      "options": {
+        "Size": "116",
+        "Color": "Puma White-puma-black"
+      },
+      "price": 69.95
+    },
+    {
+      "sourceSkuId": "B0HFMSKMT4",
+      "options": {
+        "Size": "152",
+        "Color": "Puma White-puma-black"
+      },
+      "price": 69.95
+    },
+    {
+      "sourceSkuId": "B0HFMP29K8",
+      "options": {
+        "Size": "140",
+        "Color": "Puma White-puma-black"
+      },
+      "price": 69.95
+    },
+    {
+      "sourceSkuId": "B0HFMV3BV5",
+      "options": {
+        "Size": "164",
+        "Color": "Puma White-puma-black"
+      },
+      "price": 69.95,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61rXsPYYVaL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    },
+    {
+      "sourceSkuId": "B0HFMMCJ5Y",
+      "options": {
+        "Size": "176",
+        "Color": "Puma White-puma-black"
+      },
+      "price": 69.95
+    },
+    {
+      "sourceSkuId": "B0HFMQFJCD",
+      "options": {
+        "Size": "128",
+        "Color": "Puma White-puma-black"
+      },
+      "price": 69.95
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "19 Aug 2026",
+    "Manufacturer ": "PUMA",
+    "ASIN ": "B0HFTRR968",
+    "Item model number ": "791387",
+    "Department ": "Unisex Kids",
+    "Best Sellers Rank": "15,054 in Sports & Outdoors (See Top 100 in Sports & Outdoors) 18 in Boys' Sports Fan Jerseys"
+  },
+  "store": {
+    "name": "PUMA",
+    "url": "https://www.amazon.de/-/en/stores/PUMASchuheKleidungAccessoires/page/93F31D11-0CCD-4246-B0C3-406A6874ED29?lp_asin=B0HFMV3BV5&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/31myBqZ--ZL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61rXsPYYVaL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31zjS2SJLLL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61dWavHq+bL._AC_SL1500_.jpg"
+    },
+    "variantCount": 6,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "4884117222443098"
+}

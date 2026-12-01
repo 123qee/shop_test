@@ -1,0 +1,29 @@
+{
+  "recommendation_id": "joom-bellingham-care-conflict-6a8ea4c5f788ec01b9bdd504",
+  "recorded_at": "2026-11-30T08:47:54.501482+08:00",
+  "event_type": "user_requested_joom_readonly_followup",
+  "priority": "P2",
+  "status": "观察中",
+  "business_changes": false,
+  "before": {
+    "rolling7_clicks": 32,
+    "rolling7_carts": 9,
+    "purchases": 0
+  },
+  "after": {
+    "rolling7_clicks": 34,
+    "rolling7_carts": 8,
+    "purchases": 0,
+    "care_verified": true
+  },
+  "suggestion": "保留已修洗护说明和现有投放；当前两窗口不同，不能相减得新增点击或丢失加购。",
+  "review_condition": "12/2和12/6复查生效后窗口；归因成熟且修复后再20新点击无购买再讨论降竞价",
+  "rule_ids": [
+    "S03",
+    "S06",
+    "S20"
+  ],
+  "rule_verified_on": "2026-11-26",
+  "rule_scope": "Joom中国卖家服装；逐商品及目的国适用",
+  "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-30/084754-Joom复查.json"
+}

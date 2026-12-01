@@ -3,12 +3,38 @@ import { lastSorterBatch, leaveSorterBatch, saveSorterProgress } from '../sorter
 import { useProductCards } from '../product-cards';
 import { useEffect, useMemo, useRef, useState, type ClipboardEvent, type FormEvent, type MouseEvent } from 'react';
 import { Link, useOutletContext } from 'react-router-dom';
-import type { AiTitleMaterial, BatchOperation, BatchOperationItem, BatchPublishItem, BatchRemoveRemoteItem, JoomIssueDetail, JoomRemoveReason, JoomShopStatusSummary, JoomShopSyncResult, JoomStatus, ProductQualityScore, ProductRecord, PublishJob, PublishReviewAction } from '@shared/types';
-import { classifyJoomListing, JOOM_BUCKET_META, PRIMARY_JOOM_BUCKETS, type JoomListingBucket } from '@shared/joom-listing';
+import type { AiTitleMaterial, BatchOperation, BatchOperationItem, BatchPublishItem, BatchRemoveRemoteItem, JoomRemoveReason, JoomShopStatusSummary, JoomShopSyncResult, JoomStatus, PublishJob, PublishReviewAction } from '@shared/types';
 import { QUALITY_GRADE_META } from '@shared/quality';
 import { JOOM_REVIEW_REASON_META, summarizeJoomIssues, type JoomReviewReasonKey } from '@shared/joom-review';
+import { PlannerIcon, type IconName } from './planner/PlannerIcon';
+import {
+  activeFilterChips,
+  formatCount,
+  groupFilterCount,
+  listingBadge,
+  PAGE_SIZES,
+  parseListingParam,
+  parsePublishFilter,
+  parseQualityFilter,
+  parseReviewReasonFilter,
+  productBucketForShop,
+  QUALITY_GRADES,
+  readStoredPageSize,
+  readToolsOpen,
+  REVIEW_REASON_KEYS,
+  shouldFocusSearch,
+  storePageSize,
+  storeToolsOpen,
+  type FilterChipKey,
+  type ListingFilter,
+  type PublishFilter,
+  type QualityFilter,
+  type ReviewReasonFilter,
+} from './product-list/product-list-model';
+import { FilterChips, ListSkeleton, Pager, ProductImage, ReviewDiagnostic, StatusStrip } from './product-list/ProductListParts';
+import './product-list/product-list.css';
 import { api } from '../api';
-import { fallbackToAllegroOriginal, imagePreviewSource } from '../image-utils';
+import { imagePreviewSource } from '../image-utils';
 import { lookupProductsByIds, parseProductIds, type IdLookupHit } from '../id-lookup';
 import { compareProductQueue, isRecentlyEdited, isUnpublished, productSku, productTitle } from '../product-queue';
 import { ConfirmPopover } from '../components/ConfirmPopover';
@@ -16,7 +42,7 @@ import { ErrorSummary } from '../components/ErrorSummary';
 import { AiTitleDialog } from './AiTitleDialog';
 import type { GroupTemplateBinding, PresetTemplate, ProductGroupId, ProductMaterial } from '@shared/types';
 import { isProductGroup, isProductMaterial, PRODUCT_GROUPS } from '@shared/product-grouping';
-import { matchesGroupFilters, ProductGroupingBadges, ProductGroupingPanel, type GroupFilters } from './ProductGroupingPanel';
+import { EMPTY_GROUP_FILTERS, matchesGroupFilters, ProductGroupingBadges, ProductGroupingPanel, type GroupFilters } from './ProductGroupingPanel';
 import { needsTemplateDecision, TemplateSorter } from './TemplateSorter';
 import { useNativePrompt } from '../components/NativePromptProvider';
 import { showFeedback } from '../feedback';
@@ -46,8 +72,15 @@ type BatchResult =
   | { kind: 'ai-title'; items: BatchOperationItem[] }
   | { kind: 'remove-remote'; items: BatchRemoveRemoteItem[] };
 
-type PublishFilter = 'all' | 'unpublished' | 'published' | 'discarded' | 'nonEnglish' | 'failed' | 'recent';
-type ListingFilter = 'all' | JoomListingBucket | 'unsynced';
+/** 本地商品状态的颜色（发布任务进行中的商品统一显示为 publishing）。 */
+const STATUS_TONE: Record<string, string> = {
+  collected: 'muted',
+  edited: 'warn',
+  publishing: 'info',
+  published: 'ok',
+  failed: 'bad',
+  discarded: 'muted',
+};
 
 function hasActiveItems(job: PublishJob) {
   return job.items.some((item) => item.status === 'queued' || item.status === 'running');
@@ -64,55 +97,11 @@ function orderPublishJobs(jobs: PublishJob[]) {
       : b.createdAt.localeCompare(a.createdAt);
   });
 }
-type QualityFilter = 'all' | ProductQualityScore['grade'] | 'weak';
-type ReviewReasonFilter = 'all' | JoomReviewReasonKey;
 type ListView = 'grid' | 'table';
 
 const VIEW_KEY = 'auto_tools.listView';
-const QUALITY_GRADES: ProductQualityScore['grade'][] = ['excellent', 'good', 'attention', 'risk'];
-const REVIEW_REASON_KEYS: JoomReviewReasonKey[] = [
-  'categoryPermission',
-  'category',
-  'content',
-  'image',
-  'intellectualProperty',
-  'restrictedProduct',
-  'variant',
-  'priceOrShipping',
-  'compliance',
-  'duplicate',
-  'unknown',
-];
-
-function parseListingParam(value: string | null): ListingFilter {
-  if (value === 'unsynced' || value === 'pending' || value === 'offline') return value;
-  if (value && PRIMARY_JOOM_BUCKETS.includes(value as JoomListingBucket)) return value as JoomListingBucket;
-  return 'all';
-}
-
-function productBucketForShop(product: ProductListCard, shopId?: string): JoomListingBucket | undefined {
-  if (shopId && product.listings.length) return product.listings.find((entry) => entry.shopId === shopId)?.bucket;
-  return classifyJoomListing(product);
-}
-
-function parsePublishFilter(value: string | null): PublishFilter {
-  if (value === 'unpublished' || value === 'published' || value === 'discarded' || value === 'nonEnglish' || value === 'failed' || value === 'recent') {
-    return value;
-  }
-  return 'all';
-}
-
-function parseQualityFilter(value: string | null): QualityFilter {
-  if (value === 'weak' || (value && QUALITY_GRADES.includes(value as ProductQualityScore['grade']))) {
-    return value as QualityFilter;
-  }
-  return 'all';
-}
-
-function parseReviewReasonFilter(value: string | null): ReviewReasonFilter {
-  if (value && REVIEW_REASON_KEYS.includes(value as JoomReviewReasonKey)) return value as JoomReviewReasonKey;
-  return 'all';
-}
+/** 发布清单里「待核对」默认只列前几件，其余点开再看，避免把清单挤到很下面。 */
+const REVIEW_PREVIEW_COUNT = 5;
 
 function matchesQuality(p: ProductIndexItem, filter: QualityFilter) {
   if (filter === 'all') return true;
@@ -216,6 +205,7 @@ export function ProductList({ mode = 'browse' }: { mode?: ProductListMode }) {
   const { joom } = useOutletContext<{ joom: JoomStatus | null }>();
   const actionListScope = joom?.shopId ?? 'default';
   const shopLabel = joom?.shopName || joom?.shopId || '目标店铺';
+  const shopNames = useMemo(() => new Map((joom?.shops ?? []).map((shop) => [shop.id, shop.name])), [joom?.shops]);
   const actionListScopeRef = useRef(actionListScope);
   actionListScopeRef.current = actionListScope;
   const [items, setItems] = useState<ProductIndexItem[]>([]);
@@ -241,6 +231,7 @@ export function ProductList({ mode = 'browse' }: { mode?: ProductListMode }) {
   const [refreshingJobs, setRefreshingJobs] = useState(false);
   const [reviewingId, setReviewingId] = useState('');
   const [reviewError, setReviewError] = useState<{ id: string; message: string } | null>(null);
+  const [showAllReviews, setShowAllReviews] = useState(false);
   const [copiedId, setCopiedId] = useState('');
   const [publishFilter, setPublishFilter] = useState<PublishFilter>(() =>
     parsePublishFilter(new URLSearchParams(window.location.search).get('status')),
@@ -255,10 +246,11 @@ export function ProductList({ mode = 'browse' }: { mode?: ProductListMode }) {
   const [searchInput, setSearchInput] = useState(() => new URLSearchParams(window.location.search).get('q') ?? '');
   const [searchQ, setSearchQ] = useState(() => (new URLSearchParams(window.location.search).get('q') ?? '').trim().toLowerCase());
   const [view, setView] = useState<ListView>(readStoredView);
-  const [batchPanel, setBatchPanel] = useState<null | 'price' | 'inventory' | 'remove-remote'>(null);
+  const [batchPanel, setBatchPanel] = useState<null | 'template' | 'price' | 'inventory' | 'remove-remote'>(null);
   const [publishNotice, setPublishNotice] = useState<{ jobId: string; count: number } | null>(null);
-  const dockRef = useRef<HTMLDivElement>(null);
-  const [dockHeight, setDockHeight] = useState(80);
+  /** 「分组与模板」面板：打开时卡片上的模板按钮才可直接套用，避免点选商品时误改模板。 */
+  const [toolsOpen, setToolsOpen] = useState(readToolsOpen);
+  const searchRef = useRef<HTMLInputElement>(null);
   const [removeReason, setRemoveReason] = useState<JoomRemoveReason>('stopSelling');
   const [removeDeleteLocal, setRemoveDeleteLocal] = useState(false);
   const [removeIncludeMissed, setRemoveIncludeMissed] = useState(true);
@@ -274,7 +266,7 @@ export function ProductList({ mode = 'browse' }: { mode?: ProductListMode }) {
   const [joomStatusSummary, setJoomStatusSummary] = useState<JoomShopStatusSummary | null>(null);
   const [page, setPage] = useState(1);
   const [pageInput, setPageInput] = useState('1');
-  const [pageSize, setPageSize] = useState(20);
+  const [pageSize, setPageSize] = useState(readStoredPageSize);
   const [operationBusy, setOperationBusy] = useState(false);
   const [templates, setTemplates] = useState<Array<{ id: string; name: string }>>([]);
   /** 完整预设（含默认值），分拣时据此核对和推荐。 */
@@ -664,7 +656,6 @@ export function ProductList({ mode = 'browse' }: { mode?: ProductListMode }) {
     ).length;
     return counts;
   }, [items, joomStatusSummary]);
-  const lastSyncedAt = joomStatusSummary?.lastSyncedAt ?? '';
   const totalPages = Math.max(1, Math.ceil(visibleItems.length / pageSize));
   const currentPage = Math.min(page, totalPages);
   const pageItems = useMemo(
@@ -680,14 +671,35 @@ export function ProductList({ mode = 'browse' }: { mode?: ProductListMode }) {
   const noticeJob = shopJobs.find((job) => job.id === publishNotice?.jobId);
   const noticeCompleted = noticeJob?.items.filter((item) => item.status === 'succeeded' || item.status === 'failed').length ?? 0;
   const dockVisible = selected.size > 0 || batchPanel === 'remove-remote' || Boolean(noticeJob);
+  const listTopRef = useRef<HTMLDivElement>(null);
+
+  // 按 / 直接聚焦搜索框（输入中、弹窗或分拣打开时不处理）
+  const searchShortcutBlocked = Boolean(sorterSession) || aiOpen;
   useEffect(() => {
-    if (!dockVisible || !dockRef.current) return;
-    const dock = dockRef.current;
-    const observer = new ResizeObserver(() => setDockHeight(Math.ceil(dock.getBoundingClientRect().height)));
-    observer.observe(dock);
-    setDockHeight(Math.ceil(dock.getBoundingClientRect().height));
-    return () => observer.disconnect();
-  }, [dockVisible]);
+    if (searchShortcutBlocked) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (!shouldFocusSearch(event, event.target)) return;
+      event.preventDefault();
+      searchRef.current?.focus();
+      searchRef.current?.select();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [searchShortcutBlocked]);
+
+  function toggleTools() {
+    const next = !toolsOpen;
+    setToolsOpen(next);
+    storeToolsOpen(next);
+  }
+
+  /** 底部翻页后回到列表顶部，直接看到新一页的第一行（列表头已在视野里时不滚动）。 */
+  function goToPage(target: number, scroll = false) {
+    setPage(Math.min(totalPages, Math.max(1, target)));
+    if (scroll && listTopRef.current && listTopRef.current.getBoundingClientRect().top < 80) {
+      listTopRef.current.scrollIntoView({ block: 'start' });
+    }
+  }
 
   function clearSelection() {
     setSelected(new Set());
@@ -947,6 +959,7 @@ export function ProductList({ mode = 'browse' }: { mode?: ProductListMode }) {
 
   const changePageSize = (value: number) => {
     setPageSize(value);
+    storePageSize(value);
     setPage(1);
     setPageInput('1');
     setSelected(new Set());
@@ -1239,6 +1252,8 @@ export function ProductList({ mode = 'browse' }: { mode?: ProductListMode }) {
             : `已为 ${succeeded.length} 件商品套用「${template.name}」`,
           succeeded,
         );
+        // 套用后选择会被清掉，底部操作条随之收起，用提示告诉结果；在打开的模板面板里点卡片单件套用时，卡片自己会显示「已更换」。
+        if (ids.length > 1 || !toolsOpen) showFeedback(`已为 ${succeeded.length} 件商品套用「${template.name}」${failed.length ? `，${failed.length} 件失败` : ''}`, failed.length ? 'info' : 'success');
       }
       if (failed.length) setError(failed.map((item) => item.error || `${item.id} 套用失败`).join('\n'));
       else setError('');
@@ -1437,296 +1452,318 @@ export function ProductList({ mode = 'browse' }: { mode?: ProductListMode }) {
   const okCount = result ? result.items.filter((i) => i.ok).length : 0;
   const matchedCount = idLookup?.matched.length ?? 0;
   const missedIds = idLookup?.missed ?? [];
+  const listTotal = mode === 'publish' ? actionLists.publish.length : mode === 'remove' ? actionLists.remove.length : visibleItems.length;
+  const canSyncShops = joom?.shops?.some((shop) => shop.connected) ?? joom?.connected ?? false;
+  const syncingShops = busy.startsWith('正在同步所有');
+  /** 只有打开「分组与模板」时，卡片上的模板按钮才能直接套用。 */
+  const quickApply = mode === 'browse' && toolsOpen && templates.length > 0;
+  const activeGroupFilters = groupFilterCount(groupFilters);
+  const filterChips = idLookupActive ? [] : activeFilterChips({
+    search: searchQ,
+    publish: publishFilter,
+    listing: listingFilter,
+    quality: qualityFilter,
+    reason: reasonFilter,
+    grouping: groupFilters,
+  });
+  const lockedTitle = '请先退出 ID 检索';
+
+  function removeFilterChip(key: FilterChipKey) {
+    if (key === 'search') clearUnifiedSearch();
+    else if (key === 'status') changeFilter('all');
+    else if (key === 'listing') changeListingFilter('all');
+    else if (key === 'quality') changeQualityFilter('all');
+    else if (key === 'reason') changeReasonFilter('all');
+    else if (key === 'group') changeGroupFilters({ ...groupFilters, group: 'all' });
+    else if (key === 'material') changeGroupFilters({ ...groupFilters, material: 'all' });
+    else changeGroupFilters({ ...groupFilters, template: 'all' });
+  }
+
+  function clearAllFilters() {
+    clearFilters();
+    if (activeGroupFilters) changeGroupFilters(EMPTY_GROUP_FILTERS);
+  }
+
+  function togglePanel(panel: 'template' | 'price' | 'inventory' | 'remove-remote') {
+    setBatchPanel((current) => (current === panel ? null : panel));
+  }
+
+  const templateNameOf = (p: ProductListCard) => templateNameById.get(p.templateId ?? defaultTemplateId) ?? '未指定';
+  const statusOf = (p: ProductListCard) => {
+    const running = publishStatusById.get(p.id);
+    return {
+      label: running === 'queued' ? '排队中' : running === 'running' ? '发布中' : STATUS_LABEL[p.status] ?? p.status,
+      tone: running ? 'info' : STATUS_TONE[p.status] ?? 'muted',
+    };
+  };
+  const quickApplyDisabled = (p: ProductListCard) =>
+    !selectedTemplate || quickTemplateBusy || operationBusy || p.status === 'discarded' || activePublishIds.has(p.id);
+  const quickApplyTitle = (p: ProductListCard) =>
+    `当前模板：${templateNameOf(p)}；${p.status === 'discarded' ? '废弃箱商品不能套用模板' : `点击套用「${selectedTemplate?.name ?? '已选快捷模板'}」`}`;
+  const quickApplyAction = (p: ProductListCard) => {
+    if (quickTemplateDoneIds.has(p.id)) return '✓ 已更换';
+    if (quickTemplateBusy) return '应用中…';
+    if ((p.templateId ?? defaultTemplateId) === selectedTemplate?.id) return '重新套用';
+    return `换成 ${selectedTemplate?.name ?? '已选模板'}`;
+  };
+
+  const empty: { icon: IconName; title: string; hint?: string } = items.length === 0
+    ? { icon: 'package', title: '还没有采集的商品', hint: '用浏览器插件在 AliExpress / Allegro / ASOS / Joom 等来源页点采集，商品会出现在这里。' }
+    : mode === 'publish' && actionLists.publish.length === 0
+      ? { icon: 'upload', title: '发布清单还是空的', hint: '到「商品浏览」勾选商品，点「加入发布清单」。' }
+      : mode === 'remove' && actionLists.remove.length === 0
+        ? { icon: 'trash', title: '删除清单还是空的', hint: '到「商品浏览」勾选不再需要的商品，点「加入删除清单」。' }
+        : idLookupActive
+          ? { icon: 'search', title: '采集箱中没有这些 ID', hint: '可能未采集、已删除，或非本工具发布。' }
+          : reasonFilter !== 'all'
+            ? { icon: 'filter', title: `没有匹配「${JOOM_REVIEW_REASON_META[reasonFilter].label}」的商品` }
+            : searchQ
+              ? { icon: 'search', title: `没有匹配「${searchInput.trim() || searchQ}」的商品` }
+              : { icon: 'filter', title: '当前筛选条件下没有商品' };
+
+  const jobProgress = displayedPublishItems.length ? Math.round((displayedPublishCompleted / displayedPublishItems.length) * 100) : 0;
+  const noticeProgress = publishNotice?.count ? Math.round((noticeCompleted / publishNotice.count) * 100) : 0;
 
   return (
-    <>
+    <div className={`plx-page plx-mode-${mode}`}>
       {mode !== 'browse' && (
-        <section className={`action-list-intro ${mode === 'remove' ? 'remove' : 'publish'}`}>
-          <div className="action-list-intro-icon">{mode === 'publish' ? '发' : '删'}</div>
-          <div>
+        <section className="plx-intro" data-tone={mode === 'remove' ? 'danger' : 'default'}>
+          <span className="plx-intro-icon" aria-hidden="true"><PlannerIcon name={mode === 'publish' ? 'upload' : 'trash'} size={18} /></span>
+          <div className="plx-intro-copy">
             <strong>{mode === 'publish' ? '发布前检查区' : '删除前复核区'}</strong>
             <span>
               {mode === 'publish'
-                ? `清单中有 ${actionLists.publish.length} 件商品，确认内容后再提交发布。`
-                : `清单中有 ${actionLists.remove.length} 件商品，加入清单不会立即删除。`}
+                ? `清单中有 ${formatCount(actionLists.publish.length)} 件商品，确认内容后再提交发布。`
+                : `清单中有 ${formatCount(actionLists.remove.length)} 件商品，加入清单不会立即删除。`}
             </span>
           </div>
-          <Link className="ghost action-list-browse-link" to="/joom">继续浏览商品</Link>
+          <Link className="plx-btn" to="/joom">继续浏览商品</Link>
         </section>
       )}
-      {actionListNotice && <div className="action-list-notice" role="status">{actionListNotice}</div>}
-      {mode === 'browse' && batchLoadError?.scope === actionListScope && <div className="error" role="alert">{batchLoadError.message}{' '}
-        <button type="button" className="ghost" onClick={() => void openSorter(batchLoadError.id)}>重试本批</button>{' '}
-        <button type="button" className="ghost" onClick={() => {
-          leaveSorterBatch(actionListScope, batchLoadError.id);
-          setBatchLoadError(null);
-        }}>返回商品列表</button>
-      </div>}
-      {mode === 'browse' && sortableCount > 0 && presetTemplates.length > 0 && (
-        <section className="template-sort-entry" aria-label="分拣模板">
-          <div>
-            <strong>{sortableCount} 件商品还没确认模板</strong>
-            <span>一次一件看大图：Enter 确认模板并进发布清单，X 进删除清单，1–9 换模板，Z 撤销</span>
-          </div>
-          <button type="button" onClick={() => void openSorter()} disabled={loading || operationBusy || sorterLoading || !sorterReady}>{sorterLoading ? '正在加载分拣队列…' : '开始分拣'}</button>
-        </section>
+
+      {actionListNotice && (
+        <div className="plx-notice" data-tone="success" role="status">
+          <span>{actionListNotice}</span>
+          <button type="button" className="plx-notice-close" aria-label="关闭提示" onClick={() => setActionListNotice('')}><PlannerIcon name="close" size={13} /></button>
+        </div>
       )}
-      <details className="workspace-disclosure product-control-disclosure">
-        <summary>
-          <span>
-            <strong>{mode === 'browse' ? '商品筛选与工具' : '清单筛选与工具'}</strong>
-            <small>
-              {mode === 'browse'
-                ? `${visibleItems.length} 个待处理商品 · 点击展开筛选与操作`
-                : `清单中 ${mode === 'publish' ? actionLists.publish.length : actionLists.remove.length} 个商品 · 点击展开筛选与操作`}
-            </small>
+
+      {mode === 'browse' && batchLoadError?.scope === actionListScope && (
+        <div className="plx-notice" data-tone="error" role="alert">
+          <span>{batchLoadError.message}</span>
+          <span className="plx-notice-actions">
+            <button type="button" className="ghost" onClick={() => void openSorter(batchLoadError.id)}>重试本批</button>
+            <button type="button" className="ghost" onClick={() => {
+              leaveSorterBatch(actionListScope, batchLoadError.id);
+              setBatchLoadError(null);
+            }}>返回商品列表</button>
           </span>
-          {visibleItems.length > 0 && (
-            <div className="disclosure-selection-actions" role="group" aria-label="快速选择商品">
-              <button
-                type="button"
-                className={allSelected ? 'on' : ''}
-                aria-pressed={allSelected}
-                disabled={!!busy}
-                onClick={(event) => {
-                  event.preventDefault();
-                  event.stopPropagation();
-                  toggleAll();
-                }}
-              >
-                <span className="disclosure-selection-check" aria-hidden="true" />
-                选择本页
+        </div>
+      )}
+
+      {mode === 'browse' && sortableCount > 0 && presetTemplates.length > 0 && (
+        <section className="plx-sorter" aria-label="分拣模板">
+          <span className="plx-sorter-icon" aria-hidden="true"><PlannerIcon name="collection" size={18} /></span>
+          <div className="plx-sorter-copy">
+            <strong>{formatCount(sortableCount)} 件商品还没确认模板</strong>
+            <span>
+              一次看一件大图：<kbd>Enter</kbd> 确认模板并进发布清单 · <kbd>X</kbd> 进删除清单 · <kbd>1–9</kbd> 换模板 · <kbd>Z</kbd> 撤销
+            </span>
+          </div>
+          <button type="button" onClick={() => void openSorter()} disabled={loading || operationBusy || sorterLoading || !sorterReady}>
+            {sorterLoading ? '正在加载分拣队列…' : '开始分拣'}
+          </button>
+        </section>
+      )}
+
+      {mode === 'browse' && (
+        <StatusStrip
+          counts={listingCounts}
+          active={listingFilter}
+          locked={idLookupActive}
+          summary={joomStatusSummary}
+          lastSync={shopSync}
+          syncing={syncingShops}
+          syncDisabled={!!busy || !canSyncShops}
+          onPick={changeListingFilter}
+          onSync={() => void syncShop()}
+        />
+      )}
+
+      <section className="plx-toolbar" aria-label="搜索与筛选">
+        <div className="plx-toolbar-row">
+          <form
+            className={`plx-search${idLookupActive ? ' id-mode' : ''}`}
+            role="search"
+            onSubmit={(e: FormEvent) => {
+              e.preventDefault();
+              applyUnifiedSearch(searchInput);
+            }}
+          >
+            <span className="plx-search-icon" aria-hidden="true"><PlannerIcon name="search" size={15} /></span>
+            <input
+              ref={searchRef}
+              value={searchInput}
+              placeholder={mode === 'browse' ? '搜索标题、SKU、来源店，或粘贴 Joom 商品 ID' : '搜索标题、SKU 或来源店'}
+              aria-label="搜索商品，或按 Joom 商品 ID 查找"
+              onChange={(e) => {
+                setSearchInput(e.target.value);
+                if (idLookupHint) setIdLookupHint('');
+                if (!e.target.value.trim() && (searchQ || idLookupActive)) clearUnifiedSearch();
+              }}
+              onPaste={onUnifiedSearchPaste}
+            />
+            {!searchInput && <kbd className="plx-search-key" title="按 / 快速聚焦搜索框">/</kbd>}
+            {(idLookupActive || searchQ || searchInput) && (
+              <button type="button" className="plx-search-clear" onClick={clearUnifiedSearch} disabled={!!busy} aria-label="清除搜索" title="清除搜索">
+                <PlannerIcon name="close" size={14} />
               </button>
-              <button
-                type="button"
-                className={allMatchingSelected ? 'on' : ''}
-                aria-pressed={allMatchingSelected}
-                disabled={!!busy}
-                title="选择当前筛选下的全部商品"
-                onClick={(event) => {
-                  event.preventDefault();
-                  event.stopPropagation();
-                  toggleAllMatching();
-                }}
-              >
-                {allMatchingSelected ? '取消全选' : `选择全部 ${visibleItems.length}`}
-              </button>
-            </div>
-          )}
-          <b>展开</b>
-        </summary>
-        <section className="product-control-panel" aria-label="商品筛选与工具">
-          <div className="product-filter-row">
-            <div className="product-count">
-              <strong>{mode === 'publish' ? actionLists.publish.length : mode === 'remove' ? actionLists.remove.length : visibleItems.length}</strong>
-              <span>{mode === 'browse' ? '待处理' : '清单商品'}</span>
-            </div>
+            )}
+            <button type="submit" className="plx-search-submit" disabled={!!busy}>搜索</button>
+          </form>
+
+          <div className="plx-filters">
             <select
-              className="status-filter"
+              className={`plx-select${publishFilter !== 'all' ? ' on' : ''}`}
               value={publishFilter}
               onChange={(e) => changeFilter(e.target.value as PublishFilter)}
               disabled={idLookupActive}
-              title={idLookupActive ? '请先退出 ID 检索' : '商品状态'}
+              title={idLookupActive ? lockedTitle : '按本地商品状态筛选'}
               aria-label="商品状态"
             >
-              <option value="all">全部状态（{items.length}）</option>
-              <option value="unpublished">未发布（{unpublishedCount}）</option>
-              <option value="recent">刚编辑（{recentCount}）</option>
-              <option value="failed">发布失败（{failedCount}）</option>
-              <option value="published">已发布（{publishedCount}）</option>
-              <option value="discarded">废弃箱（{discardedCount}）</option>
-              <option value="nonEnglish">含非英文（{nonEnglishCount}）</option>
+              <option value="all">全部状态（{formatCount(items.length)}）</option>
+              <option value="unpublished">未发布（{formatCount(unpublishedCount)}）</option>
+              <option value="recent">刚编辑（{formatCount(recentCount)}）</option>
+              <option value="failed">发布失败（{formatCount(failedCount)}）</option>
+              <option value="published">已发布（{formatCount(publishedCount)}）</option>
+              <option value="discarded">废弃箱（{formatCount(discardedCount)}）</option>
+              <option value="nonEnglish">含非英文（{formatCount(nonEnglishCount)}）</option>
             </select>
             <select
-              className="status-filter"
+              className={`plx-select${qualityFilter !== 'all' ? ' on' : ''}`}
               value={qualityFilter}
               onChange={(e) => changeQualityFilter(e.target.value as QualityFilter)}
               disabled={idLookupActive}
-              title={idLookupActive ? '请先退出 ID 检索' : '按发布准备度筛选'}
+              title={idLookupActive ? lockedTitle : '按发布准备度筛选'}
               aria-label="质量筛选"
             >
               <option value="all">全部质量</option>
-              <option value="weak">待完善（{qualityCounts.weak}）</option>
+              <option value="weak">待完善（{formatCount(qualityCounts.weak)}）</option>
               {QUALITY_GRADES.map((grade) => (
-                <option key={grade} value={grade}>{QUALITY_GRADE_META[grade].label}（{qualityCounts[grade] ?? 0}）</option>
+                <option key={grade} value={grade}>{QUALITY_GRADE_META[grade].label}（{formatCount(qualityCounts[grade] ?? 0)}）</option>
               ))}
             </select>
             <select
-              className={`status-filter review-filter-select ${reasonFilter !== 'all' ? 'filter-active' : ''}`}
+              className={`plx-select${reasonFilter !== 'all' ? ' on' : ''}`}
               value={reasonFilter}
               onChange={(e) => changeReasonFilter(e.target.value as ReviewReasonFilter)}
               disabled={idLookupActive}
-              title={idLookupActive ? '请先退出 ID 检索' : '按 Joom 审核失败原因筛选'}
+              title={idLookupActive ? lockedTitle : '按 Joom 审核失败原因筛选'}
               aria-label="审核原因"
             >
               <option value="all">全部审核原因</option>
               {REVIEW_REASON_KEYS.map((key) => (
                 <option key={key} value={key} disabled={!reviewReasonCounts[key]}>
-                  {JOOM_REVIEW_REASON_META[key].label}（{reviewReasonCounts[key] ?? 0}）
+                  {JOOM_REVIEW_REASON_META[key].label}（{formatCount(reviewReasonCounts[key] ?? 0)}）
                 </option>
               ))}
             </select>
-            {(publishFilter !== 'all' || qualityFilter !== 'all' || reasonFilter !== 'all' || listingFilter !== 'all') && (
-              <button type="button" className="clear-filter-button" onClick={clearFilters} disabled={idLookupActive}>清除筛选</button>
-            )}
-            <div className="product-filter-spacer" />
-            {visibleItems.length > 0 && (
-              <div className="view-seg" role="group" aria-label="列表视图">
-                <button type="button" className={view === 'grid' ? 'on' : ''} onClick={() => changeView('grid')}>卡片</button>
-                <button type="button" className={view === 'table' ? 'on' : ''} onClick={() => changeView('table')}>列表</button>
-              </div>
-            )}
           </div>
-  
-          <div className="product-utility-row product-search-row">
-            <form
-              className={`unified-product-search ${idLookupActive ? 'id-mode' : ''}`}
-              onSubmit={(e: FormEvent) => {
-                e.preventDefault();
-                applyUnifiedSearch(searchInput);
-              }}
-            >
-              <input
-                value={searchInput}
-                placeholder={mode === 'browse' ? '搜索标题、SKU、来源店，或粘贴 Joom 商品 ID' : '搜索标题、SKU 或来源店'}
-                aria-label="搜索商品，或按 Joom 商品 ID 查找"
-                onChange={(e) => {
-                  setSearchInput(e.target.value);
-                  if (idLookupHint) setIdLookupHint('');
-                  if (!e.target.value.trim() && (searchQ || idLookupActive)) clearUnifiedSearch();
-                }}
-                onPaste={onUnifiedSearchPaste}
-              />
-              {(idLookupActive || searchQ || searchInput) && <button type="button" className="unified-search-clear" onClick={clearUnifiedSearch} disabled={!!busy}>清除</button>}
-              <button type="submit" className="unified-search-submit" disabled={!!busy}>搜索</button>
-            </form>
-            <div className="product-utility-actions">
-              <button className="ghost" onClick={() => void refreshList()} disabled={!!busy || loading}>{loading ? '刷新中…' : '刷新数据'}</button>
-              {mode === 'browse' && <button className="ghost" onClick={() => void syncShop()} disabled={!!busy || !(joom?.shops?.some((shop) => shop.connected) ?? joom?.connected)}>{busy.startsWith('正在同步所有') ? '同步中…' : '同步所有店铺状态'}</button>}
-            </div>
-          </div>
-        </section>
-      </details>
 
-      {mode === 'browse' && <details className="workspace-disclosure">
-        <summary><span><strong>分组与快捷模板</strong><small>需要批量套用模板时再展开</small></span><b>展开</b></summary>
-        <ProductGroupingPanel
-          key={`${groupFilters.group}:${groupFilters.material}`}
-          items={filteredItems} visible={visibleItems} filters={groupFilters} onChange={changeGroupFilters}
-          templates={templates} bindings={groupBindings} onBind={bindGroupTemplate}
-          onApply={(ids, templateId) => void applyQuickTemplate(ids, templateId)}
-          onSelect={(ids) => setSelected(new Set(ids))}
-          onCorrect={(groupId: ProductGroupId, material?: ProductMaterial) => void runBatchOperation({ type: 'grouping', groupId, material }, false)}
-          selectedCount={selected.size} activeIds={activePublishIds}
-          disabled={loading || !!busy || quickTemplateBusy || operationBusy} locked={idLookupActive}
-        />
-
-        {templates.length > 0 && (
-          <section className="quick-template-dock" aria-label="快捷模板">
-          <div className="quick-template-head">
-            <div>
-              <strong>快捷模板</strong>
-              <span>
-                {selected.size > 0
-                  ? `已选 ${selected.size} 件，点击模板立即批量套用`
-                  : `已选「${selectedTemplate?.name ?? '默认模板'}」，点击商品的模板标签即可连续套用`}
-              </span>
-            </div>
-            <small>更新价格、库存、尺码等预设字段；标题、SKU、图片保持不变</small>
-          </div>
-          <div className="quick-template-strip" role="group" aria-label="选择快捷模板">
-            {templates.map((template, index) => (
+          <div className="plx-toolbar-end">
+            {mode === 'browse' && (
               <button
-                key={template.id}
                 type="button"
-                className={presetId === template.id ? 'on' : ''}
-                aria-pressed={presetId === template.id}
-                disabled={quickTemplateBusy || operationBusy}
-                onClick={() => chooseQuickTemplate(template.id)}
+                className={`plx-tool-btn${toolsOpen ? ' on' : ''}`}
+                aria-expanded={toolsOpen}
+                aria-controls="plx-tools"
+                onClick={toggleTools}
+                title={toolsOpen ? '收起分组与快捷模板' : '按商品类型分组、套用快捷模板'}
               >
-                <span>{index + 1}</span>
-                <b>{template.name}</b>
-                {template.id === defaultTemplateId && <small>默认</small>}
+                <PlannerIcon name="collection" size={15} />
+                分组与模板
+                {activeGroupFilters > 0 && <b>{activeGroupFilters}</b>}
               </button>
-            ))}
-          </div>
-          {quickTemplateFeedback && <div className="quick-template-feedback" role="status">✓ {quickTemplateFeedback}</div>}
-          </section>
-        )}
-      </details>}
-
-      {mode === 'browse' && <details className="workspace-disclosure store-status-disclosure">
-        <summary><span><strong>Joom 店铺状态</strong><small>{lastSyncedAt ? `上次同步 ${formatSyncTime(lastSyncedAt)}` : '尚未同步'}</small></span><b>展开</b></summary>
-      <section className={`listing-overview ${idLookupActive ? 'locked' : ''}`} aria-label="Joom 店铺状态">
-        <div className="listing-overview-grid">
-          <div className="listing-overview-main">
-            <div>
-              <strong>Joom 店铺状态</strong>
-              <span>
-                {joomStatusSummary?.total ?? 0} 个店铺刊登
-                {lastSyncedAt ? ` · 上次同步 ${formatSyncTime(lastSyncedAt)}` : ' · 尚未同步'}
-                {listingCounts.unsynced > 0 ? ` · ${listingCounts.unsynced} 个未同步` : ''}
-              </span>
-            </div>
-            <button onClick={() => void syncShop()} disabled={!!busy || !(joom?.shops?.some((shop) => shop.connected) ?? joom?.connected)} title="同步所有已连接店铺，只更新状态快照">
-              {busy.startsWith('正在同步所有') ? '同步中…' : '同步状态'}
-            </button>
-          </div>
-          {PRIMARY_JOOM_BUCKETS.map((bucket) => (
+            )}
             <button
-              key={bucket}
               type="button"
-              className={`listing-overview-stat ${bucket} ${!idLookupActive && listingFilter === bucket ? 'on' : ''}`}
-              onClick={() => changeListingFilter(bucket)}
-              title={idLookupActive ? '请先退出 ID 检索' : JOOM_BUCKET_META[bucket].hint}
+              className="plx-icon-btn"
+              onClick={() => void refreshList()}
+              disabled={!!busy || loading}
+              title={loading ? '刷新中…' : '刷新商品数据'}
+              aria-label="刷新商品数据"
             >
-              <span>{JOOM_BUCKET_META[bucket].label}</span>
-              <b>{listingCounts[bucket] ?? 0}</b>
+              <span className={loading ? 'plx-spin' : undefined}><PlannerIcon name="repeat" size={15} /></span>
             </button>
-          ))}
-        </div>
-        {joomStatusSummary?.shops.length ? <div className="listing-overview-shops">
-          {joomStatusSummary.shops.map((shop) => (
-            <span key={shop.shopId} title={shop.lastError || `${shop.shopName}：${shop.total} 个刊登`}>
-              {shop.shopName}: {shop.total}
-              {shop.lastError ? ' · 同步失败' : !shop.connected ? ' · 未连接' : shop.lastSyncedAt ? ` · ${formatSyncTime(shop.lastSyncedAt)}` : ' · 尚未同步'}
-            </span>
-          ))}
-        </div> : null}
-        {(listingCounts.pending > 0 || listingCounts.offline > 0 || listingCounts.unknown > 0 || listingCounts.unsynced > 0 || listingFilter !== 'all' || (joomStatusSummary?.unmatchedRemote ?? 0) > 0) && (
-          <div className="listing-overview-extra">
-            <span>其他状态</span>
-            {listingCounts.pending > 0 && <button type="button" className={listingFilter === 'pending' ? 'on' : ''} onClick={() => changeListingFilter('pending')}>审核中 {listingCounts.pending}</button>}
-            {listingCounts.offline > 0 && <button type="button" className={listingFilter === 'offline' ? 'on' : ''} onClick={() => changeListingFilter('offline')}>已下架 {listingCounts.offline}</button>}
-            {listingCounts.unknown > 0 && <span>未知 {listingCounts.unknown}</span>}
-            {listingCounts.unsynced > 0 && <button type="button" className={listingFilter === 'unsynced' ? 'on' : ''} onClick={() => changeListingFilter('unsynced')}>未同步 {listingCounts.unsynced}</button>}
-            {(joomStatusSummary?.unmatchedRemote ?? 0) > 0 && <span>另有 {joomStatusSummary!.unmatchedRemote} 个平台商品未关联本地记录</span>}
-            {listingFilter !== 'all' && <button type="button" className="clear-listing-filter" onClick={() => changeListingFilter('all')}>清除状态筛选</button>}
           </div>
-        )}
+        </div>
+        <FilterChips chips={filterChips} onRemove={removeFilterChip} onClear={clearAllFilters} />
       </section>
-      </details>}
 
-      {idLookupHint && <div className="notice">{idLookupHint}</div>}
+      {mode === 'browse' && toolsOpen && (
+        <section className="plx-tools" id="plx-tools" aria-label="分组与快捷模板">
+          <ProductGroupingPanel
+            key={`${groupFilters.group}:${groupFilters.material}`}
+            items={filteredItems} visible={visibleItems} filters={groupFilters} onChange={changeGroupFilters}
+            templates={templates} bindings={groupBindings} onBind={bindGroupTemplate}
+            onApply={(ids, templateId) => void applyQuickTemplate(ids, templateId)}
+            onSelect={(ids) => setSelected(new Set(ids))}
+            onCorrect={(groupId: ProductGroupId, material?: ProductMaterial) => void runBatchOperation({ type: 'grouping', groupId, material }, false)}
+            selectedCount={selected.size} activeIds={activePublishIds}
+            disabled={loading || !!busy || quickTemplateBusy || operationBusy} locked={idLookupActive}
+          />
+          {templates.length > 0 && (
+            <div className="plx-quick" aria-label="快捷模板">
+              <div className="plx-quick-head">
+                <strong>快捷模板</strong>
+                <span>
+                  {selected.size > 0
+                    ? `已选 ${formatCount(selected.size)} 件，点击模板立即批量套用`
+                    : `当前「${selectedTemplate?.name ?? '默认模板'}」· 点商品卡片上的模板按钮即可连续套用`}
+                </span>
+                <small>更新价格、库存、尺码等预设字段；标题、SKU、图片保持不变</small>
+              </div>
+              <div className="plx-quick-list" role="group" aria-label="选择快捷模板">
+                {templates.map((template, index) => (
+                  <button
+                    key={template.id}
+                    type="button"
+                    className={presetId === template.id ? 'on' : ''}
+                    aria-pressed={presetId === template.id}
+                    disabled={quickTemplateBusy || operationBusy}
+                    onClick={() => chooseQuickTemplate(template.id)}
+                  >
+                    <span>{index + 1}</span>
+                    <b>{template.name}</b>
+                    {template.id === defaultTemplateId && <small>默认</small>}
+                  </button>
+                ))}
+              </div>
+              {quickTemplateFeedback && <div className="plx-quick-feedback" role="status">✓ {quickTemplateFeedback}</div>}
+            </div>
+          )}
+        </section>
+      )}
+
+      {idLookupHint && <div className="plx-notice" data-tone="info">{idLookupHint}</div>}
       {!loading && idLookupActive && idLookup && (
-        <div className="id-lookup-status">
+        <div className="plx-idbar">
           <span>
             按 <strong>{appliedIds?.length}</strong> 个 ID 查找 · 命中 <strong>{matchedCount}</strong>
             {missedIds.length ? ` · 未找到 ${missedIds.length}` : ''}
             {lookupTruncated ? ' · 最多一次 100 个，已忽略其余' : ''}
             {matchedCount > 0 ? ' · 已勾选，可直接批量操作' : ''}
+            <small>ID 检索期间不使用其他筛选条件</small>
           </span>
-          <button type="button" className="ghost" onClick={clearIdLookup}>
-            退出 ID 检索
-          </button>
+          <button type="button" className="ghost" onClick={clearIdLookup}>退出 ID 检索</button>
         </div>
       )}
       {!loading && idLookupActive && missedIds.length > 0 && (
-        <div className="id-missed">
-          <div className="id-missed-head">
+        <div className="plx-missed">
+          <div className="plx-missed-head">
             <strong>未命中 {missedIds.length} 个</strong>
-            <span className="muted">采集箱中没有这些 ID。可能未采集、已删除，或非本工具发布。</span>
-            <button type="button" className="copy-btn" onClick={() => copyMissedIds(missedIds)}>
+            <span>采集箱中没有这些 ID。可能未采集、已删除，或非本工具发布。</span>
+            <button type="button" className="ghost" onClick={() => copyMissedIds(missedIds)}>
               {copiedMissed ? '已复制' : '复制未命中'}
             </button>
             <button
@@ -1742,29 +1779,29 @@ export function ProductList({ mode = 'browse' }: { mode?: ProductListMode }) {
               从 Joom 删除未命中
             </button>
           </div>
-          <div className="id-missed-list">
+          <div className="plx-missed-list">
             {missedIds.map((id) => (
-              <span className="id-missed-chip" key={id}>
+              <span className="plx-missed-chip" key={id}>
                 <code>{id}</code>
-                <button type="button" onClick={() => dropLookupToken(id)} aria-label={`从检索中移除 ${id}`}>
-                  ×
-                </button>
+                <button type="button" onClick={() => dropLookupToken(id)} aria-label={`从检索中移除 ${id}`}>×</button>
               </span>
             ))}
           </div>
         </div>
       )}
 
-      {/* 批量操作条:选中时出现 */}
       {mode === 'publish' && pendingReviews.length > 0 && (
-        <section className="publish-job" aria-label="发布结果待核对">
-          <strong>发布结果待核对 · {shopLabel}（{pendingReviews.length} 件）</strong>
-          <ul className="publish-job-failures">
-            {pendingReviews.map(({ job, item }) => (
+        <section className="plx-panel" data-tone="warn" aria-label="发布结果待核对">
+          <header className="plx-panel-head">
+            <strong>发布结果待核对 · {shopLabel}</strong>
+            <span>{pendingReviews.length} 件 · Joom 回执不明确，核对线上结果后再决定是否重新提交</span>
+          </header>
+          <ul className="plx-joblist">
+            {(showAllReviews ? pendingReviews : pendingReviews.slice(0, REVIEW_PREVIEW_COUNT)).map(({ job, item }) => (
               <li key={job.id + item.productId}>
                 <Link to={`/products/${item.productId}`} target="_blank">{titleOf(item.productId)}</Link>
                 <ErrorSummary message={reviewError?.id === item.productId ? reviewError.message : item.error || '发布回执不明确'} />
-                <div className="modal-actions">
+                <div className="plx-joblist-actions">
                   {items.some((p) => p.id === item.productId && p.status === 'discarded') ?
                     <button type="button" className="ghost" onClick={() => void restore(item.productId)}>从废弃箱恢复后核对</button> :
                     <button type="button" disabled={!!reviewingId} onClick={() => void reviewPublish(job, item.productId, 'check')}>
@@ -1776,12 +1813,26 @@ export function ProductList({ mode = 'browse' }: { mode?: ProductListMode }) {
               </li>
             ))}
           </ul>
+          {pendingReviews.length > REVIEW_PREVIEW_COUNT && (
+            <button type="button" className="plx-link plx-panel-more" aria-expanded={showAllReviews} onClick={() => setShowAllReviews((open) => !open)}>
+              {showAllReviews ? '只显示前 5 件' : `显示全部 ${pendingReviews.length} 件`}
+            </button>
+          )}
         </section>
       )}
+
       {mode === 'publish' && shownPublishJob && (
-        <div className="publish-job" role="status" aria-live="polite">
-          <div className="publish-job-head">
-            <strong>{hasActivePublishJobs ? `后台发布队列${activePublishJobs.length > 1 ? `（${activePublishJobs.length} 个任务）` : ''}` : shownPublishJob.items.some((item) => item.status === 'needs_review') ? '最近一次发布待核对' : shownPublishJob.items.some((item) => item.status === 'paused') ? '发布已暂停' : '最近一次发布已完成'}</strong>
+        <section className="plx-panel" role="status" aria-live="polite" aria-label="发布进度">
+          <header className="plx-panel-head">
+            <strong>
+              {hasActivePublishJobs
+                ? `后台发布队列${activePublishJobs.length > 1 ? `（${activePublishJobs.length} 个任务）` : ''}`
+                : shownPublishJob.items.some((item) => item.status === 'needs_review')
+                  ? '最近一次发布待核对'
+                  : shownPublishJob.items.some((item) => item.status === 'paused')
+                    ? '发布已暂停'
+                    : '最近一次发布已完成'}
+            </strong>
             <span>
               完成 {displayedPublishCompleted}/{displayedPublishItems.length}
               {displayedPublishQueued > 0 && ` · 排队 ${displayedPublishQueued}`}
@@ -1789,20 +1840,23 @@ export function ProductList({ mode = 'browse' }: { mode?: ProductListMode }) {
               {' · '}成功 {displayedPublishSucceeded}
               {' · '}失败 {displayedPublishFailed}
             </span>
-            {hasActivePublishJobs && displayedPublishQueued > 0 && (
-              <button type="button" className="ghost danger" disabled={pausingJobId === 'all'} onClick={() => void pauseAllPublishJobs()}>
-                {pausingJobId === 'all' ? '暂停中…' : '暂停全部'}
-              </button>
-            )}
-            {shownPublishJob.items.some((item) => item.status === 'paused') && !shownPublishJob.items.some((item) => item.status === 'queued' || item.status === 'running') && (
-              <button type="button" className="ghost" onClick={() => returnPublishJobToList(shownPublishJob)}>
-                放回发布清单（{shownPublishJob.items.filter((item) => item.status === 'paused' || item.status === 'failed').length}）
-              </button>
-            )}
-            <button type="button" className="ghost" disabled={refreshingJobs} onClick={() => void refreshPublishJobs(true)}>{refreshingJobs ? '刷新中…' : '刷新进度'}</button>
-          </div>
+            <span className="plx-panel-actions">
+              {hasActivePublishJobs && displayedPublishQueued > 0 && (
+                <button type="button" className="ghost danger" disabled={pausingJobId === 'all'} onClick={() => void pauseAllPublishJobs()}>
+                  {pausingJobId === 'all' ? '暂停中…' : '暂停全部'}
+                </button>
+              )}
+              {shownPublishJob.items.some((item) => item.status === 'paused') && !shownPublishJob.items.some((item) => item.status === 'queued' || item.status === 'running') && (
+                <button type="button" className="ghost" onClick={() => returnPublishJobToList(shownPublishJob)}>
+                  放回发布清单（{shownPublishJob.items.filter((item) => item.status === 'paused' || item.status === 'failed').length}）
+                </button>
+              )}
+              <button type="button" className="ghost" disabled={refreshingJobs} onClick={() => void refreshPublishJobs(true)}>{refreshingJobs ? '刷新中…' : '刷新进度'}</button>
+            </span>
+          </header>
+          <div className="plx-progress" aria-hidden="true"><i style={{ width: `${jobProgress}%` }} /></div>
           {activePublishJobs.length > 1 && (
-            <div className="publish-job-queue">
+            <div className="plx-jobqueue">
               {activePublishJobs.map((job, index) => {
                 const completed = job.items.filter((item) => item.status === 'succeeded' || item.status === 'failed').length;
                 const running = job.items.some((item) => item.status === 'running');
@@ -1818,207 +1872,49 @@ export function ProductList({ mode = 'browse' }: { mode?: ProductListMode }) {
             </div>
           )}
           {displayedPublishItems.some((item) => item.status === 'failed') && (
-            <ul className="publish-job-failures">
+            <ul className="plx-joblist">
               {displayedPublishItems.filter((item) => item.status === 'failed').slice(0, 8).map((item) => (
                 <li key={item.productId}>
                   <Link to={`/products/${item.productId}`} target="_blank">{titleOf(item.productId)}</Link>
                   <ErrorSummary message={item.error || '发布失败'} />
-                  <button type="button" className="ghost" disabled={!!submittingId || activePublishIds.has(item.productId)} onClick={() => void publishOne(item.productId)}>重试</button>
+                  <div className="plx-joblist-actions">
+                    <button type="button" className="ghost" disabled={!!submittingId || activePublishIds.has(item.productId)} onClick={() => void publishOne(item.productId)}>重试</button>
+                  </div>
                 </li>
               ))}
             </ul>
           )}
+        </section>
+      )}
+
+      {busy && (
+        <div className="plx-notice" data-tone="info" role="status">
+          <span className="plx-spinner" aria-hidden="true" />
+          <span>{busy}</span>
+        </div>
+      )}
+      {error && (
+        <div className="plx-notice" data-tone="error">
+          <ErrorSummary message={error} />
+          <button type="button" className="plx-notice-close" aria-label="关闭错误提示" onClick={() => setError('')}><PlannerIcon name="close" size={13} /></button>
         </div>
       )}
 
-      {dockVisible && <div className="batch-dock" ref={dockRef}>
-      {selected.size > 0 && (
-        <div className="batchbar" role="region" aria-label="已选商品批量操作">
-          <div className="batchbar-main">
-            <div className="batchbar-summary">
-              <div className="batchbar-selection">
-                <span>已选 <strong>{selected.size}</strong> 件{selectedPages > 1 && <small> · 跨 {selectedPages} 页</small>}</span>
-                <small className="batchbar-shop">{joom?.connected ? `发布到：${joom.shopName || '当前 Joom 店铺'}` : '请先连接 Joom 店铺'}</small>
-              </div>
-              <button type="button" className="ghost" onClick={clearSelection} disabled={!!busy}>清空选择</button>
-            </div>
-            <div className="batchbar-actions">
-              {mode === 'browse' ? (
-                <>
-                  <button type="button" className="batch-publish-button" onClick={() => addSelectedToActionList('publish')} disabled={!!busy}>加入发布清单（{selected.size}）</button>
-                  <button type="button" className="batch-list-remove-button" onClick={() => addSelectedToActionList('remove')} disabled={!!busy}>加入删除清单</button>
-                </>
-              ) : mode === 'publish' ? (
-                <>
-                  <button type="button" className="batch-publish-button" onClick={() => void batchPublish()} disabled={!!busy || !joom?.connected || !joom.shopId || [...selected].some((id) => activePublishIds.has(id))} title={!joom?.connected ? '请先连接 Joom' : undefined}>{busy === '提交发布任务…' ? '提交中…' : `发布 ${selected.size} 件到「${shopLabel}」`}</button>
-                  <button type="button" className="ghost" onClick={removeSelectedFromCurrentList} disabled={!!busy}>移出清单</button>
-                </>
-              ) : (
-                <>
-                  <button type="button" className="batch-delete-button" onClick={() => void batchDelete()} disabled={!!busy}>{busy.startsWith('删除中') ? busy : `确认删除（${selected.size}）`}</button>
-                  <button type="button" className="ghost" onClick={removeSelectedFromCurrentList} disabled={!!busy}>移出清单</button>
-                </>
-              )}
-            </div>
-          </div>
-          {mode !== 'remove' && <div className="batchbar-tools" role="group" aria-label="批量处理工具">
-            <div className="batchbar-tool-group">
-              <button type="button" className="ghost" onClick={() => void batchSync()} disabled={!!busy}>同步 Joom</button>
-              <button type="button" className={`ghost${batchPanel === 'price' ? ' is-active' : ''}`} aria-pressed={batchPanel === 'price'} onClick={() => setBatchPanel((current) => current === 'price' ? null : 'price')} disabled={!!busy}>改价</button>
-              <button type="button" className={`ghost${batchPanel === 'inventory' ? ' is-active' : ''}`} aria-pressed={batchPanel === 'inventory'} onClick={() => setBatchPanel((current) => current === 'inventory' ? null : 'inventory')} disabled={!!busy}>库存</button>
-              <button type="button" className="ghost" onClick={() => void batchNormalizeColors()} disabled={!!busy}>规范颜色</button>
-            </div>
-            <div className="batchbar-ai">
-              <div className="ai-seg" role="group" aria-label="AI 标题面料">
-                <button type="button" className={aiMaterial === 'cotton' ? 'on' : ''} disabled={!!busy} onClick={() => persistAiPrefs({ material: 'cotton' })}>棉</button>
-                <button type="button" className={aiMaterial === 'polyester' ? 'on' : ''} disabled={!!busy} onClick={() => persistAiPrefs({ material: 'polyester' })}>聚酯</button>
-              </div>
-              <label className="ai-toggle">
-                <input type="checkbox" checked={aiPreview} disabled={!!busy} onChange={(e) => persistAiPrefs({ preview: e.target.checked })} />
-                预览
-              </label>
-              <button type="button" className="ghost preset-action" onClick={() => void startAiTitles()} disabled={!!busy}>AI 改标题</button>
-            </div>
-          </div>}
-          {mode === 'remove' && <div className="batchbar-tools batchbar-remove-tools" role="group" aria-label="删除清单工具">
-            <span>需要同时删除线上商品？</span>
-            <button type="button" className={`ghost danger${batchPanel === 'remove-remote' ? ' is-active' : ''}`} aria-pressed={batchPanel === 'remove-remote'} onClick={() => setBatchPanel((current) => current === 'remove-remote' ? null : 'remove-remote')} disabled={!!busy || !joom?.connected} title={joom?.connected ? '删除线上商品及全部变体，不可恢复' : '请先连接 Joom'}>从 Joom 删除</button>
-          </div>}
-          {busy && <div className="batchbar-progress" role="status">{busy}</div>}
-        </div>
-      )}
-
-      {selected.size > 0 && batchPanel === 'price' && (
-        <div className="batch-panel">
-          <strong>批量改价</strong>
-          <select value={priceMode} onChange={(e) => setPriceMode(e.target.value as 'set' | 'multiply')} aria-label="改价方式">
-            <option value="set">统一设为</option>
-            <option value="multiply">乘以倍率</option>
-          </select>
-          <input
-            type="number"
-            min="0"
-            step="0.01"
-            value={priceValue}
-            onChange={(e) => setPriceValue(e.target.value)}
-            placeholder={priceMode === 'set' ? '例如 9.99' : '例如 1.1'}
-          />
-          <label className="ck">
-            <input type="checkbox" checked={syncRemoteOp} onChange={(e) => setSyncRemoteOp(e.target.checked)} />
-            已发布同时提交到「{shopLabel}」
-          </label>
-          <button onClick={() => void submitPrice()} disabled={!!busy}>执行</button>
-          <button className="ghost" onClick={() => setBatchPanel(null)} disabled={!!busy}>取消</button>
-        </div>
-      )}
-      {selected.size > 0 && batchPanel === 'inventory' && (
-        <div className="batch-panel">
-          <strong>批量库存</strong>
-          <input
-            type="number"
-            min="0"
-            step="1"
-            value={inventoryValue}
-            onChange={(e) => setInventoryValue(e.target.value)}
-            placeholder="例如 999"
-          />
-          <label className="ck">
-            <input type="checkbox" checked={syncRemoteOp} onChange={(e) => setSyncRemoteOp(e.target.checked)} />
-            已发布同时提交到「{shopLabel}」
-          </label>
-          <button onClick={() => void submitInventory()} disabled={!!busy}>执行</button>
-          <button className="ghost" onClick={() => setBatchPanel(null)} disabled={!!busy}>取消</button>
-        </div>
-      )}
-      {batchPanel === 'remove-remote' && (
-        <div className="batch-panel remove-remote">
-          <strong>从 Joom 删除</strong>
-          <span className="muted">不可恢复，会删除线上商品及全部变体。不要用于临时下架。</span>
-          <select
-            value={removeReason}
-            onChange={(e) => setRemoveReason(e.target.value as JoomRemoveReason)}
-            aria-label="删除原因"
-            disabled={!!busy}
-          >
-            <option value="stopSelling">停止销售</option>
-            <option value="legalRequirement">法规要求</option>
-          </select>
-          <label className="ck">
-            <input
-              type="checkbox"
-              checked={removeDeleteLocal}
-              disabled={!!busy}
-              onChange={(e) => setRemoveDeleteLocal(e.target.checked)}
-            />
-            同时删除本地采集箱记录
-          </label>
-          {idLookupActive && missedIds.length > 0 && (
-            <label className="ck">
-              <input
-                type="checkbox"
-                checked={removeIncludeMissed}
-                disabled={!!busy}
-                onChange={(e) => setRemoveIncludeMissed(e.target.checked)}
-              />
-              同时删除未命中的 {missedIds.length} 个 Joom ID
-            </label>
-          )}
-          <button className="ghost danger" onClick={() => void submitRemoveRemote()} disabled={!!busy}>
-            确认删除
-          </button>
-          <button className="ghost" onClick={() => setBatchPanel(null)} disabled={!!busy}>
-            取消
-          </button>
-        </div>
-      )}
-      {!selected.size && publishNotice && noticeJob && <div className="batch-publish-notice" role="status">
-        <div>
-          <strong>{noticeCompleted === publishNotice.count ? '本次发布已完成' : noticeJob?.items.some((item) => item.status === 'paused') ? '本次发布已暂停' : noticeJob?.aheadCount ? '已追加到发布队列末尾' : '已加入后台发布队列'}</strong>
-          <span>{publishNotice.count} 件商品 · 完成 {noticeCompleted}/{publishNotice.count}{noticeJob && ` · 失败 ${noticeJob.items.filter((item) => item.status === 'failed').length}`}{noticeJob?.items.some((item) => item.status === 'paused') && ` · 暂停 ${noticeJob.items.filter((item) => item.status === 'paused').length}`}{noticeJob?.aheadCount ? ` · 前面还有 ${noticeJob.aheadCount} 件` : ''} · 可以继续选品</span>
-        </div>
-        {noticeJob?.items.some((item) => item.status === 'queued') && (
-          <button type="button" className="ghost danger" disabled={pausingJobId === noticeJob.id} onClick={() => void pausePublishJob(noticeJob.id)}>
-            {pausingJobId === noticeJob.id ? '暂停中…' : '暂停发布'}
-          </button>
-        )}
-        <button type="button" className="ghost" onClick={() => setPublishNotice(null)}>收起</button>
-      </div>}
-      </div>}
-
-      {aiOpen && (
-        <AiTitleDialog
-          ids={[...selected]}
-          material={aiMaterial}
-          busy={operationBusy}
-          onClose={() => setAiOpen(false)}
-          onApply={applyAiTitles}
-        />
-      )}
-
-      {busy && <div className="ok">{busy}</div>}
-      {error && <div className="error"><ErrorSummary message={error} /></div>}
-      {shopSync && (
-        <div className="notice">
-          已同步 {shopSync.ok} 个店铺刊登
-          {shopSync.unmatchedRemote ? ` · ${shopSync.unmatchedRemote} 个平台商品未关联本地记录` : ''}
-          {shopSync.failed ? ` · ${shopSync.failed} 个店铺同步失败` : ''}
-          {shopSync.usedFallback ? ' · 本次走逐条同步' : ''}
-        </div>
-      )}
-
-      {/* 批量结果 */}
       {result && (
-        <div className="issues">
-          <strong>
-            {result.kind === 'publish'
+        <section className="plx-result" aria-label="批量操作结果">
+          <header>
+            <strong>
+              {result.kind === 'publish'
                 ? '批量发布结果'
                 : result.kind === 'ai-title'
                   ? '批量 AI 改标题结果'
                   : result.kind === 'remove-remote'
                     ? '从 Joom 删除结果'
-                    : '批量操作结果'}{' '}
-            · 成功 {okCount}/{result.items.length}
-          </strong>
+                    : '批量操作结果'}
+            </strong>
+            <span data-tone={okCount === result.items.length ? 'ok' : okCount ? 'warn' : 'bad'}>成功 {okCount}/{result.items.length}</span>
+            <button type="button" className="plx-link" onClick={() => setResult(null)}>收起</button>
+          </header>
           <ul>
             {result.items.map((it) => (
               <li key={it.id} className={it.ok ? ('unresolved' in it && it.unresolved?.length ? 'iss-warning' : 'iss-ok') : 'iss-error'}>
@@ -2034,7 +1930,7 @@ export function ProductList({ mode = 'browse' }: { mode?: ProductListMode }) {
                   <code>{(it as BatchPublishItem).joomProductId}</code>
                 )}
                 {result.kind === 'remove-remote' && it.ok && (
-                  <span className="reason" style={{ color: '#166534' }}>
+                  <span className="reason ok">
                     {'alreadyGone' in it && it.alreadyGone ? '线上已不存在' : '已删除'}
                     {'deletedLocal' in it && it.deletedLocal ? ' · 已删本地' : 'discarded' in it && it.discarded ? ' · 已入废弃箱' : ''}
                   </span>
@@ -2043,134 +1939,187 @@ export function ProductList({ mode = 'browse' }: { mode?: ProductListMode }) {
               </li>
             ))}
           </ul>
-        </div>
+        </section>
       )}
 
+      <div className="plx-listhead" ref={listTopRef}>
+        <div className="plx-listhead-start">
+          {visibleItems.length > 0 && (
+            <>
+              <button
+                type="button"
+                className={`plx-check-btn${allSelected ? ' on' : ''}`}
+                aria-pressed={allSelected}
+                disabled={!!busy}
+                onClick={toggleAll}
+                title={allSelected ? '取消选择本页商品' : '选择本页全部商品'}
+              >
+                <span className="plx-checkbox" aria-hidden="true" />
+                本页 {pageItems.length} 件
+              </button>
+              <button
+                type="button"
+                className="plx-text-btn"
+                aria-pressed={allMatchingSelected}
+                disabled={!!busy}
+                onClick={toggleAllMatching}
+                title="选择当前筛选下的全部商品"
+              >
+                {allMatchingSelected ? '取消全选' : `选择全部 ${formatCount(visibleItems.length)} 件`}
+              </button>
+            </>
+          )}
+          <span className="plx-count">
+            {loading ? '正在加载…' : (
+              <>
+                共 <b>{formatCount(visibleItems.length)}</b> 件
+                {mode !== 'browse' && listTotal !== visibleItems.length ? `（清单 ${formatCount(listTotal)} 件）` : ''}
+              </>
+            )}
+          </span>
+        </div>
+        <div className="plx-listhead-end">
+          {cardPage.refreshing && <span className="plx-refreshing" role="status"><span className="plx-spinner" aria-hidden="true" />更新中</span>}
+          {visibleItems.length > 0 && (
+            <div className="plx-seg" role="group" aria-label="列表视图">
+              <button type="button" className={view === 'grid' ? 'on' : ''} aria-pressed={view === 'grid'} onClick={() => changeView('grid')} title="卡片视图">
+                <PlannerIcon name="grid" size={14} />卡片
+              </button>
+              <button type="button" className={view === 'table' ? 'on' : ''} aria-pressed={view === 'table'} onClick={() => changeView('table')} title="列表视图">
+                <PlannerIcon name="list" size={14} />列表
+              </button>
+            </div>
+          )}
+          {totalPages > 1 && <Pager compact page={currentPage} total={totalPages} onPage={(target) => goToPage(target)} />}
+        </div>
+      </div>
+
       {cardPage.error ? (
-        <p className="error">{cardPage.error} <button className="ghost" onClick={cardPage.retry}>重试本页</button></p>
+        <div className="plx-notice" data-tone="error" role="alert">
+          <span>{cardPage.error}</span>
+          <span className="plx-notice-actions"><button type="button" className="ghost" onClick={cardPage.retry}>重试本页</button></span>
+        </div>
       ) : loading || cardPage.loading ? (
-        <p className="muted">加载中…</p>
+        <ListSkeleton view={view} count={Math.min(pageSize, 12)} />
       ) : visibleItems.length === 0 ? (
-        <div className="empty-state">
-          {items.length === 0
-            ? '还没有采集的商品。用浏览器插件在 AliExpress / Allegro / ASOS / Joom 等来源页点采集，商品会出现在这里。'
-            : mode === 'publish' && actionLists.publish.length === 0
-              ? '发布清单还是空的。请到“商品浏览”选择商品并加入发布清单。'
-            : mode === 'remove' && actionLists.remove.length === 0
-              ? '删除清单还是空的。请到“商品浏览”选择不再需要的商品。'
-            : idLookupActive
-              ? '采集箱中没有这些 ID。可能未采集、已删除，或非本工具发布。'
-              : reasonFilter !== 'all'
-                ? `没有匹配「${JOOM_REVIEW_REASON_META[reasonFilter].label}」的商品。`
-              : searchQ
-                ? `没有匹配「${searchInput.trim()}」的商品。`
-                : '当前筛选条件下没有商品。'}
+        <div className="plx-empty">
+          <span className="plx-empty-icon" aria-hidden="true"><PlannerIcon name={empty.icon} size={22} /></span>
+          <strong>{empty.title}</strong>
+          {empty.hint && <p>{empty.hint}</p>}
+          <div className="plx-empty-actions">
+            {filterChips.length > 0 && <button type="button" className="ghost" onClick={clearAllFilters}>清除全部筛选</button>}
+            {idLookupActive && <button type="button" className="ghost" onClick={clearIdLookup}>退出 ID 检索</button>}
+            {mode !== 'browse' && listTotal === 0 && <Link className="plx-btn" to="/joom">去商品浏览挑选</Link>}
+          </div>
         </div>
       ) : view === 'table' ? (
-        <div className="table-wrap plist-wrap">
-          <table className="plist">
+        <div className="plx-table-wrap">
+          <table className="plx-table">
             <thead>
               <tr>
-                <th style={{ width: 36 }}>
+                <th className="plx-col-check">
                   <input type="checkbox" checked={allSelected} onChange={toggleAll} aria-label="全选当前页" />
                 </th>
-                <th style={{ width: 56 }}>图</th>
-                <th>标题</th>
-                <th style={{ width: 110 }}>价格</th>
-                <th style={{ width: 88 }}>状态</th>
-                <th style={{ width: 72 }}>店铺</th>
-                <th style={{ width: 190 }}>当前模板</th>
-                <th style={{ width: 64 }}>质量</th>
-                <th style={{ width: 205 }}>操作</th>
+                <th className="plx-col-img">图</th>
+                <th>商品</th>
+                <th className="plx-col-price">价格</th>
+                <th className="plx-col-status">状态</th>
+                <th className="plx-col-template">模板</th>
+                <th className="plx-col-score">质量</th>
+                <th className="plx-col-actions">操作</th>
               </tr>
             </thead>
             <tbody>
               {cardPage.cards.map((p) => {
                 const title = productTitle(p);
                 const isSel = selected.has(p.id);
+                const status = statusOf(p);
+                const bucket = productBucketForShop(p, joom?.shopId);
+                const templateName = templateNameOf(p);
                 return (
                   <tr
                     key={p.id}
                     className={isSel ? 'sel' : undefined}
                     onClick={(event) => { if (!clickedSelectionControl(event)) toggle(p.id); }}
                   >
-                    <td>
+                    <td className="plx-col-check">
                       <input type="checkbox" checked={isSel} onChange={() => toggle(p.id)} aria-label={`选择商品：${title}`} />
                     </td>
-                    <td className="plist-image-cell">
-                      {p.image ? (
-                        <img
-                          className="plist-thumb"
-                          src={p.image}
-                          alt=""
-                          loading="lazy"
-                          onError={(e) => fallbackToAllegroOriginal(e.currentTarget)}
-                          onMouseEnter={(e) => setImagePreview({ src: imagePreviewSource(p.image!), x: e.clientX, y: e.clientY })}
-                          onMouseMove={(e) => setImagePreview({ src: imagePreviewSource(p.image!), x: e.clientX, y: e.clientY })}
-                          onMouseLeave={() => setImagePreview(null)}
-                        />
-                      ) : <span className="muted">无图</span>}
+                    <td className="plx-col-img">
+                      <ProductImage
+                        src={p.image}
+                        className="plx-thumb"
+                        fallbackClassName="plx-thumb plx-thumb-empty"
+                        failedText="加载失败"
+                        onPreview={(e) => setImagePreview(e && p.image ? { src: imagePreviewSource(p.image), x: e.clientX, y: e.clientY } : null)}
+                      />
                     </td>
-                    <td>
-                      <div className="plist-title">{title}</div>
-                      <ProductGroupingBadges product={p} />
-                      {(productBucketForShop(p, joom?.shopId) === 'error' || productBucketForShop(p, joom?.shopId) === 'optimize' || p.joomIssues) && (
-                        <div className="plist-issue" title={p.joomIssues || undefined}>
+                    <td className="plx-col-main">
+                      <div className="plx-row-title" title={title}>{title}</div>
+                      <div className="plx-row-tags">
+                        {isRecentlyEdited(p) && <span className="plx-badge" data-tone="teal">刚编辑</span>}
+                        {p.languageRisk && <span className="plx-badge" data-tone="bad">含非英文</span>}
+                        <ProductGroupingBadges product={p} />
+                      </div>
+                      {(bucket === 'error' || bucket === 'optimize' || p.joomIssues) && (
+                        <div className="plx-row-issue" title={p.joomIssues || undefined}>
                           审核：{summarizeJoomIssues(p.joomIssueDetails, p.joomIssues)[0]?.meta.label ?? 'Joom 审核异常'}
                         </div>
                       )}
                       {(p.status === 'failed' || p.status === 'discarded') && p.lastError && !p.joomIssues && <ErrorSummary message={p.lastError} />}
-                      <div className="plist-meta">
-                        {isRecentlyEdited(p) && <span className="badge just-edited">刚编辑</span>}
-                        {p.languageRisk && <span className="badge non-en">含非英文</span>}
-                        {p.joomProductId && <code title={p.joomProductId}>{p.joomProductId}</code>}
-                      </div>
+                      {p.joomProductId && <code className="plx-row-id" title={`Joom 商品 id：${p.joomProductId}`}>{p.joomProductId}</code>}
                     </td>
-                    <td className="price">{p.price} {p.currency}</td>
-                    <td><span className={`badge ${publishStatusById.has(p.id) ? 'publishing' : p.status}`}>{publishStatusById.get(p.id) === 'queued' ? '排队中' : publishStatusById.get(p.id) === 'running' ? '发布中' : STATUS_LABEL[p.status] ?? p.status}</span></td>
-                    <td><ListingBadge p={p} shopId={joom?.shopId} /></td>
-                    <td className="quick-template-cell">
-                      <button
-                        type="button"
-                        className={`quick-template-apply ${quickTemplateDoneIds.has(p.id) ? 'done' : ''}`}
-                        disabled={!selectedTemplate || quickTemplateBusy || operationBusy || p.status === 'discarded' || activePublishIds.has(p.id)}
-                        onClick={() => selectedTemplate && void applyQuickTemplate([p.id], selectedTemplate.id)}
-                        title={`当前模板：${templateNameById.get(p.templateId ?? defaultTemplateId) ?? '未指定'}；${p.status === 'discarded' ? '废弃箱商品不能套用模板' : `点击套用「${selectedTemplate?.name ?? '上方已选模板'}」`}`}
-                      >
-                        <b>{templateNameById.get(p.templateId ?? defaultTemplateId) ?? '未指定'}</b>
-                        <small>
-                          {quickTemplateDoneIds.has(p.id)
-                            ? '已更换成功'
-                            : quickTemplateBusy
-                              ? '应用中…'
-                              : (p.templateId ?? defaultTemplateId) === selectedTemplate?.id
-                                ? '点击重新套用'
-                                : `套用 → ${selectedTemplate?.name ?? '选择模板'}`}
-                        </small>
-                      </button>
+                    <td className="plx-col-price"><b>{p.price}</b> <small>{p.currency}</small></td>
+                    <td className="plx-col-status">
+                      <span className="plx-badge" data-tone={status.tone}>{status.label}</span>
+                      <ListingBadge p={p} shopId={joom?.shopId} shopNames={shopNames} />
                     </td>
-                    <td>{p.qualityGrade ? <b className={`score-${p.qualityGrade}`}>{p.score}</b> : '—'}</td>
-                    <td className="plist-actions">
-                      {p.status === 'discarded' ? (
-                        <button onClick={() => restore(p.id)}>恢复</button>
-                      ) : (
-                        <>
-                          <Link to={`/products/${p.id}`} target="_blank" rel="noopener noreferrer"><button className="ghost">编辑</button></Link>
-                          {mode === 'publish' && <button type="button" disabled={!joom?.connected || !!submittingId || activePublishIds.has(p.id)} onClick={() => void publishOne(p.id)}>
-                            {activePublishIds.has(p.id) ? '发布中' : submittingId === p.id ? '提交中' : p.joomProductId ? '更新' : '发布'}
-                          </button>}
-                        </>
-                      )}
-                      {mode === 'remove' && <ConfirmPopover
-                        title="删除这个商品？"
-                        description={deleteConfirmDescription(title)}
-                        disabled={deletingId === p.id || activePublishIds.has(p.id)}
-                        onConfirm={() => remove(p.id)}
-                      >
-                          <button className="ghost" type="button" disabled={deletingId === p.id || activePublishIds.has(p.id)}>
-                          {deletingId === p.id ? '删除中…' : '删除'}
+                    <td className="plx-col-template">
+                      {quickApply ? (
+                        <button
+                          type="button"
+                          className={`plx-tpl-btn${quickTemplateDoneIds.has(p.id) ? ' done' : ''}`}
+                          disabled={quickApplyDisabled(p)}
+                          onClick={() => selectedTemplate && void applyQuickTemplate([p.id], selectedTemplate.id)}
+                          title={quickApplyTitle(p)}
+                        >
+                          <b>{templateName}</b>
+                          <small>{quickApplyAction(p)}</small>
                         </button>
-                      </ConfirmPopover>}
+                      ) : (
+                        <span className="plx-tpl-name" title={`当前模板：${templateName}`}>{templateName}</span>
+                      )}
+                    </td>
+                    <td className="plx-col-score">
+                      {p.qualityGrade ? <span className="plx-score" data-grade={p.qualityGrade} title={`质量分：${QUALITY_GRADE_META[p.qualityGrade].label}`}>{p.score}</span> : <span className="plx-faint">—</span>}
+                    </td>
+                    <td className="plx-col-actions">
+                      <div className="plx-row-actions">
+                        {p.status === 'discarded' ? (
+                          <button type="button" className="plx-btn-sm" onClick={() => restore(p.id)}>恢复</button>
+                        ) : (
+                          <>
+                            <Link className="plx-btn-sm" to={`/products/${p.id}`} target="_blank" rel="noopener noreferrer">编辑</Link>
+                            {mode === 'publish' && (
+                              <button type="button" className="plx-btn-sm primary" disabled={!joom?.connected || !!submittingId || activePublishIds.has(p.id)} onClick={() => void publishOne(p.id)}>
+                                {activePublishIds.has(p.id) ? '发布中' : submittingId === p.id ? '提交中' : p.joomProductId ? '更新' : '发布'}
+                              </button>
+                            )}
+                          </>
+                        )}
+                        {mode === 'remove' && (
+                          <ConfirmPopover
+                            title="删除这个商品？"
+                            description={deleteConfirmDescription(title)}
+                            disabled={deletingId === p.id || activePublishIds.has(p.id)}
+                            onConfirm={() => remove(p.id)}
+                          >
+                            <button className="plx-btn-sm danger" type="button" disabled={deletingId === p.id || activePublishIds.has(p.id)}>
+                              {deletingId === p.id ? '删除中…' : '删除'}
+                            </button>
+                          </ConfirmPopover>
+                        )}
+                      </div>
                     </td>
                   </tr>
                 );
@@ -2179,176 +2128,390 @@ export function ProductList({ mode = 'browse' }: { mode?: ProductListMode }) {
           </table>
         </div>
       ) : (
-        <div className="grid">
+        <div className="plx-grid">
           {cardPage.cards.map((p) => {
             const title = productTitle(p);
             const isSel = selected.has(p.id);
+            const status = statusOf(p);
+            const bucket = productBucketForShop(p, joom?.shopId);
+            const flagged = bucket === 'error' || bucket === 'optimize' || Boolean(p.joomIssues);
+            const hit = lookupByProduct.get(p.id);
+            const templateName = templateNameOf(p);
             return (
-              <div
-                className={`card ${isSel ? 'sel' : ''}`}
+              <article
+                className={`plx-card${isSel ? ' sel' : ''}`}
                 key={p.id}
                 onClick={(event) => { if (!clickedSelectionControl(event)) toggle(p.id); }}
               >
-                <label className="cardsel">
-                  <input type="checkbox" checked={isSel} onChange={() => toggle(p.id)} aria-label={`选择商品：${title}`} />
-                </label>
-                {p.image ? (
-                  <img
-                    src={p.image}
-                    alt=""
-                    loading="lazy"
-                    onError={(e) => fallbackToAllegroOriginal(e.currentTarget)}
-                  />
-                ) : <div className="card-image-placeholder">无图</div>}
-                <div className="body">
-                  <span className={`badge ${publishStatusById.has(p.id) ? 'publishing' : p.status}`}>{publishStatusById.get(p.id) === 'queued' ? '排队中' : publishStatusById.get(p.id) === 'running' ? '发布中' : STATUS_LABEL[p.status] ?? p.status}</span>
-                  {isRecentlyEdited(p) && <span className="badge just-edited">刚编辑</span>}
-                  {p.languageRisk && <span className="badge non-en">含非英文</span>}
-                  <ListingBadge p={p} shopId={joom?.shopId} />
-                  {(() => {
-                    const hit = lookupByProduct.get(p.id);
-                    if (!hit) return null;
-                    if (hit.via === 'sku') {
-                      return <span className="badge listing-unsynced">{hit.collision ? 'SKU 重复' : 'SKU 命中'}</span>;
-                    }
-                    return null;
-                  })()}
-                  {((productBucketForShop(p, joom?.shopId) === 'error' || productBucketForShop(p, joom?.shopId) === 'optimize') || p.joomIssues) && (
-                    <div className={`joom-diagnostic ${productBucketForShop(p, joom?.shopId) === 'error' ? 'is-error' : 'is-warning'}`}>
-                      <div className="joom-diagnostic-head">
-                        <strong>{productBucketForShop(p, joom?.shopId) === 'error' ? (p.joomHasActiveVersion ? '当前版本未通过 · 旧版本仍在售' : '审核未通过') : '店铺提示'}</strong>
-                        {p.lastSyncedAt && <span>同步于 {formatSyncTime(p.lastSyncedAt)}</span>}
-                      </div>
-                      <JoomReviewSummary details={p.joomIssueDetails} fallback={p.joomIssues || undefined} />
-                      {!p.joomIssueDetails?.length && (productBucketForShop(p, joom?.shopId) === 'error' || productBucketForShop(p, joom?.shopId) === 'optimize') && (
-                        <button className="diagnostic-sync" onClick={() => syncOne(p.id)} disabled={!!busy}>刷新原因</button>
-                      )}
+                <div className="plx-card-media">
+                  <ProductImage src={p.image} fallbackClassName="plx-card-noimg" />
+                  <label className="plx-card-check" title={isSel ? '取消选择' : '选择这件商品'}>
+                    <input type="checkbox" checked={isSel} onChange={() => toggle(p.id)} aria-label={`选择商品：${title}`} />
+                  </label>
+                </div>
+                <div className="plx-card-body">
+                  <div className="plx-card-badges">
+                    <span className="plx-badge" data-tone={status.tone}>{status.label}</span>
+                    <ListingBadge p={p} shopId={joom?.shopId} shopNames={shopNames} />
+                    {isRecentlyEdited(p) && <span className="plx-badge" data-tone="teal">刚编辑</span>}
+                    {p.languageRisk && <span className="plx-badge" data-tone="bad">含非英文</span>}
+                    {hit?.via === 'sku' && <span className="plx-badge" data-tone="warn">{hit.collision ? 'SKU 重复' : 'SKU 命中'}</span>}
+                  </div>
+                  <div className="plx-card-title" title={title}>{title}</div>
+                  <ProductGroupingBadges product={p} />
+                  <div className="plx-card-price">
+                    <span><b>{p.price}</b> <small>{p.currency}</small></span>
+                    {p.qualityGrade && (
+                      <span className="plx-score" data-grade={p.qualityGrade} title={`质量分 ${p.score}：${QUALITY_GRADE_META[p.qualityGrade].label}`}>
+                        质量 {p.score}
+                      </span>
+                    )}
+                  </div>
+                  {flagged && (
+                    <ReviewDiagnostic
+                      tone={bucket === 'error' ? 'error' : 'warn'}
+                      title={bucket === 'error' ? (p.joomHasActiveVersion ? '当前版本未通过 · 旧版本仍在售' : '审核未通过') : '店铺提示'}
+                      syncedAt={p.lastSyncedAt}
+                      details={p.joomIssueDetails}
+                      fallback={p.joomIssues || undefined}
+                      onRefresh={!p.joomIssueDetails?.length && (bucket === 'error' || bucket === 'optimize') ? () => void syncOne(p.id) : undefined}
+                      refreshDisabled={!!busy}
+                    />
+                  )}
+                  {(p.status === 'failed' || p.status === 'discarded') && p.lastError && !p.joomIssues && (
+                    <div className="plx-card-error"><ErrorSummary message={p.lastError} /></div>
+                  )}
+                  {quickApply ? (
+                    <button
+                      type="button"
+                      className={`plx-card-tpl${quickTemplateDoneIds.has(p.id) ? ' done' : ''}`}
+                      disabled={quickApplyDisabled(p)}
+                      onClick={() => selectedTemplate && void applyQuickTemplate([p.id], selectedTemplate.id)}
+                      title={quickApplyTitle(p)}
+                    >
+                      <span className="plx-card-tpl-name">{templateName}</span>
+                      <span className="plx-card-tpl-action">{quickApplyAction(p)}</span>
+                    </button>
+                  ) : (
+                    <div className="plx-card-line" title={`当前模板：${templateName}`}>
+                      <span>模板</span>
+                      <b>{templateName}</b>
                     </div>
                   )}
-                  <div className="title">{title}</div>
-                  <ProductGroupingBadges product={p} />
-                  <div className="price">
-                    {p.price} {p.currency}
-                  </div>
-                  <button
-                    type="button"
-                    className={`quick-template-card ${quickTemplateDoneIds.has(p.id) ? 'done' : ''}`}
-                    disabled={!selectedTemplate || quickTemplateBusy || operationBusy || p.status === 'discarded' || activePublishIds.has(p.id)}
-                    onClick={() => selectedTemplate && void applyQuickTemplate([p.id], selectedTemplate.id)}
-                    title={`当前模板：${templateNameById.get(p.templateId ?? defaultTemplateId) ?? '未指定'}；${p.status === 'discarded' ? '废弃箱商品不能套用模板' : `点击套用「${selectedTemplate?.name ?? '上方已选模板'}」`}`}
-                  >
-                    <span>当前模板</span>
-                    <b>{templateNameById.get(p.templateId ?? defaultTemplateId) ?? '未指定'}</b>
-                    <small>
-                      {quickTemplateDoneIds.has(p.id)
-                        ? '已更换'
-                        : (p.templateId ?? defaultTemplateId) === selectedTemplate?.id
-                          ? '重新套用此模板'
-                          : `切换为：${selectedTemplate?.name ?? '选择模板'}`}
-                    </small>
-                  </button>
-                  {p.qualityGrade && <div className="quality-line"><span>质量分</span><b className={`score-${p.qualityGrade}`}>{p.score}</b></div>}
                   {p.joomProductId && (
-                    <div className="joomid" title={`Joom 商品 id: ${p.joomProductId}`}>
-                      <span className="muted">Joom id</span>
+                    <div className="plx-card-line plx-card-id" title={`Joom 商品 id：${p.joomProductId}`}>
+                      <span>Joom</span>
                       <code>{p.joomProductId}</code>
-                      <button className="copy-btn" onClick={() => copyId(p.joomProductId!)}>
+                      <button type="button" className="plx-copy" onClick={() => copyId(p.joomProductId!)}>
                         {copiedId === p.joomProductId ? '已复制' : '复制'}
                       </button>
                     </div>
                   )}
-                  {lookupByProduct.get(p.id)?.via === 'sku' && p.edited?.sku && (
-                    <div className="joomid" title={`SKU: ${p.edited.sku}`}>
-                      <span className="muted">SKU</span>
+                  {hit?.via === 'sku' && p.edited?.sku && (
+                    <div className="plx-card-line plx-card-id" title={`SKU：${p.edited.sku}`}>
+                      <span>SKU</span>
                       <code>{p.edited.sku}</code>
                     </div>
                   )}
                   {typeof p.joomInventory === 'number' && (p.joomProductId || p.lastSyncedAt) && (
-                    <div className="muted">店铺库存 {p.joomInventory}</div>
-                  )}
-                  {(p.status === 'failed' || p.status === 'discarded') && p.lastError && !p.joomIssues && (
-                    <ErrorSummary message={p.lastError} />
+                    <div className="plx-card-line"><span>店铺库存</span><b>{formatCount(p.joomInventory)}</b></div>
                   )}
                 </div>
-                <div className="actions">
+                <div className="plx-card-actions">
                   {p.status === 'discarded' ? (
-                    <button onClick={() => restore(p.id)}>恢复商品</button>
+                    <button type="button" className="plx-btn-sm" onClick={() => restore(p.id)}>恢复商品</button>
                   ) : (
                     <>
-                      <Link to={`/products/${p.id}`} target="_blank" rel="noopener noreferrer" className="card-edit"><button className="ghost">编辑</button></Link>
-                      {mode === 'publish' && <button type="button" disabled={!joom?.connected || !!submittingId || activePublishIds.has(p.id)} title={!joom?.connected ? '请先连接 Joom' : undefined} onClick={() => void publishOne(p.id)}>
-                        {activePublishIds.has(p.id) ? '发布中' : submittingId === p.id ? '提交中' : p.joomProductId ? '更新 Joom' : '直接发布'}
-                      </button>}
+                      <Link className="plx-btn-sm" to={`/products/${p.id}`} target="_blank" rel="noopener noreferrer">
+                        <PlannerIcon name="edit" size={13} />编辑
+                      </Link>
+                      {mode === 'publish' && (
+                        <button
+                          type="button"
+                          className="plx-btn-sm primary"
+                          disabled={!joom?.connected || !!submittingId || activePublishIds.has(p.id)}
+                          title={!joom?.connected ? '请先连接 Joom' : undefined}
+                          onClick={() => void publishOne(p.id)}
+                        >
+                          {activePublishIds.has(p.id) ? '发布中' : submittingId === p.id ? '提交中' : p.joomProductId ? '更新 Joom' : '直接发布'}
+                        </button>
+                      )}
                     </>
                   )}
-                  {mode === 'remove' && <ConfirmPopover
-                    title="删除这个商品？"
-                    description={deleteConfirmDescription(title)}
-                    disabled={deletingId === p.id || activePublishIds.has(p.id)}
-                    onConfirm={() => remove(p.id)}
-                  >
-                    <button className="ghost" type="button" disabled={deletingId === p.id || activePublishIds.has(p.id)}>
-                      {deletingId === p.id ? '删除中…' : '删除'}
-                    </button>
-                  </ConfirmPopover>}
+                  {mode === 'remove' && (
+                    <ConfirmPopover
+                      title="删除这个商品？"
+                      description={deleteConfirmDescription(title)}
+                      disabled={deletingId === p.id || activePublishIds.has(p.id)}
+                      onConfirm={() => remove(p.id)}
+                    >
+                      <button className="plx-btn-sm danger" type="button" disabled={deletingId === p.id || activePublishIds.has(p.id)}>
+                        {deletingId === p.id ? '删除中…' : '删除'}
+                      </button>
+                    </ConfirmPopover>
+                  )}
                 </div>
-              </div>
+              </article>
             );
           })}
         </div>
       )}
 
-      {visibleItems.length > 0 && (
-        <div className="pagination">
-          <span className="muted">
-            共 {visibleItems.length} 条 · 第 {currentPage}/{totalPages} 页
+      {visibleItems.length > 0 && !loading && (
+        <nav className="plx-pager" aria-label="分页">
+          <span className="plx-pager-info">共 {formatCount(visibleItems.length)} 件 · 第 {formatCount(currentPage)}/{formatCount(totalPages)} 页</span>
+          {totalPages > 1 && <Pager page={currentPage} total={totalPages} onPage={(target) => goToPage(target, true)} />}
+          <span className="plx-pager-tools">
+            <label>
+              每页
+              <select aria-label="每页商品数量" value={pageSize} onChange={(e) => changePageSize(Number(e.target.value))}>
+                {PAGE_SIZES.map((n) => <option key={n} value={n}>{n} 件</option>)}
+              </select>
+            </label>
+            {totalPages > 1 && (
+              <label>
+                跳到
+                <input
+                  type="number"
+                  min={1}
+                  max={totalPages}
+                  value={pageInput}
+                  onChange={(e) => setPageInput(e.target.value)}
+                  onBlur={() => jumpToPage()}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter') {
+                      e.preventDefault();
+                      jumpToPage();
+                    }
+                  }}
+                  aria-label="跳转到页码"
+                />
+                页
+              </label>
+            )}
           </span>
-          <label className="page-size">
-            每页
-            <select aria-label="每页商品数量" value={pageSize} onChange={(e) => changePageSize(Number(e.target.value))}>
-              {[10, 20, 50, 100, 150, 200].map((n) => (
-                <option key={n} value={n}>
-                  {n} 条
-                </option>
-              ))}
-            </select>
-          </label>
-          <label className="page-jump">
-            跳到
-            <input
-              type="number"
-              min={1}
-              max={totalPages}
-              value={pageInput}
-              onChange={(e) => setPageInput(e.target.value)}
-              onBlur={() => jumpToPage()}
-              onKeyDown={(e) => {
-                if (e.key === 'Enter') {
-                  e.preventDefault();
-                  jumpToPage();
-                }
-              }}
-              aria-label="跳转到页码"
-            />
-            / {totalPages} 页
-            <button className="ghost" type="button" onClick={() => jumpToPage()}>
-              跳转
-            </button>
-          </label>
-          <button className="ghost" onClick={() => setPage(1)} disabled={currentPage === 1}>
-            首页
-          </button>
-          <button className="ghost" onClick={() => setPage((p) => Math.max(1, p - 1))} disabled={currentPage === 1}>
-            上一页
-          </button>
-          <span className="page-number">{currentPage}</span>
-          <button className="ghost" onClick={() => setPage((p) => Math.min(totalPages, p + 1))} disabled={currentPage === totalPages}>
-            下一页
-          </button>
-          <button className="ghost" onClick={() => setPage(totalPages)} disabled={currentPage === totalPages}>
-            末页
-          </button>
+        </nav>
+      )}
+
+      {dockVisible && (
+        <div className="plx-dock" role="region" aria-label={selected.size ? '已选商品批量操作' : batchPanel === 'remove-remote' ? '从 Joom 删除' : '发布进度'}>
+          {selected.size > 0 && (
+            <div className="plx-dock-bar">
+              <div className="plx-dock-sel">
+                <span className="plx-dock-count">已选 <b>{formatCount(selected.size)}</b> 件</span>
+                <small title={joom?.connected ? `发布、同步都会使用「${joom.shopName || '当前 Joom 店铺'}」` : undefined}>
+                  {selectedPages > 1 ? `跨 ${selectedPages} 页 · ` : ''}
+                  {joom?.connected ? `店铺：${joom.shopName || '当前 Joom 店铺'}` : '请先连接 Joom 店铺'}
+                </small>
+                <button type="button" className="plx-link" onClick={clearSelection} disabled={!!busy}>清空</button>
+              </div>
+              {mode !== 'remove' ? (
+                <div className="plx-dock-tools" role="group" aria-label="批量处理工具">
+                  <button type="button" className="plx-dock-tool" onClick={() => void batchSync()} disabled={!!busy}>同步 Joom</button>
+                  {templates.length > 0 && (
+                    <button type="button" className="plx-dock-tool" aria-pressed={batchPanel === 'template'} onClick={() => togglePanel('template')} disabled={!!busy}>套用模板</button>
+                  )}
+                  <button type="button" className="plx-dock-tool" aria-pressed={batchPanel === 'price'} onClick={() => togglePanel('price')} disabled={!!busy}>改价</button>
+                  <button type="button" className="plx-dock-tool" aria-pressed={batchPanel === 'inventory'} onClick={() => togglePanel('inventory')} disabled={!!busy}>库存</button>
+                  <button type="button" className="plx-dock-tool" onClick={() => void batchNormalizeColors()} disabled={!!busy}>规范颜色</button>
+                  <span className="plx-dock-ai" role="group" aria-label="AI 改标题">
+                    <span className="plx-mini-seg" role="group" aria-label="AI 标题面料">
+                      <button type="button" className={aiMaterial === 'cotton' ? 'on' : ''} aria-pressed={aiMaterial === 'cotton'} disabled={!!busy} onClick={() => persistAiPrefs({ material: 'cotton' })}>棉</button>
+                      <button type="button" className={aiMaterial === 'polyester' ? 'on' : ''} aria-pressed={aiMaterial === 'polyester'} disabled={!!busy} onClick={() => persistAiPrefs({ material: 'polyester' })}>聚酯</button>
+                    </span>
+                    <label className="plx-mini-check" title="生成后先逐条预览，确认再写入">
+                      <input type="checkbox" checked={aiPreview} disabled={!!busy} onChange={(e) => persistAiPrefs({ preview: e.target.checked })} />
+                      预览
+                    </label>
+                    <button type="button" className="plx-dock-tool" onClick={() => void startAiTitles()} disabled={!!busy}>AI 改标题</button>
+                  </span>
+                </div>
+              ) : (
+                <div className="plx-dock-tools" role="group" aria-label="删除清单工具">
+                  <span className="plx-dock-hint">需要同时删除线上商品？</span>
+                  <button
+                    type="button"
+                    className="plx-dock-tool danger"
+                    aria-pressed={batchPanel === 'remove-remote'}
+                    onClick={() => togglePanel('remove-remote')}
+                    disabled={!!busy || !joom?.connected}
+                    title={joom?.connected ? '删除线上商品及全部变体，不可恢复' : '请先连接 Joom'}
+                  >
+                    从 Joom 删除
+                  </button>
+                </div>
+              )}
+              <div className="plx-dock-primary">
+                {mode === 'browse' ? (
+                  <>
+                    <button type="button" className="plx-dock-secondary danger" onClick={() => addSelectedToActionList('remove')} disabled={!!busy}>加入删除清单</button>
+                    <button type="button" className="plx-dock-main" onClick={() => addSelectedToActionList('publish')} disabled={!!busy}>加入发布清单（{formatCount(selected.size)}）</button>
+                  </>
+                ) : mode === 'publish' ? (
+                  <>
+                    <button type="button" className="plx-dock-secondary" onClick={removeSelectedFromCurrentList} disabled={!!busy}>移出清单</button>
+                    <button
+                      type="button"
+                      className="plx-dock-main"
+                      onClick={() => void batchPublish()}
+                      disabled={!!busy || !joom?.connected || !joom.shopId || [...selected].some((id) => activePublishIds.has(id))}
+                      title={!joom?.connected ? '请先连接 Joom' : [...selected].some((id) => activePublishIds.has(id)) ? '选中的商品里有正在发布的，先取消勾选' : undefined}
+                    >
+                      {busy === '提交发布任务…' ? '提交中…' : `发布 ${formatCount(selected.size)} 件到「${shopLabel}」`}
+                    </button>
+                  </>
+                ) : (
+                  <>
+                    <button type="button" className="plx-dock-secondary" onClick={removeSelectedFromCurrentList} disabled={!!busy}>移出清单</button>
+                    <button type="button" className="plx-dock-main danger" onClick={() => void batchDelete()} disabled={!!busy}>
+                      {busy.startsWith('删除中') ? busy : `确认删除（${formatCount(selected.size)}）`}
+                    </button>
+                  </>
+                )}
+              </div>
+            </div>
+          )}
+
+          {selected.size > 0 && batchPanel === 'template' && (
+            <div className="plx-dock-panel">
+              <strong>套用模板</strong>
+              <span className="plx-dock-panel-hint">点一个模板，立即套用到选中的 {formatCount(selected.size)} 件；只更新价格、库存、尺码等预设字段，标题、SKU、图片保持不变</span>
+              <div className="plx-quick-list" role="group" aria-label="选择要套用的模板">
+                {templates.map((template, index) => (
+                  <button
+                    key={template.id}
+                    type="button"
+                    className={presetId === template.id ? 'on' : ''}
+                    disabled={quickTemplateBusy || operationBusy}
+                    onClick={() => {
+                      setBatchPanel(null);
+                      chooseQuickTemplate(template.id);
+                    }}
+                  >
+                    <span>{index + 1}</span>
+                    <b>{template.name}</b>
+                    {template.id === defaultTemplateId && <small>默认</small>}
+                  </button>
+                ))}
+              </div>
+              <button type="button" className="ghost" onClick={() => setBatchPanel(null)}>取消</button>
+            </div>
+          )}
+          {selected.size > 0 && batchPanel === 'price' && (
+            <div className="plx-dock-panel">
+              <strong>批量改价</strong>
+              <select value={priceMode} onChange={(e) => setPriceMode(e.target.value as 'set' | 'multiply')} aria-label="改价方式">
+                <option value="set">统一设为</option>
+                <option value="multiply">乘以倍率</option>
+              </select>
+              <input
+                type="number"
+                min="0"
+                step="0.01"
+                value={priceValue}
+                onChange={(e) => setPriceValue(e.target.value)}
+                placeholder={priceMode === 'set' ? '例如 9.99' : '例如 1.1'}
+                aria-label={priceMode === 'set' ? '统一价格' : '价格倍率'}
+              />
+              <label className="plx-mini-check">
+                <input type="checkbox" checked={syncRemoteOp} onChange={(e) => setSyncRemoteOp(e.target.checked)} />
+                已发布的同时提交到「{shopLabel}」
+              </label>
+              <span className="plx-dock-panel-end">
+                <button type="button" className="ghost" onClick={() => setBatchPanel(null)} disabled={!!busy}>取消</button>
+                <button type="button" onClick={() => void submitPrice()} disabled={!!busy}>执行</button>
+              </span>
+            </div>
+          )}
+          {selected.size > 0 && batchPanel === 'inventory' && (
+            <div className="plx-dock-panel">
+              <strong>批量库存</strong>
+              <input
+                type="number"
+                min="0"
+                step="1"
+                value={inventoryValue}
+                onChange={(e) => setInventoryValue(e.target.value)}
+                placeholder="例如 999"
+                aria-label="库存数量"
+              />
+              <label className="plx-mini-check">
+                <input type="checkbox" checked={syncRemoteOp} onChange={(e) => setSyncRemoteOp(e.target.checked)} />
+                已发布的同时提交到「{shopLabel}」
+              </label>
+              <span className="plx-dock-panel-end">
+                <button type="button" className="ghost" onClick={() => setBatchPanel(null)} disabled={!!busy}>取消</button>
+                <button type="button" onClick={() => void submitInventory()} disabled={!!busy}>执行</button>
+              </span>
+            </div>
+          )}
+          {batchPanel === 'remove-remote' && (
+            <div className="plx-dock-panel" data-tone="danger">
+              <strong>从 Joom 删除</strong>
+              <span className="plx-dock-panel-hint">不可恢复，会删除线上商品及全部变体。不要用于临时下架。</span>
+              <select value={removeReason} onChange={(e) => setRemoveReason(e.target.value as JoomRemoveReason)} aria-label="删除原因" disabled={!!busy}>
+                <option value="stopSelling">停止销售</option>
+                <option value="legalRequirement">法规要求</option>
+              </select>
+              <label className="plx-mini-check">
+                <input type="checkbox" checked={removeDeleteLocal} disabled={!!busy} onChange={(e) => setRemoveDeleteLocal(e.target.checked)} />
+                同时删除本地采集箱记录
+              </label>
+              {idLookupActive && missedIds.length > 0 && (
+                <label className="plx-mini-check">
+                  <input type="checkbox" checked={removeIncludeMissed} disabled={!!busy} onChange={(e) => setRemoveIncludeMissed(e.target.checked)} />
+                  同时删除未命中的 {missedIds.length} 个 Joom ID
+                </label>
+              )}
+              <span className="plx-dock-panel-end">
+                <button type="button" className="ghost" onClick={() => setBatchPanel(null)} disabled={!!busy}>取消</button>
+                <button type="button" className="ghost danger" onClick={() => void submitRemoveRemote()} disabled={!!busy}>确认删除</button>
+              </span>
+            </div>
+          )}
+          {selected.size > 0 && busy && (
+            <div className="plx-dock-progress" role="status"><span className="plx-spinner" aria-hidden="true" />{busy}</div>
+          )}
+          {!selected.size && publishNotice && noticeJob && (
+            <div className="plx-dock-notice" role="status">
+              <div>
+                <strong>
+                  {noticeCompleted === publishNotice.count
+                    ? '本次发布已完成'
+                    : noticeJob.items.some((item) => item.status === 'paused')
+                      ? '本次发布已暂停'
+                      : noticeJob.aheadCount
+                        ? '已追加到发布队列末尾'
+                        : '已加入后台发布队列'}
+                </strong>
+                <span>
+                  {publishNotice.count} 件商品 · 完成 {noticeCompleted}/{publishNotice.count}
+                  {` · 失败 ${noticeJob.items.filter((item) => item.status === 'failed').length}`}
+                  {noticeJob.items.some((item) => item.status === 'paused') && ` · 暂停 ${noticeJob.items.filter((item) => item.status === 'paused').length}`}
+                  {noticeJob.aheadCount ? ` · 前面还有 ${noticeJob.aheadCount} 件` : ''}
+                  {' · '}可以继续选品
+                </span>
+                <div className="plx-progress" aria-hidden="true"><i style={{ width: `${noticeProgress}%` }} /></div>
+              </div>
+              {noticeJob.items.some((item) => item.status === 'queued') && (
+                <button type="button" className="ghost danger" disabled={pausingJobId === noticeJob.id} onClick={() => void pausePublishJob(noticeJob.id)}>
+                  {pausingJobId === noticeJob.id ? '暂停中…' : '暂停发布'}
+                </button>
+              )}
+              <button type="button" className="ghost" onClick={() => setPublishNotice(null)}>收起</button>
+            </div>
+          )}
         </div>
+      )}
+
+      {aiOpen && (
+        <AiTitleDialog
+          ids={[...selected]}
+          material={aiMaterial}
+          busy={operationBusy}
+          onClose={() => setAiOpen(false)}
+          onApply={applyAiTitles}
+        />
       )}
 
       {view === 'table' && imagePreview && (
@@ -2362,7 +2525,6 @@ export function ProductList({ mode = 'browse' }: { mode?: ProductListMode }) {
           <img src={imagePreview.src} alt="商品大图预览" />
         </div>
       )}
-      {dockVisible && <div className="batch-dock-spacer" style={{ height: dockHeight + 32 }} aria-hidden="true" />}
       {sorterSession && (
         <TemplateSorter
           products={sorterSession.products}
@@ -2379,7 +2541,7 @@ export function ProductList({ mode = 'browse' }: { mode?: ProductListMode }) {
           }}
         />
       )}
-    </>
+    </div>
   );
 }
 
@@ -2404,59 +2566,8 @@ function renderReason(it: BatchPublishItem | BatchOperationItem | BatchRemoveRem
   return null;
 }
 
-function JoomReviewSummary({ details, fallback }: { details?: JoomIssueDetail[]; fallback?: string }) {
-  const groups = summarizeJoomIssues(details, fallback || 'Joom 已返回审核异常，但没有返回可识别的原因');
-  const total = groups.reduce((count, group) => count + group.items.length, 0);
-  const primary = groups[0];
-  if (!primary) return null;
-  return (
-    <div className="review-summary">
-      <div className="review-reason-row">
-        <strong>{primary.meta.label}</strong>
-        {groups.slice(1, 3).map((group) => <span className="review-reason-chip" key={group.key}>{group.meta.label}</span>)}
-        {groups.length > 3 && <span className="review-reason-more">另有 {groups.length - 3} 类问题</span>}
-      </div>
-      <p>{primary.meta.advice}</p>
-      <details className="joom-issue-details">
-        <summary>查看具体问题（{total}）</summary>
-        <ul>
-          {groups.map((group) => (
-            <li className="review-detail-group" key={group.key}>
-              <strong>{group.meta.label}</strong>
-              <ul>
-                {group.items.map((detail, index) => (
-                  <li key={`${detail.code ?? 'issue'}-${index}`}>
-                    <span className="joom-issue-message">{detail.message}</span>
-                    {(detail.field || detail.variantSku || detail.code) && (
-                      <span className="joom-issue-meta">
-                        {[detail.field && `字段：${detail.field}`, detail.variantSku && `变体 SKU：${detail.variantSku}`, detail.code && `平台代码：${detail.code}`].filter(Boolean).join(' · ')}
-                      </span>
-                    )}
-                  </li>
-                ))}
-              </ul>
-            </li>
-          ))}
-        </ul>
-      </details>
-    </div>
-  );
-}
-
-function formatSyncTime(iso: string): string {
-  const t = new Date(iso).getTime();
-  if (!Number.isFinite(t)) return iso;
-  const mins = Math.max(0, Math.round((Date.now() - t) / 60000));
-  if (mins < 1) return '刚刚';
-  if (mins < 60) return `${mins} 分钟前`;
-  const hours = Math.round(mins / 60);
-  if (hours < 24) return `${hours} 小时前`;
-  return new Date(iso).toLocaleString();
-}
-
-function ListingBadge({ p, shopId }: { p: ProductListCard; shopId?: string }) {
-  const bucket = productBucketForShop(p, shopId);
-  if (bucket) return <span className={`badge listing-${bucket}`}>{JOOM_BUCKET_META[bucket].label}</span>;
-  if (p.joomProductId || p.status === 'published') return <span className="badge listing-unsynced">未同步</span>;
-  return null;
+function ListingBadge({ p, shopId, shopNames }: { p: ProductListCard; shopId?: string; shopNames: ReadonlyMap<string, string> }) {
+  const badge = listingBadge(p, shopId, shopNames);
+  if (!badge) return null;
+  return <span className="plx-badge listing" data-tone={badge.tone} title={badge.title}>{badge.label}</span>;
 }

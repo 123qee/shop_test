@@ -1,0 +1,51 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0CNK82K12",
+  "sourceProductId": "B0CNK82K12",
+  "title": "Ninja Kidz Merch Hoodie + Trousers, 2 Pieces, Tracksuits for Kids, Comfortable Leisure Suits",
+  "description": "Size details/cm: Please measure yourself and refer to the Vannie size chart instead of the Amazon size chart. 120 Bust: 72 cm/28.3 inches, Length: 49 cm/19.3 inches, Recommended age 4-5 years, Height 105-115 130: Bust 75 cm, Length 52 cm, Recommended Age 5-6 Years, Height 115-125 cm. 140: Bust 78cm/30.7\", Length 56cm/22.0\", Recommended Age 7-8 Years, Height 125-135cm/49.150: Bust 81cm/31.8\", Length 60cm/23.6\", Recommended Age 9-10 Years, Height 135-145cm/53.160 Bust: 84 cm, Length: 63 cm, Recommended Age 11-12 Years, Height 145-155 cm. 170 Bust: 88 cm, Length: 66 cm, Recommended Age 12-13 Years, Height 155-165 cm. Please allow a slight manual measurement deviation. Kindly note: please choose one size lager to make sure the good fitted.",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61KrvCtuzUL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61wk8chavyL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61PQL91hNoL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+  ],
+  "videos": [],
+  "price": {
+    "value": 44.7,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0CNK82K12",
+      "options": {
+        "Size": "11-12 Jahre",
+        "Color": "Purple"
+      },
+      "price": 44.7,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61KrvCtuzUL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "29 Nov 2024",
+    "Manufacturer ": "Forlcool",
+    "ASIN ": "B0DPBDL85F",
+    "Department ": "Girl's"
+  },
+  "store": {
+    "name": "Brand: Forlcool",
+    "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Forlcool"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/41CQPsWxr6L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61KrvCtuzUL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41hhqENlskL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61wk8chavyL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31+tps63YlL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61PQL91hNoL._AC_SL1500_.jpg"
+    },
+    "variantCount": 1,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "3630129735797656"
+}

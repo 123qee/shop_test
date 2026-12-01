@@ -1,0 +1,138 @@
+{
+  "capturedAt": "2026-11-30T14:09:36.400Z",
+  "order": {
+    "url": "https://merchant.joom.com/panel/orders/JV9Y36W3",
+    "text": "订单 #JV9Y36W3\n申请线上发货\n取消\nKids' CR7 Graphic Hoodie and Pants Set, 2 Pieces\n店铺\nJoom\n订单创建时间\n2026年11月30日 18:24:58\n订单已批准\n2026年11月30日 20:27:05\n订单已更新\n2026年11月30日 20:27:06\n订单总价\n订单金额（不含增值税）\nUS$8.99\n原价（不含增值税）\nUS$20.00\n价格（每件，不含增值税）\n1\n卖家物流费用（不含增值税）\nUS$0.00\n折扣金额（不含增值税）\nUS$11.01\n限时抢购金额\nUS$0.00\n智能折扣额\nUS$0.00\n特别促销活动金额\nUS$11.01\n卖家折扣促销金额\nUS$0.00\n免费试用金额\nUS$0.00\nJoom佣金金额（预估）\n（如果上网时效超过4天，则为US$1.62）\nUS$1.35\n卖家收入\nUS$7.64\n营销成本\nJoom广告费用\nUS$3.00\nJoom物流成本\n客户支付的Joom物流费用\nUS$14.33\n表现评估\n质量问题退款率\n通过",
+    "links": [
+      {
+        "text": "6aaa83a2fb5605019bbfb9c9",
+        "href": "https://merchant.joom.com/panel/products/6aaa83a2fb5605019bbfb9c9"
+      },
+      {
+        "text": "智能折扣额",
+        "href": "https://merchant.joom.com/panel/ads/campaigns"
+      },
+      {
+        "text": "Joom广告费用",
+        "href": "https://merchant.joom.com/panel/ads/campaigns/6aac7aa210e2ac00077587fd"
+      }
+    ]
+  },
+  "cpaList": {
+    "capturedAt": "2026-11-30T14:07:30.585Z",
+    "url": "https://merchant.joom.com/panel/ads/campaigns?limit=100&bidModes=%5B%22CPA%22%5D",
+    "header": "Joom广告\n分析数据时区\n创建活动\n筛选：\n活动ID\n活动名称\n产品ID\n状态\n竞价方式: CPA\n最近28 天 (2026/11/2 – 2026/11/29)\n曝光量\n添加指标\n2026/11/2\n2026/11/5\n2026/11/8\n2026/11/11\n2026/11/14\n2026/11/17\n2026/11/20\n2026/11/23\n202",
+    "rows": [
+      {
+        "name": "童装卫衣竞价15%",
+        "url": "https://merchant.joom.com/panel/ads/campaigns/6abdada863e0d400072905cf",
+        "enabled": false
+      },
+      {
+        "name": "蒋卫华二店的广告",
+        "url": "https://merchant.joom.com/panel/ads/campaigns/6aac7aa210e2ac00077587fd",
+        "enabled": false
+      },
+      {
+        "name": "童装卫衣",
+        "url": "https://merchant.joom.com/panel/ads/campaigns/6a9d3599b5cfff0007d9fca1",
+        "enabled": false
+      },
+      {
+        "name": "热销产品",
+        "url": "https://merchant.joom.com/panel/ads/campaigns/6a9a9db5a7e89c0007872164",
+        "enabled": false
+      },
+      {
+        "name": "1",
+        "url": "https://merchant.joom.com/panel/ads/campaigns/6a8cd24de84d9f0007cae4cb",
+        "enabled": false
+      },
+      {
+        "name": "折扣活动",
+        "url": "https://merchant.joom.com/panel/ads/campaigns/6a88653b1c9ca4000752a6cf",
+        "enabled": false
+      }
+    ],
+    "footer": "a6cf\n\t\n\t\n\t\nUS$5\n\t\n182\n\t\n7,414\n\t\n236\n\t\n61\n\t\n24\n\t\nUS$96.74\n\t\nUS$16.86\n\t\nUS$2.27\n\t\n17%\n\t\n\n\n每页显示项： \n10\n25\n50\n100\n←1→\n统计信息更新于：2026年11月30日 4:04:18"
+  },
+  "linkedCampaign": {
+    "url": "https://merchant.joom.com/panel/ads/campaigns/6aac7aa210e2ac00077587fd",
+    "summary": "蒋卫华二店的广告\n分析数据时区\n重复\n编辑\n删除\n基本信息\n活动名称\n蒋卫华二店的广告\n每日预算\nUS$5\n开始日期\n2026年9月18日\n结束日期\n无\n产品\n500\n竞价方式\nCPA\n活动状态\n暂停\n智能折扣\n开启\n筛选：\n产品ID\n最近28 天 (2026/11/2 – 2026/11/29)\n曝光量\n添加指标\n2026/11/2\n2026/11/5\n2026/11/8\n2026/11/11\n2026/11/14\n2026/11/17\n2026/11/20\n2026/11/23\n2026/11/26\n2026/11/29\n0\n100\n200\n300\n400\n500\n600\n700\n800\n产品\n500\n产品\n推荐竞价\n竞价\n问题\n有效竞价\nCPM\nACOS\n价格\n曝光"
+  },
+  "orderAdResponse": {
+    "code": 0,
+    "data": {
+      "items": [
+        {
+          "orderId": "JV9Y36W3",
+          "campaignId": "6aac7aa210e2ac00077587fd",
+          "adCost": "3"
+        }
+      ]
+    }
+  },
+  "financial": [
+    {
+      "path": "data.priceInfo.unitPrice",
+      "value": "20"
+    },
+    {
+      "path": "data.priceInfo.shippingPrice",
+      "value": "0"
+    },
+    {
+      "path": "data.priceInfo.origAmount",
+      "value": "20"
+    },
+    {
+      "path": "data.priceInfo.orderPrice",
+      "value": "8.991"
+    },
+    {
+      "path": "data.priceInfo.merchantRevenue",
+      "value": "7.64235"
+    },
+    {
+      "path": "data.priceInfo.commissionAmount",
+      "value": "1.34865"
+    },
+    {
+      "path": "data.priceInfo.joomShippingPriceUsed",
+      "value": true
+    },
+    {
+      "path": "data.priceInfo.specialLogisticsPriceConditions",
+      "value": "willBeDeterminedAfterFulfill"
+    },
+    {
+      "path": "data.priceInfo.joomShippingPrice",
+      "value": "14.327779"
+    },
+    {
+      "path": "data.priceInfo.joomShippingPriceUsd",
+      "value": "14.327779"
+    },
+    {
+      "path": "data.priceInfo.pspCommissionAmount",
+      "value": "0.579019"
+    },
+    {
+      "path": "data.approvedTimestamp",
+      "value": "2026-11-30T12:27:05Z"
+    },
+    {
+      "path": "data.currency",
+      "value": "USD"
+    }
+  ],
+  "historicalShutdown": {
+    "completedAt": "2026-11-27T11:24:27.461595+08:00",
+    "source": "https://app.notion.com/p/4289cbb6d8d6811bad48e8cbbc9a7d8a"
+  },
+  "officialTerms": "https://merchant.joom.com/ads-terms/general/",
+  "limits": [
+    "Order ad response exposes campaignId and adCost only; exact user click timestamp and historical charging bid/base not supplied.",
+    "No campaign settings, budgets, switches or bids modified."
+  ]
+}

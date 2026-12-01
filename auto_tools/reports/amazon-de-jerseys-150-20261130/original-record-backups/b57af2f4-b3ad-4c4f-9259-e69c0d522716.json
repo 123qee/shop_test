@@ -1,0 +1,102 @@
+{
+  "id": "b57af2f4-b3ad-4c4f-9259-e69c0d522716",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0HNNL57JT",
+    "sourceProductId": "B0HNNL57JT",
+    "title": "adidas DFB Germany Away Jersey",
+    "description": "Adidas DFB Germany Away Jersey",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71kw405VBmL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71tvGCx25sL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 99.95,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0HNNBLPCT",
+        "options": {
+          "Size": "XXL",
+          "Color": "Navy"
+        },
+        "price": 99.95
+      },
+      {
+        "sourceSkuId": "B0HNNM7JHM",
+        "options": {
+          "Size": "3XL",
+          "Color": "Navy"
+        },
+        "price": 99.95
+      },
+      {
+        "sourceSkuId": "B0HNNBJ6FK",
+        "options": {
+          "Size": "S",
+          "Color": "Navy"
+        },
+        "price": 99.95
+      },
+      {
+        "sourceSkuId": "B0HNNCB3L4",
+        "options": {
+          "Size": "L",
+          "Color": "Navy"
+        },
+        "price": 99.95
+      },
+      {
+        "sourceSkuId": "B0HNNHH3KK",
+        "options": {
+          "Size": "XL",
+          "Color": "Navy"
+        },
+        "price": 99.95
+      },
+      {
+        "sourceSkuId": "B0HNNL57JT",
+        "options": {
+          "Size": "M",
+          "Color": "Navy"
+        },
+        "price": 99.95,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71kw405VBmL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "25 Nov 2026",
+      "Manufacturer ": "adidas",
+      "ASIN ": "B0HNNG7CJ5",
+      "Department ": "Unisex",
+      "Best Sellers Rank": "191,741 in Fashion (See Top 100 in Fashion) 130 in Men's Football Training Shirts"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/318LFAEksPL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71kw405VBmL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31+3ScTXMVL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71tvGCx25sL._AC_SL1500_.jpg"
+      },
+      "variantCount": 6,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "6935442482173509"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "原商品信息不足，请手动确认分组"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-30T05:27:01.427Z",
+  "updatedAt": "2026-11-30T05:27:01.427Z",
+  "joomListings": []
+}

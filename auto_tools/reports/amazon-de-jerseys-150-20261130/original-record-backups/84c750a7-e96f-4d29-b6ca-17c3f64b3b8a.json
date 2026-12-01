@@ -1,0 +1,138 @@
+{
+  "id": "84c750a7-e96f-4d29-b6ca-17c3f64b3b8a",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0H28BCSS7",
+    "sourceProductId": "B0H28BCSS7",
+    "title": "HAWILAND V Neck T-Shirt Men's Oversized Football Jersey Short Sleeve Sports Shirt Men's Streetwear Y2K Hip Hop Outfit",
+    "description": "HAWILAND V Neck T-Shirt Men's Oversized Football Jersey Short Sleeve Sports Shirt Men's Streetwear Y2K Hip Hop Outfit",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71u3PU-2qdL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71M8ATwQUcL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71crw9-bNXL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71ETdzB9ReL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71pSuP4p3UL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71z6ytClcjL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 18.99,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0GK1W9F6M",
+        "options": {
+          "Color": "White",
+          "Size": "M"
+        },
+        "price": 18.99
+      },
+      {
+        "sourceSkuId": "B0G2QMFF89",
+        "options": {
+          "Color": "Apricot",
+          "Size": "S"
+        },
+        "price": 18.99
+      },
+      {
+        "sourceSkuId": "B0G2QPX9PJ",
+        "options": {
+          "Color": "Black",
+          "Size": "L"
+        },
+        "price": 18.99
+      },
+      {
+        "sourceSkuId": "B0GK25LTTF",
+        "options": {
+          "Color": "White",
+          "Size": "XL"
+        },
+        "price": 18.99
+      },
+      {
+        "sourceSkuId": "B0H28BCSS7",
+        "options": {
+          "Color": "Lightblue",
+          "Size": "M"
+        },
+        "price": 18.99,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71u3PU-2qdL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B0G2QS9GT8",
+        "options": {
+          "Color": "Apricot",
+          "Size": "L"
+        },
+        "price": 18.99
+      },
+      {
+        "sourceSkuId": "B0G2QTFYPG",
+        "options": {
+          "Color": "Apricot",
+          "Size": "M"
+        },
+        "price": 18.99
+      },
+      {
+        "sourceSkuId": "B0GK27FR2J",
+        "options": {
+          "Color": "White",
+          "Size": "L"
+        },
+        "price": 18.99
+      },
+      {
+        "sourceSkuId": "B0G2QWK8TB",
+        "options": {
+          "Color": "Black",
+          "Size": "M"
+        },
+        "price": 18.99
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "18 Nov 2025",
+      "ASIN ": "B0G2QWN56J",
+      "Department ": "Men's",
+      "Best Sellers Rank": "74,002 in Fashion (See Top 100 in Fashion) 1,082 in Men's T-Shirts",
+      "Customer reviews": "4.0 4.0 out of 5 stars (76) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+    },
+    "store": {
+      "name": "HAWILAND",
+      "url": "https://www.amazon.de/-/en/stores/HAWILAND/page/C3F05BEA-FFFC-494D-93D2-502FB2265F19?lp_asin=B0H28BCSS7&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/41Pby+iIXxL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71u3PU-2qdL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41uu4+HJp9L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71M8ATwQUcL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51I+HldkGyL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71crw9-bNXL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41uxJ0X4SML._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71ETdzB9ReL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41hiVPychzL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71pSuP4p3UL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41MC9JrGOPL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71z6ytClcjL._AC_SL1500_.jpg"
+      },
+      "variantCount": 9,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "4192442521939709"
+  },
+  "grouping": {
+    "groupId": "men-short",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-30T05:37:02.252Z",
+  "updatedAt": "2026-11-30T05:37:02.252Z",
+  "joomListings": []
+}

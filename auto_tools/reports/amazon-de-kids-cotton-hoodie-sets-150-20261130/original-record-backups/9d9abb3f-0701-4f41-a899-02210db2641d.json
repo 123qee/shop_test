@@ -1,0 +1,89 @@
+{
+  "id": "9d9abb3f-0701-4f41-a899-02210db2641d",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0CQVH6D3X",
+    "sourceProductId": "B0CQVH6D3X",
+    "title": "Children's Football Sportswear Cotton Hoodies Boys Match Football Fashion Sweatshirt",
+    "description": "Note: Asian size, maybe smaller than UK/US size. 1 cm. Please check the size chart, choose the size according to your child's height and body type. Size:3-4 Years Label Size:120 Height:105-115cm Length:49cm Size:5-6 Years Label Size:130 Height:115-125cm Length:52cm Size:7-8 Years Label Size:140 Height:125-135cm Length:56cm Size:9-10 Years Label Size:150 Height:135-145cm Length:60cm Size:11-12 Years Label Size:160 Height:145-155cm Length:63cm Size:12-13 Years Label Size:170 Height:155-165cm Length:66cm",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51WMXTibIkL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 35.16,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0CQVG4G5M",
+        "options": {
+          "Color": "Blue",
+          "Size": "9-10 Jahre"
+        },
+        "price": 35.16
+      },
+      {
+        "sourceSkuId": "B0CQVH8PDX",
+        "options": {
+          "Color": "Navy",
+          "Size": "9-10 Jahre"
+        },
+        "price": 35.16
+      },
+      {
+        "sourceSkuId": "B0CQVH6D3X",
+        "options": {
+          "Color": "Black",
+          "Size": "9-10 Jahre"
+        },
+        "price": 35.16,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51WMXTibIkL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B0CQVHFFWW",
+        "options": {
+          "Color": "Red",
+          "Size": "9-10 Jahre"
+        },
+        "price": 35.16
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "29 Nov 2024",
+      "Manufacturer ": "Forlcool",
+      "ASIN ": "B0DPBK735M",
+      "Department ": "Boy's",
+      "Best Sellers Rank": "387,625 in Fashion (See Top 100 in Fashion) 822 in Boys' Hoodies",
+      "Customer reviews": "3.9 3.9 out of 5 stars (29) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+    },
+    "store": {
+      "name": "Brand: Forlcool",
+      "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Forlcool"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/41r4uU9pJNL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51WMXTibIkL._AC_SL1500_.jpg"
+      },
+      "variantCount": 4,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "6889121511483721"
+  },
+  "grouping": {
+    "groupId": "kids-sweat",
+    "material": "cotton",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1788612705598_0",
+  "createdAt": "2026-11-30T16:25:11.487Z",
+  "updatedAt": "2026-11-30T16:25:11.487Z",
+  "joomListings": []
+}

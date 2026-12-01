@@ -1,0 +1,125 @@
+{
+  "id": "0f2c3e9b-f945-4b21-9fa2-187e0ece38ff",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0F8DJ1RDP",
+    "sourceProductId": "B0F8DJ1RDP",
+    "title": "Sonic The Hedgehog Boys Graphic Hoodie and Jogger Bottoms 2 Piece Outfit Set, Sizes 4-20",
+    "description": "Elevate your child's style with our Sonic The Hedgehog Boys Graphic Hoodie and Jogger Pant 2 Piece Outfit Set. This officially licensed ensemble captures the essence of Sonic with eye-catching graphics. The pullover hoodie features Sonic in action, boldly printed on the front, while the joggers have coordinating designs along the legs. The set has been crafted for comfort and features super soft materials and ribbed cuffs for a snug fit. It's not just about the appearance, this outfit is easy to care for with machine washable fabric. Available in a range of sizes from XS to XXL to ensure the perfect fit. Explore the world of Sonic in style",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F810g2nK9cvL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71hGEtwR5QL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91rzJMMQ6KL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81FV6W0P8AL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71PRPdDIPxL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/91Jf5NSNNaL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81uLJbft1WL._AC_SL1500_.jpg"
+    ],
+    "videos": [],
+    "price": {
+      "value": 55.94,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0FXC163MJ",
+        "options": {
+          "Size": "4-5",
+          "Color": "Birch"
+        },
+        "price": 55.94
+      },
+      {
+        "sourceSkuId": "B0F8DJ1RDP",
+        "options": {
+          "Size": "4-5",
+          "Color": "Light birch"
+        },
+        "price": 55.94,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F810g2nK9cvL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B0HJB7F8GJ",
+        "options": {
+          "Size": "4-5",
+          "Color": "Lilac Bloom"
+        },
+        "price": 55.94
+      },
+      {
+        "sourceSkuId": "B0F8DJK14P",
+        "options": {
+          "Size": "8",
+          "Color": "Light birch"
+        },
+        "price": 55.94
+      },
+      {
+        "sourceSkuId": "B0F8D6B472",
+        "options": {
+          "Size": "6-7",
+          "Color": "Light birch"
+        },
+        "price": 55.94
+      },
+      {
+        "sourceSkuId": "B0FXC6FYW8",
+        "options": {
+          "Size": "6-7",
+          "Color": "Birch"
+        },
+        "price": 55.94
+      },
+      {
+        "sourceSkuId": "B0HJ9SJH9Q",
+        "options": {
+          "Size": "8",
+          "Color": "Lilac Bloom"
+        },
+        "price": 55.94
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "3 Dec 2024",
+      "Manufacturer ": "SEGA",
+      "ASIN ": "B0HJM1NSPF",
+      "Department ": "Boy's",
+      "Best Sellers Rank": "3,029,602 in Fashion (See Top 100 in Fashion) 1,245 in Boys' Outfits & Clothing Sets",
+      "Customer reviews": "4.5 4.5 out of 5 stars (62) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+    },
+    "store": {
+      "name": "SEGA",
+      "url": "https://www.amazon.de/-/en/stores/SEGA/page/3A0D3F13-40D6-4F44-ADB9-13EA4FCA173F?lp_asin=B0F8DJ1RDP&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/51bTcaXMlTL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/810g2nK9cvL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31TG89IIWlL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71hGEtwR5QL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51s1oO6syvL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/91rzJMMQ6KL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51SldDO92UL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81FV6W0P8AL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/413XRoG2qQL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71PRPdDIPxL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/51tr8WfjowL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/91Jf5NSNNaL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41RsZVSy--L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81uLJbft1WL._AC_SL1500_.jpg"
+      },
+      "variantCount": 7,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "8722486335556670"
+  },
+  "grouping": {
+    "groupId": "kids-sweat",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品标题分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1788610975396_1",
+  "createdAt": "2026-11-30T13:24:43.671Z",
+  "updatedAt": "2026-11-30T13:24:43.671Z",
+  "joomListings": []
+}

@@ -5,6 +5,7 @@ import { libraryApi, uploadLibraryImage, type MaterialInput } from './library-ap
 import { LibraryModal, dateTime } from './LibraryUi';
 import { charCount } from './library-state';
 import { fieldName } from './LibraryCards';
+import { brandMatchText } from './infringement-model';
 
 type Busy = '' | 'upload' | 'save';
 
@@ -165,7 +166,7 @@ export function MaterialEditor({ material, brands, titleMax, onClose, onSaved }:
   const locked = busy !== '';
   return <LibraryModal title={material ? `编辑素材 · ${material.name}` : '新建商品素材'} busy={locked} onClose={requestClose} wide className="ax-modal-editor">
     <form className="ax-editor" onSubmit={event => event.preventDefault()} onKeyDown={onKeyDown}>
-      {notices.length > 0 && <div className="ax-notice error" role="alert">{notices.map(text => <div key={text}>{text}</div>)}</div>}
+      {notices.length > 0 && <div className="ax-notice" data-tone="bad" role="alert"><span>{notices.map(text => <span key={text} className="ax-notice-line">{text}</span>)}</span></div>}
       <div className="ax-editor-grid">
         <section className="ax-editor-images" aria-label="商品图片">
           <div className="ax-editor-main-image">
@@ -245,12 +246,12 @@ export function MaterialEditor({ material, brands, titleMax, onClose, onSaved }:
 }
 
 function BrandCheck({ matches, brandCount }: { matches: LibraryBrandMatch[]; brandCount: number }) {
-  if (!brandCount) return <div className="ax-brand-check muted">品牌库还是空的，暂时无法检查文字中的品牌。请先在侵权管理导入历史品牌。</div>;
-  if (!matches.length) return <div className="ax-brand-check ok">✓ 文字未命中品牌库中的 {brandCount} 个品牌 / IP。图片里的 Logo、角色和水印仍需人工核查。</div>;
+  if (!brandCount) return <div className="ax-brand-check" data-tone="muted">品牌库还是空的，暂时无法检查文字中的品牌。请先在侵权管理导入历史品牌。</div>;
+  if (!matches.length) return <div className="ax-brand-check" data-tone="ok">✓ 文字未命中品牌库中的 {brandCount} 个品牌 / IP。图片里的 Logo、角色和水印仍需人工核查。</div>;
   const blocked = matches.some(match => match.status === 'blocked');
-  return <div className="ax-brand-check bad" role="alert">
+  return <div className="ax-brand-check" data-tone="bad" role="alert">
     <strong>{blocked ? '命中禁用品牌，这款素材不能创建' : '命中待确认品牌，需要先处理'}</strong>
-    <ul>{matches.map(match => <li key={`${match.brandId}-${match.field}`}>{fieldName(match.field)}：{match.name}（{match.term}）· {match.status === 'blocked' ? '禁用' : '待确认'}</li>)}</ul>
+    <ul>{matches.map(match => <li key={`${match.brandId}-${match.field}`}>{fieldName(match.field)}：{brandMatchText(match)} ·{match.status === 'blocked' ? '禁用' : '待确认'}</li>)}</ul>
     <span>请改掉相关文字；如果判断有误，可到侵权管理调整品牌记录。</span>
   </div>;
 }

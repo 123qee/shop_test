@@ -1,0 +1,178 @@
+{
+  "date": "2026-11-30",
+  "scope": "Joom only",
+  "action": "read-only, no campaign changes",
+  "campaign_count": 70,
+  "currently_enabled": 61,
+  "detail_campaigns_reviewed": 7,
+  "period7": "2026-11-23 to 2026-11-29",
+  "period28": "2026-11-02 to 2026-11-29",
+  "list_update_displayed": "2026-11-30 04:04:18",
+  "detail_update_displayed": "2026-11-30 04:26:43",
+  "total7": {
+    "spend": 43.55,
+    "pogs": 401.09,
+    "purchases": 69,
+    "carts": 195,
+    "clicks": 1192,
+    "impressions": 47811,
+    "acos": 10.86
+  },
+  "total28": {
+    "spend": 164.66,
+    "pogs": 1042.81,
+    "purchases": 170,
+    "acos": 15.79
+  },
+  "currently_enabled_period7": {
+    "spend": 24.53,
+    "pogs": 256.68,
+    "acos": 9.56,
+    "daily_budget_sum": 435
+  },
+  "campaign7": [
+    {
+      "name": "cpm2",
+      "spend": 4.62,
+      "pogs": 35.88,
+      "purchases": 9,
+      "budget": 10
+    },
+    {
+      "name": "cpm5",
+      "spend": 0.61,
+      "pogs": 15.96,
+      "purchases": 4,
+      "budget": 10
+    },
+    {
+      "name": "CPM_50_06",
+      "id": "6afb186418ef9e0007cf39da",
+      "spend": 1.89,
+      "pogs": 4.5,
+      "purchases": 1,
+      "budget": 10
+    },
+    {
+      "name": "CPM_replacement_original1_1127",
+      "id": "6b08f6bd0c1d570007035c4c",
+      "spend": 1.64,
+      "pogs": 4.55,
+      "purchases": 1,
+      "budget": 5
+    },
+    {
+      "name": "split_attempt2_01_1123",
+      "id": "6b03f1779a6f27000701c40c",
+      "spend": 1.24,
+      "pogs": 34,
+      "purchases": 7,
+      "budget": 5
+    },
+    {
+      "name": "CPM_50_04",
+      "id": "6afb168119acb0000753ec7d",
+      "spend": 1.23,
+      "pogs": 15.96,
+      "purchases": 4,
+      "budget": 10
+    }
+  ],
+  "products7": [
+    {
+      "id": "6a868a318809ae01f99f4373",
+      "campaign_id": "6b08f6bd0c1d570007035c4c",
+      "bid": 0.65,
+      "spend": 1,
+      "pogs": 0,
+      "impressions": 2634,
+      "clicks": 16,
+      "carts": 0,
+      "purchases": 0,
+      "advice": "Remove from this replacement campaign candidate. No removal executed."
+    },
+    {
+      "id": "6acb1556209fdc01301e852b",
+      "name": "Kids Michael Jackson Graphic T-Shirt",
+      "bid": 0.65,
+      "spend": 0.29,
+      "pogs": 20,
+      "impressions": 450,
+      "clicks": 31,
+      "carts": 8,
+      "purchases": 4,
+      "acos_displayed": 1.46,
+      "advice": "After margin check, test this product bid 0.65 to 0.70 for 48-72h. Keep budget."
+    },
+    {
+      "id": "6a8e23aef788ec01b9b32142",
+      "name": "Paul Frank Julius Big Face T-Shirt",
+      "bid": 0.65,
+      "spend": 0.51,
+      "pogs": 11.97,
+      "impressions": 798,
+      "clicks": 25,
+      "carts": 10,
+      "purchases": 3,
+      "acos_displayed": 4.25,
+      "advice": "After margin check, selective bid test 0.65 to 0.70. Keep budget."
+    },
+    {
+      "id": "6a8e93db439ebe0137e1f261",
+      "bid": 0.65,
+      "spend": 0.97,
+      "pogs": 4.5,
+      "impressions": 1688,
+      "clicks": 15,
+      "carts": 2,
+      "purchases": 1,
+      "acos_displayed": 21.49,
+      "advice": "Keep observing, do not stop all products in CPM_50_06."
+    },
+    {
+      "id": "6a8ea4c5f788ec01b9bdd504",
+      "bid": 0.65,
+      "spend": 0.34,
+      "pogs": 0,
+      "impressions": 653,
+      "clicks": 10,
+      "carts": 2,
+      "purchases": 0,
+      "advice": "Check listing and delivery; 28d 29 clicks, 2 carts, zero purchases, spend 0.61. Small sample."
+    },
+    {
+      "id": "6a8c5aae535d350144b5e7b9",
+      "spend": 0.01,
+      "pogs": 11.97,
+      "impressions": 9,
+      "clicks": 2,
+      "carts": 3,
+      "purchases": 3,
+      "displayed_cvr": "150%",
+      "advice": "Attribution/tiny sample; not evidence of stable 150% conversion."
+    }
+  ],
+  "split_groups7": {
+    "count": 29,
+    "spend": 6.21,
+    "pogs": 83.99,
+    "purchases": 14,
+    "carts": 40,
+    "clicks": 238,
+    "impressions": 10081
+  },
+  "advice": [
+    "Do not increase total budgets; most under-utilized.",
+    "Prioritize product-level pruning and selective bid experiments.",
+    "Do not stop cpm5 solely on 28d 33% ACOS; 7d is 3.82% with only 4 purchases.",
+    "Four enabled zero-impression campaigns require eligibility and overlap diagnosis; root cause unverified.",
+    "Retain paused CPA status; full-window metrics include their past spend and attribution."
+  ],
+  "limitations": [
+    "POGS is attributed gross sales, not net profit.",
+    "Daily budgets are caps, not spending or commitments.",
+    "Data are through 11/29, not today.",
+    "Campaign and product detail timestamps differ.",
+    "No budget, bid or on/off changes executed."
+  ]
+}

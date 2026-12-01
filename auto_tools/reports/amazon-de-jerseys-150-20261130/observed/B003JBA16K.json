@@ -1,0 +1,44 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B003JBA16K",
+  "sourceProductId": "B003JBA16K",
+  "title": "Spalding Men's Clothing Teamsport Score Shooting Shirt",
+  "description": "- Breathable, lightweight, closed knitwear- 100% brand new and high quality Spalding embroidery in FIBA Compliant SizeMaterial:100% polyester, closed meshWeight:160 g/m²",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41ZnTtZTGoL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+  ],
+  "videos": [],
+  "price": {
+    "value": 6.5,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B003JBA16K",
+      "options": {
+        "Size": "XXS",
+        "Color": "Red"
+      },
+      "price": 6.5,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41ZnTtZTGoL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "6 Jun 2010",
+    "Manufacturer ": "Spalding",
+    "Amazon.de Return Policy": ": Regardless of your statutory right of withdrawal, you enjoy a 30-day right of return for many products. For exceptions and conditions, see Return details.",
+    "ASIN ": "B00JN74JZ8",
+    "Item model number ": "30020510",
+    "Department ": "Men's",
+    "Customer reviews": "4.4 4.4 out of 5 stars (2) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {},
+    "variantCount": 1,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "9224112494595880"
+}

@@ -1,0 +1,38 @@
+{
+  "recommendation_id": "joom-country-fr-ru-20261127",
+  "recorded_at": "2026-11-30T08:47:54.501482+08:00",
+  "event_type": "user_requested_joom_readonly_followup",
+  "priority": "P2",
+  "status": "待确认",
+  "business_changes": false,
+  "before": null,
+  "after": {
+    "UK": [
+      289,
+      44
+    ],
+    "FR": [
+      179,
+      10
+    ],
+    "RU": [
+      165,
+      0
+    ],
+    "UZ": [
+      105,
+      0
+    ]
+  },
+  "suggestion": "优先保障英国已有成交SKU的供给和履约；法国、德国、荷兰继续观察。俄罗斯、乌兹别克斯坦先核结账与可售，不判审美。",
+  "review_condition": "国家子行不完整，没有国家加购；7日同窗口复查",
+  "rule_ids": [
+    "S03",
+    "S06",
+    "S16",
+    "S21"
+  ],
+  "rule_verified_on": "2026-11-26",
+  "rule_scope": "Joom中国卖家服装；逐商品及目的国适用",
+  "linked_snapshot": "/Users/didi/Desktop/s_test/shop_test/知识库/快照/店铺经营/2026-11-30/084754-Joom复查.json"
+}

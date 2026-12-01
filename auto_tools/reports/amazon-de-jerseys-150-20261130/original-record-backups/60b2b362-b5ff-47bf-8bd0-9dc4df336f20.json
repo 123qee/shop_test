@@ -1,0 +1,102 @@
+{
+  "id": "60b2b362-b5ff-47bf-8bd0-9dc4df336f20",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0HQGC6HWB",
+    "sourceProductId": "B0HQGC6HWB",
+    "title": "adidas Füchse Berlin Away Handball Jersey for Men and Women, Red",
+    "description": "The adidas Füchse Berlin Away handball jersey for men and women is intended for adults - for players and fans. The slim cut offers you full freedom of movement on the pitch. The lightweight jersey is made from 100% polyester and is made in interlock knit. Climacool technology wicks moisture away from the skin and helps you stay cool and dry even during intense play phases.",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51LRwrQD6jL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 68,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0HQF5YWL3",
+        "options": {
+          "Size": "XXL"
+        },
+        "price": 68
+      },
+      {
+        "sourceSkuId": "B0HQGC6HWB",
+        "options": {
+          "Size": "L"
+        },
+        "price": 68,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51LRwrQD6jL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B0HQGC48KZ",
+        "options": {
+          "Size": "XL"
+        },
+        "price": 68
+      },
+      {
+        "sourceSkuId": "B0HQFP69YQ",
+        "options": {
+          "Size": "S"
+        },
+        "price": 68
+      },
+      {
+        "sourceSkuId": "B0HQF3G7N2",
+        "options": {
+          "Size": "3XL"
+        },
+        "price": 68
+      },
+      {
+        "sourceSkuId": "B0HQFBW3FH",
+        "options": {
+          "Size": "M"
+        },
+        "price": 68
+      },
+      {
+        "sourceSkuId": "B0HQG1CSCF",
+        "options": {
+          "Size": "XS"
+        },
+        "price": 68
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "4 Nov 2026",
+      "Manufacturer ": "adidas",
+      "ASIN ": "B0HQF2MDH3",
+      "Item model number ": "LE5014",
+      "Department ": "Unisex",
+      "Best Sellers Rank": "240,057 in Fashion (See Top 100 in Fashion) 15 in Men's Team Handball Training Jerseys"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/31sRo+v7dPL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51LRwrQD6jL._AC_SL1500_.jpg"
+      },
+      "variantCount": 7,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "2467789902682146"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "原商品信息不足，请手动确认分组"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-30T05:30:46.039Z",
+  "updatedAt": "2026-11-30T05:30:46.039Z",
+  "joomListings": []
+}

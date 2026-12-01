@@ -1,0 +1,96 @@
+{
+  "id": "e06c2c8e-e57f-4f91-afb5-9a6453a34ee8",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0GK8WRJST",
+    "sourceProductId": "B0GK8WRJST",
+    "title": "MAMUN Retro Germany Jersey Black",
+    "description": "Experience pure football passion with our exclusive football jersey. This shirt combines sporty design, high wearing comfort and a perfect fit - ideal for training, leisure or as a stylish statement at the next Malle party.",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61R5Db3Lf8L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F611U6tWGC4L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 22.95,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0GK8WRJST",
+        "options": {
+          "Size": "L"
+        },
+        "price": 22.95,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61R5Db3Lf8L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B0GK8NCTHS",
+        "options": {
+          "Size": "XL"
+        },
+        "price": 22.95
+      },
+      {
+        "sourceSkuId": "B0H99TFGZ8",
+        "options": {
+          "Size": "XXL"
+        },
+        "price": 22.95
+      },
+      {
+        "sourceSkuId": "B0GK8T14MF",
+        "options": {
+          "Size": "M"
+        },
+        "price": 22.95
+      },
+      {
+        "sourceSkuId": "B0H99Y1597",
+        "options": {
+          "Size": "S"
+        },
+        "price": 22.95
+      }
+    ],
+    "attributes": {
+      "Item Weight ": "250 g",
+      "Date First Available ": "28 Jan 2026",
+      "Manufacturer ": "MAMUN",
+      "ASIN ": "B0GK8D4DBN",
+      "Item model number ": "MAMUN_Soccer-RU50VV",
+      "Department ": "Unisex",
+      "Best Sellers Rank": "723,703 in Fashion (See Top 100 in Fashion) 565 in Men's Football Training Shirts",
+      "Customer reviews": "5.0 5.0 out of 5 stars (1) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+    },
+    "store": {
+      "name": "Brand: MAMUN",
+      "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=MAMUN"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/41xFtQ6A0KL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61R5Db3Lf8L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31Ybl0iDgML._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/611U6tWGC4L._AC_SL1500_.jpg"
+      },
+      "variantCount": 5,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "9818650726050546"
+  },
+  "grouping": {
+    "groupId": "top",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "根据原商品描述分组；材质依据原商品信息"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-30T05:27:44.895Z",
+  "updatedAt": "2026-11-30T05:27:44.895Z",
+  "joomListings": []
+}

@@ -1,0 +1,69 @@
+{
+  "id": "e9f6bb11-9f62-4234-9902-0ce7c7dd3102",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0B9GPGQFP",
+    "sourceProductId": "B0B9GPGQFP",
+    "title": "Ninja Kidz Merch Hoodies and Pants 2 Pieces Tracksuits for Children Ninja Kidz Comfortable Leisure Suits",
+    "description": "Note: Asian sizes may be smaller than UK/US size. (1 cm = 0.39 inches). Please check the size chart, choose the size according to your child's height and body type. Size:3-4 Years Label Size:120 Height:105-115cm Length:49cm Bust:72cm Size:5-6 Years Label Size:130 Height:115-125cm Length:52cm Bust:75cm Size:7-8 Years Label Size:140 Height:125-135cm Length:56cm Bust:78cm Size:9-10 Years Label Size:150 Height:135-145cm Length:60cm Bust:81cm Size:11-12 Years,Label Size:160 Height:145-155cm/57.1-61.0\" Length:63cm/24.8\" Bust:84Size:12-13 Years,Label Size:170 Height:155-165cm/61-65cm/61-65cm/61-65cm/66cm/2",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61VvMnxZouL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/51m4WEHIfGL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71Yfg5z8WLL._AC_SL1500_.jpg"
+    ],
+    "videos": [],
+    "price": {
+      "value": 43.21,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0B9GPGQFP",
+        "options": {
+          "Size": "7-8 Jahre",
+          "Color": "blue"
+        },
+        "price": 43.21,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61VvMnxZouL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "21 Oct 2022",
+      "Manufacturer ": "Forlcool",
+      "ASIN ": "B0BK16LG2C",
+      "Department ": "Boy's",
+      "Best Sellers Rank": "1,614,040 in Fashion (See Top 100 in Fashion) 863 in Boys' Tracksuits",
+      "Customer reviews": "3.4 3.4 out of 5 stars (14) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+    },
+    "store": {
+      "name": "Brand: Forlcool",
+      "url": "https://www.amazon.de/-/en/s/ref=bl_sl_s_ap_web_77028031?ie=UTF8&node=77028031&field-brandtextbin=Forlcool"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/41eNB8SjYOL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61VvMnxZouL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/314qEb51e4L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51m4WEHIfGL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/415KZ+C4NtL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71Yfg5z8WLL._AC_SL1500_.jpg"
+      },
+      "variantCount": 1,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "3161472792722595"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "原商品标题包含多种商品类型，请确认"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "tpl_1788610975396_1",
+  "createdAt": "2026-11-30T16:25:22.615Z",
+  "updatedAt": "2026-11-30T16:25:22.615Z",
+  "joomListings": []
+}

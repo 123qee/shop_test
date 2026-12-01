@@ -1,0 +1,65 @@
+{
+  "type": "Joom product CPM bid experiment",
+  "started_at": "2026-11-30T10:47:49+08:00",
+  "status": "saved and verified on campaign detail pages",
+  "review_window": "2026-12-02 to 2026-12-03 Asia/Shanghai (48-72 hours)",
+  "automatic_followup_created": false,
+  "baseline_period": "2026-11-23 to 2026-11-29",
+  "products": [
+    {
+      "id": "6acb1556209fdc01301e852b",
+      "name": "Michael Jackson kids short sleeve T-shirt",
+      "campaign_id": "6b03f1779a6f27000701c40c",
+      "bid_before_usd": 0.65,
+      "bid_after_usd": 0.7,
+      "daily_budget_before_usd": 5,
+      "daily_budget_after_usd": 5,
+      "product_count_before": 50,
+      "product_count_after": 50,
+      "other49_bids_unchanged": true,
+      "baseline": {
+        "impressions": 450,
+        "clicks": 31,
+        "carts": 8,
+        "purchases": 4,
+        "spend_usd": 0.29,
+        "pogs_usd": 20,
+        "acos_displayed_pct": 1.46
+      }
+    },
+    {
+      "id": "6a8e23aef788ec01b9b32142",
+      "name": "Paul Frank Julius Big Face T-shirt",
+      "campaign_id": "6afb168119acb0000753ec7d",
+      "bid_before_usd": 0.65,
+      "bid_after_usd": 0.7,
+      "daily_budget_before_usd": 10,
+      "daily_budget_after_usd": 10,
+      "product_count_before": 50,
+      "product_count_after": 50,
+      "other49_bids_unchanged": true,
+      "baseline": {
+        "impressions": 798,
+        "clicks": 25,
+        "carts": 10,
+        "purchases": 3,
+        "spend_usd": 0.51,
+        "pogs_usd": 11.97,
+        "acos_displayed_pct": 4.25
+      }
+    }
+  ],
+  "review_method": [
+    "Use post-change incremental impressions, clicks, carts, attributed purchases, spend and POGS, not the old rolling ACOS alone.",
+    "Compare daily traffic and cost with pre-test daily pace and note weekday, price and attribution effects.",
+    "If limited delivery or sample, extend observation instead of declaring a winner.",
+    "Hold total budgets. No automatic further bid raises.",
+    "Consider reverting to 0.65 if added delivery raises costs without carts/purchases; use verified item contribution margin as the ACOS ceiling."
+  ],
+  "notes": [
+    "Only the specified product bid was changed in each campaign.",
+    "An initial approval rejection was resolved by verifying the exact input, all 49 other bids and unchanged budget before submission.",
+    "Second campaign save was obstructed by the bottom collection toolbar; collapsed toolbar, saved, then verified on detail page.",
+    "Baseline POGS is attributed gross sales, not net profit."
+  ]
+}

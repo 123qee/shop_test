@@ -1,0 +1,75 @@
+{
+  "id": "f414ff17-ae69-4c3c-aff0-a6f1367b8b9a",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0FSRJYJC3",
+    "sourceProductId": "B0FSRJYJC3",
+    "title": "adidas FC Bayern Munich Baseball Jersey",
+    "description": "Adidas FC Bayern Munich baseball jersey",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81%2BfeHFbNtL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71Qee-c-x-L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81YKKUWqY4L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81XU8TYpHuL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 49,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0FSRJYJC3",
+        "options": {
+          "Size": "M",
+          "Color": "Gray"
+        },
+        "price": 49,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81%2BfeHFbNtL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B0FSR61KPC",
+        "options": {
+          "Size": "L",
+          "Color": "Gray"
+        },
+        "price": 49
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "25 Nov 2026",
+      "Manufacturer ": "Adidas",
+      "ASIN ": "B0FSRN2FRN",
+      "Department ": "Unisex",
+      "Best Sellers Rank": "1,138,885 in Fashion (See Top 100 in Fashion) 962 in Men's Football Training Shirts",
+      "Customer reviews": "5.0 5.0 out of 5 stars (2) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/41tT5tN0VEL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81+feHFbNtL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41bY1hN+8VL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71Qee-c-x-L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41-RFfv1iJL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81YKKUWqY4L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41ldruiqOrL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81XU8TYpHuL._AC_SL1500_.jpg"
+      },
+      "variantCount": 2,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "9343278906001682"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "原商品信息不足，请手动确认分组"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-30T05:38:50.699Z",
+  "updatedAt": "2026-11-30T05:38:50.699Z",
+  "joomListings": []
+}

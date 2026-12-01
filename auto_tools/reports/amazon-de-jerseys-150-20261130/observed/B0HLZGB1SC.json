@@ -1,0 +1,95 @@
+{
+  "source": "amazon",
+  "sourceUrl": "https://www.amazon.de/dp/B0HLZGB1SC",
+  "sourceProductId": "B0HLZGB1SC",
+  "title": "adidas DFB Deutschland Ausweich 3rd Jersey",
+  "description": "adidas DFB Deutschland Ausweich 3rd jersey",
+  "images": [
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71GBHBqP92L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+    "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71PecEWp0-L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+  ],
+  "videos": [],
+  "price": {
+    "value": 99.95,
+    "currency": "EUR"
+  },
+  "variants": [
+    {
+      "sourceSkuId": "B0HLZCX2BZ",
+      "options": {
+        "Size": "XXL",
+        "Color": "Black"
+      },
+      "price": 99.95
+    },
+    {
+      "sourceSkuId": "B0HLZGB1SC",
+      "options": {
+        "Size": "L",
+        "Color": "Black"
+      },
+      "price": 99.95,
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71GBHBqP92L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    },
+    {
+      "sourceSkuId": "B0HLZJHRR3",
+      "options": {
+        "Size": "M",
+        "Color": "Black"
+      },
+      "price": 99.95
+    },
+    {
+      "sourceSkuId": "B0HLZH5QTY",
+      "options": {
+        "Size": "3XL",
+        "Color": "Black"
+      },
+      "price": 99.95
+    },
+    {
+      "sourceSkuId": "B0HLZJD653",
+      "options": {
+        "Size": "4XL",
+        "Color": "Black"
+      },
+      "price": 99.95
+    },
+    {
+      "sourceSkuId": "B0HLZG2GRV",
+      "options": {
+        "Size": "S",
+        "Color": "Black"
+      },
+      "price": 99.95
+    },
+    {
+      "sourceSkuId": "B0HSN3JP8K",
+      "options": {
+        "Size": "XL",
+        "Color": "Black"
+      },
+      "price": 99.95
+    }
+  ],
+  "attributes": {
+    "Date First Available ": "25 Nov 2026",
+    "Manufacturer ": "adidas",
+    "ASIN ": "B0HLZVRPYQ",
+    "Department ": "Unisex",
+    "Best Sellers Rank": "3,442 in Sports & Outdoors (See Top 100 in Sports & Outdoors) 1 in Men's Sports Fan Jerseys",
+    "Customer reviews": "4.1 4.1 out of 5 stars (6) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function (e"
+  },
+  "raw": {
+    "platform": "amazon",
+    "parser": "dom+inline-json",
+    "amazonImageAliases": {
+      "https://m.media-amazon.com/images/I/417Ik5oHGhL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71GBHBqP92L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31V-cgSb2QL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71PecEWp0-L._AC_SL1500_.jpg"
+    },
+    "variantCount": 7,
+    "variantPriceSource": "landing-asin",
+    "displayedCurrency": "EUR"
+  },
+  "generatedSku": "4666548857786806"
+}

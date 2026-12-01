@@ -1,13 +1,16 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { api } from '../../api';
 import { showFeedback } from '../../feedback';
+import { shouldFocusSearch } from '../../search-shortcut';
 import { LIBRARY_CREATE_MAX_IMAGES, type AliExpressLibrary, type LibraryCreateJob, type LibraryMaterial } from '@shared/aliexpress-library';
 import { useNativePrompt } from '../../components/NativePromptProvider';
 import { PlannerIcon } from '../planner/PlannerIcon';
 import { libraryApi, libraryBridge, brandImportMessage } from './library-api';
-import { LibraryModal, LibraryNotice, LibraryTabs } from './LibraryUi';
+import { ImageGallery, LibraryNotice, type GalleryState } from './LibraryUi';
 import { materialStage, setupBlocker, stageGroup, titleLimit, type MaterialStageInfo, type StageFilter } from './library-state';
-import { MaterialCard, SetupPanel, StageTabs, type Material } from './LibraryCards';
+import { attentionSummary, attentionText, LIBRARY_SORTS, materialMatches, parseLibrarySort, parseStageFilter, readStoredSort, sortMaterials, storeSort, type LibrarySort } from './library-view';
+import { MaterialCard, SetupPanel, STAGE_FILTERS, StageTabs, type Material } from './LibraryCards';
 import { JobHistory, ReconcileDialog } from './LibraryJobs';
 import { MaterialEditor } from './MaterialEditor';
 import { ReviewDialog } from './ReviewDialog';
@@ -15,12 +18,6 @@ import './library.css';
 
 const EMPTY: AliExpressLibrary = { materials: [], brands: [], cases: [], jobs: [], brandsInitialized: false };
 type Connection = 'checking' | 'connected' | 'disconnected';
-type SortKey = 'updated' | 'created' | 'name';
-const SORTERS: Record<SortKey, (a: Material, b: Material) => number> = {
-  updated: (a, b) => b.updatedAt.localeCompare(a.updatedAt),
-  created: (a, b) => b.createdAt.localeCompare(a.createdAt),
-  name: (a, b) => a.name.localeCompare(b.name, 'zh-CN'),
-};
 
 /** 核查弹窗里能否直接创建：null 表示当前环节不提供创建，空字符串表示可以。 */
 function reviewCreateBlock(info: MaterialStageInfo, setupBlock: string): string | null {
@@ -30,16 +27,17 @@ function reviewCreateBlock(info: MaterialStageInfo, setupBlock: string): string 
 
 export function LibraryPage() {
   const prompt = useNativePrompt();
+  const [params, setParams] = useSearchParams();
+  const filter = parseStageFilter(params.get('stage'));
+  const query = params.get('q') ?? '';
   const [data, setData] = useState<AliExpressLibrary>(EMPTY);
   const [loading, setLoading] = useState(true);
   const [pageError, setPageError] = useState('');
   const [cardErrors, setCardErrors] = useState<Record<string, string>>({});
-  const [query, setQuery] = useState('');
-  const [filter, setFilter] = useState<StageFilter>('all');
-  const [sort, setSort] = useState<SortKey>('updated');
+  const [sort, setSortState] = useState<LibrarySort>(() => readStoredSort());
   const [edit, setEdit] = useState<LibraryMaterial | 'new' | null>(null);
   const [reviewId, setReviewId] = useState<string | null>(null);
-  const [preview, setPreview] = useState<string | null>(null);
+  const [gallery, setGallery] = useState<GalleryState | null>(null);
   const [reconcile, setReconcile] = useState<LibraryCreateJob | null>(null);
   const [showJobs, setShowJobs] = useState(false);
   const [busy, setBusy] = useState('');
@@ -50,6 +48,21 @@ export function LibraryPage() {
   const [targetShop, setTargetShop] = useState('');
   const [titleMax, setTitleMax] = useState(128);
   const refreshNumber = useRef(0);
+  const searchRef = useRef<HTMLInputElement>(null);
+
+  /** 筛选和搜索写在地址栏里，刷新或从侵权管理跳过来时保持不变。 */
+  const updateParams = useCallback((patch: Record<string, string | null>) => {
+    setParams(current => {
+      const next = new URLSearchParams(current);
+      for (const [key, value] of Object.entries(patch)) {
+        if (value) next.set(key, value); else next.delete(key);
+      }
+      return next;
+    }, { replace: true });
+  }, [setParams]);
+  const setFilter = useCallback((value: StageFilter) => updateParams({ stage: value === 'all' ? null : value }), [updateParams]);
+  const setQuery = useCallback((value: string) => updateParams({ q: value || null }), [updateParams]);
+  function setSort(value: LibrarySort) { setSortState(value); storeSort(value); }
 
   const refresh = useCallback(async () => {
     const current = ++refreshNumber.current;
@@ -87,6 +100,17 @@ export function LibraryPage() {
     const timer = window.setInterval(() => void refresh().catch(reportRefreshError), 2500);
     return () => window.clearInterval(timer);
   }, [data.jobs, refresh, reportRefreshError]);
+  // 按 / 直接搜索；输入框、弹窗里不拦截。
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => {
+      if (!shouldFocusSearch(event, event.target) || document.querySelector('dialog[open]')) return;
+      event.preventDefault();
+      searchRef.current?.focus();
+      searchRef.current?.select();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
 
   const setupBlock = setupBlocker({ brandsInitialized: data.brandsInitialized, targetShop, connection });
   const stages = useMemo(
@@ -98,13 +122,15 @@ export function LibraryPage() {
     for (const info of stages.values()) result[stageGroup(info.stage)]++;
     return result;
   }, [data.materials.length, stages]);
-  const visible = useMemo(() => {
-    const needle = query.trim().toLocaleLowerCase();
-    return data.materials
+  const attention = useMemo(() => attentionSummary(stages.values()), [stages]);
+  const visible = useMemo(() => sortMaterials(
+    data.materials
       .filter(material => filter === 'all' || stageGroup(stages.get(material.id)!.stage) === filter)
-      .filter(material => !needle || `${material.name} ${material.title} ${material.description}`.toLocaleLowerCase().includes(needle))
-      .sort(SORTERS[sort]);
-  }, [data.materials, stages, filter, query, sort]);
+      .filter(material => materialMatches(material, query)),
+    sort,
+    stages,
+  ), [data.materials, stages, filter, query, sort]);
+  const uncertainJobs = data.jobs.filter(job => job.status === 'uncertain').length;
 
   async function refreshAfterSave() {
     await refresh().catch(reason => setPageError(`内容已保存，刷新列表失败：${(reason as Error).message}`));
@@ -176,37 +202,76 @@ export function LibraryPage() {
       showFeedback(result.added ? `已载入 ${result.added} 款模拟商品，请逐张核查图片后再创建。` : '模拟商品已经在列表中。', result.added ? 'success' : 'info');
     }, 'page');
   }
+  function clearFilters() { updateParams({ stage: null, q: null }); }
 
   const reviewMaterial = reviewId ? data.materials.find(item => item.id === reviewId) ?? null : null;
   const reviewInfo = reviewMaterial ? stages.get(reviewMaterial.id) : undefined;
+  const filterLabel = STAGE_FILTERS.find(item => item.key === filter)?.label ?? '全部';
 
   return <div className="ax-page ax-library">
-    <LibraryTabs />
     <SetupPanel
       loading={loading} brandsInitialized={data.brandsInitialized} brandCount={data.brands.length} targetShop={targetShop}
       connection={connection} version={version} importing={busy === 'brands'} disabled={Boolean(busy)}
       onImportBrands={() => void importBrands()} onReconnect={() => void connect()}
     />
-    <LibraryNotice error={pageError} />
-    <section className="ax-library-bar">
+    <LibraryNotice error={pageError} onDismiss={() => setPageError('')} />
+    {attention.total > 0 && filter !== 'attention' && <div className="ax-alert" data-tone={attention.uncertain ? 'bad' : 'warn'} role="status">
+      <span className="ax-alert-mark" aria-hidden="true" />
+      <span><strong>{attention.total} 款素材需要处理</strong>{attentionText(attention)}</span>
+      <button type="button" className="ax-button subtle small" onClick={() => setFilter('attention')}>只看需处理</button>
+    </div>}
+    <section className="ax-toolbar" aria-label="筛选商品素材">
       <StageTabs value={filter} counts={counts} onChange={setFilter} />
-      <div className="ax-library-tools">
-        <label className="ax-search"><PlannerIcon name="search" size={16} /><input aria-label="搜索商品素材" placeholder="搜索素材名、标题或描述" value={query} onChange={event => setQuery(event.target.value)} /></label>
-        <select className="ax-select" aria-label="素材排序" value={sort} onChange={event => setSort(event.target.value as SortKey)}>
-          <option value="updated">最近更新</option><option value="created">最近新建</option><option value="name">按名称</option>
+      <div className="ax-toolbar-tools">
+        <label className="ax-search">
+          <PlannerIcon name="search" size={15} />
+          <input
+            ref={searchRef}
+            type="search"
+            aria-label="搜索商品素材"
+            placeholder="搜索素材名、标题或描述"
+            value={query}
+            onChange={event => setQuery(event.target.value)}
+            onKeyDown={event => { if (event.key === 'Escape' && query) { event.preventDefault(); setQuery(''); } }}
+          />
+          {query
+            ? <button type="button" className="ax-search-clear" aria-label="清除搜索" onClick={() => { setQuery(''); searchRef.current?.focus(); }}>×</button>
+            : <kbd aria-hidden="true" title="按 / 快速搜索">/</kbd>}
+        </label>
+        <select className="ax-select" aria-label="素材排序" value={sort} onChange={event => setSort(parseLibrarySort(event.target.value))}>
+          {LIBRARY_SORTS.map(item => <option key={item.key} value={item.key}>{item.label}</option>)}
         </select>
-        <button type="button" className={`ax-button subtle${showJobs ? ' active' : ''}`} aria-pressed={showJobs} onClick={() => setShowJobs(!showJobs)}>创建记录{data.jobs.length ? ` · ${data.jobs.length}` : ''}</button>
-        <button type="button" className="ax-button" onClick={() => setEdit('new')}><PlannerIcon name="plus" size={16} />新建素材</button>
+        <button
+          type="button"
+          className="ax-button subtle"
+          aria-pressed={showJobs}
+          title={uncertainJobs ? `有 ${uncertainJobs} 条创建结果待核对` : '查看插件创建商品的记录'}
+          onClick={() => setShowJobs(!showJobs)}
+        >
+          创建记录{data.jobs.length > 0 && <span className="ax-count">{data.jobs.length}</span>}
+          {uncertainJobs > 0 && <><i className="ax-dot" data-tone="bad" aria-hidden="true" /><span className="sr-only">，{uncertainJobs} 条待核对</span></>}
+        </button>
+        <button type="button" className="ax-button" onClick={() => setEdit('new')}><PlannerIcon name="plus" size={15} />新建素材</button>
       </div>
     </section>
     {showJobs && <JobHistory
-      jobs={data.jobs} busy={Boolean(busy)} onClose={() => setShowJobs(false)} onPreview={setPreview} onReconcile={setReconcile}
+      jobs={data.jobs} busy={Boolean(busy)} onClose={() => setShowJobs(false)}
+      onPreview={job => setGallery({ title: job.material.name, images: job.material.images, index: 0 })}
+      onLocate={job => { updateParams({ stage: null, q: job.material.name }); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
+      onReconcile={setReconcile}
       onContinue={job => void continueQueued(job)} onCancelQueued={job => void cancelQueued(job)}
       onRefresh={() => void refresh().catch(reportRefreshError)}
     />}
-    {loading ? <div className="ax-empty">正在读取商品素材…</div>
+    {query.trim() && data.materials.length > 0 && visible.length > 0 && <p className="ax-result-line">
+      <span>{filter !== 'all' ? `在「${filterLabel}」里` : ''}搜索「{query.trim()}」，找到 <b>{visible.length}</b> 款素材</span>
+      <button type="button" className="ax-link" onClick={clearFilters}>查看全部</button>
+    </p>}
+    {loading ? <div className="ax-material-grid" aria-busy="true">
+      <span className="sr-only">正在读取商品素材…</span>
+      {Array.from({ length: 4 }, (_, index) => <div key={index} className="ax-card ax-card-skeleton" aria-hidden="true"><div className="ax-card-media" /><div className="ax-card-body"><i /><i /><i /></div></div>)}
+    </div>
       : data.materials.length === 0 ? <div className="ax-empty ax-first-empty">
-        <div className="ax-empty-mark"><PlannerIcon name="collection" size={30} /></div>
+        <div className="ax-empty-mark"><PlannerIcon name="collection" size={28} /></div>
         <h3>第一款商品，从一组图片开始</h3>
         <ol className="ax-flow-steps">
           <li><strong>1</strong><span>上传图片，填写标题和描述</span></li>
@@ -214,26 +279,27 @@ export function LibraryPage() {
           <li><strong>3</strong><span>一键创建到全球交易助手</span></li>
         </ol>
         <div className="ax-empty-actions">
-          <button type="button" className="ax-button" onClick={() => setEdit('new')}><PlannerIcon name="plus" size={16} />新建商品素材</button>
+          <button type="button" className="ax-button" onClick={() => setEdit('new')}><PlannerIcon name="plus" size={15} />新建商品素材</button>
           <button type="button" className="ax-button subtle" disabled={Boolean(busy)} onClick={() => void loadDemo()}>{busy === 'demo' ? '载入中…' : '加载模拟商品体验流程'}</button>
         </div>
       </div>
       : visible.length === 0 ? <div className="ax-empty ax-filter-empty">
-        <h3>{query.trim() ? '没有找到对应素材' : '这个环节暂时没有素材'}</h3>
-        <p>{query.trim() ? '换个关键词，或查看全部环节。' : '可以切换到其他环节查看。'}</p>
-        <button type="button" className="ax-button subtle" onClick={() => { setFilter('all'); setQuery(''); }}>查看全部素材</button>
+        <h3>{query.trim() ? `没有找到和「${query.trim()}」相关的素材` : `「${filterLabel}」里暂时没有素材`}</h3>
+        <p>{query.trim() ? '换个关键词，或查看全部素材。' : '可以切换到其他环节查看。'}</p>
+        <button type="button" className="ax-button subtle" onClick={clearFilters}>查看全部素材</button>
       </div>
       : <section className="ax-material-grid" aria-label="商品素材列表">{visible.map(material => <MaterialCard
         key={material.id} material={material} info={stages.get(material.id)!} setupBlock={setupBlock} targetShop={targetShop}
         busy={busy} error={cardErrors[material.id]}
-        onPreview={setPreview} onEdit={() => setEdit(material)} onReview={() => setReviewId(material.id)}
+        onPreview={index => setGallery({ title: material.name, images: material.images, index })}
+        onEdit={() => setEdit(material)} onReview={() => setReviewId(material.id)}
         onCreate={() => void startCreate(material.id, material.version)}
         onContinue={job => void continueQueued(job)} onCancelQueued={job => void cancelQueued(job)} onReconcile={setReconcile}
         onDuplicate={() => void duplicate(material)} onDelete={() => void remove(material)}
       />)}</section>}
-    <footer className="ax-library-foot">
+    <footer className="ax-page-foot">
       <p>核查包括已知品牌的文字匹配和人工核图。未命中品牌不代表没有侵权风险，AI 生成的图片同样需要核查。</p>
-      {data.materials.length > 0 && <button type="button" className="ax-text-button" disabled={Boolean(busy)} onClick={() => void loadDemo()}>{busy === 'demo' ? '载入中…' : '加载模拟商品（测试用）'}</button>}
+      {data.materials.length > 0 && <button type="button" className="ax-link" disabled={Boolean(busy)} onClick={() => void loadDemo()}>{busy === 'demo' ? '载入中…' : '加载模拟商品（测试用）'}</button>}
     </footer>
     {edit && <MaterialEditor
       material={edit === 'new' ? null : edit} brands={data.brands} titleMax={titleMax}
@@ -259,6 +325,6 @@ export function LibraryPage() {
       }}
     />}
     {reconcile && <ReconcileDialog job={reconcile} onClose={() => setReconcile(null)} onSaved={async () => { setReconcile(null); await refreshAfterSave(); showFeedback('已记录人工核对结果。'); }} />}
-    {preview && <LibraryModal title="图片预览" onClose={() => setPreview(null)} wide><div className="ax-image-preview"><img src={preview} alt="商品图片放大预览" /></div></LibraryModal>}
+    {gallery && <ImageGallery state={gallery} onClose={() => setGallery(null)} />}
   </div>;
 }

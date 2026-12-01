@@ -1,0 +1,99 @@
+{
+  "id": "7e10f819-2a9f-46b7-ae1f-e9296c4721bf",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0GRW5Q8ZP",
+    "sourceProductId": "B0GRW5Q8ZP",
+    "title": "Adidas DFB Germany Fan Jersey",
+    "description": "Adidas DFB Germany fan jersey",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51dpdY9D9EL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51v6yqi-P8L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61fZycnsq6L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71qztfZAECL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 69.95,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0GRWK6TKW",
+        "options": {
+          "Size": "3XL",
+          "Color": "White"
+        },
+        "price": 69.95
+      },
+      {
+        "sourceSkuId": "B0GRVVRTT3",
+        "options": {
+          "Size": "M",
+          "Color": "White"
+        },
+        "price": 69.95
+      },
+      {
+        "sourceSkuId": "B0GRW5Q8ZP",
+        "options": {
+          "Size": "L",
+          "Color": "White"
+        },
+        "price": 69.95,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51dpdY9D9EL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      },
+      {
+        "sourceSkuId": "B0GRW98XKC",
+        "options": {
+          "Size": "XXL",
+          "Color": "White"
+        },
+        "price": 69.95
+      },
+      {
+        "sourceSkuId": "B0GRW914YW",
+        "options": {
+          "Size": "XL",
+          "Color": "White"
+        },
+        "price": 69.95
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "9 Mar 2026",
+      "Manufacturer ": "Adidas",
+      "ASIN ": "B0GRW56LR9",
+      "Department ": "Unisex",
+      "Best Sellers Rank": "311,254 in Fashion (See Top 100 in Fashion) 229 in Men's Football Training Shirts",
+      "Customer reviews": "4.7 4.7 out of 5 stars (15) var dpAcrHasRegisteredArcLinkClickAction; P.when('A', 'ready').execute(function(A) { if (dpAcrHasRegisteredArcLinkClickAction !== true) { dpAcrHasRegisteredArcLinkClickAction = true; A.declarative( 'acrLink-click-metrics', 'click', { \"allowLinkDefault\": true }, function ("
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/31vrDGnB1iL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51dpdY9D9EL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31JYakbIU3L._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/51v6yqi-P8L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31ZK9P+5eJL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61fZycnsq6L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41dVmBNufHL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71qztfZAECL._AC_SL1500_.jpg"
+      },
+      "variantCount": 5,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "6948429729464259"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "原商品信息不足，请手动确认分组"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-30T05:27:25.510Z",
+  "updatedAt": "2026-11-30T05:27:25.510Z",
+  "joomListings": []
+}

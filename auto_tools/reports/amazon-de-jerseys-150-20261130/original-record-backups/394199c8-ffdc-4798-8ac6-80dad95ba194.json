@@ -1,0 +1,90 @@
+{
+  "id": "394199c8-ffdc-4798-8ac6-80dad95ba194",
+  "status": "collected",
+  "collected": {
+    "source": "amazon",
+    "sourceUrl": "https://www.amazon.de/dp/B0FTMF5QFK",
+    "sourceProductId": "B0FTMF5QFK",
+    "title": "Romania Men's Away Jersey 2025-2026",
+    "description": "Official Romania away jersey for the 2025-2026 season from Joma. New with label in original packaging. Sizes up to the next inch are as follows: adult medium chest 41 inch, length 27 inch, adult large chest 43 inch, length 28 inch, adult xl size. Chest 45\" Length 29\"",
+    "images": [
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71l4yEdrv4L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71M7DI3q49L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://m.media-amazon.com/images/I/71oi1YwydsL._AC_SL1500_.jpg",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F61rFmw2p-uL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81N7cJqpeKL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71c94uZuKNL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95",
+      "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F81cMrART9xL._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+    ],
+    "videos": [],
+    "price": {
+      "value": 79.9,
+      "currency": "EUR"
+    },
+    "variants": [
+      {
+        "sourceSkuId": "B0FTMC217B",
+        "options": {
+          "Size": "XL"
+        },
+        "price": 79.9
+      },
+      {
+        "sourceSkuId": "B0FTMH1P4P",
+        "options": {
+          "Size": "M"
+        },
+        "price": 79.9
+      },
+      {
+        "sourceSkuId": "B0FTMF5QFK",
+        "options": {
+          "Size": "L"
+        },
+        "price": 79.9,
+        "image": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71l4yEdrv4L._AC_SL1500_.jpg&w=1200&h=1200&fit=contain&cbg=fff&output=jpg&q=95"
+      }
+    ],
+    "attributes": {
+      "Date First Available ": "2 Oct 2025",
+      "Manufacturer ": "Joma",
+      "ASIN ": "B0FTMKM9MH",
+      "Item model number ": "AH10601B0102",
+      "Department ": "Men's",
+      "Best Sellers Rank": "4,308,535 in Fashion (See Top 100 in Fashion) 3,730 in Men's Football Training Shirts"
+    },
+    "store": {
+      "name": "Joma",
+      "url": "https://www.amazon.de/-/en/stores/Joma/page/D853ACB1-2DF9-44D4-A563-6B7533611CB9?lp_asin=B0FTMF5QFK&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override"
+    },
+    "raw": {
+      "platform": "amazon",
+      "parser": "dom+inline-json",
+      "amazonImageAliases": {
+        "https://m.media-amazon.com/images/I/315MERAUuQL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71l4yEdrv4L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31NaZyiVJoL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71M7DI3q49L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41Jd1jgTYzL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71oi1YwydsL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/31oiqDF6LEL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/61rFmw2p-uL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41UCgSmnPWL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81N7cJqpeKL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41tz4BBgesL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/71c94uZuKNL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/41zwRwtKuuL._AC_SL1500_.jpg": "https://m.media-amazon.com/images/I/81cMrART9xL._AC_SL1500_.jpg"
+      },
+      "variantCount": 3,
+      "variantPriceSource": "landing-asin",
+      "displayedCurrency": "EUR"
+    },
+    "generatedSku": "3647183089444660"
+  },
+  "grouping": {
+    "groupId": "pending",
+    "material": "unknown",
+    "source": "auto",
+    "reason": "原商品信息不足，请手动确认分组"
+  },
+  "templateConfirmed": false,
+  "edited": null,
+  "templateId": "default",
+  "createdAt": "2026-11-30T05:48:00.964Z",
+  "updatedAt": "2026-11-30T05:48:00.964Z",
+  "joomListings": []
+}

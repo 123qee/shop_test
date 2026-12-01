@@ -1,0 +1,20 @@
+{
+  "type": "Joom CPM product bid reduction",
+  "date": "2026-11-30T10:57:13.752041+08:00",
+  "product_id": "6a99171e7879dc01b481f2d3",
+  "name": "Gojo graphic T-shirt",
+  "campaign_id": "6afb186418ef9e0007cf39da",
+  "bid_before_usd": 0.65,
+  "bid_after_usd": 0.55,
+  "daily_budget_before_usd": 10,
+  "daily_budget_after_usd": 10,
+  "verified_product_count": 50,
+  "verified_changed_product_count": 1,
+  "other49_bids_unchanged": true,
+  "status": "saved and verified on campaign detail page",
+  "review_window_hours": [
+    48,
+    72
+  ],
+  "automatic_followup_created": false
+}
