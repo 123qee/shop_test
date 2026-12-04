@@ -10,3 +10,18 @@ server/data/
 **/._.DS_Store
 # Notion 迁移生成的归档、资料副本和回执，保留在本机而不提交 Git
 notion-migration/
+# 执行材料默认仅留本机：接口响应、商品快照、图片、回执和一次性脚本
+# 只允许 summaries/ 中经核对的简明 JSON / Markdown 摘要进入仓库
+reports/*
+!reports/summaries/
+reports/summaries/*
+!reports/summaries/*.json
+!reports/summaries/*.md
+# 日期命名的一次性经营执行脚本仅留本机；通用维护工具使用稳定名称
+/server/scripts/*-20??????.*
+/server/scripts/review-current-images.mjs
+# 工具根目录的临时界面截图
+/erp-*.png
+/*-preview.jpg
+# 本机归档、缓存与下载，不提交 Git
+.local/

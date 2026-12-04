@@ -1,5 +1,9 @@
 # shop_test
 
+## Codex 后台浏览器
+
+已接入项目专用 agent-browser：默认无头运行，登录资料单独保存在本机。入口为 `./auto_tools/browser/browser.sh`，首次登录、后台操作和验证方法见 [使用说明](auto_tools/browser/README.md)。
+
 ## 快速启动
 
 ### Windows
@@ -43,7 +47,7 @@ cd auto_tools
 
 ## 店铺经营知识库
 
-Joom 广告、Joom 各店铺和美客多经营数据、每日分析、成本口径与调整复盘保存在 [知识库](知识库/README.md)。每天北京时间 11:00 的监控结果持续归档到该目录。首次历史数据的实际统计区间见知识库说明。
+Joom 广告、Joom 各店铺和美客多经营知识默认归档到 Notion，入口和操作约定见 [Notion 知识库接入](auto_tools/docs/notion-knowledge-base.md)。本地[知识库](知识库/README.md)保留历史备份和脚本必要数据；新增原始快照、日报及逐次调整记录仅留本机，不默认加入 Git。可提交的简明执行结论放在 `auto_tools/reports/summaries/`。首次历史数据的实际统计区间见知识库说明。
 
 速卖通被处罚过的侵权品牌见 [速卖通侵权品牌清单](知识库/速卖通侵权品牌.md)，选品、改标题和做图前先对照。
 
