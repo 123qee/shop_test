@@ -1,5 +1,6 @@
 /** Amazon gives the same gallery photo different IDs for hiRes and thumb/large. */
 export interface AmazonGalleryImage {
+  variant?: string;
   hiRes?: string | null;
   large?: string | null;
   thumb?: string | null;
@@ -76,6 +77,46 @@ function jsonArray(text: string): string | null {
     if (char === ']' && --depth === 0) return text.slice(0, i + 1);
   }
   return null;
+}
+
+/** Read a nested JSON object without evaluating Amazon's page scripts. */
+function jsonObject(text: string): string | null {
+  let depth = 0;
+  let quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const char = text[i];
+    if (quoted && char === '\\') { i++; continue; }
+    if (char === '"') quoted = !quoted;
+    if (quoted) continue;
+    if (char === '{') depth++;
+    if (char === '}' && --depth === 0) return text.slice(0, i + 1);
+  }
+  return null;
+}
+
+/** The twister image block provides named colour galleries separately from initial. */
+export function amazonVariantImagesFromScripts(scripts: string[]): Record<string, string> {
+  const images: Record<string, string> = {};
+  for (const script of scripts) {
+    for (const match of script.matchAll(/"colorImages"\s*:\s*(?=\{)/g)) {
+      const json = jsonObject(script.slice(match.index! + match[0].length));
+      if (!json) continue;
+      try {
+        const galleries = JSON.parse(json) as Record<string, AmazonGalleryImage[]>;
+        for (const [color, entries] of Object.entries(galleries)) {
+          if (color === 'initial' || !Array.isArray(entries)) continue;
+          const entry = entries.find(image => image?.variant === 'MAIN') || entries[0];
+          if (!entry || typeof entry !== 'object') continue;
+          const main = entry.main && typeof entry.main === 'object' ? Object.keys(entry.main) : [];
+          const image = [entry.hiRes, ...main, entry.large, entry.thumb]
+            .filter((url): url is string => typeof url === 'string')
+            .map(normalizeAmazonImageUrl).find(Boolean);
+          if (image) images[color] = image;
+        }
+      } catch { /* A JS object literal or malformed block is not JSON; try the next block. */ }
+    }
+  }
+  return images;
 }
 
 /** Restrict extraction to colorImages.initial, never other colours or recommended products. */

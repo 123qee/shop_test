@@ -10,6 +10,7 @@ import { normalizeCollectedImages } from './image-service.js';
 import { dedupeCollectedProduct } from './variant-dedupe.js';
 import { randomProductSku } from '../util/sku.js';
 import { cachePrimaryCollectedVideo } from './video-asset-service.js';
+import { amazonImageAliasesFromRaw, dedupeAmazonImageUrls, normalizeAmazonImageUrl } from '@shared/amazon-images';
 
 export interface CollectOptions {
   /** picked=用户在采集栏主动选了模板;不传则视为没选(旧版插件也不传)。 */
@@ -67,13 +68,37 @@ function outcomeSummary(outcome: CollectTemplateOutcome): string {
   return `采集时沿用预设${name}，待确认`;
 }
 
+/** Recollecting an Amazon item may supply previously missing colour images. Keep all existing edits. */
+export function mergeMissingAmazonVariantImages(existing: CollectedProduct, incoming: CollectedProduct): CollectedProduct | null {
+  if (existing.source !== 'amazon' || incoming.source !== 'amazon') return null;
+  const candidates = new Map(incoming.variants.filter(variant => variant.sourceSkuId && variant.image)
+    .map(variant => [variant.sourceSkuId, variant]));
+  let changed = false;
+  const variants = existing.variants.map(variant => {
+    if (variant.image || !variant.sourceSkuId) return variant;
+    const candidate = candidates.get(variant.sourceSkuId);
+    if (!candidate?.image || Object.entries(variant.options).some(([key, value]) => candidate.options[key] !== value)) return variant;
+    changed = true;
+    return { ...variant, image: candidate.image };
+  });
+  if (!changed) return null;
+  const images = dedupeAmazonImageUrls([
+    ...existing.images, ...variants.map(variant => variant.image).filter((image): image is string => Boolean(image)),
+  ], amazonImageAliasesFromRaw(existing.raw));
+  // Reuse the gallery URL for newly filled images so the editor's picker has an exact match.
+  const galleryUrls = new Map(images.map(image => [normalizeAmazonImageUrl(image) || image, image]));
+  return { ...existing, variants: variants.map((variant, index) => existing.variants[index].image || !variant.image
+    ? variant : { ...variant, image: galleryUrls.get(normalizeAmazonImageUrl(variant.image) || variant.image) || variant.image }), images };
+}
+
 /** 接收插件采集数据并入库。 */
 export class CollectService {
   constructor(private readonly repo: ProductRepository = productRepository) {}
 
   async collect(product: CollectedProduct, templateId?: string, options: CollectOptions = {}): Promise<CollectResult> {
     const duplicate = this.repo.findCollected(product);
-    if (duplicate && (duplicate.collected.images.length > 0 || product.images.length === 0)) {
+    if (duplicate && (duplicate.collected.images.length > 0 || product.images.length === 0) &&
+      !mergeMissingAmazonVariantImages(duplicate.collected, product)) {
       return { record: duplicate, duplicate: true };
     }
 
@@ -85,7 +110,13 @@ export class CollectService {
     return getDb().transaction((): CollectResult => {
       const existing = this.repo.findCollected(product);
       if (existing) {
-        if (existing.collected.images.length || !normalized.images.length) return { record: existing, duplicate: true };
+        if (existing.collected.images.length || !normalized.images.length) {
+          const enriched = mergeMissingAmazonVariantImages(existing.collected, normalized);
+          if (!enriched) return { record: existing, duplicate: true };
+          const repaired = this.repo.update(existing.id, { collected: enriched })!;
+          auditService.record({ productId: repaired.id, action: 'collect.variant-images', summary: '重复采集补全 Amazon SKU 图片，保留原有商品与编辑', before: existing, after: repaired });
+          return { record: repaired, duplicate: true };
+        }
         const repaired = this.repo.update(existing.id, {
           collected: { ...normalized, generatedSku: existing.collected.generatedSku },
         })!;

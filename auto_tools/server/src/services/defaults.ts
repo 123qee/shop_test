@@ -59,6 +59,9 @@ export function reconcileTargetSizes(
   const output: EditableVariant[] = [];
   for (const group of groups.values()) {
     const base = group[0];
+    // Only inherit an unambiguous image within the same colour/attribute group.
+    const groupImages = [...new Set(group.map(variant => variant.image).filter((image): image is string => Boolean(image)))];
+    const groupImage = groupImages.length === 1 ? groupImages[0] : undefined;
     const bySize = new Map<string, EditableVariant>();
     for (const variant of group) {
       const key = sizeKey(variant.size);
@@ -67,10 +70,11 @@ export function reconcileTargetSizes(
     for (const target of targets) {
       const existing = bySize.get(sizeKey(target));
       if (existing) {
-        output.push({ ...existing, size: target });
+        output.push({ ...existing, image: existing.image || groupImage, size: target });
       } else {
         output.push({
           ...base,
+          image: groupImage,
           sku: uniqueGeneratedSku(usedSkus),
           size: target,
         });

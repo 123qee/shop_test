@@ -7,7 +7,7 @@ export interface SorterProgress {
 }
 
 const sourceNames: Record<string, string> = {
-  all: '全部来源', aliexpress: 'AliExpress', allegro: 'Allegro', amazon: 'Amazon.de', asos: 'ASOS',
+  all: '全部来源', aliexpress: 'AliExpress', allegro: 'Allegro', amazon: 'Amazon (DE / UK)', asos: 'ASOS',
   george: 'George (ASDA)', joom: 'Joom', mercadolibre: 'Mercado Libre', ozon: 'Ozon', wildberries: 'Wildberries',
 };
 export const sorterSourceName = (source: string) => sourceNames[source] ?? source;

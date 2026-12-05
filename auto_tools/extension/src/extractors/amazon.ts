@@ -1,11 +1,19 @@
 import type { CollectedProduct, Price, Variant } from '@shared/types';
-import { amazonGalleryFromScripts, normalizeAmazonImageUrl, type AmazonImageGallery } from '@shared/amazon-images';
+import { amazonGalleryFromScripts, amazonVariantImagesFromScripts, normalizeAmazonImageUrl, type AmazonImageGallery } from '@shared/amazon-images';
 import type { SourceExtractor } from './types.js';
 import { productVideosFromPage } from './media.js';
 
-const AMAZON_HOST = /(^|\.)amazon\.de$/i;
+const AMAZON_HOST = /(^|\.)amazon\.(?:de|co\.uk)$/i;
 const ASIN_PATH_RE = /\/(?:dp|gp\/product|gp\/aw\/d)\/([A-Z0-9]{10})(?=[/?#]|$)/i;
-const DEFAULT_CURRENCY = 'EUR';
+function marketplace(): { host: string; currency: string } {
+  return /(^|\.)amazon\.co\.uk$/i.test(location.hostname)
+    ? { host: 'www.amazon.co.uk', currency: 'GBP' }
+    : { host: 'www.amazon.de', currency: 'EUR' };
+}
+
+function productUrl(asin: string): string {
+  return `https://${marketplace().host}/dp/${asin.toUpperCase()}`;
+}
 /** 变体维度名 -> 统一的选项名;其它维度沿用页面上的显示文字。 */
 const DIMENSION_NAMES: Record<string, string> = { size_name: 'Size', color_name: 'Color', style_name: 'Style' };
 
@@ -70,7 +78,7 @@ function moneyFromText(text: string | null | undefined): { value: number; curren
   if (!match) return undefined;
   const value = parseLocalizedNumber(match[0].replace(/[' ]/g, ''));
   if (value == null) return undefined;
-  return { value, currency: currencyFromText(cleaned) || DEFAULT_CURRENCY };
+  return { value, currency: currencyFromText(cleaned) || marketplace().currency };
 }
 
 /**
@@ -127,6 +135,7 @@ function detailPrice(): Price | undefined {
   // 逐个候选取值,跳过 Amazon 常见的空白 offscreen 占位文本。
   const selectors = [
     '#corePriceDisplay_desktop_feature_div .priceToPay .a-offscreen',
+    '#corePriceDisplay_desktop_feature_div .a-price:not(.a-text-price) .a-offscreen',
     '#corePrice_feature_div .priceToPay .a-offscreen',
     '#corePrice_feature_div .a-price:not(.a-text-price) .a-offscreen',
     '#priceblock_ourprice, #priceblock_dealprice, #sns-base-price',
@@ -206,6 +215,10 @@ function detailVariants(asin: string, price: Price | undefined, mainImage: strin
     });
   const tupleLength = Math.max(...Object.values(valueMap).map((value) => (Array.isArray(value) ? value.length : 0)));
   const dimensions = dimensionArrays.find((list) => list.length === tupleLength) || ['size_name', 'color_name'].slice(0, tupleLength);
+  const colorImages = new Map(Object.entries(amazonVariantImagesFromScripts(scriptsContaining('colorImages')))
+    .map(([color, image]) => [clean(color).toLowerCase(), image]));
+  const colorIndex = dimensions.indexOf('color_name');
+  const currentValues = valueMap[asin];
 
   const variants: Variant[] = Object.entries(valueMap).map(([sku, values]) => {
     const tuple = Array.isArray(values) ? values : [];
@@ -216,11 +229,15 @@ function detailVariants(asin: string, price: Price | undefined, mainImage: strin
       const name = DIMENSION_NAMES[dimension] || clean(labels?.[dimension]) || dimension;
       options[name] = value;
     });
+    const sameAppearance = Array.isArray(currentValues) && dimensions.length > 0 &&
+      dimensions.every((dimension, index) => dimension === 'size_name' || clean(String(tuple[index] ?? '')) === clean(String(currentValues[index] ?? '')));
+    const image = (colorIndex >= 0 ? colorImages.get(clean(String(tuple[colorIndex] ?? '')).toLowerCase()) : undefined) ||
+      (sku === asin || sameAppearance ? mainImage : undefined);
     return {
       sourceSkuId: sku,
       options,
       ...(price ? { price: price.value } : {}),
-      ...(sku === asin && mainImage ? { image: mainImage } : {}),
+      ...(image ? { image } : {}),
     };
   });
   return variants;
@@ -238,7 +255,7 @@ function findCards(root: ParentNode = document): HTMLElement[] {
 
 function getCardUrl(card: HTMLElement): string | null {
   const asin = card.dataset.asin?.trim();
-  if (asin && /^[A-Z0-9]{10}$/i.test(asin)) return `https://www.amazon.de/dp/${asin.toUpperCase()}`;
+  if (asin && /^[A-Z0-9]{10}$/i.test(asin)) return productUrl(asin);
   return absUrl(productLink(card)?.getAttribute('href'));
 }
 
@@ -246,7 +263,8 @@ function extractCard(card: HTMLElement): CollectedProduct | null {
   const url = getCardUrl(card);
   const asin = card.dataset.asin?.toUpperCase() || (url ? asinFromUrl(url) : '');
   if (!url || !asin) return null;
-  const title = clean(card.querySelector('h2 span')?.textContent) || clean(card.querySelector('h2')?.getAttribute('aria-label'));
+  const heading = card.querySelector('h2');
+  const title = clean(heading?.textContent) || clean(heading?.getAttribute('aria-label'));
   if (!title) return null;
   const price = moneyFromText(card.querySelector('.a-price:not(.a-text-price) .a-offscreen')?.textContent);
   const original = moneyFromText(card.querySelector('.a-price.a-text-price .a-offscreen')?.textContent)?.value;
@@ -260,7 +278,7 @@ function extractCard(card: HTMLElement): CollectedProduct | null {
     price: price ? { ...price, ...(original != null && original > price.value ? { original } : {}) } : undefined,
     variants: [],
     attributes: {},
-    raw: { platform: 'amazon', from: 'search-result' },
+    raw: { platform: 'amazon', marketplace: marketplace().host, from: 'search-result' },
   };
 }
 
@@ -273,15 +291,17 @@ async function extractDetail(): Promise<CollectedProduct | null> {
   const images = gallery.images;
   const price = detailPrice();
   const variants = detailVariants(asin, price, images[0]);
+  // Include actual colour images in the editor's image picker, keeping the landing gallery first.
+  const productImages = dedupe([...images, ...variants.map(variant => variant.image)]);
   const store = detailStore();
   const displayedCurrency = price?.currency;
   return {
     source: 'amazon',
-    sourceUrl: asin ? `https://www.amazon.de/dp/${asin}` : url,
+    sourceUrl: asin ? productUrl(asin) : url,
     sourceProductId: asin,
     title,
     description: detailDescription(),
-    images,
+    images: productImages,
     // HLS(.m3u8) 无法作为直链缓存,只保留可直接下载的 mp4 等文件。
     videos: productVideosFromPage().filter((video) => !/\.m3u8(?:[?#]|$)/i.test(video.url)),
     price,
@@ -295,6 +315,7 @@ async function extractDetail(): Promise<CollectedProduct | null> {
     ...(store ? { store } : {}),
     raw: {
       platform: 'amazon',
+      marketplace: marketplace().host,
       parser: 'dom+inline-json',
       amazonImageAliases: gallery.aliases,
       variantCount: variants.length,

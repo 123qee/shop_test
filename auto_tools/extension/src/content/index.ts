@@ -86,7 +86,7 @@ function init(): void {
     ozon: 'Ozon',
     aliexpress: 'AliExpress',
     allegro: 'Allegro',
-    amazon: 'Amazon.de',
+    amazon: location.hostname.endsWith('amazon.co.uk') ? 'Amazon.co.uk' : 'Amazon.de',
     asos: 'ASOS',
     george: 'George (ASDA)',
     joom: 'Joom',

@@ -27,7 +27,7 @@ export interface CollectBatchDetail extends CollectBatchSummary {
 
 // Only ordinary product site URLs can be reopened by the extension from a saved batch.
 const batchHosts: Record<SourcePlatform, string[]> = {
-  aliexpress: ['aliexpress.com', 'aliexpress.us'], allegro: ['allegro.pl'], amazon: ['amazon.de'],
+  aliexpress: ['aliexpress.com', 'aliexpress.us'], allegro: ['allegro.pl'], amazon: ['amazon.de', 'amazon.co.uk'],
   asos: ['asos.com'], george: ['asda.com'], joom: ['joom.com'], mercadolibre: ['mercadolibre.cl'],
   ozon: ['ozon.ru'], wildberries: ['wildberries.ru', 'wb.ru'],
 };
